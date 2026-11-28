@@ -6,13 +6,12 @@ import { Footer } from "@/components/Footer";
 import { AnswerBlock } from "@/components/AnswerBlock";
 
 export const metadata: Metadata = {
-  title: "Custom Silk Garment Factory & Private Label",
+  title: "Custom Silk Services & Private Label OEM",
   description:
-    "Custom silk garment factory in Yizhou, China: private-label OEM, custom dyed mulberry silk, and full production lines for global B2B buyers.",
+    "Custom silk supply from Yizhou, China: private-label OEM, custom dyed mulberry silk, custom width and pattern development for global B2B buyers.",
   keywords: [
-    "custom silk garment factory",
-    "custom silk production solutions",
-    "full production line silk supplier",
+    "custom silk supply",
+    "custom silk development",
     "private label silk OEM",
     "silk ODM supplier China",
     "custom dyed silk fabric",
@@ -140,7 +139,8 @@ export default function ServicesPage() {
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
           Private-label OEM and custom development for global B2B buyers —
           custom width, color and pattern, backed by full QC and a clear
-          sourcing process.
+          sourcing process. Finished silk garment manufacturing is available
+          as one of our capabilities alongside the fabric range.
         </p>
 
         <AnswerBlock
