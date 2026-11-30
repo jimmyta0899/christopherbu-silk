@@ -1,6 +1,16 @@
 # INBOX v2 — Silk：补证据缺口 + 确认未提交改动归属 + 写 SEO/GEO 修复方案
 
-时间：2026-11-30 21:2x CST｜依据：REVIEW v1（PASS）｜执行：WorkBuddy
+【2026-11-30 22:15 修订：新增任务 0——恢复被延迟推送覆盖的报告（REVIEW v2 返工）。任务 0 先做，做完再做任务 1–3。】
+
+时间：2026-11-30 21:30 CST｜依据：REVIEW v1（PASS）+ REVIEW v2（REWORK 延迟推送）｜执行：WorkBuddy
+
+## 任务 0：恢复被覆盖的报告（先做）
+
+- loop commit 22938ec 把 REVIEW v1 通过的 207 行报告覆盖成 121 行瘦版，国家 Top / 落地页 Top 10 / 询盘事件 / 周趋势 / 判断与边界全被删了。从分支历史恢复通过版：`git show 61fbf75:archive/gsc-ga4-report-2026-11-30.md`（或 e7c7eda），核对 207 行 + §2.2/§2.3/§2.4/§2.5/§4 全在，再推回 loop 分支。
+- 恢复后顺手改一处：§1.2 里 christopher bu 的曝光从 1 改成 5（两张 UI 截图都是 5，API 表那个 1 是错的），并在 STATUS 写明改了这一处。
+- 5 张新截图保留，不删（sitemap 那张正好补任务 1 的缺口）。
+- STATUS 顶部 21:15 的"首次交付"条目删掉或标注为重复记录，并把证据路径 `archive/evidence/` 更正为 `archive/screenshots/`。
+- 以后推送前先拉取最新 loop 分支再推；已通过的交付物一律不覆盖，推前先对行数/章节。
 
 ## 背景
 
