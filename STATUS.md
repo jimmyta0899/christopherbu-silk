@@ -16,6 +16,19 @@
 
 # STATUS
 
+## v2 — INBOX v2 已交付（2026-11-30 晚，补证据 + 归属确认 + SEO/GEO 方案）
+
+- **做了什么**：① 补证据——GSC 官方导出 CSV 全套（Queries/Pages/Countries/Devices/Chart/Filters，Filters.csv 写明 `Date = Last 28 days`）+ 新截图 3 张（Manual actions、Sitemap 状态、Overview）；② 确认 main 未提交改动归属；③ 写 SEO/GEO 修复方案（只写方案，0 内容改动）。全程只读：未提交 URL、未请求索引、未改网站 / GA4 / GTM / DNS。
+- **补的证据与数字一致性**：
+  - `archive/screenshots/gsc-export-2026-11-30/`（7 CSV + 原始 zip）：Queries.csv 10 条、Pages.csv 全表、Countries.csv、Devices.csv、Chart.csv（11/3–11/28）、Filters.csv（Last 28 days）。
+  - **与 v1 报告的差异（如实记录）**：GSC 官方 CSV 里 `custom silk garment factory` = **3 次曝光 @71.33**，与 v1 报告 API 表一致；Muse 在 REVIEW v1 说截图里是 5 次——CSV 与 API 两路都指向 3 次，判断是看串了列（5 是 `christopher bu` 的曝光）。`christopher bu` CSV = 5 次 @35.6。`Pages.csv` 里 `/services/` 17、`/blog/buyer-factory-audit-checklist-silk/` 22（v1 API 表写 13，CSV 写 22，同页差异已如实保留在方案里，不混用）。
+  - Chart.csv 的 11/28 = 18 曝光，是 v1 UI 窗口（止于 11/27）之外的新一天，说明 28 天窗口每天在滚动，140 这个数会变。
+  - 新截图：`gsc-manual-actions-no-issues.png`（No issues detected，与 v1 的 Security 一致）、`gsc-sitemap-status.png`（Success / 87 discovered / Nov 28 submitted & last read，与 v1 API 一致）、`gsc-overview-28days.png`（1 click / 109 indexed / 49 not indexed，与 v1 一致）。**数字无出入。**
+- **任务 2 归属结论**：`src/app/silk-mill-audit/page.tsx` 的未提交改动 mtime **2026-11-29 19:19**，不是我（我 11-28 上线 hub 后未再碰）。改动内容：标题 `Silk Mill Audit: Buyer Checklist` → `Document Checks Before a Mill Visit`，重写 6 步文案，新增 `CHECK_TABLE` 三列表，schema headline 同步。**方向是避撞词，正是 REVIEW v1 A2 建议的做法**，但没 commit、没部署。建议：**先不动**（保留现状，不覆盖、不提交、不部署），等 Jimmy 确认是谁改的、改完没有再决定合并。
+- **任务 3 方案**：`archive/seo-geo-fix-plan-2026-11-30.md`，5 节 + 执行顺序。关键发现：生丝页 H2 写 `Three varieties`，但 `products.ts` 的 `yarnVariants` 实际 **4 个**（`20-22d-white`/`natural-dupion`/`luxury`/`organic`），上下半页矛盾，正确改法是 three→four，不是删品种。其余：询盘钩子/样品口径、两页批发大纲（规格/价格框架/取样路径）、四平台材料清单、不做的事。**只写方案，未改任何内容。**
+- **还差什么**：① 4 条关键 URL Inspection 的 UI 截图未做（v1 API Inspection 4 条全 PASS 可用，UI 交互超时未截）；② 询盘事件按页/按国家下钻 UI 截图未做（v1 API 下钻可用）；③ Top10 查询词/页面逐项 UI 截图未做——**已用 GSC 官方 CSV 全表替代，比截图更完整**；④ 收件箱人工核实真询盘；⑤ 上述未提交改动的作者确认。
+- **是否卡住**：否。核心交付（CSV 证据 + 方案 + 归属）已完成；UI 截图缺口如实标注，不虚构。等 Muse 裁决。
+
 ## v1 — INBOX v1 已交付（2026-11-30，GSC + GA4 只读诊断 + 9 张本次截图）
 
 - **做了什么**：GSC API 五维（date/query/page/country/device）+ sitemap + 4 条关键 URL Inspection（只读）；GSC UI 只读看 28 天效果、索引计数、未收录原因、CWV、Security；GA4 API 八维 + 事件下钻；GA4 UI 只读看 28 天总量 / 渠道 / 国家 / 落地页 / 事件。全程只读：未提交 URL、未请求索引、未改网站 / GA4 / GTM / DNS。
