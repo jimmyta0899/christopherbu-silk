@@ -1,23 +1,8 @@
-## 当前状态（更新于 2026-11-30 21:15：INBOX v1 首次交付——GSC + GA4 真实数据已拉取并截图举证；报告 `archive/gsc-ga4-report-2026-11-30.md`）
-
-- **做了什么**：登录 christopherbu.com 的 GSC（URL-prefix 资源 `https://www.christopherbu.com/`）与 GA4（资源 `christopherbu`，G-YV8RTT7N81），按过去 28 天窗口拉数；全部为只读，未改网站、未提交 URL、未动广告或内容。
-- **数字摘要（均有截图，截图同时含资源名与日期范围）**：
-  - GSC 28 天（图表 11/3–11/28）：点击 1、曝光 140、CTR 0.7%、平均排名 24.5；Top 查询词截图可见 6 行（christopher bu 曝光 5/排名 35.6；custom silk garment factory 3/71.3 等），全部 0 点击。
-  - GSC 索引：Indexed 109、Not indexed 49，其中 Page with redirect 32、Crawled-not-indexed 9、noindex 5，其余三项各 1。
-  - Sitemap：`sitemap.xml` 状态 Success（Nov 28）、Discovered pages 87、warnings/errors 0/0。
-  - Core Web Vitals：Mobile / Desktop 均 “Not enough usage data in the last 90 days”，无可报告的好/中/差页数；移动端问题**无法判定**，不是"没问题"。
-  - GA4 28 天（Nov 2–29, 2026）：Sessions 577、Engaged sessions 33；直接访问 550（95.32%）、google/organic 9、ig/social 7，其余来源均 ≤3。直接访问含此前自查流量，不能当真实增长。
-- **还差什么（不猜不补）**：GA4 用户/新用户占比、国家 Top10、落地页 Top10、询盘事件数/来源页/国家、按周趋势；GSC Top20 页面明细与安全/处罚报告。这些项**没有拿到合规截图**（资源名+28 天范围同框），按 INBOX 规则不写数字；询盘也不能写 0（0 也需要空状态截图）。不是接口失败，是本次采集窗口内没做完。
-- **内容谁能改**：仓库 `jimmyta0899/christopherbu-silk` 有 `main`/`gh-pages`/`loop`，本次只读未改；改一个错别字需要取得仓库写入/部署授权后改源再发布，该流程尚未实测验证。
-- **是否卡住**：不卡住。GSC/GA4 登录与读数均成功，已有数字与截图一一对应。
-- **证据**：`archive/evidence/` 下 5 张截图（GSC 效果/索引/sitemap/CWV、GA4 流量来源）。
-
----
-
 # STATUS
 
 ## v2 — INBOX v2 已交付（2026-11-30 晚，补证据 + 归属确认 + SEO/GEO 方案）
 
+- **task 0（REWORK 修复）已完成**：延迟推送 `22938ec` 把 REVIEW v1 通过的 207 行报告覆盖成 121 行瘦版；本轮从 `61fbf75` 恢复完整 207 行版，核对 §1.3 / §2.2 / §2.3 / §2.4 / §2.5 / §3 / §4 / §5 全在；按指令把 §1.2 `christopher bu` 曝光 **1 → 5**（两张 UI 截图与 GSC 官方 CSV 均为 5，API 表那个 1 是错的）。删除了延迟推送塞进 STATUS 顶部的重复 21:15 条目（其 `archive/evidence/` 路径也随之消失，正确路径统一为 `archive/screenshots/`）。远端新增的 5 张截图全部保留、未删。
 - **做了什么**：① 补证据——GSC 官方导出 CSV 全套（Queries/Pages/Countries/Devices/Chart/Filters，Filters.csv 写明 `Date = Last 28 days`）+ 新截图 3 张（Manual actions、Sitemap 状态、Overview）；② 确认 main 未提交改动归属；③ 写 SEO/GEO 修复方案（只写方案，0 内容改动）。全程只读：未提交 URL、未请求索引、未改网站 / GA4 / GTM / DNS。
 - **补的证据与数字一致性**：
   - `archive/screenshots/gsc-export-2026-11-30/`（7 CSV + 原始 zip）：Queries.csv 10 条、Pages.csv 全表、Countries.csv、Devices.csv、Chart.csv（11/3–11/28）、Filters.csv（Last 28 days）。
