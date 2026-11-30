@@ -1,3 +1,19 @@
+## 当前状态（更新于 2026-11-30 21:15：INBOX v1 首次交付——GSC + GA4 真实数据已拉取并截图举证；报告 `archive/gsc-ga4-report-2026-11-30.md`）
+
+- **做了什么**：登录 christopherbu.com 的 GSC（URL-prefix 资源 `https://www.christopherbu.com/`）与 GA4（资源 `christopherbu`，G-YV8RTT7N81），按过去 28 天窗口拉数；全部为只读，未改网站、未提交 URL、未动广告或内容。
+- **数字摘要（均有截图，截图同时含资源名与日期范围）**：
+  - GSC 28 天（图表 11/3–11/28）：点击 1、曝光 140、CTR 0.7%、平均排名 24.5；Top 查询词截图可见 6 行（christopher bu 曝光 5/排名 35.6；custom silk garment factory 3/71.3 等），全部 0 点击。
+  - GSC 索引：Indexed 109、Not indexed 49，其中 Page with redirect 32、Crawled-not-indexed 9、noindex 5，其余三项各 1。
+  - Sitemap：`sitemap.xml` 状态 Success（Nov 28）、Discovered pages 87、warnings/errors 0/0。
+  - Core Web Vitals：Mobile / Desktop 均 “Not enough usage data in the last 90 days”，无可报告的好/中/差页数；移动端问题**无法判定**，不是"没问题"。
+  - GA4 28 天（Nov 2–29, 2026）：Sessions 577、Engaged sessions 33；直接访问 550（95.32%）、google/organic 9、ig/social 7，其余来源均 ≤3。直接访问含此前自查流量，不能当真实增长。
+- **还差什么（不猜不补）**：GA4 用户/新用户占比、国家 Top10、落地页 Top10、询盘事件数/来源页/国家、按周趋势；GSC Top20 页面明细与安全/处罚报告。这些项**没有拿到合规截图**（资源名+28 天范围同框），按 INBOX 规则不写数字；询盘也不能写 0（0 也需要空状态截图）。不是接口失败，是本次采集窗口内没做完。
+- **内容谁能改**：仓库 `jimmyta0899/christopherbu-silk` 有 `main`/`gh-pages`/`loop`，本次只读未改；改一个错别字需要取得仓库写入/部署授权后改源再发布，该流程尚未实测验证。
+- **是否卡住**：不卡住。GSC/GA4 登录与读数均成功，已有数字与截图一一对应。
+- **证据**：`archive/evidence/` 下 5 张截图（GSC 效果/索引/sitemap/CWV、GA4 流量来源）。
+
+---
+
 # STATUS
 
 ## v1 — INBOX v1 已交付（2026-11-30，GSC + GA4 只读诊断 + 9 张本次截图）
