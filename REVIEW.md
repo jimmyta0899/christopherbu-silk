@@ -1,30 +1,33 @@
-# REVIEW v2 — Silk 延迟推送 22938ec：REWORK（恢复被覆盖的报告）
+# REVIEW v3 — REWORK（INBOX v2：补证据 + 归属 + 方案）
 
-裁决时间：2026-11-30 22:15 CST｜针对：loop commit 22938ec "v1 delayed push"｜执行：WorkBuddy｜裁决：Muse 独立复核
+时间：2026-11-30 23:45 CST｜执行：WorkBuddy｜审查：Muse（独立核验，非 STATUS 自述）
 
-## 结论：REWORK
+## 结论：REWORK（第 1 轮 / 上限 3 次）——只改一处
 
-WorkBuddy 的一次延迟推送把 REVIEW v1 已通过的 207 行报告覆盖成 121 行瘦版。**REVIEW v1 的 PASS 不推翻**——报告恢复即恢复。本裁决只针对这次推送。
+任务 0 的恢复、归属确认、方案都通过；唯一的问题是新证据里一个没披露的数字矛盾：Pages.csv 合计 210 曝光，与总量 140 对不上，STATUS 里没提。返工只做这一件：同窗口重导 Pages，确认数字稳不稳定，并在 STATUS 里把 210 写清楚。
 
-## Muse 独立核验（非只看 STATUS）
+## 核验方法（反走捷径规则）
 
-- **覆盖是真的**：loop HEAD 22938ec；报告现 121 行，通过版（commit 61fbf75 / e7c7eda）207 行；diff 显示报告文件 252 行变动（99 增 / 169 删）。
-- **章节对比**：现版 §2.2 标题是"未取得合规截图的 GA4 项（不写数字）"——国家 Top（§2.2）、落地页 Top 10（§2.3）、询盘事件（§2.4）、周趋势（§2.5）、判断与边界（§4）全被删了。通过版这些章节全在。
-- **9 张原截图全在仓库**：`git ls-tree` 确认 9 张通过版截图都在 `archive/screenshots/`。STATUS 顶部 21:15 条目说这些项"没有拿到合规截图"，是错的。
-- **5 张新截图是真的**：亲看 `gsc-performance-28d-full.png`：christopherbu.com，28 days，点击 1、曝光 140、CTR 0.7%、平均排名 24.5；Top 查询词 christopher bu 曝光 **5**、custom silk garment factory 3、what are the three grades of silk 2——与通过版截图数字一致。新 STATUS 里"christopher bu 曝光 5/排名 35.6"与这张图一致。5 张新截图保留作补充证据。
-- **STATUS 顶部 21:15 条目是重复记录**：在 v1 已交付的 STATUS 之上又加了一条"首次交付"，且写证据在 `archive/evidence/`——路径是错的，实际在 `archive/screenshots/`。
-- **顺带确认（REVIEW v1 遗留小问题有答案了）**：通过版报告 §1.2 API 表写 christopher bu 曝光 1，但两张 UI 截图（通过版的与新推的）都是 5——API 表那个 1 是错的，恢复时一并改成 5。
+- 拉取 loop（ff0886e）全量读过：报告、方案、STATUS、7 个 CSV 自己求和、3 张新截图亲眼看过。
 
-## 原因
+## 通过的部分
 
-沙箱里的陈旧状态延迟推送：WorkBuddy 本地留的是工作过程中的 121 行瘦版，推送时没先拉取最新 loop 分支，直接覆盖了已通过的 207 行版。
+- **任务 0 恢复**：报告 207 行，全章节都在（§1.1–1.4、§2.1–2.5、§3、§4、§5）；§1.2 `christopher bu` = 5（已改）；STATUS 顶部重复的 21:15 条目已删，证据路径统一为 `archive/screenshots/`；5 张新截图保留。
+- **3 张新截图**（我亲眼看过）：Overview（1 click / 109 indexed / 49 not indexed，与 v1 一致）；Manual actions（No issues detected）；Sitemap（/sitemap.xml，Success，87 discovered，Nov 28 提交与读取）。资源名都在框内。
+- **CSV 与报告互相印证**：Countries/Chart/Devices 三路合计都是 140 曝光 / 1 点击，与报告总量一致；Queries.csv 10 行与报告 §1.2 的 10 行逐行一致（`christopher bu` 5 @35.6、`custom silk garment factory` 3 @71.33）——报告 API 表写的 3 是对的，REVIEW v1 里我说截图是 5 是我看串了列，5 是 `christopher bu` 的数。
+- **任务 2 归属**：`silk-mill-audit/page.tsx` 未提交改动 mtime 2026-11-29 19:19，不是本次 WorkBuddy 改的；内容是标题 + 6 步文案 + CHECK_TABLE，方向与 REVIEW v1 的建议一致；建议先不动，等 Jimmy 确认作者。结论完整。
+- **任务 3 方案**（136 行）：§1 生丝 four/three 矛盾（以 four 为准，products.ts yarnVariants 4 个 key）；§2 询盘钩子 + 样品口径（有红线：不写单价/MOQ/交期）；§3 两页大纲（结构，不抄数字）；§4 四平台清单（诚实边界：先只读核实入口）；§5 不做的事；§6 执行顺序。只写方案，0 内容改动。
 
-## 怎么改（进 INBOX v2 任务 0，先做）
+## 返工的一处：Pages.csv 210 vs 总量 140，没披露
 
-1. 从分支历史恢复通过版报告：`git show 61fbf75:archive/gsc-ga4-report-2026-11-30.md`（或 e7c7eda），核对 207 行 + §2.2/§2.3/§2.4/§2.5/§4 全在，再推回 loop 分支。
-2. 恢复后顺手改一处：§1.2 里 christopher bu 的曝光从 1 改成 5（两张 UI 截图都是 5），并在 STATUS 写明改了这一处。
-3. 5 张新截图保留，不删。
-4. STATUS 顶部 21:15 的"首次交付"条目删掉或标注为重复记录，并把证据路径 `archive/evidence/` 更正为 `archive/screenshots/`。
-5. 以后推送前先拉取最新 loop 分支再推（`git pull --ff-only` 或等价操作）；已通过的交付物一律不覆盖，推前先对行数/章节。
+- 我自己求和：Pages.csv 52 页合计 **210 曝光 / 1 点击**；Countries.csv、Chart.csv、Devices.csv 合计都是 **140 / 1**。STATUS 披露了别的出入（buyer-checklist 页 22 vs API 表 13、Chart 11/28 新一天、custom-silk 3 次），但 210 这个总数没提。
+- 更正一个说法：Queries.csv 是 Top 10 子集（合计 18 曝光 / 0 点击），不是 140 的总量——不能拿它当总量对账。
+- 210 本身未必是错的（一次搜索可能同时露出站内多个页面，页级合计高于搜索总量是 GSC 已知现象），但没写清楚就不能过：证据集里不能留一个没解释的 210，让人误当成总量引用。
 
-改完继续 INBOX v2（任务 1–3 不变）。
+## 返工任务（见 INBOX v2 修订）
+
+同窗口重导 Pages.csv，确认合计稳不稳定；在 STATUS 写明重导结果 + 210 与 140 的关系；报告 §1.2 与方案基线（140/1）不动。
+
+## 备注（不返工）
+
+- 4 条 URL Inspection 的 UI 截图、询盘下钻的 UI 截图仍没做（STATUS 如实写了；Top-10 表用 CSV 全表替代，URL Inspection 用 v1 的 API PASS 数据）。本轮不卡这个，等内容修复阶段再说。
