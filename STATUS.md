@@ -1,5 +1,24 @@
 # STATUS
 
+## v29 — INBOX v16 执行：11 平台免费注册（2026-12-02 02:46–03:4x CST，主会话）
+
+按 Jimmy 明确指令「重做11个」执行，v16 硬红线照办：免费档、不付费、不写凭据、不读 Gmail、不编造字段、不部署不改 JSON-LD。
+
+- **Europages = DONE**：关键更正——11-22 用户账号其实建成了（本次新注册报 "email already registered"），卡的是公司档案。Jimmy 在 Chrome 里自己读了验证码完成登录，我用他的已登录会话把公司档案填完并提交（公司名/职务/官网/朝阳地址/100124/Beijing/China + §4 英文简介去 em dash）。Profile 页显示 Member since November 2026 / 75% verified。Logo 与手机 SMS 验证按红线未做（图需逐张确认、码需 Jimmy 提供）。凭据只在浏览器输入，未入任何文件。
+- **LinkedIn = VERIFIED LIVE**：公开可访问，Christopher Bu / Textile Manufacturing / 11-50 / christopherbu.com，未重建。
+- **Fibre2Fashion = BLOCKED（等邮件验证链接）**：免费档页面明写 basic free + selling offer free。email info@ 提交后要求点信中验证链接，按 v16 不读邮箱，停。截图存证。
+- **Kompass = BLOCKED**：注册页 frame error + 截图超时，内置浏览器亦被拦，未提交。
+- **Hotfrog = BLOCKED**：Add a business 需先登录（Verification Required），未建号。
+- **Brownbook = BLOCKED**：Cloudflare 真人验证。
+- **Cylex = DEAD**：域名已出售（Domain For Sale），应从 11 家剔除。
+- **Thomasnet = 免费档确认（Start for Free / FAQ Yes、含 Textiles 行业），但 China applicability 未实测**，未提交。
+- **wlw = 入口可达（Become a supplier），未开始**；**IndiaMART = 海外路径未验证，未开始**；**Manta = 本轮未尝试**（首页抓取失败、低优先级）。
+- **证据**：loop-assets/review/v16/ 三张真实截图（Europages 档案 / Europages 验证码步 / F2F 验证邮件步）；无截图处如实声明。报告 `archive/inbox-v16-11-platforms-20261202.md`。
+- **待 Jimmy**：F2F 点邮件验证链接、Europages 可选 logo/手机、Kompass 用他自己的 Chrome 确认入口、其余是否继续；Cylex 建议删。
+- **未做**：未付费、未读邮箱取码、未写凭据、未改 JSON-LD、未构建部署、未推 main/gh-pages、未提交 URL。
+
+---
+
 ## v28 — 供应商来源查尽查补充（2026-12-02 02:xx CST，主会话）
 
 用户问「宜州丝绸相关的网页都应查尽查了？」答：之前没查尽，本轮补齐。新增 `archive/inbox-v14-supplier-source-sweep-20261202.md`，18 个来源逐条裁决 + 2 个必须排除的同名主体。
