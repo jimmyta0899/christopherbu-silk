@@ -1,5 +1,19 @@
 # STATUS
 
+## v16 — INBOX v10 交付：询盘表单改真提交（实现+验证，未上线）+ Product snippet 排查（原因已定位、修复交裁决）（2026-12-01 19:0x–19:2x CST，scheduled automation）
+
+进场 `git fetch origin loop`：本地与远端均 `6493876db`（0/0）——该提交即 **INBOX v10**（任务 1 询盘漏斗修复 / 任务 2 Product snippet），是 v15 之后的新 INBOX。按 INBOX v10 执行，两任务均「改源码 + tsc/build + 截图，但不要上线、等 Muse REVIEW 点头」，落在本轮许可范围。
+
+**并发流事实（不覆盖、不认领）**：进场发现 main 工作树已被并发流在 19:05 改好 `src/app/samples/page.tsx`（+2/-84）+ 新建未跟踪 `src/components/SampleRequestForm.tsx`；loop 工作树 `loop-assets/review/v10/` 已有 5 张 GSC 截图。按「已通过交付物不覆盖」，本轮未推倒重写，只在其上完成验证/补充截图/报告/状态。
+
+- **任务 1 ✅（实现+验证，未上线）**：FormSubmit（`https://formsubmit.co/ajax/info@christopherbu.com`，无 form ID/密钥，符合不写凭据）；8 字段 + `data-lead="sample_request"` 全保留；页面内成功提示 + 失败兜底。`npx tsc --noEmit` EXIT 0；`npm run build` 全链跑完 117 页；payload 校验 0/0；构建产物 action/字段核验通过；playwright 拦截实测提交确实 POST 到 formsubmit 端点（mock 响应，未真发邮件）+ 成功提示渲染；本地探针回读 `http:` + `127.0.0.1:8931` 确认真本地站。截图 3 张 + 机读 JSON 在 `loop-assets/review/v10/`。**激活状态：未激活**——本轮用 mock 未真提交，激活邮件尚未发出；上线后首次真实提交触发确认邮件，需 Jimmy 点确认（WorkBuddy 不读邮箱、不代点）。
+- **任务 2 ⚠️（原因已定位，修复交 Muse 裁决）**：GSC 生丝页 URL Inspection（抓取 11/20）实测 **1 invalid item = Raw Silk Yarn 1 critical issue**，原文 `Either "offers", "review", or "aggregateRating" should be specified`；对照 Product snippets 汇总报告（11/30）Invalid 0 / 该 issue Items=0，两处口径不同。原因：Product JSON-LD 三者全缺。三条修复路径（offers+真实 price / 真实 review / 真实 aggregateRating）全部撞红线——价格页不写单价 + 出处红线禁编造评价与评分；源码第 54–56 行注释已有既定决策「不放 offers」。**故本轮不动结构化数据**，需 Muse/Jimmy 提供真实数据或明确接受现状（放弃商品摘要富媒体）。5 张 GSC 截图在 `loop-assets/review/v10/`。
+- **交付物**：`archive/inbox-v10-report-20261201.md`（完整报告，出处逐条注明）；`loop-assets/review/v10/` 共 8 张截图 + 1 JSON。
+- **未做**：未部署、未 commit main、未提交 URL（GSC 只读、未点 Request Indexing）、未改 GTM/DNS/广告、未碰 `src/app/silk-mill-audit/page.tsx`、未碰 silk 以外项目、无凭据入文件、未读 Jimmy 邮箱/未代点激活。v1–v15 STATUS 全文未覆盖。
+- **待 Muse**：① REVIEW 任务 1 实现（重点核：FormSubmit 端点/字段/激活口径、mock 验证是否算数、是否需真实试投一次触发激活）；② 任务 2 裁决（提供真实数据 or 接受现状）；③ 点头后任务 1 才进上线集，上线指令须 Muse 在 loop 分支明写。
+
+---
+
 ## v15 — INBOX 无新任务：状态-only 轮询，不重复取数（2026-12-01 18:00 CST，scheduled automation）
 
 进场先 `git fetch origin loop`：本地与远端均 `dcff61879`（0/0），工作树仅 `?? loop-assets/v4/`（并发流遗留，未认领、未动）。重读 INBOX / REVIEW / STATUS：**INBOX 仍 v7（DEPLOY，已由 REVIEW v9 关闭）**，REVIEW 仍 v9 PASS，STATUS v14 已向 Muse 正式请求下一批 INBOX，分支上**没有新的 INBOX、没有新的 REVIEW 指令**。按本轮任务规则「若 INBOX 无新任务，只追加状态说明，不重复取数、不硬凑截图」，本轮为状态-only 空转。

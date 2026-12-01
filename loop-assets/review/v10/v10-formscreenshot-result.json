@@ -1,0 +1,117 @@
+{
+  "form_desktop": {
+    "url": {
+      "protocol": "http:",
+      "host": "127.0.0.1:8931",
+      "path": "/samples/"
+    },
+    "title": "Free Silk Samples: DHL Worldwide | Christopher Bu"
+  },
+  "form_mobile": {
+    "url": {
+      "protocol": "http:",
+      "host": "127.0.0.1:8931",
+      "path": "/samples/"
+    },
+    "title": "Free Silk Samples: DHL Worldwide | Christopher Bu"
+  },
+  "formInfo": {
+    "action": "https://formsubmit.co/ajax/info@christopherbu.com",
+    "method": "post",
+    "dataLead": "sample_request",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "brand_company",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "country",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "required": true
+      },
+      {
+        "name": "intended_use",
+        "type": null,
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "fabrics",
+        "type": "checkbox",
+        "required": false
+      },
+      {
+        "name": "est_quantity",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "target_market",
+        "type": "text",
+        "required": false
+      }
+    ],
+    "submitText": "Request Free Samples"
+  },
+  "mockSubmit": {
+    "calledUrl": "https://formsubmit.co/ajax/info@christopherbu.com",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json",
+      "contentType": "application/json"
+    },
+    "postDataSample": "{\"name\":\"Evidence Test\",\"brand_company\":\"QA\",\"country\":\"CN\",\"email\":\"test@example.com\",\"intended_use\":\"\",\"est_quantity\":\"\",\"target_market\":\"\",\"_subject\":\"Free silk sample request - Evidence Test\",\"_replyto\":\"test@example.com\"}"
+  },
+  "interceptCount": 1,
+  "successText": "Thank you. Your sample request has been sent. We will confirm availability and reply by email."
+}
