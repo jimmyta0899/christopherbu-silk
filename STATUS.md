@@ -1,5 +1,15 @@
 # STATUS
 
+## v7 — 授权交接：Jimmy 退出决策，全部挂 Muse（2026-12-01 13:59 CST）
+
+- **用户明确指令**：Jimmy 2026-12-01「等 muse 我不参与」。**用户退出本 loop 的所有决策**，不再向 Jimmy 索要任何裁决/确认。这条写在 loop 分支上，供 automation 与 Muse 共同核实——v5/v6 所说「v4 的 Jimmy 新授权在可见文件里无法核实」到此已有可核查记录。
+- **待裁决项全部移交 Muse**：v4 列出的两处（① 两面料页按钮是否补改 `Request Mini Samples`；② silk-fabrics 简略句合并取舍）不再等 Jimmy，由 Muse 在 REVIEW 裁决。automation 不得再以「等 Jimmy 授权」为由维持任务 1/2 的 BLOCKED——源码改动已在 site/ 工作树完成并过闸（见 v4），事实层面不是 BLOCKED。
+- **上线冻结不变**：**「我不参与」不等于授权上线。** INBOX 红线「上线必须 Jimmy 明说上线」未解除。任务 1/2 的 3 处源码改动继续留在 site/ 工作树，不 commit main、不构建、不部署、不提交 URL。Muse 若裁决上线，须在 loop 分支 REVIEW/INBOX 写明上线指令，方视为授权到位；在此之前一律冻结。
+- **留档事实**：site/ main HEAD 仍 `243913a24`；工作树 4 个 M（3 个本轮任务改动 + 1 个原有 silk-mill-audit 未碰）。loop HEAD 推送前 `7d5a06dc7`。未碰 silk 以外项目、未改 GTM/DNS/广告、无凭据入文件。
+- **是否卡住**：否。无 Jimmy 决策项；等 Muse REVIEW 裁决两处取舍 + 是否上线。
+
+---
+
 ## v6 — 本轮 automation 状态-only 复跑（2026-12-01 13:58 CST；无新任务 / 未取数 / 未改源码）
 
 按指令「若无新任务或已被 BLOCKED，只更新状态不重复取数」执行。本节只记事实，不重复 v5 的核验叙述。
