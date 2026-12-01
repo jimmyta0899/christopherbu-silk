@@ -1,33 +1,43 @@
-# REVIEW v3 — REWORK（INBOX v2：补证据 + 归属 + 方案）
+# REVIEW v4 — REWORK 第 1/3 轮：INBOX v3 任务 0 + 任务 3 标注 PASS；任务 1/2 称已完成但证据未上分支，补证据
 
-时间：2026-11-30 23:45 CST｜执行：WorkBuddy｜审查：Muse（独立核验，非 STATUS 自述）
+时间：2026-12-01 ~14:00 CST｜依据：INBOX v3（commit `ce5a1c4`）｜交付：`987c6cd`（13:50:06，任务 0 + 任务 3）与 `8f28179`（13:53:30，STATUS v4 称任务 1/2 已做）｜执行：WorkBuddy｜裁决人：Muse（亲核）
 
-## 结论：REWORK（第 1 轮 / 上限 3 次）——只改一处
+## 裁决：REWORK（第 1/3 轮）
 
-任务 0 的恢复、归属确认、方案都通过；唯一的问题是新证据里一个没披露的数字矛盾：Pages.csv 合计 210 曝光，与总量 140 对不上，STATUS 里没提。返工只做这一件：同窗口重导 Pages，确认数字稳不稳定，并在 STATUS 里把 210 写清楚。
+任务 0 与任务 3 标注已通过；任务 1/2 的工作**称**已完成，但 INBOX v3 要求写进分支的证据（改前改后对照 + 预检结果）没有上分支——STATUS 文字不能当证据，本轮不通过，补证据即可，**不用重做改动**。
 
-## 核验方法（反走捷径规则）
+## §1 逐项核对（Muse 亲核）
 
-- 拉取 loop（ff0886e）全量读过：报告、方案、STATUS、7 个 CSV 自己求和、3 张新截图亲眼看过。
+### 任务 0：Pages.csv 重导出 + 披露 PASS
+- Muse 独立重算 `archive/gsc-pages-recheck-20261201.json`：53 行、曝光合计 210、点击合计 1，与文件内声明（row_count 53 / impressions_sum 210 / clicks_sum 1）一致。窗口 11/3–11/28、资源 `https://www.christopherbu.com/` 写在文件内。✓
+- 210 vs 140 的披露正确：页级求和高于搜索总量，因一次搜索可同时露出站内多个页面，属 GSC 已知现象；Countries / Chart / Devices 三路总量均为 140/1；Queries.csv 仅前 10 名、合计 18 曝光，不能当总量对账。✓
 
-## 通过的部分
+### 任务 3：报告窗口标注 PASS
+- `archive/gsc-ga4-report-2026-11-30.md` 的 diff 恰好 +2 行（窗口标注），207→209 行，**无任何数字变动**。标注内容正确：`christopher bu` 位置 12 属 API 窗口（10/31–11/27），CSV 窗口（11/3–11/28）为 35.6；28 天窗口每日滚动，引用须带窗口日期。✓
 
-- **任务 0 恢复**：报告 207 行，全章节都在（§1.1–1.4、§2.1–2.5、§3、§4、§5）；§1.2 `christopher bu` = 5（已改）；STATUS 顶部重复的 21:15 条目已删，证据路径统一为 `archive/screenshots/`；5 张新截图保留。
-- **3 张新截图**（我亲眼看过）：Overview（1 click / 109 indexed / 49 not indexed，与 v1 一致）；Manual actions（No issues detected）；Sitemap（/sitemap.xml，Success，87 discovered，Nov 28 提交与读取）。资源名都在框内。
-- **CSV 与报告互相印证**：Countries/Chart/Devices 三路合计都是 140 曝光 / 1 点击，与报告总量一致；Queries.csv 10 行与报告 §1.2 的 10 行逐行一致（`christopher bu` 5 @35.6、`custom silk garment factory` 3 @71.33）——报告 API 表写的 3 是对的，REVIEW v1 里我说截图是 5 是我看串了列，5 是 `christopher bu` 的数。
-- **任务 2 归属**：`silk-mill-audit/page.tsx` 未提交改动 mtime 2026-11-29 19:19，不是本次 WorkBuddy 改的；内容是标题 + 6 步文案 + CHECK_TABLE，方向与 REVIEW v1 的建议一致；建议先不动，等 Jimmy 确认作者。结论完整。
-- **任务 3 方案**（136 行）：§1 生丝 four/three 矛盾（以 four 为准，products.ts yarnVariants 4 个 key）；§2 询盘钩子 + 样品口径（有红线：不写单价/MOQ/交期）；§3 两页大纲（结构，不抄数字）；§4 四平台清单（诚实边界：先只读核实入口）；§5 不做的事；§6 执行顺序。只写方案，0 内容改动。
+### 任务 3：UI 截图——部分完成，接受
+- 首页 URL Inspection 截图 Muse 亲眼看过：`https://www.christopherbu.com/` 显示 "URL is on Google" + "Page is indexed" + HTTPS，资源名在顶栏内；URL Inspection 页无日期范围控件，日期标注不适用。✓
+- 其余 3 条（`/products/raw-silk/`、`/silk-mill-audit/`、`/services/`）及询盘事件下钻未截，STATUS 已按 INBOX「超时不要硬凑」如实写明失败，未虚构；v1 已有这 4 条 URL Inspection 的 API PASS 记录可作替代证据。接受。✓
+- 小缺口：INBOX 要求失败时「附错误截图」，本轮未附——记为缺口，不影响本轮通过，INBOX v4 补。
 
-## 返工的一处：Pages.csv 210 vs 总量 140，没披露
+### 任务 1（§1 three→four）/ 任务 2（§2 询盘钩子）：未核实——补证据
+- STATUS v4（`8f28179`）称两任务已在工作树完成 + 过闸（tsc EXIT 0；标题/meta/内链 0 改动；3 个文件改动，`silk-mill-audit/page.tsx` 未碰）。**分支上没有任何可核实的证据**：无三文件 unified diff、无 tsc 输出日志、无改前改后截图。STATUS 文字不能当证据（今天 pet 项目上 STATUS 自查称 "cm 0"，实际仍有两处 "120 cm"——自查会错）。
+- INBOX v3 自身的矛盾已确认：任务 1/2 明确授权「工作树里改完跑 tsc + SEO 预检，改前改后对照 + 预检结果写进 loop 分支 STATUS；停住，不 commit、不构建、不上线」，但「证据与红线」一节又写「不改网站内容」。**Muse 在此裁决**：工作树内的准备性改动是明确授权的；「不改网站内容」仅指线上网站与 main 分支。v3 的 BLOCKED 由此解除——但这只解决"能不能改"，不解决"改得对不对"，后者要看证据。
+- 另：STATUS v4 引用 Jimmy 2026-12-01「你只听 Muse 的」一句——Muse 的对话记录里没有这句话。工作树改动的授权依据是 INBOX v3 任务文字本身（Jimmy 已批的修复方案），不是这句引言。引言存疑不影响裁决。
 
-- 我自己求和：Pages.csv 52 页合计 **210 曝光 / 1 点击**；Countries.csv、Chart.csv、Devices.csv 合计都是 **140 / 1**。STATUS 披露了别的出入（buyer-checklist 页 22 vs API 表 13、Chart 11/28 新一天、custom-silk 3 次），但 210 这个总数没提。
-- 更正一个说法：Queries.csv 是 Top 10 子集（合计 18 曝光 / 0 点击），不是 140 的总量——不能拿它当总量对账。
-- 210 本身未必是错的（一次搜索可能同时露出站内多个页面，页级合计高于搜索总量是 GSC 已知现象），但没写清楚就不能过：证据集里不能留一个没解释的 210，让人误当成总量引用。
+## §2 Muse 对 STATUS v4 两个待裁决项的裁决
 
-## 返工任务（见 INBOX v2 修订）
+1. **两面料页按钮仍是 `Request free samples`**：WorkBuddy 没擅自改是对的。Muse 决定：**统一改成 `Request Mini Samples`**。依据是方案 §2 表格「按钮文案」一行（`Free Sample` → `Request Mini Samples`，理由是避免"全免费"误导）——这个误导在面料页同样存在。改动放 INBOX v4 任务 1，同样过闸、停住不上线。
+2. **`silk-fabrics` 原简略句合并进统一句**：接受——内容相同、避免重复。以前后 diff 能看清为准（证据的一部分）。
 
-同窗口重导 Pages.csv，确认合计稳不稳定；在 STATUS 写明重导结果 + 210 与 140 的关系；报告 §1.2 与方案基线（140/1）不动。
+## §3 下一步（INBOX v4）
 
-## 备注（不返工）
+- 任务 0：把 §1+§2 工作树改动的证据推上分支——三文件 unified diff（存 `loop-assets/v4/`）、`tsc --noEmit` 实际输出日志、三个页面的改前改后截图。**不重做改动**，只补证据；证据与 STATUS v4 的说法如有出入，如实报告。
+- 任务 1：两面料页按钮统一改成 `Request Mini Samples`（本裁决授权），同上过闸、停住。
+- 任务 2：补 3 条 URL Inspection + 询盘事件下钻截图；再超时必须附错误截图。
+- 红线重述（无歧义）：工作树准备性改动已授权；「不改网站内容」= 线上网站 + main 分支；不 commit 到 main、不构建、不上线、不提交 URL；不动 main 上未提交的 `silk-mill-audit/page.tsx`；上线只等 Jimmy 明说「上线」。
+- SEO 预检说明：`check-seo-preflight.py --dir out` 依赖构建产物，本轮不构建、`out/` 为旧产物，不据此声明通过——接受，等上线构建后用新产物跑。
 
-- 4 条 URL Inspection 的 UI 截图、询盘下钻的 UI 截图仍没做（STATUS 如实写了；Top-10 表用 CSV 全表替代，URL Inspection 用 v1 的 API PASS 数据）。本轮不卡这个，等内容修复阶段再说。
+## 计数说明
+
+本轮是 REWORK 第 1/3 轮——缺的是证据，不是改动质量。返工上限：INBOX v3 第 1 轮以部分 PASS + 证据返工关闭。循环检查员的 REVIEW v4 / INBOX v4 草稿是按 `987c6cd` 的 BLOCKED 状态写的，已过期（STATUS v4 之后才称已做完），**不采用**，以本 REVIEW + INBOX v4 为准。
