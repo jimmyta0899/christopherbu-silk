@@ -1,0 +1,91 @@
+
+> site@0.1.0 build
+> next build && node scripts/rsc-aliases.mjs && node scripts/legacy-index-alias.mjs && node scripts/fix-404-page.mjs && node scripts/externalize-rsc-payload.mjs
+
+▲ Next.js 16.4.3 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 71ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.1s
+  Running TypeScript ...
+  Finished TypeScript in 10.9s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/119) ...
+  Generating static pages using 3 workers (29/119) 
+  Generating static pages using 3 workers (59/119) 
+  Generating static pages using 3 workers (89/119) 
+✓ Generating static pages using 3 workers (119/119) in 3.8s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├   /[season]
+│ ├ ● /SS20
+│ ├ ● /RE20
+│ ├ ● /AW19
+│ └ ● [+22 more paths]
+├ ○ /about
+├ ○ /blog
+├   /blog/[slug]
+│ ├ ● /blog/20-22d-vs-27-29d-raw-silk-weaving
+│ ├ ● /blog/buyer-factory-audit-checklist-silk
+│ ├ ● /blog/evenness-cleanness-neatness-raw-silk
+│ └ ● [+19 more paths]
+├ ○ /blog/christopher-bu-couture-house-profile
+├ ○ /certificates
+├ ○ /contact
+├ ○ /couture
+├ ○ /faq
+├ ○ /index
+├ ○ /products
+├   /products/[slug]
+│ ├ ● /products/raw-silk
+│ ├ ● /products/greige-fabric
+│ ├ ● /products/satin
+│ └ ● [+6 more paths]
+├ ○ /raw-silk-specs
+├ ○ /robots.txt
+├ ○ /rtw
+├   /rtw/[slug]
+│ ├ ● /rtw/SS20
+│ ├ ● /rtw/RE20
+│ ├ ● /rtw/AW19
+│ └ ● [+22 more paths]
+├ ○ /samples
+├ ○ /services
+├ ○ /silk-fabric-price-guide
+├ ○ /silk-fabrics
+├ ○ /silk-mill-audit
+├ ○ /silk-momme-guide
+├ ○ /silk-weight
+├   /silk-weight/[grade]
+│ ├ ● /silk-weight/6-momme
+│ ├ ● /silk-weight/16-momme
+│ ├ ● /silk-weight/19-momme
+│ └ ● [+2 more paths]
+├ ○ /sitemap.xml
+├ ○ /sustainability
+├ ○ /tools
+├ ○ /tools/momme-gsm-oz-converter
+├ ○ /tools/silk-order-weight-calculator
+├ ○ /tools/silk-spec-comparison
+├ ○ /tools/silk-yarn-count-converter
+├ ○ /trade-terms
+├ ○ /wholesale-silk-fabric
+└ ○ /yizhou-raw-silk
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+rsc-aliases: wrote 114 alias files
+[legacy-index] 已清除嵌套副本 out/index/index/（/index/index/ 不再返回重复 200）
+[legacy-index] out/index/index.html 就位：149476 字节，noindex=true，canonical=https://www.christopherbu.com/index/
+[fix-404] 404.html: title/robots 已修正（robots 1 条）
+[fix-404] 404/index.html: title/robots 已修正（robots 1 条）
+[fix-404] _not-found/index.html: title/robots 已修正（robots 1 条）
+[fix-404] 完成，共修改 3 个文件
+externalize-rsc: 117 pages, 563 blocks moved, ~9913 KB removed from inline HTML
+BUILD_EXIT=0

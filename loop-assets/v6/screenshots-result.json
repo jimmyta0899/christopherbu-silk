@@ -1,0 +1,118 @@
+[
+  {
+    "key": "raw-silk",
+    "vp": "desktop",
+    "status": 200,
+    "url": "http://127.0.0.1:8931/products/raw-silk/",
+    "file": "E:/data/2026-10-30-08-37-32/_loop_work_20261130/repo/archive/screenshots/v6-raw-silk-desktop-20261201.png",
+    "found": [
+      {
+        "needle": "Four varieties of raw silk yarn",
+        "ok": true
+      },
+      {
+        "needle": "or a swatch set",
+        "ok": true
+      },
+      {
+        "needle": "Request Mini Samples",
+        "ok": true
+      }
+    ],
+    "missing": []
+  },
+  {
+    "key": "silk-fabrics",
+    "vp": "desktop",
+    "status": 200,
+    "url": "http://127.0.0.1:8931/silk-fabrics/",
+    "file": "E:/data/2026-10-30-08-37-32/_loop_work_20261130/repo/archive/screenshots/v6-silk-fabrics-desktop-20261201.png",
+    "found": [
+      {
+        "needle": "mini samples carry no material charge",
+        "ok": true
+      },
+      {
+        "needle": "Request Mini Samples",
+        "ok": true
+      }
+    ],
+    "missing": []
+  },
+  {
+    "key": "wholesale-silk-fabric",
+    "vp": "desktop",
+    "status": 200,
+    "url": "http://127.0.0.1:8931/wholesale-silk-fabric/",
+    "file": "E:/data/2026-10-30-08-37-32/_loop_work_20261130/repo/archive/screenshots/v6-wholesale-silk-fabric-desktop-20261201.png",
+    "found": [
+      {
+        "needle": "mini samples carry no material charge",
+        "ok": true
+      },
+      {
+        "needle": "Request Mini Samples",
+        "ok": true
+      }
+    ],
+    "missing": []
+  },
+  {
+    "key": "raw-silk",
+    "vp": "mobile",
+    "status": 200,
+    "url": "http://127.0.0.1:8931/products/raw-silk/",
+    "file": "E:/data/2026-10-30-08-37-32/_loop_work_20261130/repo/archive/screenshots/v6-raw-silk-mobile-20261201.png",
+    "found": [
+      {
+        "needle": "Four varieties of raw silk yarn",
+        "ok": true
+      },
+      {
+        "needle": "or a swatch set",
+        "ok": true
+      },
+      {
+        "needle": "Request Mini Samples",
+        "ok": true
+      }
+    ],
+    "missing": []
+  },
+  {
+    "key": "silk-fabrics",
+    "vp": "mobile",
+    "status": 200,
+    "url": "http://127.0.0.1:8931/silk-fabrics/",
+    "file": "E:/data/2026-10-30-08-37-32/_loop_work_20261130/repo/archive/screenshots/v6-silk-fabrics-mobile-20261201.png",
+    "found": [
+      {
+        "needle": "mini samples carry no material charge",
+        "ok": true
+      },
+      {
+        "needle": "Request Mini Samples",
+        "ok": true
+      }
+    ],
+    "missing": []
+  },
+  {
+    "key": "wholesale-silk-fabric",
+    "vp": "mobile",
+    "status": 200,
+    "url": "http://127.0.0.1:8931/wholesale-silk-fabric/",
+    "file": "E:/data/2026-10-30-08-37-32/_loop_work_20261130/repo/archive/screenshots/v6-wholesale-silk-fabric-mobile-20261201.png",
+    "found": [
+      {
+        "needle": "mini samples carry no material charge",
+        "ok": true
+      },
+      {
+        "needle": "Request Mini Samples",
+        "ok": true
+      }
+    ],
+    "missing": []
+  }
+]
