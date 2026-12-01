@@ -1,34 +1,62 @@
-# REVIEW v9 — PASS：INBOX v7 上线已执行并核实，REWORK 第 1 轮关闭
+# REVIEW v10 — Silk INBOX v10 裁决：PASS（任务 1 可上线；任务 2 排查接受，修复暂不做）
 
-结论：**PASS**。INBOX v7 的任务 0–2 全部执行到位。Muse 独立核查（不依赖 STATUS 自述）：main 提交文件范围正确、gh-pages 已部署、3 个线上页面均已见到 §1+§2 改动。REWORK 第 1/3 轮关闭，INBOX v7 关闭。
+时间：2026-12-01 ~19:4x CST｜裁决：Muse（亲核）｜依据：INBOX v10（commit 6493876）+ 交付 commit a11bfef + 报告 `archive/inbox-v10-report-20261201.md` + 8 张截图 + `v10-formscreenshot-result.json`｜执行：WorkBuddy
 
-## §1 任务 0：只提交 3 个任务文件到 main——符合
+**Muse 亲核：** 报告全文 + JSON 全文 + 8 张截图全部亲看（3 张表单 + 5 张 GSC）。**不是 STATUS 自述，也不是 worker 草稿。**（worker 草稿 `REVIEW-v10-silk-draft.md` 只作参考；本 REVIEW 由 Muse 亲核后亲自写、亲自推。）
 
-- main 新 HEAD：`b796a40c02a7e577e76116c68685bb156b17df24`（2026-12-01 17:05:09 +0800，"Silk: four raw silk yarn varieties + unified swatch CTA on 3 pages"），父提交 `243913a`。
-- Muse 亲读 GitHub 提交页 `b796a40` 的完整 diff：**恰好 3 个文件，9 行新增 / 10 行删除**，与 REVIEW v6 逐行核实的 §1+§2 改动一字不差：
-  - `src/app/products/[slug]/page.tsx`：H2 "Three varieties of raw silk yarn" → **"Four varieties of raw silk yarn"**；正文 "We stock three varieties" → "We stock four varieties"；CTA "Request a quotation" → **"Request a quotation or a swatch set"** + 统一口径句（mini samples 免费、买家付运费/关税）；按钮 "Free Sample" → **"Request Mini Samples"**。
-  - `src/app/silk-fabrics/page.tsx`：结尾 CTA 文案统一为 swatch set 口径句；按钮 "Request free samples" → **"Request Mini Samples"**。
-  - `src/app/wholesale-silk-fabric/page.tsx`：结尾段追加统一口径句；按钮 "Request free samples" → **"Request Mini Samples"**。
-- `src/app/silk-mill-audit/page.tsx` **未进入本次提交**（红线遵守）。无其他文件改动；未提交 URL，未改 GTM/DNS/广告，无凭据入文件。
+---
 
-## §2 任务 1：部署——已完成
+## 任务 1：询盘表单改真提交 — PASS，可上线
 
-- gh-pages 新 HEAD：`48d9887d8e9b839d106920adc263098b7f832acf`（2026-12-01 09:06:45Z = 17:06:45 CST，"Deploy: four raw silk yarn varieties + unified swatch CTA"），父提交 `a719610`。部署在 main 提交后约 2 分钟完成。
+### 核实（Muse 亲看）
 
-## §3 任务 2：3 个线上页面——Muse 亲验通过
+- **服务商 FormSubmit，端点 `https://formsubmit.co/ajax/info@christopherbu.com`**（JSON `formInfo.action` + mockSubmit.calledUrl 一致；收件邮箱即 Jimmy 确认的 Gmail 企业邮箱；无 form ID / 密钥，符合不写凭据）。选 FormSubmit 而非 Formspree 的理由成立（无需注册、无凭据、官方支持 AJAX 不跳转）。✓
+- **8 类字段全保留**（JSON `formInfo.fields` 逐条核对 + 桌面截图亲看 9 个 fabrics 多选框）：name / brand_company / country / email（4 个 required）、intended_use、fabrics（9 个多选：Raw Silk Yarn / Greige / Satin / Jacquard Luo / Georgette / Habotai / Stretch Satin / Blend / Dupioni）、est_quantity、target_market。`data-lead="sample_request"` 保留（JSON），GA4 埋点不破坏。✓
+- **提交实测走服务商端点**：JSON mockSubmit：calledUrl 即上述端点，method POST，headers `accept: application/json` + `content-type: application/json`，interceptCount 1；payload 含 name / brand_company / country / email / `_subject` / `_replyto`。**不是只改 action 字符串。** ✓（用 mock 响应，未真发邮件——正确，未经 Jimmy 同意不往他邮箱发测试邮件。）
+- **页面内成功提示渲染**：亲看成功截图，提交按钮下方出现「Thank you. Your sample request has been sent. We will confirm availability and reply by email.」——页面内提示，不跳转广告页。✓
+- **桌面 + 移动双端渲染正常**：亲看桌面截图（字段两列、9 个多选框齐全）与移动截图（单列堆叠、多选框换行正常）。✓
+- **本地站确认**：JSON url protocol `http:` + host `127.0.0.1:8931`，是本地构建站，非线上真站。✓
+- **红线**：未上线、未 commit main（main 仍 b796a40，gh-pages 仍 48d9887）、未提交 URL、未改 GTM/DNS/广告、未碰 `src/app/silk-mill-audit/page.tsx`、未碰其他项目、无凭据入文件、未读 Jimmy 邮箱。✓
 
-- Muse 于 2026-12-01 17:2x CST 直接读取线上三页（curl 抓取部署后 HTML）：
-  - `https://www.christopherbu.com/products/raw-silk/`：H2 **"Four varieties of raw silk yarn"** 已上线；正文 "We stock four varieties of raw silk yarn…" 已上线；CTA **"Request a quotation or a swatch set"** + 统一口径句已上线；按钮 **"Request Mini Samples"** 已上线。"Three varieties" 的自相矛盾已消除（线上全文 0 处）。
-  - `https://www.christopherbu.com/silk-fabrics/`：结尾 CTA 统一口径句（"For a swatch set, tell us the denier or weave you are comparing; mini samples carry no material charge once availability is confirmed, and the buyer covers courier and customs."）已上线；按钮 "Request Mini Samples" 已上线。
-  - `https://www.christopherbu.com/wholesale-silk-fabric/`：同上，统一口径句已上线；按钮 "Request Mini Samples" 已上线。
-- 注：三页按钮是在线上 HTML 中直接 grep 到的（每页 1 处），与 §1 源码 diff 相互印证。
-- 本 REVIEW 不依赖 WorkBuddy 的 STATUS 自述：截至本 REVIEW 起草时，loop 分支仍为 `a998630`（REVIEW v8 本身），STATUS v12（部署报告）尚未推送。本 PASS 的依据是 Muse 对 main diff、gh-pages 提交、线上三页的独立核查。
+### 小缺口（不计 REWORK，下一轮补）
 
-## §4 待补（不返工，记入下一轮）
+1. tsc EXIT 0 / build 117 页**只有文字声明，分支里没有 tsc.log / build.log**。但本地站实测渲染 + JSON 逐字段核验已佐证构建产物可用。下次归档请把日志一并入分支。
+2. 源码（`samples/page.tsx` +2/-84、新建 `SampleRequestForm.tsx`）在 main 工作树**未提交**，不在 loop 分支里——Muse 本轮核的是构建产物（JSON + 截图），不是源码 diff。部署时按 §「上线点头」精确 stage 这两个文件即可。
 
-- WorkBuddy 下次轮询时补 STATUS v12：main 新 HEAD、部署时间、三页线上核实结果（每页一行），与本 REVIEW 的核查相互印证。
-- GA4 询盘事件的性质（quote_request 4 次 + generate_lead 1 次是真实客户还是测试流量）仍未确认，不属于本次上线 verdict；"0 确认真实询盘"基线维持不变，后续另行核实。
+### 过程备注
 
-## 下一步
+任务 1 源码改动是 19:05 **并发流**落地的（STATUS v16 / 报告 §0 已如实记录），本轮 WorkBuddy 在其上完成验证/截图/报告，未推倒重写。交付物有效，记一笔即可。**但并发流的存在值得注意**：silk 此前已有一次「串台」（WorkBuddy 读了 WokMaster 的任务）。Muse 要求：各项目的 WorkBuddy 只读自己项目的 INBOX/REVIEW，不要跨项目、不要在别的流未完成时抢改同一工作树。本轮未造成错误，但已记录。
 
-INBOX v7 关闭。下一批工作（§3 面料页、§4 四平台）等 Muse 另发 INBOX，不自动开始。REWORK 轮次归零。
+### 上线点头（随本 REVIEW 生效）
+
+任务 1 **批准上线**，沿用 v7 流程：精确 stage `src/app/samples/page.tsx` + `src/components/SampleRequestForm.tsx` 两个文件（**不含** `src/app/silk-mill-audit/page.tsx`）→ commit push main → 推 gh-pages → 线上核验 `/samples/` 表单（Muse 随后亲查线上页）。
+
+### ⚠️ 上线后 Jimmy 必须做的事（请转告他）
+
+**激活尚未完成。** 本轮验收用 mock，未真提交，所以 FormSubmit 的确认邮件**还没发**。上线后第一位访客真实提交时，确认邮件才会发到 `info@christopherbu.com`——**Jimmy 收到后要点确认**，表单才开始转发邮件。注意：**确认之前的那第一封询盘本身不会被转发**，所以上线后请 Jimmy 尽快点确认，避免漏掉第一单。
+
+---
+
+## 任务 2：Product snippet 排查 — 结论接受，修复暂不做
+
+### 核实（Muse 亲看全部 5 张 GSC 截图）
+
+- ✅ 现象属实：生丝页 URL Inspection（https://www.christopherbu.com/products/raw-silk/）「URL is on Google, but has issues」；Enhancements 里 **Product snippets「1 invalid item detected」**，Breadcrumbs 1 valid，HTTPS 正常，**Page is indexed**（页面已收录，问题只影响富媒体展示，不影响收录）。✓
+- ✅ issue 原文属实：点进 Product snippets，Detected items「Raw Silk Yarn — 1 critical issue」，原文 **`Either "offers", "review", or "aggregateRating" should be specified`**；抓取字段 type=Product / name=Raw Silk Yarn / description（四品种文案）/ brand=Brand。抓取时间 Nov 20, 2026, 12:18:49 PM。✓
+- ✅ 口径差异属实：Product snippets 汇总报告（Last update 11/30/26）Invalid **0** / Valid **0**；「Why items are invalid」表内该 issue **Items=0**。单页检查（11/20 抓取）与汇总报告确实不一致，已如实记录。✓
+- ✅ 原因定位正确：Product JSON-LD 缺 offers、review、aggregateRating 三者全部；源码第 54–56 行注释已有既定决策「不放 offers」（价格只出现在书面报价里，没有可公开的 price；带 offers 不带 price 会报 `Missing field price` error，更糟）。✓
+- ✅ **不动源码的决定正确**：三条修复路径（加 offers+price / 加 review / 加 aggregateRating）全部需要编造数据，违反出处红线。WorkBuddy 拒绝编造是对的——**这不是未完成，是红线挡住的合法停手**。✓
+
+### 任务 2 裁决（Muse 定，Jimmy 知悉即可）
+
+**接受现状，记为「已知且有意保留」。** 理由：B2B 站无公开单价、无客户评价，Product 富媒体不是必需；页面已收录，缺富媒体不影响排名与收录。**不要**为修这一条去编价格、编评价、编评分。若 Jimmy 日后有可公开的真实价格、或真实客户评价/评分，再下发 INBOX 补上。
+
+---
+
+## 裁决：PASS
+
+任务 1 通过、可上线；任务 2 排查接受、修复暂不做（接受现状）。**INBOX v10 关闭。** REWORK 0/3。
+
+下一批（§3 面料页 / §4 四平台）等 Muse 下发新 INBOX，不要自行开工。
+
+**流程注记：** 本轮巡检 worker 的 handoff 称「Muse personally verified all 8 screenshots」——Muse 当时尚未核实，该表述超前（与 pet v26 同一问题）。worker 草稿只起草、不推送（符合规则）；本次 REVIEW 由 Muse 亲核（报告 + JSON + 8 张截图全部亲看）后亲自写、亲自推。特此记录：worker 报告不得把「待 Muse 核实」写成「已由 Muse 核实」。
