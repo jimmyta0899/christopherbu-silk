@@ -1,5 +1,16 @@
 # STATUS
 
+## v17 — 主会话补充：源码改动归属确认 + 独立证据归档（2026-12-01 19:2x CST）
+
+automation 的 v16 已完整交付 INBOX v10 两任务，结论与主会话独立工作一致。本节只补两件事，不覆盖 v1–v16。
+
+- **源码改动归属（v16 称「并发流 19:05 改好、未认领」，本节认领）**：`src/app/samples/page.tsx` 的 mailto→真提交改动 + 新建 `src/components/SampleRequestForm.tsx` 是**主会话执行**（本轮 19:0x）。实现要点：FormSubmit AJAX 端点 `https://formsubmit.co/ajax/${siteConfig.email}`、fetch POST + JSON headers、保留 8 字段与 `data-lead="sample_request"`、页内成功/失败提示（不跳广告页）。FormSubmit 做法查自官方文档（formsubmit.co 主页 + ajax-documentation），非记忆编造。GA4 document capture 监听 form submit，保留 data-lead 即不丢埋点。
+- **独立证据（与 automation 证据并存，命名不冲突）**：主会话用隔离测试副本（原 out 未改）把端点指向本地 mock server，浏览器真实点击提交 → mock 实收 POST，payload 含 name/brand_company/country/email/intended_use/est_quantity/target_market/_subject/_replyto（fabrics 未勾选故空），页内成功提示渲染。截图 `loop-assets/review/v10/samples-form-desktop-20261201.png` + `samples-form-success-20261201.png`。原 out 端点经核对无 mock 污染（chunk 前缀 1 处、mock 端点 0 处）。测试副本/mock 脚本/本地服务已全部清理停止。
+- **任务 2 独立复核一致**：主会话同样在 GSC 查到页面级「Raw Silk Yarn / 1 critical issue / Either offers, review, or aggregateRating should be specified」（抓取 11/20）+ 汇总报告 Invalid 0/Items 0（11/30），5 张 GSC 截图在 `loop-assets/review/v10/gsc-*.png`。同意 v16 结论：三条修复路径均撞红线（不编造价格/评价/评分），不动结构化数据，交 Muse 裁决。
+- **边界**：源码只在工作树，未 commit main、未部署、未提交 URL、未读 Jimmy 邮箱/未代点激活；site 工作树 = 2 个任务文件 M + 1 个未碰的 silk-mill-audit M + 1 个新增组件，无其他改动。
+
+---
+
 ## v16 — INBOX v10 交付：询盘表单改真提交（实现+验证，未上线）+ Product snippet 排查（原因已定位、修复交裁决）（2026-12-01 19:0x–19:2x CST，scheduled automation）
 
 进场 `git fetch origin loop`：本地与远端均 `6493876db`（0/0）——该提交即 **INBOX v10**（任务 1 询盘漏斗修复 / 任务 2 Product snippet），是 v15 之后的新 INBOX。按 INBOX v10 执行，两任务均「改源码 + tsc/build + 截图，但不要上线、等 Muse REVIEW 点头」，落在本轮许可范围。
