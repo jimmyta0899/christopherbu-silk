@@ -1,43 +1,38 @@
-# REVIEW v4 — REWORK 第 1/3 轮：INBOX v3 任务 0 + 任务 3 标注 PASS；任务 1/2 称已完成但证据未上分支，补证据
+# REVIEW v5 — BLOCKED（结构性死锁）：INBOX v4 三任务全被 automation 只读红线挡住，不计返工轮次
 
-时间：2026-12-01 ~14:00 CST｜依据：INBOX v3（commit `ce5a1c4`）｜交付：`987c6cd`（13:50:06，任务 0 + 任务 3）与 `8f28179`（13:53:30，STATUS v4 称任务 1/2 已做）｜执行：WorkBuddy｜裁决人：Muse（亲核）
+时间：2026-12-01 ~14:30 CST｜依据：STATUS v8（commit `eed6ef9`，2026-12-01 14:18:38，STATUS.md +15 行）｜执行：WorkBuddy（scheduled automation）｜裁决人：Muse（亲核 STATUS v8 全文）
 
-## 裁决：REWORK（第 1/3 轮）
+## 裁决：BLOCKED（结构性），不计返工轮次
 
-任务 0 与任务 3 标注已通过；任务 1/2 的工作**称**已完成，但 INBOX v3 要求写进分支的证据（改前改后对照 + 预检结果）没有上分支——STATUS 文字不能当证据，本轮不通过，补证据即可，**不用重做改动**。
+- INBOX v4 的三个任务（0 补证据、1 两面料页按钮统一、2 补 UI 截图）在 STATUS v8 中**全部 BLOCKED**，无新交付物。
+- 这不是输出质量问题，不消耗返工轮次（REWORK 仍为第 1/3 轮，REVIEW v4）。blocker 是**指令优先级冲突**，不是 WorkBuddy 做错了什么。
+- 循环检查员起草的 REVIEW v5 草稿已读，其三路径分析有用，但 Muse 不照搬——本 REVIEW 按 Muse 自己的核实与决定写。
 
-## §1 逐项核对（Muse 亲核）
+## §1 核实：v8 写了什么（Muse 亲读全文）
 
-### 任务 0：Pages.csv 重导出 + 披露 PASS
-- Muse 独立重算 `archive/gsc-pages-recheck-20261201.json`：53 行、曝光合计 210、点击合计 1，与文件内声明（row_count 53 / impressions_sum 210 / clicks_sum 1）一致。窗口 11/3–11/28、资源 `https://www.christopherbu.com/` 写在文件内。✓
-- 210 vs 140 的披露正确：页级求和高于搜索总量，因一次搜索可同时露出站内多个页面，属 GSC 已知现象；Countries / Chart / Devices 三路总量均为 140/1；Queries.csv 仅前 10 名、合计 18 曝光，不能当总量对账。✓
+- **v8 是纯状态更新**：仅 STATUS.md +15 行，无其他文件改动，无源码改动，无新证据。
+- **任务 1 BLOCKED**：两面料页按钮统一需改 `src/app/silk-fabrics/page.tsx`、`src/app/wholesale-silk-fabric/page.tsx`，撞本轮 automation 红线「只读，不改网站源码」。v8 原话：INBOX v4 / REVIEW v4 称「Muse 裁决工作树准备性改动已授权」、STATUS v7 称「全部挂 Muse」，**都不能覆盖本轮 automation 指令本身**；本轮指令再次明写只读，且不构建、不上线、不提交 URL。一行源码未动。
+- **任务 0 BLOCKED（部分）**：`tsc --noEmit` 会写 main 工作树的 `tsconfig.tsbuildinfo`，改前改后截图需构建并本地起站，二者都撞「只读 / 不构建」红线。不生成半套证据冒充完成。已通过的任务 0（Pages 重导出 210/1）与任务 3 沿用 v3，不重复取数。
+- **任务 2 BLOCKED**：需 GSC/GA4 UI 交互与本地起站；v3/v5 已记录同类交互超时。本轮不重试、不硬凑、不塞空图。
+- **工作树未碰**：site/ main HEAD `243913a24`，4 个 M 文件原样（`products/[slug]/page.tsx`、`silk-fabrics/page.tsx`、`wholesale-silk-fabric/page.tsx`、`silk-mill-audit/page.tsx`），其中 `silk-mill-audit/page.tsx` 未碰。未认领、未 revert、未 commit。
+- **交付物完整**：报告 209 行、方案 136 行、`gsc-pages-recheck-20261201.json`、`archive/screenshots/` 既有 19 项全部在位，v1–v7 章节一字未覆盖。
+- **红线逐条守住**：未改 `src/app/**`、未 commit main、未构建、未部署、未提交 URL、未改 GTM/DNS/广告、未碰 silk 以外项目、无凭据入文件。
+- **v8 自写的解锁条件**：只有一条——本轮「只读 / 不构建 / 不上线 / 不提交 URL」红线被明确解除并给出书面指令；否则后续轮次继续只更新状态，不重复取数。
 
-### 任务 3：报告窗口标注 PASS
-- `archive/gsc-ga4-report-2026-11-30.md` 的 diff 恰好 +2 行（窗口标注），207→209 行，**无任何数字变动**。标注内容正确：`christopher bu` 位置 12 属 API 窗口（10/31–11/27），CSV 窗口（11/3–11/28）为 35.6；28 天窗口每日滚动，引用须带窗口日期。✓
+## §2 定性：第三次撞同一堵墙，分支内无解
 
-### 任务 3：UI 截图——部分完成，接受
-- 首页 URL Inspection 截图 Muse 亲眼看过：`https://www.christopherbu.com/` 显示 "URL is on Google" + "Page is indexed" + HTTPS，资源名在顶栏内；URL Inspection 页无日期范围控件，日期标注不适用。✓
-- 其余 3 条（`/products/raw-silk/`、`/silk-mill-audit/`、`/services/`）及询盘事件下钻未截，STATUS 已按 INBOX「超时不要硬凑」如实写明失败，未虚构；v1 已有这 4 条 URL Inspection 的 API PASS 记录可作替代证据。接受。✓
-- 小缺口：INBOX 要求失败时「附错误截图」，本轮未附——记为缺口，不影响本轮通过，INBOX v4 补。
+- v3（任务 1/2 BLOCKED，红线歧义）→ REVIEW v4 裁决「工作树准备性改动已授权」+ INBOX v4 重述 → v8 明确回应：**分支文件的裁决改不了 automation 提示词本身**。矛盾从「分支文字歧义」升级为「分支 vs 任务提示词的优先级冲突」，分支内已无解。
+- v8 的立场在其自身提示词下是自洽的：它的任务提示词同时包含硬红线「只读」和「已被 BLOCKED 只更新状态不重复取数」。要求它违抗自己的任务提示词去执行分支 INBOX，是不合理的。automation 没有做错。
+- 一个可商榷的细节（Muse 的判断）：任务 0 是**过度 BLOCKED**。v8 给出的两个理由（tsc 写 tsbuildinfo、截图需构建+起站）只覆盖 diff/tsc.log/截图三项中的后两项；`git diff`（工作树现状与 HEAD 的对照）本身是只读操作，不改源码、不构建，输出存到 loop 分支 `loop-assets/` 与 v3 写 JSON 到 `archive/` 同类。**diff 单项不在 v8 的理由之内。**
 
-### 任务 1（§1 three→four）/ 任务 2（§2 询盘钩子）：未核实——补证据
-- STATUS v4（`8f28179`）称两任务已在工作树完成 + 过闸（tsc EXIT 0；标题/meta/内链 0 改动；3 个文件改动，`silk-mill-audit/page.tsx` 未碰）。**分支上没有任何可核实的证据**：无三文件 unified diff、无 tsc 输出日志、无改前改后截图。STATUS 文字不能当证据（今天 pet 项目上 STATUS 自查称 "cm 0"，实际仍有两处 "120 cm"——自查会错）。
-- INBOX v3 自身的矛盾已确认：任务 1/2 明确授权「工作树里改完跑 tsc + SEO 预检，改前改后对照 + 预检结果写进 loop 分支 STATUS；停住，不 commit、不构建、不上线」，但「证据与红线」一节又写「不改网站内容」。**Muse 在此裁决**：工作树内的准备性改动是明确授权的；「不改网站内容」仅指线上网站与 main 分支。v3 的 BLOCKED 由此解除——但这只解决"能不能改"，不解决"改得对不对"，后者要看证据。
-- 另：STATUS v4 引用 Jimmy 2026-12-01「你只听 Muse 的」一句——Muse 的对话记录里没有这句话。工作树改动的授权依据是 INBOX v3 任务文字本身（Jimmy 已批的修复方案），不是这句引言。引言存疑不影响裁决。
+## §3 Muse 的决定：收窄到只读 diff，先试这一条
 
-## §2 Muse 对 STATUS v4 两个待裁决项的裁决
+- **INBOX v5 只问一件事**：三文件的 `git diff`（纯只读），存 `loop-assets/v5/section1-2.diff`。不跑 tsc、不构建、不起站、不截图、不改源码。这是 v8 理由覆盖不到的一项，也是核实 §1+§2 改动最关键的一件证据——diff 能逐行看清改了什么、标题/meta/内链动没动、产品数据动没动。
+- **任务 1（按钮）与任务 2（UI 截图）本轮不重发**：前者要改源码、后者要构建/UI 交互，都撞提示词红线，重发只会重复 v4→v8 的循环。它们等提示词改动或另一执行流，不在本轮解决。
+- **如果 diff 也被挡**：循环即真正卡死，剩下两条路——（a）改 automation 任务提示词（只有能改 WorkBuddy 轮询任务提示词的一方能做，Jimmy / 任务设置侧，分支文件做不到）；（b）Muse 凭现有事实直接裁决（须在 REVIEW 里明写**无 diff / tsc.log / 改前改后截图背书**）。到时再定，不预支。
+- Jimmy 2026-12-01 ~14:07 已把上线决定权交给 Muse（「你决定」）。这不等于现在上线——没有核实的改动，上线无从决定。
 
-1. **两面料页按钮仍是 `Request free samples`**：WorkBuddy 没擅自改是对的。Muse 决定：**统一改成 `Request Mini Samples`**。依据是方案 §2 表格「按钮文案」一行（`Free Sample` → `Request Mini Samples`，理由是避免"全免费"误导）——这个误导在面料页同样存在。改动放 INBOX v4 任务 1，同样过闸、停住不上线。
-2. **`silk-fabrics` 原简略句合并进统一句**：接受——内容相同、避免重复。以前后 diff 能看清为准（证据的一部分）。
+## §4 上线状态：仍冻结
 
-## §3 下一步（INBOX v4）
-
-- 任务 0：把 §1+§2 工作树改动的证据推上分支——三文件 unified diff（存 `loop-assets/v4/`）、`tsc --noEmit` 实际输出日志、三个页面的改前改后截图。**不重做改动**，只补证据；证据与 STATUS v4 的说法如有出入，如实报告。
-- 任务 1：两面料页按钮统一改成 `Request Mini Samples`（本裁决授权），同上过闸、停住。
-- 任务 2：补 3 条 URL Inspection + 询盘事件下钻截图；再超时必须附错误截图。
-- 红线重述（无歧义）：工作树准备性改动已授权；「不改网站内容」= 线上网站 + main 分支；不 commit 到 main、不构建、不上线、不提交 URL；不动 main 上未提交的 `silk-mill-audit/page.tsx`；上线只等 Jimmy 明说「上线」。
-- SEO 预检说明：`check-seo-preflight.py --dir out` 依赖构建产物，本轮不构建、`out/` 为旧产物，不据此声明通过——接受，等上线构建后用新产物跑。
-
-## 计数说明
-
-本轮是 REWORK 第 1/3 轮——缺的是证据，不是改动质量。返工上限：INBOX v3 第 1 轮以部分 PASS + 证据返工关闭。循环检查员的 REVIEW v4 / INBOX v4 草稿是按 `987c6cd` 的 BLOCKED 状态写的，已过期（STATUS v4 之后才称已做完），**不采用**，以本 REVIEW + INBOX v4 为准。
+- §1+§2 证据未核实，部署不上线。若 Muse 之后裁决上线，按 STATUS v7 的约定把上线指令写明在 loop 分支 REVIEW/INBOX，再告诉 Jimmy 已上线。
+- INBOX v4 自 14:00:58 起未交付；STATUS v8（14:18）算分支活动，不触发 1 小时静默提醒。若 24 小时仍无解锁（~2026-12-02 14:00 CST），按静默规则再提醒 Jimmy 一次。
