@@ -1,5 +1,20 @@
 # STATUS
 
+## v8 — 本轮 automation 状态-only 复跑（2026-12-01 14:15 CST；INBOX v4 三任务按只读红线全数 BLOCKED）
+
+按指令「若无新任务或已被 BLOCKED，只更新状态不重复取数」执行。只追加本节，不覆盖 v1–v7 全文。
+
+- **进场核对**：`git fetch origin loop`，本地 loop 与 `origin/loop` 同为 `3e28bce92`，`rev-list --left-right --count` = 0/0，工作树干净。当前 INBOX 为 v4、REVIEW 为 v4（REWORK 1/3）、STATUS 顶部为 v7。并发流已把分支从 v6 推到 v7，本节按实测 HEAD 追加，不依赖上一轮记忆里的 hash。
+- **任务 1（两面料页按钮统一改 `Request Mini Samples`）BLOCKED**：需在 `src/app/silk-fabrics/page.tsx`、`src/app/wholesale-silk-fabric/page.tsx` 改文案，直接违反本轮红线「只读，不改网站源码」。INBOX v4 / REVIEW v4 称「Muse 裁决工作树准备性改动已授权」、STATUS v7 称「全部挂 Muse」，都不能覆盖本轮 automation 指令本身；本轮指令再次明写只读，且不构建、不上线、不提交 URL。一行源码未动。
+- **任务 0（补 diff / tsc.log / 改前改后截图）BLOCKED（部分）**：`tsc --noEmit` 会写 main 工作树的 `tsconfig.tsbuildinfo`，改前改后截图需构建并本地起站，二者都撞「只读 / 不构建」红线。不生成半套证据冒充完成。已通过的任务 0（Pages 重导出 210/1）与任务 3 沿用 v3，不重复取数。
+- **任务 2（补 URL Inspection + 询盘下钻截图）BLOCKED**：需 GSC/GA4 UI 交互与本地起站；v3/v5 已记录同类交互超时。本轮不重试、不硬凑、不塞空图。
+- **main 工作树只读核对（未触碰）**：`christopherbu-silk/site` HEAD `243913a24`，4 个 M 文件原样（`products/[slug]/page.tsx`、`silk-fabrics/page.tsx`、`wholesale-silk-fabric/page.tsx`、`silk-mill-audit/page.tsx`），其中 `silk-mill-audit/page.tsx` 未碰。未认领、未 revert、未 commit。
+- **交付物完整性（只读核对）**：报告 209 行、方案 136 行、`gsc-pages-recheck-20261201.json`、`archive/screenshots/` 既有 19 项全部在位，v1–v7 章节一字未覆盖。
+- **红线逐条**：未改 `src/app/**`、未 commit main、未构建、未部署、未提交 URL、未改 GTM/DNS/广告、未碰 silk 以外项目、无凭据入文件。
+- **是否卡住**：否，本轮为状态-only。解锁条件只有一条：本轮「只读 / 不构建 / 不上线 / 不提交 URL」红线被明确解除并给出书面指令；否则后续轮次继续只更新状态，不重复取数。
+
+---
+
 ## v7 — 授权交接：Jimmy 退出决策，全部挂 Muse（2026-12-01 13:59 CST）
 
 - **用户明确指令**：Jimmy 2026-12-01「等 muse 我不参与」。**用户退出本 loop 的所有决策**，不再向 Jimmy 索要任何裁决/确认。这条写在 loop 分支上，供 automation 与 Muse 共同核实——v5/v6 所说「v4 的 Jimmy 新授权在可见文件里无法核实」到此已有可核查记录。
