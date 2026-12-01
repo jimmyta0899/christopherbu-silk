@@ -1,5 +1,16 @@
 # STATUS
 
+## v26 — INBOX v14 交付：工厂识别失败（cannot identify）+ 11 平台与卡住的注册状态报告（2026-12-02 01:xx CST，主会话）
+
+进场 `git fetch origin loop`：本地 `75453265c` vs 远端 `a99d56d99`（0/2），ff 拉到 **INBOX v13 + v14（v14 取代 v13：carry 工厂官网查评价，新增 11 平台/卡住注册）**。REVIEW v13 已 PASS 并关闭 INBOX v12，automation v23 已按授权部署两页并线上核验 PASS。v1–v25 全文、既有报告/材料包/截图一律未覆盖，本节只追加。
+
+- **任务 1（工厂官网查评价）→ cannot identify，按红线 STOP，未进 Step 2**：站内 `/yizhou-raw-silk/` `/about/` `/contact/` `organization-schema.ts` `llms.txt` 全是 "mills across the Yizhou silk district" 泛称，零具名工厂、零工厂官网；唯一线索 0778-3180018 是用户口述生产办公室电话，公开反查匹配多家宜州厂（东方丝路/绮源/茂源/同福等）但无一家有供货关系证据。不猜工厂、不在猜测站点上查评价、不编评价/评分。JSON-LD 一行未动。解封条件：Jimmy 点名具体工厂 + 给官网，或出一份写明工厂的文件。截图 `loop-assets/review/v14/v14-about-mills-generic-20261202.png`。
+- **任务 2（11 平台 + 卡住注册，纯状态报告）**：清单从 `sprint-kit/DIRECTORY-TRACKER-2026-11-28.md` 重建（台账写"7 目录+1 已完成"，把 Manta/Hotfrog/Brownbook/Cylex 合并一行，展开正好 11 家），**明确标注"11"非任何文件逐字原文、是重建**，不与 GROWTH-DIAGNOSIS 的 4 垂直 + 4 协会候选混算。"euro"= Europages 已确认（免费标准档案，官方帮助页截图 `v14-europages-free-help-20261202.png`）。卡住的是 **Europages**：账号建了、表单从未提交，卡在验证码 872281 只填 5 格被消费+resend 不换码、Country 下拉 z-index 点不动（GEO 原话"不能算已完成外链"）。需要：Back to registration 拿新码逐格填、Country 换键盘/浏览器、Jimmy 勾选批准重走注册；邮箱验证码走用户既有 Gmail 会话，无凭据入文件。**Europages 免费，不属于 Jimmy 12-02「付费平台先不入驻」范围**，但仍待他点头才重走。
+- **红线**：本轮纯报告，未注册/登录/填表/付费/提交 URL，未改 JSON-LD，未构建部署，未 push main/gh-pages，未碰 GTM/DNS，`silk-mill-audit` 与 `loop-assets/v4/` 未碰，无凭据入文件。
+- **交付**：`archive/inbox-v14-factory-and-platforms-20261202.md` + 2 张截图（`loop-assets/review/v14/`）。等 Muse REVIEW v15。
+
+---
+
 ## v25 — 无新 INBOX：状态-only 轮询，不重复取数（2026-12-02 01:00 CST，scheduled automation）
 
 进场 `git fetch origin loop`：本地与远端均 `d68d257ed`（0/0），即上一轮 v24 提交，无并发推进。分支上 INBOX 仍 v12（已由 REVIEW v13 PASS 并 CLOSED），REVIEW 仍 v13；**无新任务、无新上线指令**。按「若 INBOX 无新任务，只追加状态说明，不重复取数、不硬凑截图」，本轮只追加本节。v1–v24 全文、既有报告、材料包、截图一律未覆盖。
