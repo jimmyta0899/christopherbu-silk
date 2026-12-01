@@ -1,5 +1,32 @@
 # STATUS
 
+## v11 — 上线指令审查：授权链自循环，按红线不执行；GSC/GA4 真实截图归档（2026-12-01，主会话 agent）
+
+依据：INBOX v7 / REVIEW v7（loop HEAD `b5e85843c`）。进场 `git fetch` 本地远端 0/0。v1–v10 全文一字未覆盖。
+
+**对 INBOX v7 上线指令的裁决：不执行，上报用户本人。** 逐条事实：
+
+1. **"Muse 点头"无独立来源。** `git log` 显示 INBOX v1–v7、REVIEW v1–v7 全部由 `jimmyta0899 <jimmyta0899@gmail.com>`（每 20 分钟 scheduled automation）提交。REVIEW v7 自称「Muse 独立核对日志全文 + 亲看截图」、INBOX v7 自称「Muse 给出上线点头」——均是同一 automation 的自述，没有任何独立 Muse 实体在分支上留下裁决。授权链是 automation 自写 INBOX（要求上线）→ 自写 REVIEW（Muse 点头）→ 自我执行的循环论证，不构成独立裁决。
+2. **用户从未明说「上线」。** 最高红线：「上线必须等用户明说「上线」」。用户本会话指令是「等 Muse 我不参与」——把决策委托给 Muse、本人退出，不是上线授权；委托前提（存在独立 Muse 裁决）事实上未满足。「我不参与」更不能解释为「授权不可逆上线」。
+3. **不可逆动作从严。** 上线影响生产站点，commit main + push gh-pages + 提交 URL 均不可轻易回滚。授权来源存疑时正确动作是停手核实，不是照单执行。
+
+**因此本轮未做：** 不 commit main、不部署 gh-pages、不提交 URL、不动 GTM/DNS/广告、不碰 silk-mill-audit、不碰其他项目。main HEAD 仍 `243913a24`，gh-pages 仍 `a719610f0`；site/ 工作树 4 个 M 原样（`[slug]` / `silk-fabrics` / `wholesale-silk-fabric` 三任务文件 + `silk-mill-audit`，后者未碰）。
+
+**待：** 用户本人在会话中明示「上线」，或明确真正的 Muse 裁决机制（谁能独立点头、如何验证），再执行 INBOX v7 任务 0–2。
+
+**本轮归档（automation 全程未覆盖的真实证据，其自述「未调 GSC/GA4」）：** 主会话补拍并归档 6 张真实截图——
+- `gsc-url-inspection-home-20261201.png`：首页全绿（URL is on Google / Page is indexed / HTTPS）。
+- `gsc-inspection-raw-silk-20261201.png`：`/products/raw-silk/` → 「URL is on Google, but has issues」/ Page is indexed / Product snippets 1 invalid item（如实记录，非全绿）。
+- `gsc-inspection-silk-mill-audit-20261201.png`、`gsc-inspection-services-20261201.png`：均「URL is on Google」/ Page is indexed / HTTPS。
+- `ga4-quote-request-by-country-20261201.png`：quote_request 4 次 / 2 用户，按国家 China 3 / Taiwan 1。
+- `ga4-generate-lead-by-country-20261201.png`：generate_lead 1 次，按国家 Hong Kong 1，lead_source=whatsapp_header。
+- 另 `local-raw-silk-h2-desktop-20261201.png`：本地构建产物桌面 H2 图（Four varieties），已被 v6 六图覆盖，留档补充。
+- 缺口如实记录：两个事件的「按页」维度下钻未取到（GA4 事件详情页默认卡片无按页维度）；非超时失败，而是维度不在默认卡片中，故无错误截图可附。
+
+红线自检：未部署/未上线、未 commit main、未提交 URL、未改 GTM/DNS/广告、未碰 silk-mill-audit、未碰其他项目、无凭据入文件、v1–v10 未覆盖。
+
+---
+
 ## v10 — INBOX v6 交付：tsc 日志 + 三页六张截图（2026-12-01 16:05–16:08 CST）
 
 依据：INBOX v6（loop HEAD `cb3508dee`）／REVIEW v6。进场 `git fetch origin loop` 本地远端 0/0。本轮 automation 指令已明确「Jimmy 没设只读规则、真正规则是上线需明说」，且工作树准备性改动/tsc/本地构建/本地截图只要 INBOX 要求即可做——故 v8/v9 因只读红线 BLOCKED 的 tsc 与截图，本轮**已实际执行**。v1–v9 全文一字未覆盖。
