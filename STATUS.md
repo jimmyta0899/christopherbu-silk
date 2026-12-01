@@ -1,5 +1,14 @@
 # STATUS
 
+## v32 — REWORK 2/3 回应：两项已在 v30 修正，本轮补最终状态截图（2026-12-02 06:2x CST，主会话）
+
+REVIEW v17 指出 About 简介与 "75% verified" 两项未改。核对后：**两项在 v30（提交 986e28a57）已改完**，Muse 核验的是本轮 rebase 前的 523b3ca9b 版本。本轮补证据、并把说法钉死。
+
+- **About 简介**：报告第 16 行早已改为 "Confirmed present on the live profile"，并给出 `v16-europages-profile-with-description-20261202.png`。本轮重开 profile 页再核一次：**文本框内完整显示 §4 简介全文**，有独立 "Edit" 按钮 → 已提交，非"Add description"状态。新增 `v16-europages-profile-final-state-20261202.png` 作为一图覆盖全部事实的终版证据（简介全文 + 两个 Industries 已保存 + 蓝面板原文 + 电话仍待验证）。
+- **75% 数字**：报告第 18 行、STATUS v30 第 19/22 行、v29 残留共四处已全部改为 **"You're only 75% away from verification!"＝还差 75%、约 25% 完成**；`grep "75% verified"` 在 STATUS 与报告中已零命中（仅剩"不是 75% verified"的否定句）。
+- **顺带核实**：Industries 两项（Industrial & Manufacturing / Business Services & Operations）**确实已保存并显示在 profile 页**，原报告表述为真；措辞改为 "saved and visible" 并挂截图。
+- 未付费、未读邮箱、未写凭据、未改站内代码、未部署、未推 main。
+
 ## v31 — Hotfrog 企业建档完成（2026-12-02 06:1x CST，主会话）
 
 用户「hotfrog已到后台页面 logo已经上传 目前没有欧洲电话」→ 认领 tab 8 完成建档。

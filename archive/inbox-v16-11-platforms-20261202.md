@@ -14,11 +14,11 @@ Final status: **4 created or live** (Europages profile, Fibre2Fashion account, H
   - Beijing Qingshanyimu Trading Co., Ltd. / Export Manager / https://www.christopherbu.com
   - Baiyue Chuntian, No. 1704 Culture and Art New Street, Gaobeidian / 100124 / Beijing / CN
   - Description: the approved OFFSITE-SUBMISSION-SHEET section 4 English profile, em dashes removed. **Confirmed present on the live profile**: the "About your business" section shows the full text ("Christopher Bu supplies mulberry raw silk yarn, greige silk fabric and nine finished silk fabrics from Yizhou, Guangxi, China...").
-  - Industries selected: Industrial & Manufacturing, Business Services & Operations.
+  - Industries saved and visible on the profile page: Industrial & Manufacturing, Business Services & Operations.
 - Page state: "Member since November 2026". The blue verification panel reads **"You're only 75% away from verification!"** and "Complete your profile to get verified" — that means the profile is roughly 25% complete with 75% still remaining, NOT "75% verified". (Correcting the earlier misreading.)
 - Remaining for full verification: company logo (needs per-image approval) and phone verification (needs the SMS code on a phone).
 - URL: https://www.europages.co.uk/en/user-frontend/profile
-- Evidence: `v16-europages-profile-with-description-20261202.png` (shows the About text present), `v16-europages-profile-created-20261202.png`, `v16-europages-email-code-step-20261202.png`
+- Evidence: `v16-europages-profile-final-state-20261202.png` (**the one to look at**: shows the full About text, both saved Industries, the "You're only 75% away from verification!" panel and the still-unverified phone), `v16-europages-profile-with-description-20261202.png`, `v16-europages-profile-created-20261202.png` (pre-submission, About empty), `v16-europages-email-code-step-20261202.png`
 
 ### 2. Fibre2Fashion — DONE (account created, dashboard reached)
 
