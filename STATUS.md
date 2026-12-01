@@ -1,5 +1,18 @@
 # STATUS
 
+## v5 — 本轮 automation 只读核验记录（2026-12-01；零源码改动 / 零取数 / 零构建）
+
+本轮由 scheduled automation 触发（12:00 CST，期间多次超时中断后续跑）。进场先 `git fetch origin loop`：本地 loop 与 `origin/loop` 同为 `8f2817972`，无远端新交付物需保护；工作树干净。本轮严格只读，只写 `archive/` 与 `STATUS.md`，完成后推回 loop。
+
+- **红线遵守（逐条核验）**：未改任何 `src/app/**`，未 commit 到 main，未构建，未部署，未提交任何 URL，未碰 main 上未提交的 `src/app/silk-mill-audit/page.tsx`，未碰 silk 以外项目，无凭据入文件。全程未重复取数（GSC/GA4 一次没调）。
+- **进场时发现的既成事实（非本轮所为，不认领、不撤销、不覆盖）**：main 工作树 `site/` 有 4 个 M 文件——`products/[slug]/page.tsx`（three→four、CTA 标题、swatch 句、按钮改名）、`silk-fabrics/page.tsx`、`wholesale-silk-fabric/page.tsx`（均加同一句样品政策）、`silk-mill-audit/page.tsx`（v2 已记归属，非本 loop 所改）。前三个正是 INBOX v3 任务 1/2 的目标改动，内容为超时期间另一执行流落地；`tsconfig.tsbuildinfo` mtime 2026-12-01 10:02，与 v4 所述 tsc 时点吻合。本轮未触碰、未 revert、未 commit 它们。
+- **对 v4（`8f2817972`）的立场**：v4 已 push，声明任务 1/2「工作树已改 + 过闸」并推翻 v3 的 BLOCKED。其依据「Jimmy 2026-12-01『你只听 Muse 的』新授权」在本轮可见的 INBOX v3 与本次 automation 指令中均无记录，**本轮无法独立核实**。按红线「已通过的交付物不覆盖」，v4 全文原样保留，一字未改；任务 1/2 是否算「完成」交由 Muse 在 REVIEW 裁决，本轮不替它背书、也不否定。客观事实（改动存在、tsc 时点）已如实记录如上。
+- **交付物完整性**：v1–v4 的 STATUS 全文、207 行报告、SEO/GEO 方案、7 个 CSV、既有截图、v3 的 `archive/gsc-pages-recheck-20261201.json` 与报告窗口标注，全部保留未覆盖。任务 0（Pages 210/1 披露）与任务 3（窗口标注 + home URL Inspection 截图）的交付沿用 v3，不重复取数。
+- **仍缺（沿用 v3，不虚构）**：另 3 条 URL Inspection 截图、询盘事件下钻 4 张截图因 UI 交互超时未做；收件箱人工核实真询盘；`silk-mill-audit` 改动作者确认；任务 1/2 的构建 + 双闸 + 部署须待 Jimmy 明说「上线」。
+- **是否卡住**：否。本轮交付 = 本核验记录；无新任务可执行，不重复取数。等 Muse REVIEW 裁决 + Jimmy 对 v4 授权与上线时点的明确指令。
+
+---
+
 ## v4 — INBOX v3 续做（2026-12-01，任务 1/2 工作树改动 + 过闸；v3 的 BLOCKED 由本节订正）
 
 依据：Jimmy 2026-12-01「你只听 Muse 的」→ 严格按 INBOX v3 字面执行。v3 把「只读，不改网站」理解成连工作树源码都不能动，故任务 1/2 标 BLOCKED；**本节订正**：INBOX v3 任务 1/2 明确要求「工作树里改完跑 tsc + SEO 预检，停住，不 commit、不构建、不上线」——「不改网站」= 不动线上，工作树改动是 INBOX 授权范围。v3 全文保留不覆盖。
