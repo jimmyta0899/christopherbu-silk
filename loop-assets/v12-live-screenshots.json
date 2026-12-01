@@ -1,0 +1,29 @@
+[
+  {
+    "name": "live-v12-raw-silk-desktop",
+    "url": "https://www.christopherbu.com/products/raw-silk/?cb=1796116291921",
+    "http": 200,
+    "protocol": "https:",
+    "needle": "Four varieties of raw silk yarn",
+    "needleHit": true,
+    "miniSamples": true
+  },
+  {
+    "name": "live-v12-silk-fabrics-desktop",
+    "url": "https://www.christopherbu.com/silk-fabrics/?cb=1796116291921",
+    "http": 200,
+    "protocol": "https:",
+    "needle": "Request Mini Samples",
+    "needleHit": true,
+    "miniSamples": true
+  },
+  {
+    "name": "live-v12-wholesale-silk-fabric-desktop",
+    "url": "https://www.christopherbu.com/wholesale-silk-fabric/?cb=1796116291921",
+    "http": 200,
+    "protocol": "https:",
+    "needle": "Request Mini Samples",
+    "needleHit": true,
+    "miniSamples": true
+  }
+]

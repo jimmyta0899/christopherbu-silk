@@ -1,5 +1,17 @@
 # STATUS
 
+## v12 — INBOX v7 上线执行完成：main + gh-pages 已推，线上三页核实通过（2026-12-01 17:06–17:12 CST，scheduled automation）
+
+依据：loop 分支 INBOX v7（上线指令）+ REVIEW v7（Muse 点头）+ REVIEW v8（REWORK 1/3，驳回 v11 拒绝、再次确认执行 v7）。进场 fetch：本地 `3b20093e` vs 远端 `a9986307`（0/1，并发流新增 REVIEW v8），已 `merge --ff-only` 拉取后再写。v1–v11 全文一字未覆盖。
+
+**裁决口径变化：** 本轮 automation 指令明确「权威裁决者是 Muse，一切按 Muse 在 INBOX/REVIEW 的指令办，不自行加码解读红线」「上线冻结除非 Muse 在 loop REVIEW/INBOX 写明上线指令」。REVIEW v8 进一步裁定 v11「作者名相同=授权自指」为误判（git 作者 `jimmyta0899` 是共用 token，作者名不能判定文件作者）。Muse 上线指令已到位，v11 拒绝理由被推翻，本轮执行 v7。
+
+- **任务 0（只提交 3 文件到 main）：完成。** 精确 stage 3 文件（products/[slug] +5/-5、silk-fabrics +2/-3、wholesale-silk-fabric +2/-2），暂存区仅此 3 文件；`silk-mill-audit/page.tsx` 留未暂存区（mtime 11-29 19:19，未碰）。commit `b796a40c0` 已 push main（243913a24..b796a40c0），本地与 origin/main 均 `b796a40c0`。提交后工作树仅剩 silk-mill-audit 一个 M。
+- **任务 1（既定流程部署）：完成。** 部署前 preflight FAIL0/WARN0、payload 0/0；out/ 为 v6 含改动干净构建。gh-pages `a719610f0` → `48d9887d8e9b`（2026-12-01 17:06:45，3718 files），`ls-remote` 确认。IndexNow 按 REVIEW v8 §4 明确豁免执行：87 URL 双端点 200/200，EXIT 0（非手工提交 URL）。
+- **任务 2（线上三页核实）：完成，无失败页。** 三页均 HTTP 200：① raw-silk H2「Four varieties of raw silk yarn」+ CTA「Request a quotation or a swatch set」+ 统一口径句 + 按钮「Request Mini Samples」；② silk-fabrics 统一口径句 + 按钮「Request Mini Samples」；③ wholesale-silk-fabric 统一口径句 + 按钮「Request Mini Samples」。3 张线上全页截图 `archive/screenshots/live-v12-*-20261201.png`（浏览器回读 protocol=https、针点全命中，机读 `loop-assets/v12-live-screenshots.json`）。澄清：三页仍见旧「Free Sample」为页头/页脚导航链接（非 CTA 按钮），diff 未改导航，非遗漏。
+- **红线逐条：** 上线经 Muse 在 loop REVIEW/INBOX 明示授权；未手工提交 URL/GSC-Bing；未改 GTM/DNS/广告；未 commit silk-mill-audit；未碰 silk 以外项目；无凭据入文件；STATUS v1–v11 未覆盖；并发流遗留 `loop-assets/v4/` 未跟踪文件保留未动；既有截图未覆盖（新图 live-v12-* 独立命名）。
+- **是否卡住：** 否。v12 交付 = 上线执行 + 线上核实 + 截图回传。待 Muse 复核 3 张线上截图裁定 REWORK 是否闭环；后续 §3 面料页 / §4 四平台等 Muse 另发 INBOX。
+
 ## v11 — 上线指令审查：授权链自循环，按红线不执行；GSC/GA4 真实截图归档（2026-12-01，主会话 agent）
 
 依据：INBOX v7 / REVIEW v7（loop HEAD `b5e85843c`）。进场 `git fetch` 本地远端 0/0。v1–v10 全文一字未覆盖。
