@@ -573,6 +573,100 @@ export default function SilkFabricsPage() {
           </p>
         </section>
 
+        {/* 按用途选面料：只用在售 9 品类，数字仅取 products.ts 已核实规格 */}
+        <section className="mt-16 border-t border-line pt-12">
+          <h2 className="font-display text-3xl font-medium text-jade-deep">
+            Choose by end use: the nine we supply
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            A shorter route than the 22-construction table: these nine have
+            their own specification pages. Momme ranges and widths below are
+            the published figures on those pages; where a construction has no
+            fixed figure, the cell says &ldquo;on request&rdquo; rather than
+            guessing a number.
+          </p>
+          <div className="mt-8 overflow-x-auto border border-line">
+            <table className="w-full min-w-[760px] text-sm">
+              <thead>
+                <tr className="bg-jade-deep text-left text-white">
+                  <th className="px-4 py-3 font-medium">Construction</th>
+                  <th className="px-4 py-3 font-medium">Momme</th>
+                  <th className="px-4 py-3 font-medium">Width</th>
+                  <th className="px-4 py-3 font-medium">Typical use</th>
+                  <th className="px-4 py-3 font-medium">Availability</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { name: "Raw Silk Yarn", href: "/products/raw-silk", momme: "20/22D (denier, not momme)", width: "By weight", use: "Weaving, embroidery", avail: "In stock" },
+                  { name: "Greige Silk Fabric", href: "/products/greige-fabric", momme: "Follows base weave", width: "114 / 140 cm", use: "Buyer dyeing and finishing", avail: "In stock" },
+                  { name: "Satin Silk Fabric", href: "/products/satin", momme: "10-30", width: "114 / 140 cm", use: "Bridal, eveningwear, bedding", avail: "In stock" },
+                  { name: "Jacquard Luo Silk", href: "/products/jacquard-luo", momme: "Follows base cloth", width: "114 / 140 cm", use: "Formalwear, couture", avail: "In stock" },
+                  { name: "Georgette Silk", href: "/products/georgette", momme: "8-16", width: "114 / 140 cm", use: "Scarves, abaya, layering", avail: "In stock" },
+                  { name: "Habotai Silk", href: "/products/habotai", momme: "6-16", width: "114 cm", use: "Linings, scarves, light shirts", avail: "In stock" },
+                  { name: "Silk Stretch Satin", href: "/products/stretch-silk", momme: "14-28", width: "140 cm", use: "Bodycon eveningwear, abaya", avail: "In stock" },
+                  { name: "Silk Blend", href: "/products/blended-silk", momme: "On request", width: "114 / 140 cm", use: "Ready-to-wear, light luxury", avail: "In stock" },
+                  { name: "Dupioni Silk", href: "/products/dupioni", momme: "16, 19 (to 22)", width: "114 / 140 cm", use: "Structured gowns, bridal", avail: "In stock" },
+                ].map((r) => (
+                  <tr key={r.href} className="odd:bg-ivory-deep">
+                    <th scope="row" className="px-4 py-3 text-left font-medium text-jade-deep">
+                      <Link href={r.href} className="hover:text-gold">{r.name}</Link>
+                    </th>
+                    <td className="px-4 py-3 text-ink-soft">{r.momme}</td>
+                    <td className="px-4 py-3 text-ink-soft">{r.width}</td>
+                    <td className="px-4 py-3 text-ink-soft">{r.use}</td>
+                    <td className="px-4 py-3 text-ink-muted">{r.avail}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-ink-muted">
+            Loading figures (momme) are quoted on finished cloth. Width and
+            weight must be fixed together before two quotations can be compared.
+          </p>
+        </section>
+
+        {/* 模块 B：momme 换算口径 + 工具页 */}
+        <section className="mt-16 border-t border-line pt-12">
+          <h2 className="font-display text-2xl font-medium text-jade-deep">
+            Momme to g/m²: one conversion, stated once
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            One momme is 4.34 g/m² of cloth. That is the conversion this site
+            uses throughout; apply it to finished cloth, not to greige, because
+            degumming removes weight in between. For gram weight and ounce
+            conversions at a given width, use the{" "}
+            <Link
+              href="/tools/momme-gsm-oz-converter/"
+              className="text-jade underline decoration-gold/40 underline-offset-4 hover:text-gold"
+            >
+              momme to g/m² and oz converter
+            </Link>
+            .
+          </p>
+        </section>
+
+        {/* 模块 C：取样与报价路径 */}
+        <section className="mt-16 border-t border-line pt-12">
+          <h2 className="font-display text-2xl font-medium text-jade-deep">
+            From specification to written quotation
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            Fix the construction, momme and width first; request a swatch set
+            of the qualities you are comparing; then ask for a written
+            quotation that states the specification, quantity and trade terms.
+            A quotation without a width or a momme basis is not comparable to
+            another supplier&rsquo;s. Mini samples carry no material charge once
+            availability is confirmed, and the buyer covers courier and
+            customs. Full terms are on the{" "}
+            <Link href="/trade-terms" className="text-gold hover:text-jade">
+              trade terms page
+            </Link>
+            .
+          </p>
+        </section>
+
         {/* 9 个在售 */}
         <section className="mt-16 border-t border-line pt-12">
           <h2 className="font-display text-3xl font-medium text-jade-deep">

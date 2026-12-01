@@ -299,6 +299,52 @@ export default function WholesaleSilkFabricPage() {
           ))}
         </section>
 
+        {/* 模块 A：MOQ 口径，不写单一数字 */}
+        <section className="mt-14 border-t border-line pt-10">
+          <h2 className="font-display text-2xl font-medium text-jade-deep">
+            Minimum order: how it is actually set
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            There is no universal fixed MOQ. Small trial rolls, custom widths
+            and samples may be available subject to material, mill and schedule
+            review. The final minimum is confirmed in the written quotation,
+            because it depends on the construction, the width and whether the
+            color is a standard shade or a custom match. Any binding production
+            and delivery schedule is stated in the signed order documents.
+          </p>
+        </section>
+
+        {/* 模块 B：价格框架字段，不写单价 */}
+        <section className="mt-14 border-t border-line pt-10">
+          <h2 className="font-display text-2xl font-medium text-jade-deep">
+            What a comparable quotation must contain
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            We do not publish a unit price, because the same cloth has
+            different economics depending on specification and color route.
+            Ask for these fields, and treat any quotation missing width or a
+            momme basis as not comparable.
+          </p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+            {[
+              "Construction (weave)",
+              "Momme basis on finished cloth",
+              "Width",
+              "Color route (shade card or custom)",
+              "Quantity",
+              "Destination port and trade term",
+            ].map((field) => (
+              <div key={field} className="border border-line bg-ivory-deep px-5 py-4 text-sm text-ink-soft">
+                {field}
+              </div>
+            ))}
+          </div>
+          <p className="mt-4 text-xs text-ink-muted">
+            A quotation missing the width or the momme basis cannot be compared
+            with another supplier&rsquo;s, even when both use the same fabric name.
+          </p>
+        </section>
+
         {/* 术语 */}
         <section className="mt-14 border-t border-line pt-10">
           <h2 className="font-display text-2xl font-medium text-jade-deep">
@@ -560,23 +606,59 @@ export default function WholesaleSilkFabricPage() {
           </div>
         </section>
 
-        {/* FAQ */}
+        {/* FAQ：保留原有 8 条答案，按规格/报价/取样三组归类 */}
         <section className="mt-16 border-t border-line pt-12">
           <h2 className="font-display text-3xl font-medium text-jade-deep">
             Wholesale questions
           </h2>
-          <div className="mt-8 max-w-3xl space-y-6">
-            {faqs.map((f) => (
-              <div key={f.q} className="border-b border-line pb-6">
-                <h3 className="font-display text-lg font-medium text-jade-deep">
-                  {f.q}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-                  {f.a}
-                </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            The same questions grouped by the stage they belong to: product
+            specification, quotation terms, and sampling.
+          </p>
+          {[
+            {
+              group: "Specification",
+              qs: [
+                "How long does bulk production take?",
+                "Can you develop a custom weave, width or pattern?",
+                "Can you dye silk fabric to a custom color?",
+                "Are you a manufacturer or a trading company?",
+              ],
+            },
+            {
+              group: "Quotation",
+              qs: [
+                "What is the minimum order for wholesale silk fabric?",
+                "Do you supply OEKO-TEX or GOTS certified silk?",
+                "What are your shipping terms?",
+              ],
+            },
+            {
+              group: "Sampling",
+              qs: ["Do you supply free samples?"],
+            },
+          ].map((g) => (
+            <div key={g.group} className="mt-8">
+              <h3 className="font-display text-xl font-medium text-jade-deep">
+                {g.group}
+              </h3>
+              <div className="mt-4 max-w-3xl space-y-6">
+                {g.qs.map((q) => {
+                  const item = faqs.find((f) => f.q === q);
+                  return item ? (
+                    <div key={q} className="border-b border-line pb-6">
+                      <h4 className="font-display text-lg font-medium text-jade-deep">
+                        {item.q}
+                      </h4>
+                      <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+                        {item.a}
+                      </p>
+                    </div>
+                  ) : null;
+                })}
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </section>
 
         {/* 内链 */}
