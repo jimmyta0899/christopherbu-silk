@@ -1,5 +1,16 @@
 # STATUS
 
+## v3 — INBOX v3 部分交付（2026-12-01，任务 0 + 任务 3 报告标注；任务 1/2 因红线 BLOCKED）
+
+依据：INBOX v3（commit `ce5a1c44b`）。本轮为 scheduled automation，硬红线「只读，不改网站源码；不 commit main、不构建、不上线、不提交 URL；不碰 main 上未提交的 `silk-mill-audit/page.tsx`」。推送前 `git fetch origin loop`：本地 HEAD 与 `origin/loop` 均为 `ce5a1c44b`（0/0），无远端新交付物需保护。
+
+- **任务 0（Pages.csv 重导出 + 披露）：完成。** 同窗口（11/3–11/28，Web）经 GSC API page 维度重导，页级合计 **53 行 / 210 曝光 / 1 点击**，证据存 `archive/gsc-pages-recheck-20261201.json`。210 与搜索总量 140 的关系：页级求和高于搜索总量，因一次搜索可同时露出站内多个页面，属 GSC 已知现象；Countries / Chart / Devices 三路总量均为 140/1，Queries.csv 仅前 10 名、合计 18 曝光，不能当总量对账。报告 §1.2 数字与方案 §0 基线（140/1）**未改**。
+- **任务 3（报告窗口标注）：完成标注部分。** `archive/gsc-ga4-report-2026-11-30.md` §1.2 表下加一句窗口标注：`christopher bu` 位置 12 属 API 窗口（10/31–11/27），同词在 CSV 窗口（11/3–11/28）为 35.6；28 天窗口每日滚动，140 会变，引用须带窗口日期。**只加标注，未改任何数字**（diff 仅 +2 行）。
+- **任务 3（UI 截图）：部分完成，缺口如实标注。** 新增 `archive/screenshots/gsc-url-inspection-home-20261201.png`（`/`，显示 "URL is on Google" + "Page indexing: Page is indexed" + HTTPS，资源域名在框内；URL Inspection 页无日期范围控件，日期范围标注不适用）。其余 3 条关键 URL Inspection（`/products/raw-silk/`、`/silk-mill-audit/`、`/services/`）及询盘事件下钻（`quote_request` / `generate_lead` 按页、按国家）**未截图**：本轮 UI 交互多次超时，按 INBOX「超时不要硬凑」指示不虚构、不塞空图；v1 已有这 4 条 URL Inspection 的 API PASS 记录可作替代证据。Top 10 表格已有官方 CSV 全表，无需逐项 UI 截图。
+- **任务 1（§1 生丝页 three→four）/ 任务 2（§2 询盘钩子 + 样品口径）：BLOCKED，未执行。** 二者均要求改 `src/app/products/[slug]/page.tsx` 等网站源码，与本次 automation「只读，不改网站源码」红线直接冲突。红线优先，**一行源码未动**。`git status` 仅 archive 与 STATUS 改动，`src/` 干净。需 Jimmy 单独授权解除红线后才可在工作树改 + 过闸（改前改后对照 + tsc + SEO 预检），本轮不 commit、不构建、不上线。
+- **红线遵守核验**：未改任何网站源码；未 commit 到 main、未构建、未部署、未提交任何 URL；未碰 main 上未提交的 `silk-mill-audit/page.tsx`（本分支该文件干净）；未碰 silk 以外任何项目；未改 GTM/DNS/广告；无凭据入文件。
+- **是否卡住**：部分 BLOCKED。可交付部分（任务 0 + 3）已落地，1/2 需红线解除。已通过的 v1/v2 交付物未覆盖（207 行报告章节完整，仅 +2 行标注）。
+
 ## v2 — INBOX v2 已交付（2026-11-30 晚，补证据 + 归属确认 + SEO/GEO 方案）
 
 - **task 0（REWORK 修复）已完成**：延迟推送 `22938ec` 把 REVIEW v1 通过的 207 行报告覆盖成 121 行瘦版；本轮从 `61fbf75` 恢复完整 207 行版，核对 §1.3 / §2.2 / §2.3 / §2.4 / §2.5 / §3 / §4 / §5 全在；按指令把 §1.2 `christopher bu` 曝光 **1 → 5**（两张 UI 截图与 GSC 官方 CSV 均为 5，API 表那个 1 是错的）。删除了延迟推送塞进 STATUS 顶部的重复 21:15 条目（其 `archive/evidence/` 路径也随之消失，正确路径统一为 `archive/screenshots/`）。远端新增的 5 张截图全部保留、未删。
