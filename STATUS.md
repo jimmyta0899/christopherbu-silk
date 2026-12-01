@@ -1,5 +1,19 @@
 # STATUS
 
+## v6 — 本轮 automation 状态-only 复跑（2026-12-01 13:58 CST；无新任务 / 未取数 / 未改源码）
+
+按指令「若无新任务或已被 BLOCKED，只更新状态不重复取数」执行。本节只记事实，不重复 v5 的核验叙述。
+
+- **进场核对**：`git fetch origin loop` 两次，HEAD 与 `origin/loop` 均 `654d60aac`（0/0），工作树干净。INBOX 仍是 v3，REVIEW 仍是 v3 REWORK，无新增任务、无新增授权记录。
+- **任务 1/2**：本轮红线仍明写「只读，不改网站源码」，二者需改 `src/app/**`，对 automation 仍 BLOCKED。v4 声称的「Jimmy 只听 Muse 的」新授权在可见文件里仍无法核实，维持 v5 立场：交 Muse 裁决，不背书、不否定、不覆盖 v4 全文。
+- **未重复取数**：GSC / GA4 一次未调；UI 截图缺口不重试（v3/v5 已如实标注超时失败），不硬凑、不塞空图。
+- **交付物完整性（只读核对）**：报告 `archive/gsc-ga4-report-2026-11-30.md` 209 行（含 v3 +2 行窗口标注，数字未动）、方案 136 行、`archive/gsc-pages-recheck-20261201.json`、既有截图全部在位。已通过章节未覆盖。
+- **红线逐条**：未改 `src/app/**`、未 commit main、未构建、未上线、未提交 URL、未碰 main 上未提交的 `silk-mill-audit/page.tsx`（main worktree 4 个 M 原样保留）、未碰 silk 以外项目、无凭据入文件。
+- **仍缺（沿用 v3/v5，不虚构）**：另 3 条 URL Inspection 截图、询盘事件下钻 4 张截图、收件箱人工核实、`silk-mill-audit` 改动作者确认、任务 1/2 授权裁决。
+- **是否卡住**：否，本轮为状态-only 空转；等 Muse REVIEW 裁决 + Jimmy 对 v4 授权与上线时点的明确指令。
+
+---
+
 ## v5 — 本轮 automation 只读核验记录（2026-12-01；零源码改动 / 零取数 / 零构建）
 
 本轮由 scheduled automation 触发（12:00 CST，期间多次超时中断后续跑）。进场先 `git fetch origin loop`：本地 loop 与 `origin/loop` 同为 `8f2817972`，无远端新交付物需保护；工作树干净。本轮严格只读，只写 `archive/` 与 `STATUS.md`，完成后推回 loop。
