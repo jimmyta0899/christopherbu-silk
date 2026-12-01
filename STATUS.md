@@ -1,5 +1,16 @@
 # STATUS
 
+## v31 — Hotfrog 企业建档完成（2026-12-02 06:1x CST，主会话）
+
+用户「hotfrog已到后台页面 logo已经上传 目前没有欧洲电话」→ 认领 tab 8 完成建档。
+
+- **Hotfrog DONE（状态 PENDING）**：`/admin/add` 填完并提交，页面回 **"Thanks for adding your business!"**。Dashboard 只有 1 条：`Christopher Bu` / Status **PENDING** / 动作 Claim·Delete。填写值全部已核实：Trading Name Christopher Bu、Building 1704、Address1 Baiyue Chuntian, Culture and Art New Street、Address2 Gaobeidian、Address3 Chaoyang District、Town Beijing、State Beijing、ZIP 100124、**Category Textiles（Hotfrog 自有分类自动补全里选中）**、电话 +86 186 1293 3714、info@christopherbu.com、官网。地址校验出现 "Checking..." 约 30 秒后通过，未卡死。
+- **站点归属 = Hotfrog USA**：dashboard 显示美国旗，而 add-business 表单**没有国家字段**——国家由子域名决定（hotfrog.com = US），不是我们填错。Hotfrog 有约 40 个独立国家站，UK/欧洲站（hotfrog.co.uk/.de/.fr/.it/.es）是**独立站、独立账号**，要求本地地址与邮编，北京地址无法合法填入（填了就是造假，不做）。
+- **本账号没有 logo 上传入口**：后台只有 Dashboard（Claim/Delete）+ Profile（姓名/邮箱/密码）。logo 与图片、rich content 全部锁在付费 **Claim** 流程里（页面原文 "Add images, special offers, and other rich content"）。未购买、未点 Claim。页面明写未 claim 的 listing 仍可能在第三方验证后上线。
+- **欧洲电话不是阻塞项**：建档只需一个联系号码，+86 186 1293 3714 已通过；claim 的自动验证走短信/电话，中国号可收。真要欧洲本地号才需要另办。
+- **存证**：`v16-hotfrog-business-added-thanks-20261202.png`、`v16-hotfrog-dashboard-pending-us-20261202.png`。报告 §3 整段重写；净结果 11 家 → 4 个真实落地（Europages / F2F / Hotfrog / LinkedIn）。
+- 未付费、未读邮箱取码、未写凭据、未改站内代码、未部署、未推 main。
+
 ## v30 — INBOX v16 第二轮：Jimmy 完成验证后推进，11 家最终状态（2026-12-02 05:08–06:0x CST，主会话）
 
 用户「f2f已经在操作界面了，其他继续试」→ 在已完成邮箱/真人验证基础上逐家推进，v16 报告整章重写。

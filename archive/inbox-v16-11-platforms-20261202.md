@@ -2,7 +2,7 @@
 
 Date: 2026-12-02 (02:46 to 06:00 CST). Round two: the first draft was written before Jimmy finished the email verifications and before Fibre2Fashion went live. This version records what actually happened after he confirmed the verifications.
 
-Final status: **3 live or created** (Europages profile, Fibre2Fashion account, Hotfrog account pending email confirm), **1 verified live** (LinkedIn), **1 blocked by platform geography** (wlw, DACH-only), **1 blocked by anti-bot/React validation** (Brownbook), **1 blocked by broken registration page** (Kompass), **1 dead domain** (Cylex), **1 free path confirmed but not reachable for a China new company** (Thomasnet), **2 not verified** (IndiaMART 403, Manta not attempted).
+Final status: **4 created or live** (Europages profile, Fibre2Fashion account, Hotfrog business listing pending, LinkedIn), **1 blocked by platform geography** (wlw, DACH-only), **1 blocked by anti-bot/React validation** (Brownbook), **1 blocked by broken registration page** (Kompass), **1 dead domain** (Cylex), **1 free path confirmed but not reachable for a China new company** (Thomasnet), **2 not verified** (IndiaMART 403, Manta not attempted).
 
 ## Results, one by one
 
@@ -33,12 +33,19 @@ Final status: **3 live or created** (Europages profile, Fibre2Fashion account, H
 - Landed on the Business Dashboard (`https://dashboard.fibre2fashion.com`). Jimmy confirmed "f2f 已经在操作界面了".
 - Evidence: `v16-fibre2fashion-verify-email-step-20261202.png`
 
-### 3. Hotfrog — ACCOUNT CREATED, awaiting email confirmation
+### 3. Hotfrog — DONE (business listing submitted, status PENDING)
 
-- Registration form at `/register` completed: Name Derrick Tang / info@christopherbu.com / password / terms accepted.
-- Submitted successfully; the site now shows **"Verify your Email"** with a "Resend Verification Email" button. The account exists but is unverified.
-- Needs: Jimmy clicks the verification link in the email sent to info@christopherbu.com.
-- Evidence: `v16-hotfrog-account-created-verify-email-20261202.png`
+- Account: Derrick Tang / info@christopherbu.com, email verification completed by Jimmy.
+- Business listing submitted at `/admin/add` with verified data only:
+  - Trading Name: Christopher Bu / Building No: 1704
+  - Address 1: Baiyue Chuntian, Culture and Art New Street / Address 2: Gaobeidian / Address 3: Chaoyang District
+  - Town/City: Beijing / State: Beijing / ZIP: 100124
+  - Category: **Textiles** (selected from Hotfrog's own category autocomplete)
+  - Contact number: +86 186 1293 3714 / Email: info@christopherbu.com / Website: https://www.christopherbu.com
+- Submission returned **"Thanks for adding your business!"**. Dashboard now lists exactly 1 business: `Christopher Bu`, Status **PENDING**, actions Claim / Delete.
+- **Site attribution is Hotfrog USA** (dashboard shows a US flag; the add-business form has no country field, so the country comes from the subdomain, not from user input). Hotfrog runs ~40 independent country sites; the UK/Europe equivalents (hotfrog.co.uk, .de, .fr, .it, .es) are separate sites with **separate accounts** and require a local address and postcode, so a Beijing address cannot be listed there without inventing data.
+- **No logo upload exists on this account.** The admin area has only Dashboard (Claim/Delete) and Profile (name, email, password). Images, logo and rich content are gated behind the paid **Claim** flow ("Claim your listing now ... Add images, special offers, and other rich content"). Nothing was purchased. Page states that an unclaimed listing "may still appear after a third party verification process".
+- Evidence: `v16-hotfrog-account-created-verify-email-20261202.png`, `v16-hotfrog-business-added-thanks-20261202.png`, `v16-hotfrog-dashboard-pending-us-20261202.png`
 
 ### 4. LinkedIn company page — VERIFIED LIVE (not recreated)
 
@@ -94,7 +101,7 @@ Final status: **3 live or created** (Europages profile, Fibre2Fashion account, H
 
 ## What Jimmy still needs to do
 
-1. **Hotfrog**: click the verification link in the email; then the account is complete.
+1. **Hotfrog**: nothing blocking. The listing is submitted and sits PENDING. Optional paid Claim unlocks logo and extra content; not purchased and not recommended without your decision.
 2. **Europages** (optional): upload an approved logo, and if you want 100% verification, enter the SMS code on a phone.
 3. **Kompass**: open the register page in your own Chrome; if it loads, say so and I will fill it.
 4. **wlw**: nothing to do — it does not accept China companies. Recommend dropping it from the 11.
@@ -102,6 +109,6 @@ Final status: **3 live or created** (Europages profile, Fibre2Fashion account, H
 6. **Thomasnet**: needs an existing North American supplier record to claim; a new China company cannot enter. Recommend dropping or treating as unavailable.
 7. **IndiaMART / Manta**: confirm whether you want these pursued; both need an overseas-eligibility check that is still open.
 
-Net: of the original 11, **3 are real and live** (Europages profile, Fibre2Fashion, Hotfrog pending confirm), **1 was already live** (LinkedIn), **2 are platform-impossible for a China company** (wlw, Thomasnet), **1 is a dead domain** (Cylex), **1 has a broken registration page** (Kompass), **1 blocks automated form submission** (Brownbook), **2 are unverified** (IndiaMART, Manta).
+Net: of the original 11, **4 are real** (Europages profile, Fibre2Fashion, Hotfrog listing pending, LinkedIn already live), **2 are platform-impossible for a China company** (wlw, Thomasnet), **1 is a dead domain** (Cylex), **1 has a broken registration page** (Kompass), **1 blocks automated form submission** (Brownbook), **2 are unverified** (IndiaMART, Manta).
 
 Await Muse REVIEW.
