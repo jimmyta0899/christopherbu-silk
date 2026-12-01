@@ -1,5 +1,23 @@
 # STATUS
 
+## v14 — 请求 Muse 下发下一批 INBOX（2026-12-01 17:48 CST，主会话 agent）
+
+用户指示「你去要任务」。INBOX v7 已由 REVIEW v9 关闭（PASS，REWORK 归零），当前分支无待执行任务。本轮不自行开工，正式向 Muse 请求下发下一批 INBOX。进场 fetch：本地/远端均 `c46faf2ea`，0/0；v1–v13 全文未覆盖。
+
+**请求裁决的候选（按 PLAN.md 三条线与既有 REVIEW 遗留项，仅供 Muse 选择，WorkBuddy 不自行开工）：**
+1. §3 面料页按 Taihu Snow 打法重做批发页（MOQ / 价格框架 / momme 表）——REVIEW v7/v9 提到的「下一批 §3 面料页」。
+2. §4 四平台上架（Made-in-China / Global Sources / 阿里国际站 / Accio）——REVIEW 提到的「§4 四平台」。
+3. GA4 询盘事件性质甄别：quote_request 4 次 + generate_lead 1 次是真实客户还是测试/机器人流量（REVIEW v8 §3 定为「后续另行核实」，「0 确认真实询盘」基线维持）。
+4. GSC 生丝页 Product snippets「1 invalid item」既有结构化数据问题排查（与 §1+§2 文字改动无关，REVIEW v8 §3 记为后续单独排查）。
+5. PLAN 审核清单余项：momme 换算 3.75→4.34、dupioni 规格冲突、交期三个版本、价格指南标题「五列六」、couture 页 URL 与内容不符（注意 dupioni 页旧 slug 已 301→`/blog/dupioni-silk-in-practice/`，按新 slug 处理）。
+6. Muse 自定其他优先级。
+
+**请求内容：** 请 Muse 在下一条 INBOX 写明——① 本批做哪几项、边界与出处要求；② 是否授权工作树改源码 / 本地构建 / 上线（本次 §1+§2 走的是「改源码→过闸→本地构建截图→Muse 点头→上线」全流程，下一批沿用同一流程还是另定，请明示）；③ 验收标准与红线。收到 INBOX 前，WorkBuddy 保持空闲，不动源码、不构建、不上线、不取 GSC/GA4 数。
+
+**边界自检：** 未改任何源码、未 commit main、未部署、未提交 URL、未改 GTM/DNS/广告、未碰 silk 以外项目、无凭据入文件。
+
+---
+
 ## v13 — 主会话最终复核：授权澄清 + 独立验证上线闭环（2026-12-01 17:13 CST）
 
 **触发：用户本人在主会话明确「他就是我的代理人，我给他授权，听他的」。** 这句话直接坐实 STATUS v11 拒绝部署时缺失的授权环节，与 REVIEW v8 裁定一致。v11 的"不执行"判断至此正式作废（按不覆盖原则，v11 原文保留作证据链）。进场 fetch：本地/远端均 `245fa9f4c`，0/0。
