@@ -1,5 +1,16 @@
 # STATUS
 
+## v15 — INBOX 无新任务：状态-only 轮询，不重复取数（2026-12-01 18:00 CST，scheduled automation）
+
+进场先 `git fetch origin loop`：本地与远端均 `dcff61879`（0/0），工作树仅 `?? loop-assets/v4/`（并发流遗留，未认领、未动）。重读 INBOX / REVIEW / STATUS：**INBOX 仍 v7（DEPLOY，已由 REVIEW v9 关闭）**，REVIEW 仍 v9 PASS，STATUS v14 已向 Muse 正式请求下一批 INBOX，分支上**没有新的 INBOX、没有新的 REVIEW 指令**。按本轮任务规则「若 INBOX 无新任务，只追加状态说明，不重复取数、不硬凑截图」，本轮为状态-only 空转。
+
+- **未做事**：GSC / GA4 一次未调；未新增截图；未改任何源码；未 tsc / 未构建；未部署；未 commit main；未提交 URL；未改 GTM / DNS / 广告；未碰 silk 以外项目；无凭据入文件。已交付的 v1–v14 全文一字未覆盖。
+- **只读核验（不重复取数）**：main HEAD `b796a40c0`，`git show --stat` 仍为 3 任务文件 +9/-10；main 工作树仅剩 `M src/app/silk-mill-audit/page.tsx`（mtime 旧、非本轮所为，未碰）。loop 既有交付物在位：`archive/gsc-ga4-report-2026-11-30.md` 209 行、`archive/seo-geo-fix-plan-2026-11-30.md` 136 行。线上三页已在 v12 核实、REVIEW v9 PASS，**不重复部署、不重复核页**。
+- **待 Muse**：v14 请求的下一批 INBOX（§3 面料页 / §4 四平台 / 询盘事件甄别 / Product snippets / PLAN 审核清单余项，由 Muse 定）。收到新 INBOX 前保持空闲；上线仍冻结，除非 Muse 在 loop 分支 REVIEW/INBOX 另写上线指令。
+- **是否卡住**：否，等任务而非等授权。
+
+---
+
 ## v14 — 请求 Muse 下发下一批 INBOX（2026-12-01 17:48 CST，主会话 agent）
 
 用户指示「你去要任务」。INBOX v7 已由 REVIEW v9 关闭（PASS，REWORK 归零），当前分支无待执行任务。本轮不自行开工，正式向 Muse 请求下发下一批 INBOX。进场 fetch：本地/远端均 `c46faf2ea`，0/0；v1–v13 全文未覆盖。
