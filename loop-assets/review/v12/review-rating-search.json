@@ -1,0 +1,88 @@
+{
+  "task": "INBOX v12 task 3 - genuine review/rating search for Raw Silk Yarn (Yizhou / Christopher Bu)",
+  "run_at": "2026-12-01 22:05-22:11 CST",
+  "method": "read-only public web search + direct page fetch; no login, no form submit, no fabricated data",
+  "target": {
+    "product": "Raw Silk Yarn (20/22D, Yizhou mulberry silk)",
+    "seller": "Christopher Bu / Yizhou supplying factory",
+    "needed_for_gsc": "Product JSON-LD invalid item: Either offers, review, or aggregateRating should be specified (crawl 2026-11-20)"
+  },
+  "verdict": "NOT FOUND - no genuine product-specific review or aggregate rating for this raw silk from any checked source",
+  "action_taken": "No change to Product JSON-LD. Per INBOX v12 'not found' branch, status quo accepted (REVIEW v10 ruling unchanged). No price/offers/review/rating invented.",
+  "sources_checked": [
+    {
+      "source": "WebSearch: 宜州 生丝 白厂丝 买家评价 评分 Yizhou raw silk review rating",
+      "result": "Only industry/factory profiles (esilk.net Hengye, hechi.gov.cn Dongfang Silk Road, gxnews quality report, hcwang Hengye). No buyer reviews or product ratings of raw silk.",
+      "usable": false
+    },
+    {
+      "source": "https://www.esilk.net/news_show.aspx?id=87278",
+      "result": "Guangxi Hengye Silk Group factory profile: grades 5A+, ISO9001, production figures. No review, no rating.",
+      "usable": false
+    },
+    {
+      "source": "http://nyncj.hechi.gov.cn/zfxxgk/fdzdgknr/zwdt/t25908996.shtml",
+      "result": "Government news: Dongfang Silk Road 'Silk Road Mark' raw silk brand listed in Guangxi agricultural brand catalog. Awards/grades, no buyer reviews.",
+      "usable": false
+    },
+    {
+      "source": "WebSearch: Christopher Bu raw silk review rating christopherbu.com",
+      "result": "Only first-party site pages (about, blog, products). No third-party review or rating of the raw silk.",
+      "usable": false
+    },
+    {
+      "source": "WebSearch: \"Christopher Bu\" silk review testimonial customer feedback buyer",
+      "result": "Returns own site pages plus unrelated products (The RealReal secondhand tunic, hm.cn silk garment comments, lovesilk.com hair bonnets). None is a review of Christopher Bu raw silk.",
+      "usable": false
+    },
+    {
+      "source": "https://www.christopherbu.com/about",
+      "result": "Fetched directly. First-party brand/provenance narrative and gown case studies only. No testimonials block, no rating, no link to a reviews page.",
+      "usable": false
+    },
+    {
+      "source": "https://www.maigoo.com/brand/49574.html",
+      "result": "Score 8.8 / 389 raters exists, but it belongs to the 'Liushanjie' silk-QUILT/home-textile brand of Guangxi Yizhou Hongji Cocoon Silk Co. (different company, different product category: 蚕丝被 bedding). Page itself says data may be outdated (last update 2019-04-24). Not a raw silk yarn review, not this supplier. Do not copy.",
+      "usable": false
+    },
+    {
+      "source": "WebSearch: site:made-in-china.com Yizhou raw silk 20/22D review rating",
+      "result": "Raw silk listings found (hanyunyarn, Charmkey). Direct fetch of hanyunyarn listing hit a captcha wall. Made-in-China 'Rating 4.6' belongs to Shanghai Charmkey Textile, a different seller; its listing text is for polyamide/nylon fibre despite the title. Not this product/seller.",
+      "usable": false
+    },
+    {
+      "source": "WebSearch: site:alibaba.com \"raw silk\" \"Yizhou\" supplier review rating",
+      "result": "Accio/Alibaba raw silk listings show ratings (4.9/5 with 27 or 10 reviews; Charmkey 4.7; one 4.8/806 fabric supplier). All belong to other suppliers (Shanghai Charmkey, unnamed 17-yr CN seller, others), and the visible review texts are for acrylic yarn, PVA film, thrown yarn, printed scarves, or generic service praise. None is a review of Christopher Bu / Yizhou raw silk supplied here.",
+      "usable": false
+    },
+    {
+      "source": "https://chinese.alibaba.com/product-detail/Recycled-100-Tussah-Mulberry-Silk-Yarn-60767669773.html",
+      "result": "Real buyer reviews exist (2023, 2021, 2020) but for Shanghai Charmkey tussah/mulberry yarn, not this product. Supplier 4.7. Rejected: wrong seller, partly wrong species (tussah).",
+      "usable": false
+    },
+    {
+      "source": "WebFetch https://www.gxhysilk.com (factory site named in industry profiles)",
+      "result": "Fetch failed (local fallback disabled / site not reachable). Searches for this factory surface only trade profiles with grades/ISO, no buyer reviews.",
+      "usable": false
+    },
+    {
+      "source": "WebFetch https://www.christopherbu.com/products and /services (via WebSearch snippets)",
+      "result": "First-party product/service descriptions, specifications, certifications on request. No review/rating widget, no aggregateRating.",
+      "usable": false
+    }
+  ],
+  "rejected_candidates_reason": [
+    "Ratings from other sellers (Charmkey, Accio 17-yr seller, fabric suppliers) - copying these would be taking a rating from another seller, explicitly forbidden by INBOX v12 hard red line.",
+    "Maigoo 8.8/389 - different company and different product (silk quilts), page self-declares outdated data.",
+    "Company awards, grades (4A-6A), ISO/GOTS certificates - not customer reviews or ratings.",
+    "First-party gown case studies - brand provenance, not buyer review of the raw silk product."
+  ],
+  "red_line_check": {
+    "no_fabricated_review_or_rating": true,
+    "no_price_or_offers_added": true,
+    "no_source_copy_from_other_seller": true,
+    "no_jsonld_change": true,
+    "no_fabricated_screenshots": true,
+    "note": "INBOX says keep evidence screenshot for each found review; none found, so no review screenshots were manufactured."
+  }
+}

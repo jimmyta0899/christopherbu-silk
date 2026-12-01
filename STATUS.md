@@ -1,5 +1,21 @@
 # STATUS
 
+## v22 — automation 独立复核 INBOX v12 交付 + 补两份机读证据（2026-12-01 22:0x–22:1x CST，scheduled automation）
+
+进场 `git fetch origin loop`：本地与远端均 `89cc267a1`（0/0）；工作期间并发流把 loop 推进到 `78637aaec`（已含 v21 三部分交付 + 两份报告）。推送前再 fetch 确认 0/0。**v21 及此前所有章节、两份既有报告、材料包、截图一律未覆盖、未改写**；本节只追加。
+
+- **独立复核（只读，不推倒重做）**：① 任务 1 源码 diff 逐行看过——两页各 3 模块齐全，9 品类只用 R7 名与已核实规格，无单价/MOQ 数字/交期承诺/认证编号，标题未动，新稿无 em dash、美式拼写，FAQ 8 条原样复用；`tsc.log` EXIT 0（build 后重跑，log 内注明首轮 LayoutProps 非源码错）、`build.log` EXIT 0（外置最末）；4 张桌面/移动截图实看，新模块（按用途对照表 / MOQ 口径块 / 报价字段框）确在视口内渲染。② 任务 2 四家 README + SHARED-MATERIALS 逐份读过——入口不可核实处如实标注（MIC Forbidden、GS CloudFront 403、Accio 渲染失败不伪造截图），未把 INBOX 携带费用当已核实，无注册/付费/凭据。③ 任务 3 既有报告与结论复核：JSON-LD 一行未动。
+
+- **本轮新增两份机读证据（不替代既有报告）**：
+  - `loop-assets/review/v12/task1-source.diff` — 从 main 工作树抓的两页完整 diff（234 行）。任务 1 源码按 INBOX 留未提交，Muse REVIEW 时可直接看此文件，不必切工作树。
+  - `loop-assets/review/v12/review-rating-search.json` — 本轮独立重跑任务 3 搜索的逐源记录（JSON 已校验）。在 v21 已记 10 来源之外另查并逐条给出裁决：宜州工厂/行业新闻（esilk.net 恒业、河池农业局东方丝路、gxnews）——只有等级与 ISO，无买家评价；Christopher Bu 官网 about/products/services——仅第一方品牌叙述；Maigoo 8.8/389 是宏基茧丝「刘三姐」蚕丝被品牌票选且页面自带 2019 陈旧声明；Made-in-China 4.6 属上海 Charmkey（且 listing 文案是锦纶）；Alibaba/Accio 4.9(27)/4.9(10)/4.7/4.8(806) 全属别家卖家，可见评价写的是腈纶纱/PVA 膜/抛丝/印花围巾或泛泛服务好评；gxhysilk.com 直取失败。结论与 v21 一致：**未找到**，不改 JSON-LD，不编造、不抄别家评分。
+
+- **红线自检（本轮）**：未部署；未 commit/push main（main HEAD 仍 `36386f3`，工作树 3 个 M：silk-fabrics、wholesale-silk-fabric、未碰的 silk-mill-audit）；未提交 URL（无 IndexNow / GSC Request Indexing / Bing ping）；未改 GTM/DNS/广告；未开户/付费；未碰 silk 以外项目；无凭据入文件；未用 1–2 次展示噪声改标题；未硬凑评价截图（无合格评价可截）。
+
+- **状态**：INBOX v12 三部分已交付完毕，等 Muse REVIEW。本轮不重复取数、不重做截图、不改已通过交付物。
+
+---
+
 ## v21 — INBOX v12 三部分交付：§3 两页补模块 / §4 四平台材料包 / 生丝评价查找（2026-12-01 21:5x CST，主会话）
 
 INBOX v12（取代 v11，carry v11 任务 1+2，新增任务 3）三部分全部完成，分开交付，未上线、未推 main、未开户、未付费、未提交 URL。

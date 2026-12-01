@@ -1,0 +1,234 @@
+diff --git a/src/app/silk-fabrics/page.tsx b/src/app/silk-fabrics/page.tsx
+index f4e4234f9..9968815ab 100644
+--- a/src/app/silk-fabrics/page.tsx
++++ b/src/app/silk-fabrics/page.tsx
+@@ -573,6 +573,100 @@ export default function SilkFabricsPage() {
+           </p>
+         </section>
+ 
++        {/* 按用途选面料：只用在售 9 品类，数字仅取 products.ts 已核实规格 */}
++        <section className="mt-16 border-t border-line pt-12">
++          <h2 className="font-display text-3xl font-medium text-jade-deep">
++            Choose by end use: the nine we supply
++          </h2>
++          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
++            A shorter route than the 22-construction table: these nine have
++            their own specification pages. Momme ranges and widths below are
++            the published figures on those pages; where a construction has no
++            fixed figure, the cell says &ldquo;on request&rdquo; rather than
++            guessing a number.
++          </p>
++          <div className="mt-8 overflow-x-auto border border-line">
++            <table className="w-full min-w-[760px] text-sm">
++              <thead>
++                <tr className="bg-jade-deep text-left text-white">
++                  <th className="px-4 py-3 font-medium">Construction</th>
++                  <th className="px-4 py-3 font-medium">Momme</th>
++                  <th className="px-4 py-3 font-medium">Width</th>
++                  <th className="px-4 py-3 font-medium">Typical use</th>
++                  <th className="px-4 py-3 font-medium">Availability</th>
++                </tr>
++              </thead>
++              <tbody>
++                {[
++                  { name: "Raw Silk Yarn", href: "/products/raw-silk", momme: "20/22D (denier, not momme)", width: "By weight", use: "Weaving, embroidery", avail: "In stock" },
++                  { name: "Greige Silk Fabric", href: "/products/greige-fabric", momme: "Follows base weave", width: "114 / 140 cm", use: "Buyer dyeing and finishing", avail: "In stock" },
++                  { name: "Satin Silk Fabric", href: "/products/satin", momme: "10-30", width: "114 / 140 cm", use: "Bridal, eveningwear, bedding", avail: "In stock" },
++                  { name: "Jacquard Luo Silk", href: "/products/jacquard-luo", momme: "Follows base cloth", width: "114 / 140 cm", use: "Formalwear, couture", avail: "In stock" },
++                  { name: "Georgette Silk", href: "/products/georgette", momme: "8-16", width: "114 / 140 cm", use: "Scarves, abaya, layering", avail: "In stock" },
++                  { name: "Habotai Silk", href: "/products/habotai", momme: "6-16", width: "114 cm", use: "Linings, scarves, light shirts", avail: "In stock" },
++                  { name: "Silk Stretch Satin", href: "/products/stretch-silk", momme: "14-28", width: "140 cm", use: "Bodycon eveningwear, abaya", avail: "In stock" },
++                  { name: "Silk Blend", href: "/products/blended-silk", momme: "On request", width: "114 / 140 cm", use: "Ready-to-wear, light luxury", avail: "In stock" },
++                  { name: "Dupioni Silk", href: "/products/dupioni", momme: "16, 19 (to 22)", width: "114 / 140 cm", use: "Structured gowns, bridal", avail: "In stock" },
++                ].map((r) => (
++                  <tr key={r.href} className="odd:bg-ivory-deep">
++                    <th scope="row" className="px-4 py-3 text-left font-medium text-jade-deep">
++                      <Link href={r.href} className="hover:text-gold">{r.name}</Link>
++                    </th>
++                    <td className="px-4 py-3 text-ink-soft">{r.momme}</td>
++                    <td className="px-4 py-3 text-ink-soft">{r.width}</td>
++                    <td className="px-4 py-3 text-ink-soft">{r.use}</td>
++                    <td className="px-4 py-3 text-ink-muted">{r.avail}</td>
++                  </tr>
++                ))}
++              </tbody>
++            </table>
++          </div>
++          <p className="mt-3 text-xs text-ink-muted">
++            Loading figures (momme) are quoted on finished cloth. Width and
++            weight must be fixed together before two quotations can be compared.
++          </p>
++        </section>
++
++        {/* 模块 B：momme 换算口径 + 工具页 */}
++        <section className="mt-16 border-t border-line pt-12">
++          <h2 className="font-display text-2xl font-medium text-jade-deep">
++            Momme to g/m²: one conversion, stated once
++          </h2>
++          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
++            One momme is 4.34 g/m² of cloth. That is the conversion this site
++            uses throughout; apply it to finished cloth, not to greige, because
++            degumming removes weight in between. For gram weight and ounce
++            conversions at a given width, use the{" "}
++            <Link
++              href="/tools/momme-gsm-oz-converter/"
++              className="text-jade underline decoration-gold/40 underline-offset-4 hover:text-gold"
++            >
++              momme to g/m² and oz converter
++            </Link>
++            .
++          </p>
++        </section>
++
++        {/* 模块 C：取样与报价路径 */}
++        <section className="mt-16 border-t border-line pt-12">
++          <h2 className="font-display text-2xl font-medium text-jade-deep">
++            From specification to written quotation
++          </h2>
++          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
++            Fix the construction, momme and width first; request a swatch set
++            of the qualities you are comparing; then ask for a written
++            quotation that states the specification, quantity and trade terms.
++            A quotation without a width or a momme basis is not comparable to
++            another supplier&rsquo;s. Mini samples carry no material charge once
++            availability is confirmed, and the buyer covers courier and
++            customs. Full terms are on the{" "}
++            <Link href="/trade-terms" className="text-gold hover:text-jade">
++              trade terms page
++            </Link>
++            .
++          </p>
++        </section>
++
+         {/* 9 个在售 */}
+         <section className="mt-16 border-t border-line pt-12">
+           <h2 className="font-display text-3xl font-medium text-jade-deep">
+diff --git a/src/app/wholesale-silk-fabric/page.tsx b/src/app/wholesale-silk-fabric/page.tsx
+index 49a0a7373..2dd9d4f43 100644
+--- a/src/app/wholesale-silk-fabric/page.tsx
++++ b/src/app/wholesale-silk-fabric/page.tsx
+@@ -299,6 +299,52 @@ export default function WholesaleSilkFabricPage() {
+           ))}
+         </section>
+ 
++        {/* 模块 A：MOQ 口径，不写单一数字 */}
++        <section className="mt-14 border-t border-line pt-10">
++          <h2 className="font-display text-2xl font-medium text-jade-deep">
++            Minimum order: how it is actually set
++          </h2>
++          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
++            There is no universal fixed MOQ. Small trial rolls, custom widths
++            and samples may be available subject to material, mill and schedule
++            review. The final minimum is confirmed in the written quotation,
++            because it depends on the construction, the width and whether the
++            color is a standard shade or a custom match. Any binding production
++            and delivery schedule is stated in the signed order documents.
++          </p>
++        </section>
++
++        {/* 模块 B：价格框架字段，不写单价 */}
++        <section className="mt-14 border-t border-line pt-10">
++          <h2 className="font-display text-2xl font-medium text-jade-deep">
++            What a comparable quotation must contain
++          </h2>
++          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
++            We do not publish a unit price, because the same cloth has
++            different economics depending on specification and color route.
++            Ask for these fields, and treat any quotation missing width or a
++            momme basis as not comparable.
++          </p>
++          <div className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
++            {[
++              "Construction (weave)",
++              "Momme basis on finished cloth",
++              "Width",
++              "Color route (shade card or custom)",
++              "Quantity",
++              "Destination port and trade term",
++            ].map((field) => (
++              <div key={field} className="border border-line bg-ivory-deep px-5 py-4 text-sm text-ink-soft">
++                {field}
++              </div>
++            ))}
++          </div>
++          <p className="mt-4 text-xs text-ink-muted">
++            A quotation missing the width or the momme basis cannot be compared
++            with another supplier&rsquo;s, even when both use the same fabric name.
++          </p>
++        </section>
++
+         {/* 术语 */}
+         <section className="mt-14 border-t border-line pt-10">
+           <h2 className="font-display text-2xl font-medium text-jade-deep">
+@@ -560,23 +606,59 @@ export default function WholesaleSilkFabricPage() {
+           </div>
+         </section>
+ 
+-        {/* FAQ */}
++        {/* FAQ：保留原有 8 条答案，按规格/报价/取样三组归类 */}
+         <section className="mt-16 border-t border-line pt-12">
+           <h2 className="font-display text-3xl font-medium text-jade-deep">
+             Wholesale questions
+           </h2>
+-          <div className="mt-8 max-w-3xl space-y-6">
+-            {faqs.map((f) => (
+-              <div key={f.q} className="border-b border-line pb-6">
+-                <h3 className="font-display text-lg font-medium text-jade-deep">
+-                  {f.q}
+-                </h3>
+-                <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+-                  {f.a}
+-                </p>
++          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
++            The same questions grouped by the stage they belong to: product
++            specification, quotation terms, and sampling.
++          </p>
++          {[
++            {
++              group: "Specification",
++              qs: [
++                "How long does bulk production take?",
++                "Can you develop a custom weave, width or pattern?",
++                "Can you dye silk fabric to a custom color?",
++                "Are you a manufacturer or a trading company?",
++              ],
++            },
++            {
++              group: "Quotation",
++              qs: [
++                "What is the minimum order for wholesale silk fabric?",
++                "Do you supply OEKO-TEX or GOTS certified silk?",
++                "What are your shipping terms?",
++              ],
++            },
++            {
++              group: "Sampling",
++              qs: ["Do you supply free samples?"],
++            },
++          ].map((g) => (
++            <div key={g.group} className="mt-8">
++              <h3 className="font-display text-xl font-medium text-jade-deep">
++                {g.group}
++              </h3>
++              <div className="mt-4 max-w-3xl space-y-6">
++                {g.qs.map((q) => {
++                  const item = faqs.find((f) => f.q === q);
++                  return item ? (
++                    <div key={q} className="border-b border-line pb-6">
++                      <h4 className="font-display text-lg font-medium text-jade-deep">
++                        {item.q}
++                      </h4>
++                      <p className="mt-3 text-sm leading-relaxed text-ink-soft">
++                        {item.a}
++                      </p>
++                    </div>
++                  ) : null;
++                })}
+               </div>
+-            ))}
+-          </div>
++            </div>
++          ))}
+         </section>
+ 
+         {/* 内链 */}
