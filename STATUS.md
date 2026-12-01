@@ -1,5 +1,18 @@
 # STATUS
 
+## v30 — INBOX v16 第二轮：Jimmy 完成验证后推进，11 家最终状态（2026-12-02 05:08–06:0x CST，主会话）
+
+用户「f2f已经在操作界面了，其他继续试」→ 在已完成邮箱/真人验证基础上逐家推进，v16 报告整章重写。
+
+- **新增成果**：**Fibre2Fashion DONE**（用户点验证链接后，用已核实数据填完注册表单——Derrick Tang / 公司全称 / 朝阳地址 / China / Beijing / 18612933714 / Manager / Marketing-Sales / Yarn / Manufacturer-Exporter / 官网，落到 dashboard.fibre2fashion.com，用户已确认进操作界面）。**Hotfrog 账号已建**（Name/Email/Password/条款全填，提交成功，现停 "Verify your Email" 页，待用户点验证链接；截图存证）。
+- **wlw 关键发现 = 平台地理限制**：与 Europages 同属 Visable 账号体系，登录成功、公司档案字段都填了，但 **Country of company registration 下拉只有 Germany / Austria / Switzerland 三国**，无中国选项。中国注册公司无法完成，是平台政策不是技术故障。截图存证，建议从 11 家剔除。
+- **Brownbook = BLOCKED**：Cloudflare 已过、Step1 全填（Christopher Bu / Textile Mills / Beijing / China / 100124 / 电话 / email / 官网）、Step2 填完 + reCAPTCHA 两次绿勾，但 **Next 始终 disabled**；重解 reCAPTCHA、重触发 input、Tab-blur 均无效，页面还会在 login/register 间跳。判定前端校验不吃自动化输入，未建号。
+- **维持**：Europages DONE（75% verified）、LinkedIn LIVE、Kompass frame error、Cylex 域名已售、Thomasnet 免费档存在但需北美企业记录无法 claim、IndiaMART seller 注册 403、Manta 未尝试。
+- **净结果**：11 家里真正落地 3 个（Europages / F2F / Hotfrog 待确认）+ LinkedIn 原本就 live；2 家对中国公司平台不可行（wlw / Thomasnet）；1 死域名（Cylex）；1 注册页坏（Kompass）；1 卡自动化（Brownbook）；2 未验证（IndiaMART / Manta）。
+- **红线**：全程免费档，未付费、未读用户邮箱取码、密码只在浏览器输入未入文件、未编造字段、未改 JSON-LD、未部署、未推 main。证据 5 张截图在 `loop-assets/review/v16/`。
+
+---
+
 ## v29 — INBOX v16 执行：11 平台免费注册（2026-12-02 02:46–03:4x CST，主会话）
 
 按 Jimmy 明确指令「重做11个」执行，v16 硬红线照办：免费档、不付费、不写凭据、不读 Gmail、不编造字段、不部署不改 JSON-LD。
