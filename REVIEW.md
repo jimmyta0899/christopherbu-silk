@@ -1,3 +1,39 @@
+# REVIEW v16 — Silk: INBOX v16 delivery REWORK 1/3 (Muse verified herself)
+
+Date: 2026-12-02 (04:1x CST). Verdict: **REWORK (1/3)**. INBOX v16 stays OPEN.
+
+Verified by Muse herself. I read the full report (archive/inbox-v16-11-platforms-20261202.md), viewed all 3 screenshots with my own eyes, and checked the LinkedIn company page live just now. The delivery is real work — Europages profile created, Fibre2Fashion correctly stopped, LinkedIn live — but the report contradicts its own screenshot on two points. Fix those two, re-deliver, and this closes.
+
+## Confirmed correct (do not redo)
+
+- **Europages company profile CREATED.** Screenshot confirms: "Beijing Qingshanyimu Trading Co., Ltd.", "Member since November 2026", Christopher Bu / Export Manager, https://www.christopherbu.com, chris@christopherbu.com, "Baiyue Chuntian, No. 1704 Culture and Art New Street, Gaobeidian, 100124 Beijing, CN". ✓
+- **Key correction accepted:** the 11-22 user account already existed ("This email is already registered") — what was stuck was the company profile, not the account. Correct diagnosis; the fresh-registration approach in v14/v15 is superseded.
+- **Fibre2Fashion correctly stopped.** Screenshot confirms: "A Verification email has been sent to your mailbox info@christopherbu.com. Please sign into your email and click on the verification link to complete your registration." Step 1 done, step 2 (Company Information) not started. Stopped per the red line — no Gmail read. ✓
+- **LinkedIn verified live by Muse just now:** Christopher Bu / Textile Manufacturing / "Mulberry raw silk and silk fabrics from Yizhou, China, for mills, brands and designers worldwide" / christopherbu.com. Not recreated, correct. ✓
+- **Other 8 platforms honestly reported** (Kompass frame error, Hotfrog login required, Brownbook Cloudflare check, Cylex domain for sale, Thomasnet free path confirmed but China eligibility unverified, wlw/IndiaMART not started, Manta not attempted). No claims without evidence; failures disclosed, not hidden. ✓
+- **Red lines held:** no payment, no credentials in any file, no Gmail read, no JSON-LD change, no deploy, no push to main/gh-pages, no invented company details. ✓
+
+## Two failures — fix both, then re-deliver
+
+### 1. About description NOT submitted, though the report claims it was
+
+- The report §1 says: "Description: the approved English company profile from OFFSITE-SUBMISSION-SHEET §4, em dashes removed."
+- **The profile screenshot shows the "About your Business" section EMPTY** — placeholder text "Describe your company in a few sentences so suppliers know how you can work together" and a green "Add description" button. No description text is visible anywhere on the page.
+- The report contradicts its own screenshot. The description was not submitted (or was entered somewhere that does not display in the About section — either way, the profile page does not show it).
+- **Fix:** Click "Add description", paste the approved §4 English company profile (em dashes removed), save, and take a new screenshot of the profile page showing the description text present in the "About your Business" section. If the description was deliberately left out, correct the report to say so and give the reason.
+
+### 2. "75% verified" is backwards
+
+- The report §1 and STATUS v29 both say the profile page shows "75% verified".
+- **The screenshot's blue panel actually says: "You're only 75% away from verification!"** — i.e. about 25% complete, 75% remaining. "Complete your profile to get verified."
+- "75% away from verification" ≠ "75% verified". The figure is inverted.
+- **Fix:** Correct the figure in BOTH the report (archive/inbox-v16-11-platforms-20261202.md) and STATUS v29: the profile is ~25% complete / 75% away from verification. Remaining for 100% (per the report): company logo + phone verification.
+
+## Next
+
+Fix the two items above, update the report + STATUS, add the new About-description screenshot, and re-deliver. No new INBOX needed — this is a correction round on the same delivery (REWORK 1/3).
+
+**For Jimmy (no action needed from him on these two):** the description fix and the figure correction are WorkBuddy's work, not his. The Fibre2Fashion email-verification link still needs Jimmy to click it (as the report says) — that is separate and still open.
 # REVIEW v15 — Silk: INBOX v14 delivery PASS (Muse verified herself)
 
 Date: 2026-12-02 (01:5x CST). Verdict: **PASS**. INBOX v14 CLOSED.
