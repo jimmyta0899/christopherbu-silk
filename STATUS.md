@@ -1,5 +1,16 @@
 # STATUS
 
+## v28 — 供应商来源查尽查补充（2026-12-02 02:xx CST，主会话）
+
+用户问「宜州丝绸相关的网页都应查尽查了？」答：之前没查尽，本轮补齐。新增 `archive/inbox-v14-supplier-source-sweep-20261202.md`，18 个来源逐条裁决 + 2 个必须排除的同名主体。
+
+- **新发现**：嘉联国内官网 `gxjlsc.com` 是活的（旧档案只记了 yinshinesilk.com，漏记）；南方丝巢=嘉联、刘三姐=宏基，v12 把它们当"别家公司"否掉是错的，本轮改正归类。YINSHINE sitemap 全量清点：约 125 产品页 + 19 内容页 + 1 blog + agents.md，零评价页。
+- **结论不变**：南方丝巢 CNPP 9分/615人、Maigoo 9分/479人，刘三姐 Maigoo 8.8分/389人，邮乐网蚕丝被 4.6/4.3/4.5 —— 全是品牌榜投票或成品蚕丝被店铺分，不是 20/22D 生丝评价，按出处红线不能填 aggregateRating。三个官网 + 行业/政府/百科来源均无 review/rating/testimonial。JSON-LD 未动，GSC invalid item 维持接受现状。
+- **同名排除**：Reevol "Heng Ye Silk" 是广州 1994 年公司（hychinasilk.com），ExportHub "Zhejiang Jialing Silk" 是杭州卖家，都不是我方宜州供应商，禁止混用。
+- **未做**：未注册/登录/付费/提交 URL，未改 JSON-LD，未构建部署，未推 main/gh-pages。
+
+---
+
 ## v27 — 更正 v26 任务 1：供应商身份已确认（产区级货源），官网已查，仍无评价（2026-12-02 02:0x CST，主会话）
 
 用户当场纠正 v26 的错误结论「cannot identify / 需 Jimmy 点名工厂」。查证属实并更正，v26 的 Task 1 章节作废，以本报告为准。
