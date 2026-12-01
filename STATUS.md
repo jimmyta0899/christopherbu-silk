@@ -1,5 +1,19 @@
 # STATUS
 
+## v4 — INBOX v3 续做（2026-12-01，任务 1/2 工作树改动 + 过闸；v3 的 BLOCKED 由本节订正）
+
+依据：Jimmy 2026-12-01「你只听 Muse 的」→ 严格按 INBOX v3 字面执行。v3 把「只读，不改网站」理解成连工作树源码都不能动，故任务 1/2 标 BLOCKED；**本节订正**：INBOX v3 任务 1/2 明确要求「工作树里改完跑 tsc + SEO 预检，停住，不 commit、不构建、不上线」——「不改网站」= 不动线上，工作树改动是 INBOX 授权范围。v3 全文保留不覆盖。
+
+- **任务 1（§1 生丝页 three→four）：完成（工作树已改 + 过闸）。** `src/app/products/[slug]/page.tsx`（raw-silk）：H2 `Three varieties of raw silk yarn` → `Four varieties of raw silk yarn`；正文 `We stock three varieties…` → `We stock four varieties…`（仅 three→four）。出处：`src/lib/products.ts` 的 `yarnVariants` 实际 **4 个 key**（`20-22d-white`/`natural-dupion`/`luxury`/`organic`，逐行数过），`introAnswer` 明写 four；改 three 需删真实在售品种，无依据。未改产品数据、卡片数量、`md:grid-cols-3` 布局。
+- **任务 2（§2 询盘钩子 + 样品口径）：完成（工作树已改 + 过闸）。** 生丝页：CTA 标题 `Request a quotation` → `Request a quotation or a swatch set`；正文原句后追加统一句 `For a swatch set, tell us the denier or weave you are comparing; mini samples carry no material charge once availability is confirmed, and the buyer covers courier and customs.`；按钮 `Free Sample` → `Request Mini Samples`。两个面料页各加**同一句**（三处逐字一致，grep 各 1 处）：`silk-fabrics/page.tsx` CTA 正文追加 + 原简略句合并进统一句避免重复 + `a sample list`→`a swatch set`；`wholesale-silk-fabric/page.tsx` CTA 正文纯追加（原页无样品政策句）。出处：`src/lib/site-config.ts` 的 `samplePolicy`。
+- **红线自检**：三处新增句用分号+逗号、0 个 em dash；无单价/MOQ 数字/交期/认证编号；`color` 美式；CTA 链接 `/samples`、`/contact` 未改。
+- **闸门（任务 1+2 一起）**：`npx tsc --noEmit` → **EXIT 0**；三文件 diff 中 `title:`/`description:`/`metadata`/`href=` **0 处改动**（标题/meta/内链全未动）；`git diff` 仅上述正文。`check-seo-preflight.py --dir out` 依赖构建产物，本轮红线不构建、`out/` 为旧产物，**不据此声明通过**，等上线构建后用新产物跑。
+- **工作树边界**：site/ 的 `git status` 共 4 个 M——3 个是本轮任务改动（raw-silk / silk-fabrics / wholesale-silk-fabric），`silk-mill-audit/page.tsx` 是原有未碰（v2 归属待确认）。未 commit main、未构建、未部署、未提交 URL、未碰其他项目。
+- **待 Muse 裁决（未擅自做）**：① 两面料页按钮仍是 `Request free samples`（INBOX 只对生丝页授权改按钮，为免误导本应同改但超字面，未改）；② `silk-fabrics` 原简略句合并进统一句（「加同一句」的实现取舍）。③ 以上改动全在工作树，Jimmy 明说「上线」才构建+双闸+部署+IndexNow。
+- **是否卡住**：否。v3 的 BLOCKED 已由本节解除。
+
+---
+
 ## v3 — INBOX v3 部分交付（2026-12-01，任务 0 + 任务 3 报告标注；任务 1/2 因红线 BLOCKED）
 
 依据：INBOX v3（commit `ce5a1c44b`）。本轮为 scheduled automation，硬红线「只读，不改网站源码；不 commit main、不构建、不上线、不提交 URL；不碰 main 上未提交的 `silk-mill-audit/page.tsx`」。推送前 `git fetch origin loop`：本地 HEAD 与 `origin/loop` 均为 `ce5a1c44b`（0/0），无远端新交付物需保护。
