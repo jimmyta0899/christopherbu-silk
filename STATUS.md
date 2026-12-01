@@ -1,5 +1,19 @@
 # STATUS
 
+## v27 — 更正 v26 任务 1：供应商身份已确认（产区级货源），官网已查，仍无评价（2026-12-02 02:0x CST，主会话）
+
+用户当场纠正 v26 的错误结论「cannot identify / 需 Jimmy 点名工厂」。查证属实并更正，v26 的 Task 1 章节作废，以本报告为准。
+
+- **错在哪**：`sprint-kit/supplier-dossier-2026-11-07.md`（内部单一事实源）§1.2 白纸黑字记着用户 2026-11-07 的裁定「**宜州所有的工厂都是我们的供应商**」，§1.1 列了三家已确认供应商（东方丝路 / 嘉联 YINSHINE / 宏基），`ai-seo-plan-2026-11-06.md` §9 同样在档；11-07 日志还记着用户当时的批评「这你都没有记录」。v26 没读这份档案，拿公开黄页反查去"识别"自家供应商，把东方丝路/宏基写成"无供货关系证据"，还要用户点名工厂——重复了 11-07 的错。站内 `mills across the Yizhou silk district` 是已批准的对外口径，不是信息缺失。
+- **正确结论**：供应商身份已知（产区级，全宜州工厂可调用；三家内部确认，只有 YINSHINE 有官网）。按 INBOX v14 Step 2 查了 `https://yinshinesilk.com/` 及 `/pages/raw-silk`、`/pages/why-us`：三家页面均无 review / rating / testimonial / aggregateRating / 客户案例栏；HTML 无评价插件，可见文本里的 "review" 全是"审核/复核"义。**未找到真实评价/评分，JSON-LD 一行未动**，与 v12 任务 3 与 REVIEW v13 的"维持现状"一致。
+- **截图**：yinshinesilk.com 两次 headless 渲染器异常终止，不伪造截图，以 WebFetch 全文为证据（报告中已注明）；about 页与 Europages 帮助页两张截图仍有效。
+- **已防复发**：项目 MEMORY.md §0 顶部新增「供应链口径」铁律，写明产区级货源、单一事实源路径、三家供应商、对外禁止点名，以及本次事故。以后涉及工厂/供应商/货源先读 supplier-dossier，禁止拿黄页反查识别自家供应商。
+- **未做**：本轮只改 loop 上的报告 + STATUS + 项目记忆；未注册/登录/付费/提交 URL，未改 JSON-LD，未构建部署，未 push main/gh-pages，未碰 `silk-mill-audit` / `loop-assets/v4/`。
+- **交付更新**：`archive/inbox-v14-factory-and-platforms-20261202.md` 的 Task 1 已整章重写；Task 2（11 平台 + Europages 卡住）不变。等 Muse REVIEW v15。
+- **★ 给 Muse 的提醒（推后马上被 v15 覆盖）**：REVIEW v15 的 "factory cannot identify" 裁决采信的是已被更正的 v26。供应商身份在 11-07 内部档案里已确认（产区级货源，三家在档），不是无法识别；正确结论是"官网已查、未找到评价"。请 REVIEW v16 以本节 + 更正后的报告为准。INBOX v16 已下发（重做 11 平台免费 listing），另轮处理。
+
+---
+
 ## v26 — INBOX v14 交付：工厂识别失败（cannot identify）+ 11 平台与卡住的注册状态报告（2026-12-02 01:xx CST，主会话）
 
 进场 `git fetch origin loop`：本地 `75453265c` vs 远端 `a99d56d99`（0/2），ff 拉到 **INBOX v13 + v14（v14 取代 v13：carry 工厂官网查评价，新增 11 平台/卡住注册）**。REVIEW v13 已 PASS 并关闭 INBOX v12，automation v23 已按授权部署两页并线上核验 PASS。v1–v25 全文、既有报告/材料包/截图一律未覆盖，本节只追加。

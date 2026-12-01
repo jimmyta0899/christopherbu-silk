@@ -2,39 +2,39 @@
 
 Date: 2026-12-02 (01:xx CST). Scope: INBOX v14 (supersedes v13, carries v13 task 1, adds task 2). Status: **status report only**. No registration, login, form, payment or URL submission. No JSON-LD change. No deploy, no push to main, no gh-pages.
 
-## Task 1 — identify the Yizhou supplier factory's website: CANNOT IDENTIFY
+## Task 1 — factory website check: supplier identity CORRECTED, website checked, NO review/rating found
 
-**Verdict: cannot identify with confidence. Per INBOX v14 step 1, STOP. Step 2 (check the factory website for reviews) was NOT performed, because there is no verified factory website to check. No factory was guessed.**
+**Correction first.** The first draft of this report answered "cannot identify factory". That was wrong and is retracted. The supplier side was already confirmed and documented on 2026-11-07 in `sprint-kit/supplier-dossier-2026-11-07.md` (internal single source of truth) and `sprint-kit/ai-seo-plan-2026-11-06.md` §9. The owner's 2026-11-07 ruling, recorded verbatim in the dossier section 1.2: **"宜州所有的工厂都是我们的供应商" (all factories in Yizhou are our suppliers)**. The business is a district-level source integrator, not an agent for one named mill. Publicly the rule is "district only, never name a factory". My draft ignored that file, treated confirmed suppliers as unverified outsiders, and wrongly asked the owner to name a factory. This chapter supersedes it.
 
-### What was checked (in order)
+### Which suppliers are confirmed (internal source; do NOT name publicly)
 
-**1. Site's own references — no named factory, no factory website link anywhere:**
+| Supplier | Legal entity | Evidence | Website |
+|---|---|---|---|
+| Dongfang Silu | 河池市东方丝路丝绸有限责任公司, GOTS-30270 holder, Guangxi Hengye group | verified: GOTS public database, industry press, business registry | No working international site (gxhysilk.com failed HTTPS on 2026-11-07) |
+| Jialian / YINSHINE | 广西嘉联丝绸, export brand YINSHINE | verified: yinshinesilk.com measured 2026-11-07 | **https://yinshinesilk.com** — the only supplier with a modern website |
+| Hongji | full name still blank | name only, no first-hand data | none |
 
-| Source | What it says about supply | Named factory / website? |
+The public website correctly names no factory: `/about/` says "mills across the Yizhou silk district", which is the approved district-level wording, not evidence of missing knowledge. `organization-schema.ts` sameAs has no supplier URL by design. The site's own source files are NOT the place to look for supplier identity; the internal dossier is.
+
+### Step 2 — checked the identified supplier website for review/rating evidence
+
+Checked all on 2026-12-02, read-only:
+
+| URL | What it contains | Review / rating / testimonial / aggregateRating found? |
 |---|---|---|
-| `src/app/yizhou-raw-silk/page.tsx` | Cites government and standard pages only: hcyzq.gov.cn (Yizhou district gov), mzj.hechi.gov.cn, people.com.cn, gxnews, openstd.samr.gov.cn (GB/T 1797-2008). Methodology line: "Reeled silk is a commodity with published standards, so this page cites the standard rather than a supplier's brochure." The reeling steps are "the standard process, not one mill's line." | None. Deliberately no supplier brochure. |
-| `src/app/about/page.tsx` | "sourcing of raw silk, greige fabric and dupioni from mills **across the Yizhou silk district**"; "The mills we work with across this district supply raw silk to luxury houses including Louis Vuitton and Hermès" | None. District-wide plural, no company name. |
-| `src/app/contact/page.tsx` | "OEKO-TEX and GOTS certification available directly from local manufacturers on request"; entity Beijing Qingshanyimu Trading Co., Ltd. | None. |
-| `src/lib/organization-schema.ts` | sameAs = Instagram / Facebook / LinkedIn only; comment: "industry directories (Europages / Kompass etc.): add real URL after profile approval, do not write before verified." | None. |
-| `public/llms.txt` | "Silk is sourced from mills across the Yizhou silk district." | None. |
-| `OFFSITE-SUBMISSION-SHEET-2026-11-22.md` / `DIRECTORY-TRACKER-2026-11-28.md` | Yizhou office phone +86-778-3180018, labelled "Yizhou production office", source = owner statement | Not a company name; no website. |
+| `https://yinshinesilk.com/` | Company profile: YINSHINE is Jialian Silk's export brand, est. 2003; 4,900+ acres, 34 rapier looms, 1M+ m fabric/yr, 700+ staff; certification badges; product categories; "How We Work"; buyer pain-point section | **None.** No star rating, no customer review text, no named buyer case study, no testimonial section. |
+| `https://yinshinesilk.com/pages/raw-silk` | 6A raw silk spec table: 13/19/20/22D, max 11% moisture, natural white, bales/cartons; traceability and sampling paragraphs | **None.** |
+| `https://yinshinesilk.com/pages/why-us` | Five sourcing-risk sections, four product lines, compliance documents, cooperation modes, "Reference MOQ: 10 pcs/SKU" | **None.** No customer list or case study section either. |
 
-Screenshot: `loop-assets/review/v14/v14-about-mills-generic-20261202.png` shows the live `/about/` page with the generic "mills across the Yizhou silk district" wording.
+HTML-level check of the homepage: no `aggregateRating`, no review widget (jdgm / yotpo / stamped / loox / okendo / reviews.io all absent). Every "review" string in visible text is the verb meaning "to assess" (e.g. "options are reviewed for technical feasibility", "quality checkpoints ... support review", "GOTS Scope Available for Review"), not a buyer review. The earlier raw grep hits on "star"/"review" came from Shopify inline script noise, not review markup.
 
-**2. Public sources — searched, no supply relationship found between any named Yizhou factory and Christopher Bu / Beijing Qingshanyimu:**
+Screenshot note: two headless captures of yinshinesilk.com ended in "Abnormal renderer termination", so no screenshot is claimed for those pages. The full page text was retrieved successfully and is the evidence used here. The about-page screenshot `v14-about-mills-generic-20261202.png` remains valid evidence that the public site uses the approved district-level wording.
 
-| Search | URL / result | Finding |
-|---|---|---|
-| `0778-3180018` silk Yizhou factory | yellowurl.cn / likuso.com / texindex.com.cn | Phone prefix 0778-318 matches several Yizhou factories (e.g. Maoyuan 0778-3183216/3181218), but no source ties any of them to Christopher Bu. Prefix alone is not proof. |
-| Beijing Qingshanyimu + Yizhou + supplier | CNPP brand page `https://www.cnpp.cn/brand/104545.html` | Only the Beijing trading entity and its womenswear brand. No factory partner named. |
-| Christopher Bu + Yizhou raw silk supplier factory | christopherbu.com homepage / about / contact; baike.baidu.com | Only the same generic "mills across the district" language. Baidu Baike covers the designer's biography, not silk supply. |
-| Yizhou silk companies on directories | Maigoo etc. — Royal Ruixi, Southern Silk Nest, Liu San Jie, Dongfang Silu, Qiyuan, Maoyuan, Tongfu | All rejected per v12 task 3 and INBOX v14: no evidence any supplies Christopher Bu. |
+### Conclusion for task 1 (corrected)
 
-### Conclusion for task 1
+Supplier identity is known (district-level, all Yizhou mills available; three internally confirmed, only YINSHINE has a website). The one supplier website that exists was checked for review/rating evidence and **none exists**: no ratingValue, no reviewCount, no review text, no named buyer testimonial, no customer case-study section. Therefore **no genuine rating or review can be added to the raw silk Product JSON-LD from a supplier source. JSON-LD unchanged.** This matches the v12 task 3 conclusion ("not found") and REVIEW v13's acceptance of the status quo; it does not force a fix.
 
-The supplier is described only as multiple mills across the Yizhou silk district. No single factory, no factory website, and no verifiable supply relationship to any named company exists in the checked sources. Per the hard red line, no review or rating search was run on a guessed site, and no review/rating was invented. **Result: "cannot identify"; no usable factory review/rating exists to add to JSON-LD. JSON-LD unchanged.**
-
-To unblock: the owner must name the specific factory and give its website, or supply a document that names it. Only then can step 2 be run against a real site.
+To change this outcome, the owner would have to supply a real third-party or buyer review of this raw silk with text, author and date, or a rated listing of this exact product. No guessing and no borrowing from another product or seller.
 
 ## Task 2 — the 11 platforms and the stuck registration
 
@@ -90,10 +90,10 @@ Nothing was submitted. No later log (11-23 through 12-02) records a retry, so it
 
 ## Red-line self-check
 
-- No review, rating, author or date invented; no factory guessed; step 2 skipped because step 1 failed.
+- No review, rating, author or date invented; no factory guessed. Supplier identity taken from the 2026-11-07 internal dossier, not from public-directory guesswork. Task 1 step 2 was carried out against the one confirmed supplier website (yinshinesilk.com) and returned "not found".
 - No JSON-LD change, no deploy, no push to main, no gh-pages.
 - No registration, login, form fill, payment, or URL submission. No credential written to any file.
-- Screenshots are real files in `loop-assets/review/v14/`; Europages cookie banner partly covers the quick-answer text, so the free claim is also backed by the page title and the GROWTH-DIAGNOSIS quotation of the official help URL.
+- Screenshots: the about-page and Europages help-page captures are real files in `loop-assets/review/v14/`. Two headless captures of yinshinesilk.com failed with renderer termination; no screenshot is claimed for that site, the page text is the evidence. Europages cookie banner partly covers the quick-answer text, so the free claim is also backed by the page title and the GROWTH-DIAGNOSIS quotation of the official help URL.
 - The "11 platforms" number is explicitly marked as a reconstruction from the tracker, not a verbatim source phrase.
 
 ## Await Muse REVIEW v15.
