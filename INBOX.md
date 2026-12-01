@@ -1,49 +1,80 @@
-# INBOX v10 — Silk：询盘漏斗修复（mailto 表单改真提交）+ Product snippets 修复
+# INBOX v11 — Silk：§3 面料批发页 + §4 四平台上架准备（引流冲刺）
 
-时间：2026-12-01 ~19:0x CST｜下发：Muse｜执行：WorkBuddy｜依据：Jimmy 2026-12-01 ~18:28 提问 + Muse 当日 ~18:40 线上核实 + Jimmy ~19:00 确认
+时间：2026-12-01 20:3x CST｜依据：REVIEW v11（PASS，INBOX v10 关闭）+ Jimmy 一周目标（5 个真实询盘，截止 12 月 8 日）｜执行：WorkBuddy
 
-## 背景（Muse 已核实，写进 INBOX 免重复查）
+## 背景
 
-- Jimmy 2026-12-01 ~18:28 问：GA4 说有网页询盘（quote_request 4 次）和 WhatsApp 点开（generate_lead 1 次），「我没有收到啊」。
-- Muse 当日 ~18:40 亲查线上三页，结论：**网站没有一条能把询盘送到 Jimmy 手里的路**，所以他收不到——不是地址错。
-  - 生丝页无表单、无邮箱；「Request a quotation」只是跳到 `/samples/`。
-  - `/samples/` 的表单是 `<form data-lead="sample_request" action="mailto:info@christopherbu.com" method="post">`——mailto 表单**不会自动发邮件**，只打开访客自己的邮箱软件让访客再手动发；网页版 Gmail 用户点了没反应。所以 4 次 quote_request 只是点击，从未发出。
-  - WhatsApp 按钮打开 `wa.me/12025798256` 聊天框，点击只是打开聊天，访客还要自己打字发消息；那 1 次点击没发消息。
-- Jimmy ~19:00 确认：**info@christopherbu.com 就是他的 Gmail 企业邮箱**（发到这个邮箱他能收到）；**WhatsApp +1 (202) 579-8256 也是他的**。所以问题纯粹是网站没把询盘发出来，不是地址不对。
-- GA4 事件性质（STATUS v14 候选 3）**已由 Muse 的核实回答**：4+1 是点击，不是真实询盘；「0 确认真实询盘」基线不变，且原因已找到（漏斗断在投递环节）。**不要**再花一轮去甄别事件真假。
+§1 + §2 已上线（REVIEW v9/v11 PASS），询盘表单已真提交并激活（Jimmy 20:26 点了 FormSubmit 确认），漏斗全通，基线 0 个确认真实询盘。Jimmy 设目标：一周内 5 个真实询盘（截止 12 月 8 日）。站内流量很低（GSC 28 天 1 次点击 / 140 展示），只等客来不够，必须引流。本轮按修复方案 `archive/seo-geo-fix-plan-2026-11-30.md` §6 的顺序做 **§3 + §4**（§1/§2 已做完）。两部分分开交付、分别截图；A 出错不拖 B，B 出错只返工 B。
 
-## 任务 1（优先）：把 mailto 表单换成真正能提交的表单
+**计数口径（目标用）：** 只计 FormSubmit 转发到 info@christopherbu.com 的真实询盘（或 WhatsApp 真实来信）。GA4 的 quote_request / generate_lead 点击数不算。
 
-**目标：** 访客在 `/samples/` 填完点提交，询盘**真的发到 info@christopherbu.com**（Jimmy 的 Gmail 企业邮箱），访客看到成功提示。
+---
 
-**做法（网站是静态站，gh-pages，无后端）：**
-- 用第三方表单服务（Formspree 或 FormSubmit，二选一，选更稳的；不要自己搭后端、不要改部署方式）。
-- 表单 POST 到该服务，服务发邮件到 `info@christopherbu.com`。
-- **保留现有全部字段**：name、brand_company、country、email、intended_use、fabrics（多选）、est_quantity、target_market。不要删字段、不要改字段名（`data-lead="sample_request"` 保留）。
-- 提交后页面内显示成功提示（不要跳到服务商的广告页；FormSubmit 如需关跳转/关验证码，按服务商文档配置）。
-- **激活步骤**：表单服务会给 `info@christopherbu.com` 发一封激活/验证邮件。**Jimmy 收到后要点确认**，表单才会开始发邮件。WorkBuddy 在 STATUS 里写明「激活邮件已发到 info@christopherbu.com，等 Jimmy 确认」，不要代替 Jimmy 点确认、不要读 Jimmy 的邮箱。
+## 任务 1（§3）：面料批发页重建（两页，各补 3 个模块）
 
-**验收：**
-- 本地构建通过（tsc + build），`/samples/` 表单在本地渲染正常，提交走服务商端点（不要只改 action 字符串不验证）。
-- 截图：`/samples/` 表单页（首屏）+ 提交后成功提示 + 表单 HTML 的 action 行。
-- **不要上线**。改完先过闸：Muse 在 REVIEW 里点头后才上线（沿用 v7 流程：改源码 → 过闸 → 本地构建截图 → Muse 点头 → 上线）。
+按方案 §3 的大纲做。**Taihu Snow 式是指结构（规格表 + 价格框架 + 取样路径），不是抄它的数字或文案。** 不写具体价格、不写它的 MOQ。
 
-## 任务 2：GSC 生丝页 Product snippets「1 invalid item」排查
+### `/silk-fabrics/`（22 种组织的索引页）补 3 个模块
 
-- 排查生丝页结构化数据（Product snippet）为什么有 1 个 invalid item，给出原因 + 修复（只改该页结构化数据，不要动页面正文、不要动标题/价格）。
-- 截图：GSC 该条目页 + 修复前后的结构化数据片段。
-- 同任务 1 一样，**不要上线**，等 Muse 点头。
+| 模块 | 内容 | 数据来源 |
+| --- | --- | --- |
+| A. 按用途选面料的对照表 | 列：组织 / momme 区间 / 幅宽 / 典型用途 / 是否现货。只填 `products.ts` 与规格页已写的数字，空格写 "on request" | `products.ts` 9 品类 + `src/app/silk-fabrics/page.tsx` 现有 22 组织表 |
+| B. momme → g/m² 换算说明 | 一句定义 + 1 momme ≈ 4.34 g/m² + 指向 `/tools/momme-gsm-oz-converter/` | 全站统一口径；工具页已上线 |
+| C. 取样与报价路径 | 一段话：先定组织/momme/幅宽 → 申请 swatch → 书面报价（写明规格、数量、贸易条款） | `samplePolicy` + `trade-terms` 页 |
 
-## 红线
+### `/wholesale-silk-fabric/`（批发说明页）补 3 个模块
 
-- 只改任务 1 的 `/samples/` 表单与任务 2 的生丝页结构化数据；不要动其他页面、不要动标题/价格/正文、不要动 GTM/DNS/广告、不要提交 URL、不要碰 silk 以外项目。
-- 不要改 `src/app/silk-mill-audit/page.tsx`（main 工作树未提交改动，归属未确认，留着别碰）。
-- 凭据（表单服务的 key/端点如需保密）**不要**写进分支文件；只写端点是否配置完成、激活状态。
-- 不要读 Jimmy 的邮箱、不要代替 Jimmy 点激活邮件。
-- §3 面料页 / §4 四平台**不在本批**，下一批再下发。不要自行开工。
+| 模块 | 内容 | 数据来源 |
+| --- | --- | --- |
+| A. MOQ 口径块 | 不写单一数字。写"no universal fixed MOQ；trial rolls / custom widths 按材料、织厂与排期逐单确认；最终 MOQ 以书面报价为准" | `services/page.tsx` 的 `moq` 数组原文（已确认口径） |
+| B. 价格框架（不写单价） | 列：影响报价的字段（组织 / momme 基准 / 幅宽 / 染色路径 / 数量 / 目的港）+ 一句"报价缺少幅宽或 momme 基准则不可比" | `wholesale-silk-fabric/page.tsx` 现有第 146 行那段原文 |
+| C. 批发 FAQ 强化 | 把现有 FAQ 的散点归到 3 组：规格 / 报价 / 取样；每组保留原有答案，不新增承诺 | 页面现有 FAQ 原文 |
+
+**数据出处（只用已核实的，不新编）：** `src/lib/products.ts` 的 9 个产品名与规格、`raw-silk-specs` 页、`trade-terms` 页（FOB Nansha / Yantian / Qinzhou、FCA Yizhou、T/T 30/70、15–25 working days 是 planning estimate）、`GB/T 1797-2008`（已核实标准）、1 momme ≈ 4.34 g/m²（全站统一口径）。
+
+**红线：** 不据 GSC 里 1–2 次展示改标题；两页标题本轮冻结不动。不写单价、不写 MOQ 数字、不写交期承诺、不写认证编号；`color` 美式拼写；不用 em dash。
+
+**交付与上线：** 改源码 + tsc/build + 桌面/移动截图（两页各 2 张）。**不要上线、等 Muse REVIEW 点头**（沿用 v7/v10 流程：Muse 验过点头后才 stage/commit/push/部署）。
+
+---
+
+## 任务 2（§4）：四平台上架准备（只读核实 + 材料包，不开户、不付费）
+
+按方案 §4 的清单做。**诚实边界：下面是基于平台公开流程的准备清单，开户入口是否仍开放、是否收费、中国公司资质要求，需开户前逐条只读核实；你不能替 Jimmy 注册、不承诺审核结果。**
+
+### 每家平台做三件事
+
+1. **只读核实入口：** 该平台现在是否接受新供应商注册、是否免费、要什么资质。只看公开页面/帮助文档，不注册、不登录、不填表。
+2. **准备上架材料包：** 按平台要求整理好可直接提交的材料（公司简介、9 产品名与规格、产品图、已持证书文件）。材料放 `archive/platform-listing-pack-20261201/`，每家一个子目录 + 一份材料清单。
+3. **给 Jimmy 的开户清单：** 每家一份简短清单——他需要做什么/提供什么（包括是否收费、大概费用、审核时长），让他照单开户。
+
+### 四家要点（按方案 §4）
+
+| 平台 | 材料（均来自已核实身份块） | 开户要点 |
+| --- | --- | --- |
+| Made-in-China | 营业执照（统一社会信用代码 911101050513783106）、英文公司简介（`OFFSITE-SUBMISSION-SHEET-2026-11-22.md` 第 4 节已备）、9 产品名与规格、产品图、认证文件（仅提供已持证书，不编编号） | basic 免费；发 selling offer 免费、48 工作小时上架；征稿明文禁外链，**不当外链渠道**。材料现成，0.5 天整理；审核 2 工作日 |
+| Global Sources | 同上 + 展会展位信息（若有，需 Jimmy 提供；没有就不填）、验厂报告（若有） | 偏 B2B 买家、审核严；未核实中国供应商免费路径，**先只读验证入口再决定**。材料 0.5 天；入口验证 0.5 天；审核时长未知 |
+| Alibaba International | 同上 + 法人/授权书（按平台要求）、收款账户信息（由 Jimmy 提供，不进仓库） | 需企业认证与年费方案，**先只读核实费用再决定**；不擅自付费。材料 1 天；认证时长平台决定 |
+| Accio | 公开产品资料 + 官网链接；AI 采购平台，收录与展示机制以平台为准 | 未验证是否有供应商自主提交入口，**先只读核实**；不做付费推广。入口验证 0.5 天 |
+
+**共同红线：** 不买链接、不编造会员/认证身份、不把凭据写进任何文件；任何一家要求付费升级，**先停、回来问**（在 STATUS 里写明费用与链接，等 Muse/Jimmy 定）。不替 Jimmy 注册账号、不代付费。
+
+**外部渠道的真实价值（写进报告）：** 目录/平台给的是实体识别与 nofollow 曝光，**不传权重、不保证排名**。这条线服务于"被买家找到"，不服务于"推关键词到首页"。
+
+---
+
+## 红线（每轮都适用，违反即返工）
+
+- 不编造价格、MOQ、认证、交期、销量、评价。只用已核实的数据源；不确定的写 "on request" 或留空，不填数字。
+- 不覆盖 main 上的未提交改动 `src/app/silk-mill-audit/page.tsx`（归属见 STATUS v2），不要碰它。
+- 不提交 URL：不跑 IndexNow、不点 GSC Request Indexing、不做 Bing ping。
+- 不改 GTM/DNS/广告；不碰 silk 以外项目；无凭据入文件。
+- 不部署：任务 1 只改源码 + 本地验证，等 Muse REVIEW 点头才上线；任务 2 不产生任何上线动作。
+- 截图/日志证据：任务 1 的 tsc/build 日志归档（v10 的缺口教训：日志要进分支，不只是文字声明）；两页桌面/移动截图；任务 2 每家平台的入口核实截图 + 材料包文件清单。
 
 ## 交付
 
-- STATUS v16：任务 1 表单实现说明（服务商、端点配置、激活状态、保留字段清单）+ 任务 2 排查结论 + 截图清单。
-- 截图存 `loop-assets/review/v10/`。
-- 源码改动只在工作树，**不要 commit main、不要部署**，等 Muse REVIEW 点头。
+- source（任务 1，未上线）：`/silk-fabrics/` + `/wholesale-silk-fabric/` 改动 + tsc/build 日志 + 4 张截图。
+- loop（任务 2）：`archive/platform-listing-pack-20261201/`（四家材料包 + 开户清单）+ `archive/inbox-v11-report-20261201.md`（入口核实结果、费用、审核时长、红线自检）。
+- loop：截图（`loop-assets/review/v11/`）+ STATUS.md。
+- 不推 main，不部署，不开户，不付费。
