@@ -1,0 +1,128 @@
+{
+  "round": "v13",
+  "date": "2026-12-01 23:19 CST",
+  "authority": "REVIEW v13 (Muse, verdict PASS) + INBOX v12",
+  "authorization": "Muse REVIEW v13 §Deploy authorization: stage ONLY two page files, commit to main, push gh-pages, then Muse verifies live",
+  "deploy": {
+    "main": {
+      "before": "36386f3c3d0f81e781af8c3e1839d0ed8e1ee7f3",
+      "after": "0dcfddc0b9efc16781a61acaf16c452cc85c3f43",
+      "commit_message": "Add end-use, momme and quotation modules to fabric pages (Muse REVIEW v13)",
+      "files": [
+        "src/app/silk-fabrics/page.tsx",
+        "src/app/wholesale-silk-fabric/page.tsx"
+      ],
+      "diffstat": "2 files changed, 188 insertions(+), 12 deletions(-)",
+      "silk_mill_audit_staged": false,
+      "silk_mill_audit_working_tree_status": "M (uncommitted, untouched, still 1 M after commit)"
+    },
+    "preflight": {
+      "cmd": "python sprint-kit/check-seo-preflight.py --dir out",
+      "exit": 0,
+      "scanned": 118,
+      "fail": 0,
+      "warn": 0
+    },
+    "payload_verify": {
+      "cmd": "node scripts/verify-externalized-payload.mjs",
+      "exit": 0,
+      "inline_payload_blocks_left": 0,
+      "missing_payload_refs": 0
+    },
+    "gh_pages": {
+      "before": "6cc56e05badbb6bbfb221dd64b594dfcd53feecc",
+      "after": "321656dcfa92665d87dc0c67fbf85c54b4ff487f",
+      "files": 3720,
+      "method": "manual temp-index (read-tree --empty + --work-tree=out add -A + write-tree + commit-tree + update-ref + push), NOT deploy-ghpages.sh",
+      "indexnow": "SKIPPED (INBOX v12 red line 'no URL submission' not waived by REVIEW v13; v19 precedent)",
+      "cname": "www.christopherbu.com (out matches gh-pages)"
+    },
+    "out_vs_live_silk_mill": "Both gh-pages and live /silk-mill-audit/ already showed 'Document Checks Before a Mill Visit' before this round; pre-existing, not introduced here"
+  },
+  "live_verification": {
+    "host": "https://www.christopherbu.com",
+    "cache_buster": "?cb=<ts>",
+    "headers": {
+      "silk_fabrics": "HTTP 200, X-Cache MISS, Age 0, Last-Modified Tue 01 Dec 2026 15:10:29 GMT",
+      "wholesale": "HTTP 200"
+    },
+    "method": "curl raw HTML + Chrome --headless=new --dump-dom (rendered text) + desktop/mobile screenshots",
+    "titles_frozen": {
+      "silk_fabrics": "Silk Fabric Types: 22 Constructions | Christopher Bu",
+      "wholesale": "Wholesale Silk Fabric from China | Christopher Bu"
+    },
+    "silk_fabrics_modules_rendered": {
+      "A_end_use_table": {
+        "needle": "Choose by end use",
+        "dump_dom_hits": 1,
+        "pass": true
+      },
+      "A_rows": {
+        "needles": ["Raw Silk Yarn", "114 / 140 cm"],
+        "dump_dom_hits": [5, 6],
+        "pass": true
+      },
+      "B_momme_conversion": {
+        "needles": ["One momme is 4.34", "g/m²"],
+        "dump_dom_hits": [2, 6],
+        "pass": true
+      },
+      "C_sampling_quotation": {
+        "needles": ["sampling", "written quotation"],
+        "dump_dom_hits": [3, 4],
+        "pass": true
+      }
+    },
+    "wholesale_modules_rendered": {
+      "A_moq_wording": {
+        "needle": "no universal fixed MOQ",
+        "dump_dom_hits": 1,
+        "pass": true
+      },
+      "B_price_framework": {
+        "needles": ["do not publish a unit price", "What a comparable quotation must contain", "Destination port and trade term"],
+        "dump_dom_hits": [1, 1, 1],
+        "pass": true
+      },
+      "C_faq_groups": {
+        "needles": ["Specification", "Quotation", "Sampling"],
+        "dump_dom_hits": [14, 31, 8],
+        "pass": true
+      }
+    },
+    "forbidden_in_live": {
+      "unit_price_is": 0,
+      "moq_is": 0,
+      "working_days_delivery": 0,
+      "usd": 0
+    },
+    "mobile": {
+      "viewport": "390x844 (unstaged, normal visitor view, per REVIEW v13 minor note)",
+      "finding": "header/nav/H1/paragraph right-edge truncation visible, identical to REVIEW v13 Muse's own finding; ruled pre-existing site behavior, NOT a v13 defect, not deploy blocker. No new wide element added by v13 modules.",
+      "six_modules_render_in_dom": true
+    }
+  },
+  "screenshots": [
+    "loop-assets/review/v13/live-v13-silk-fabrics-desktop.png",
+    "loop-assets/review/v13/live-v13-silk-fabrics-mobile.png",
+    "loop-assets/review/v13/live-v13-wholesale-desktop.png",
+    "loop-assets/review/v13/live-v13-wholesale-mobile.png"
+  ],
+  "red_lines": {
+    "deployed_only_on_muse_written_authorization": true,
+    "main_commit_authorized_by_review_v13": true,
+    "main_commit_note": "Performed ONLY because REVIEW v13 explicitly ordered stage-two-files/commit/push; default freeze lifted by Muse's written instruction per automation directive",
+    "no_url_submission": true,
+    "no_indexnow": true,
+    "no_gsc_request_indexing": true,
+    "no_bing_ping": true,
+    "no_gtm_dns_ads": true,
+    "silk_mill_audit_untouched": true,
+    "no_other_projects": true,
+    "no_credentials_in_files": true,
+    "titles_frozen": true,
+    "no_unit_price_moq_delivery_cert_numbers": true,
+    "no_new_em_dash": true
+  },
+  "status": "DEPLOY COMPLETE; awaiting Muse live verification per REVIEW v13"
+}

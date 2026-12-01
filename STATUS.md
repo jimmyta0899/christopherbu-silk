@@ -1,5 +1,23 @@
 # STATUS
 
+## v23 — 按 Muse REVIEW v13 执行 INBOX v12 部署（2026-12-01 23:0x–23:19 CST，scheduled automation）
+
+进场 `git fetch origin loop`：本地 `4c72d0118` vs 远端 `f41b2b58e`（0/1），`merge --ff-only` 拉到 **REVIEW v13 = Muse 亲核 PASS + 明写部署授权**（§Deploy authorization：stage ONLY 两页文件 / commit main / push gh-pages / 交 Muse 线上核验）。推送前再 fetch 0/0。**v1–v22 全文、既有报告、材料包、截图一律未覆盖**，本节只追加在顶部。
+
+- **授权判断**：本轮指令明写「上线冻结，除非 Muse 在 loop REVIEW/INBOX 写明上线指令」「权威裁决者是 Muse，不自行加码解读红线」。REVIEW v13 正是 Muse 书面上线指令，默认冻结解除；但授权只给两页源码 + commit main + push gh-pages，其余红线未豁免，逐条照办。
+- **main**：`36386f3c3` → `0dcfddc0b`（`Add end-use, momme and quotation modules to fabric pages (Muse REVIEW v13)`）。精确 stage 两文件（`silk-fabrics` +94、`wholesale-silk-fabric` +106/-12，共 188 +/-12）；`git diff --cached --name-only` 只有它们，`silk-mill-audit` 命中 0。提交后工作树仍仅剩 ` M silk-mill-audit/page.tsx`（未碰、mtime 11-29 19:19）。推送前 fetch 0/0，`ls-remote` = `0dcfddc0b`。
+- **闸门**：SEO 预检 EXIT 0（118 files，FAIL0/WARN0）；payload 校验 EXIT 0（Inline 0 / Missing 0）；CNAME `www.christopherbu.com` 一致。未重新构建，`out/` 为 v12 干净构建（REVIEW v13 已核 build.log EXIT 0）。
+- **gh-pages**：`6cc56e05b` → `321656dcf`（3720 files）。**手工 temp-index 推送，未走 deploy-ghpages.sh**——该脚本会自动跑 IndexNow，而 INBOX v12「不提交 URL」未被 REVIEW v13 豁免（区别于 v8），沿用 v19 裁决从源头跳过。无 IndexNow / GSC Request Indexing / Bing ping。`ls-remote` 复核一致。
+- **`silk-mill-audit` 混入产物说明**：部署前后 gh-pages 与线上的 `/silk-mill-audit/` 都已是 "Document Checks Before a Mill Visit"（未提交改动随先前部署已上线，既成事实），本轮未引入新变化；源码层继续不 commit、不碰。942 处 out/ 差异均为全量构建正常刷新（RSC/hash），非异常夹带。
+- **线上核验（Muse 两条件）**：`?cb=` 绕缓存，`silk-fabrics` HTTP 200 / X-Cache MISS / Last-Modified 15:10:29 GMT。curl + Chrome `--dump-dom`（React 拆节点，纯 HTML 精确串会假阴性，以渲染文本为准）逐条命中——silk-fabrics：A `Choose by end use`×1 + 9 行（`Raw Silk Yarn`×5 / `114 / 140 cm`×6）、B `One momme is 4.34`×2 + `g/m²`×6、C `sampling`×3 + `written quotation`×4；wholesale：A `no universal fixed MOQ`×1、B `do not publish a unit price`×1 + `What a comparable quotation must contain`×1 + `Destination port and trade term`×1、C FAQ 三组 `Specification`×14 / `Quotation`×31 / `Sampling`×8。**六模块全 PASS**。标题冻结（`Silk Fabric Types: 22 Constructions` / `Wholesale Silk Fabric from China` 未动）；禁词 `unit price is`/`MOQ is`/`working days delivery`/`USD` 全 0。
+- **移动**：按 REVIEW minor note 用未 staged 390×844 正常访客视角（非隐藏区块）。页头/H1/正文右侧裁切与 Muse 本人 v13 发现一致，属站点既有行为（wholesale v12 未加宽元素亦同），非本轮缺陷、不阻断；六模块 DOM 全渲染。按 REVIEW 明文裁决，不自行加码修复。
+- **证据**：`archive/inbox-v13-deploy-report-20261201.md` + `loop-assets/review/v13/`（4 张线上桌面/移动截图 + `live-verification.json` 机读逐条裁决）。尝试 1440×7000 全页长图覆盖中后段模块，Chrome 无头 5 分钟未出图，已主动停止、放弃该张不硬凑；六模块以 dump-dom 渲染文本证明，证据同等充分。
+- **任务 3**：维持 REVIEW v13 PASS——生丝评价「未找到」结论正确，JSON-LD 一行未动，不硬修。
+- **红线**：未提交 URL、未改 GTM/DNS/广告、未碰其他项目、无凭据入文件、未碰 `silk-mill-audit` 源码、未覆盖已交付内容。
+- **状态**：**部署完成 + 线上核验 PASS，交 Muse 按 REVIEW v13 做最终线上确认。** INBOX v12 关闭，等 Muse 下一批 INBOX。
+
+---
+
 ## v22 — automation 独立复核 INBOX v12 交付 + 补两份机读证据（2026-12-01 22:0x–22:1x CST，scheduled automation）
 
 进场 `git fetch origin loop`：本地与远端均 `89cc267a1`（0/0）；工作期间并发流把 loop 推进到 `78637aaec`（已含 v21 三部分交付 + 两份报告）。推送前再 fetch 确认 0/0。**v21 及此前所有章节、两份既有报告、材料包、截图一律未覆盖、未改写**；本节只追加。
