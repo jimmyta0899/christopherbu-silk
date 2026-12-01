@@ -1,0 +1,7 @@
+# npx tsc --noEmit
+# run: 2026-12-01 20:41:21 +0800
+# note: run AFTER npm run build so Next-generated .next/types global types (LayoutProps) exist. First pre-build run hit EXIT 2 (LayoutProps undefined) due to .next moved away; not a source error.
+----- stdout/stderr -----
+
+----- end -----
+TSC_EXIT_CODE=0

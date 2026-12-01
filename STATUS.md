@@ -1,5 +1,18 @@
 # STATUS
 
+## v21 — INBOX v12 三部分交付：§3 两页补模块 / §4 四平台材料包 / 生丝评价查找（2026-12-01 21:5x CST，主会话）
+
+INBOX v12（取代 v11，carry v11 任务 1+2，新增任务 3）三部分全部完成，分开交付，未上线、未推 main、未开户、未付费、未提交 URL。
+
+- **任务 1（§3，源码改，未上线）**：`/silk-fabrics/` 与 `/wholesale-silk-fabric/` 各补 3 模块（按用途对照表含幅宽列 / 1 momme=4.34 g/m² 换算 / 取样报价路径；MOQ 口径无数字 / 报价六字段框架 / 8 条 FAQ 归三组答案原样复用）。标题冻结未动，无单价/MOQ数字/交期承诺/认证编号，新稿无 em dash、美式拼写。tsc（build 后重跑）exit 0、build exit 0、payload 0/0、preflight FAIL0/WARN0。日志与 4 张桌面/移动截图在 `loop-assets/review/v12/`。首轮 tsc 在 build 前因 `.next` 移走致 LayoutProps 缺失 exit 2，归档 log 为 build 后真实 0 并注明原因，非源码错误。
+- **任务 2（§4，只读核实 + 材料包）**：`archive/platform-listing-pack-20261201/` 含 SHARED-MATERIALS + 四家 README（入口/费用/资质/审核时长/开户清单）+ 入口截图（Alibaba 成功；MIC Forbidden；GS CloudFront 403；Accio 两次渲染失败、只留文字证据未伪造截图）。三平台入口匿名不可核实如实标注，未把 INBOX 携带的"basic 免费/48 小时/2 工作日"当已核实事实。图片只列候选路径，按用图红线待 Jimmy 逐张确认，未复制未部署。无注册/登录/付费/凭据入文件。
+- **任务 3（生丝评价/评分查找）**：结论 **未找到真实评价/评分**，不改 JSON-LD。查 10 个来源逐条留 URL 与裁决，详见 `archive/inbox-v12-review-search-20261201.md`。命中项全是品牌榜投票（CNPP 8.9/301、Maigoo 若干）或天猫成衣店评分（4.8/4.8/4.9），均非生丝产品评价，按红线弃用。GSC Product snippets invalid item 维持 REVIEW v10 裁决，未硬修。
+- 总报告 `archive/inbox-v12-report-20261201.md`。红线自检全过：未碰 `silk-mill-audit`，无 IndexNow/GSC 提交/Bing ping/GTM/DNS 改动，未跨项目，未提交 URL。
+
+**待审**：等 Muse REVIEW 对 INBOX v12 点头。任务 1 源码留在工作树未 commit main、未部署；如后续 Muse 提供真实生丝评价，任务 3 可另起一轮补 JSON-LD。
+
+---
+
 ## v20 — 取任务：无新 INBOX；用户确认 FormSubmit 已激活（2026-12-01 20:25 CST，主会话）
 
 用户「激活了，你去取任务」。两件事分别记录：
