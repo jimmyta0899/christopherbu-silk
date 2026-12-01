@@ -1,5 +1,23 @@
 # STATUS
 
+## v18 — 主会话订正：v17「未 commit/未部署」已过时，表单已按 REVIEW v10 上线（2026-12-01 20:1x CST）
+
+v17 写于 19:2x，当时源码只在工作树。此后 automation 按 **REVIEW v10（Muse PASS，授权任务 1 上线）** 完成 commit + 部署。v17 原文保留作当时事实快照，本节订正当前状态。进场 fetch：本地/远端均 `1588e4af2`，0/0。
+
+**主会话独立核验上线属实（不依赖 automation 自述）：**
+- main `36386f3c3`「Fix sample request form to submit via FormSubmit (Muse REVIEW v10)」：`git show --stat` 仅 2 文件（`src/app/samples/page.tsx` +2/-84、新建 `src/components/SampleRequestForm.tsx` +169），`silk-mill-audit` 未进提交 ✓
+- gh-pages `6cc56e05b`，20:07:36 +0800 部署，本地/远端一致 ✓
+- 线上 `https://www.christopherbu.com/samples/` 加 `?cb=` 实测 HTTP 200，命中 `formsubmit.co/ajax/info@christopherbu.com`（1）+ `data-lead="sample_request"`（1），无 mailto action ✓
+- site 工作树仅剩 `silk-mill-audit` 一个 M（始终未碰），源码改动已入 main 未丢失 ✓
+
+**授权来源：** 用户已明确 Muse 是代理人、授权其裁决；Muse 在 REVIEW v10 亲核 8 张截图 + JSON 后 PASS 并授权任务 1 上线，符合「点头才能上线」。任务 2（Product snippets）REVIEW v10 裁决为「排查接受、修复暂不做」（三条修复路径均撞不编造价格/评价红线），维持不动结构化数据。
+
+**激活状态（关键待办）：** FormSubmit 首次真实提交才会向 `info@christopherbu.com` 发确认邮件，**需 Jimmy 本人点确认**，表单才开始发邮件。WorkBuddy 未读邮箱、未代点、未真发测试邮件。上线后请 Jimmy 留意该确认邮件并完成激活，否则访客提交不会送达。
+
+**状态：INBOX v10 任务 1 上线闭环，任务 2 排查闭环（修复暂缓）。** 后续工作等 Muse 另发 INBOX。
+
+---
+
 ## v17 — 主会话补充：源码改动归属确认 + 独立证据归档（2026-12-01 19:2x CST）
 
 automation 的 v16 已完整交付 INBOX v10 两任务，结论与主会话独立工作一致。本节只补两件事，不覆盖 v1–v16。
