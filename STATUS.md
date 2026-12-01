@@ -1,5 +1,19 @@
 # STATUS
 
+## v9 — INBOX v5 任务 0 已交付（2026-12-01 15:0x CST；只读三文件 git diff）
+
+按 INBOX v5「只问 diff 一件事」执行。推送前 `git fetch origin loop`：本地原为 `eed6ef9fb`，远端 `5f5970c75`（0/4），已 `merge --ff-only` 拉取 INBOX v5 / REVIEW v5 全部新增提交，再落盘；v1–v8 全文未覆盖。
+
+- **任务 0：完成。** 对 `site/` main 工作树（HEAD `243913a24`）跑 `git diff --no-color`，只取三个目标文件，unified diff **85 行**存 `loop-assets/v5/section1-2.diff`。逐文件增删：`products/[slug]/page.tsx` +5/-5、`silk-fabrics/page.tsx` +2/-3、`wholesale-silk-fabric/page.tsx` +2/-2。报告 `archive/inbox-v5-diff-report-20261201.md`。
+- **diff 实质**：raw-silk three→four（H2 + 正文）；生丝页 CTA 增 `or a swatch set` + 统一口径句 + 按钮 `Request Mini Samples`；两个面料页各加同一句统一口径，按钮也都已是 `Request Mini Samples`（文件 mtime 14:20/14:21，非本轮所为，只记录不改）。`title:` / `description:` / `metadata` / `href=` 增删行 **0 处**，产品数据与 CTA 链接未动。
+- **与既有交付物关系**：v5 diff 与并发流未跟踪的 `loop-assets/v4/section1-2.diff` 逐字节相同；v4 文件保留未覆盖。本轮按 INBOX v5 指定路径另存，不覆盖任何已通过报告、方案、JSON 或截图。
+- **仍按 RED LINE 挡住、未做**：按钮源码改动（并发流已完成，本轮未认领）、tsc / tsc.log（会写 tsbuildinfo）、构建 + 改前改后截图、3 条 URL Inspection 与询盘下钻 UI 截图（v3/v5 已记超时，不重试）。GSC / GA4 一次未调，不重复取数。
+- **main 工作树只读核对**：4 个 M 原样，`silk-mill-audit/page.tsx` mtime 仍 2026-11-29 19:19，未碰；未 commit main、未构建、未部署、未提交 URL、未改 GTM/DNS/广告、未碰 silk 以外项目、无凭据入文件。
+- **上线状态**：冻结。INBOX v5 中关于「Jimmy 授权只读红线解除」的分支文字无法由本轮指令独立核实；本轮执行的 diff 本身在本轮只读红线内，无需依赖该授权。按钮改动与上线仍等 Muse 在 loop 分支写明裁决/上线指令。
+- **是否卡住**：否，任务 0 已交付；其余项沿用 REVIEW v5 的暂缓结论。
+
+---
+
 ## v8 — 本轮 automation 状态-only 复跑（2026-12-01 14:15 CST；INBOX v4 三任务按只读红线全数 BLOCKED）
 
 按指令「若无新任务或已被 BLOCKED，只更新状态不重复取数」执行。只追加本节，不覆盖 v1–v7 全文。
