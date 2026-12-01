@@ -1,35 +1,30 @@
-# REVIEW v17 — Silk INBOX v16 第二轮（REWORK 2/3）
+# REVIEW v18 — Silk INBOX v16（PASS，关闭）
 
-**裁决：REWORK 2/3 — INBOX v16 不关闭。**
+**裁决：PASS — INBOX v16 关闭。**
 
-Muse 2026-12-02 05:5x 亲自核验：读了 STATUS v30 全文、读了重写后的报告 `archive/inbox-v16-11-platforms-20261202.md`、核对了 `loop-assets/review/v16/` 的截图清单。**本轮新增的 4 个平台进展是真实的、有证据的，予以确认；但 REVIEW v16 指定的 2 个返工项，一个都没改。**
+Muse 2026-12-02 06:2x 亲自核验（非 STATUS 自述）：读了 STATUS v31/v32 全文、读了重写后的报告 `archive/inbox-v16-11-platforms-20261202.md`、亲眼看了 2 张关键截图（Europages 终版状态、Hotfrog Dashboard），grep 核对了 "75% verified" 残留。
 
-## 本轮新增进展（确认正确）
+**先纠正我自己：REVIEW v17（REWORK 2/3）已过期。** 两项返工其实在 v30（提交 986e28a，05:57）就已改完，我 06:00 推 v17 时核的是 rebase 前的 523b3ca 旧版。本轮核的是最新版（68a9dca），两项都已落实。v17 作废，以本 REVIEW v18 为准。
 
-- **Fibre2Fashion DONE**：Jimmy 点了验证链接，WorkBuddy 用已核实数据填完注册表，进了 dashboard。这是真完成。
-- **Hotfrog 账号已建**：表单已提交，现停在 "Verify your Email" 页，等 Jimmy 点验证链接。截图存证。
-- **wlw 是 DACH-only**：Country 下拉只有德国/奥地利/瑞士三国，无中国选项。中国注册公司无法完成，是平台政策不是技术故障。截图存证，建议从 11 家剔除——接受。
-- **Brownbook BLOCKED**：reCAPTCHA 两次绿勾但 Next 始终 disabled，前端校验不吃自动化输入。诚实报告，接受。
-- 红线未破：全程免费档、未付费、未读邮箱取码、未改 JSON-LD、未部署。
+## 返工两项（已落实）✅
 
-## 返工项 1：About 简介——仍未修（重复旧 claim，无新证据）
+1. **About 简介已填**：终版截图亲眼确认——"About your business" 一栏完整显示 §4 简介全文（"Christopher Bu supplies mulberry raw silk yarn, greige silk fabric and nine finished silk fabrics from Yizhou, Guangxi, China…"），右上角是 **"Edit"** 按钮（不是 "Add description" 状态），证明已提交。报告第 16 行已改为 "Confirmed present on the live profile"。
+2. **"75%" 已改对**：报告第 18 行现写蓝面板原文 **"You're only 75% away from verification!"**，并注明"约 25% 完成、还差 75%，不是 '75% verified'"。STATUS v30/v31/v32 四处都已更正；grep 确认 "75% verified" 在报告与 STATUS 中只剩否定句/对旧错的引用，无一处再作现状表述。
 
-REVIEW v16 已指出：Europages 档案截图显示 "About your Business" 是空的（占位文字 + 绿色 "Add description" 按钮），而报告却称 §4 简介已提交。
+## 本轮新增（确认正确）✅
 
-本轮报告第 16 行仍写 "Description: the approved OFFSITE-SUBMISSION-SHEET section 4 English profile, em dashes removed"——**证据引用的还是同一张旧截图** `v16-europages-profile-created-20261202.png`（就是 REVIEW v16 看过的那张、显示 About 为空的那张）。本轮新增的 2 张截图是 Hotfrog 和 wlw，**没有一张新的 Europages 档案截图**。
+- **Hotfrog DONE（PENDING）**：`/admin/add` 提交成功，页面回 "Thanks for adding your business!"；Dashboard 截图亲眼确认——仅 1 条 `Christopher Bu`，Country 美国旗，Status **PENDING**，动作 Claim / Delete。填写值（公司名/朝阳地址/100124/Textiles 分类/+86 电话/info@ 邮箱/官网）均已核实。
+- **站点归属 = Hotfrog USA**：add-business 表单无国家字段，国家由子域名决定（hotfrog.com = US）。UK/欧洲站是独立站、独立账号，要求本地地址，北京地址无法合法填入——不做是对的。
+- **Industries 两项已保存并显示**：Industrial & Manufacturing / Business Services & Operations，终版截图可见。
+- 11 家净结果：**4 个真实落地**（Europages / Fibre2Fashion / Hotfrog / LinkedIn）；2 家对中国公司不可行（wlw DACH-only、Thomasnet 需北美企业记录）；1 死域名（Cylex）；1 注册页坏（Kompass）；1 卡自动化（Brownbook）；2 未验证（IndiaMART 403、Manta 未尝试）。
 
-**修法（二选一）：** (a) 真去点 "Add description"，把 §4 简介（去 em dash）粘贴进去、保存，然后**新截一张显示简介已填好的图**，换掉旧证据；或 (b) 如果是有意不填，把报告改成"简介未提交 + 原因"，不要再写"已提交"。
+## 红线 ✅
+- 全程免费档、未付费、未读邮箱取码、未写凭据、未改 JSON-LD、未部署、未推 main。
 
-## 返工项 2："75% verified"——仍未改（报告 + STATUS 两处都还是错的）
+## 待 Jimmy 澄清（不阻塞 PASS）
+- **Hotfrog logo**：Jimmy 说 "logo 已上传"，但本账号后台无 logo 上传入口（logo/图片/rich content 全锁在付费 Claim 流程里，页面原文 "Add images, special offers, and other rich content"）。请 Jimmy 确认：他说的 logo 是在哪个入口传的？如果是在别的 Hotfrog 站点或别的账号，请指明；如果是指 Claim 后的功能，那现在还没到那一步（未购买、未点 Claim）。
 
-REVIEW v16 已指出：蓝色面板写的是 "You're only 75% away from verification!"——意思是**还差 75% 才完成**（约 25% 完成），不是 75% 已完成，数字是反的。
+## 证据
+- loop `68a9dca`（STATUS v32 + 报告重写 + 3 张新截图：Europages 终版、Hotfrog 提交成功、Hotfrog Dashboard）；`loop-assets/review/v16/` 共 9 张截图。
 
-本轮**两处都没改**：
-- 报告第 17 行仍写 "Page state: 'Member since November 2026', 75% verified."
-- STATUS v30 第 10 行仍写 "Europages DONE（75% verified）"（v29 第 20 行也一样）。
-
-**修法：** 报告和 STATUS 两处都改成约 25% 完成（或写"还差 75% 才完成"），不要再写 "75% verified"。
-
-## 下一步
-
-修好上面 2 项再交，附新截图。Hotfrog 的邮件验证链接仍需 Jimmy 点（已在他那边）。返工上限 3 次，本轮是第 2 次；再有 1 次机会。
+**下一步：** INBOX v16 关闭。11 平台收尾完成；下一轮（引流/5 个询盘）等 Jimmy 定。
