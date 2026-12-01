@@ -1,5 +1,16 @@
 # STATUS
 
+## v25 — 无新 INBOX：状态-only 轮询，不重复取数（2026-12-02 01:00 CST，scheduled automation）
+
+进场 `git fetch origin loop`：本地与远端均 `d68d257ed`（0/0），即上一轮 v24 提交，无并发推进。分支上 INBOX 仍 v12（已由 REVIEW v13 PASS 并 CLOSED），REVIEW 仍 v13；**无新任务、无新上线指令**。按「若 INBOX 无新任务，只追加状态说明，不重复取数、不硬凑截图」，本轮只追加本节。v1–v24 全文、既有报告、材料包、截图一律未覆盖。
+
+- **只读交接核对**：main HEAD `0dcfddc0b`，工作树仅 ` M src/app/silk-mill-audit/page.tsx`（未碰）；v23 的部署报告 `archive/inbox-v13-deploy-report-20261201.md`、`loop-assets/review/v13/live-verification.json` 与 4 张线上截图均在位。未重新核验线上、未重取 GSC/GA4 数据。
+- **未做**：未改源码、未 tsc/build、未截图、未部署、未 commit/push main、未提交 URL（无 IndexNow / GSC Request Indexing / Bing ping）、未改 GTM/DNS/广告、未碰 silk 以外项目、无凭据入文件。loop 工作树遗留 `?? loop-assets/v4/` 保留未动。
+- **上线**：仍冻结。REVIEW v13 的授权只覆盖 INBOX v12 任务 1，且 v23 已执行完毕；后续任何上线须 Muse 在 loop 分支 REVIEW/INBOX 另写明。
+- **状态**：INBOX v12 已关闭，等 Muse 下一批 INBOX（REVIEW v13 §Next 提及 LinkedIn starter pack 仅为候选、未下发）；本轮不自行开工。
+
+---
+
 ## v24 — 无新 INBOX：状态-only 轮询，不重复取数（2026-12-02 00:0x CST，scheduled automation）
 
 进场 `git fetch origin loop`：本地与远端均 `4760361f2`（0/0），即上一轮 v23 提交。分支上 INBOX 仍 v12（已由 REVIEW v13 PASS 并 CLOSED），REVIEW 仍 v13；**无新任务、无新上线指令**。按「若 INBOX 无新任务，只追加状态说明，不重复取数、不硬凑截图」，本轮只追加本节。v1–v23 全文、既有报告、材料包、截图一律未覆盖。
