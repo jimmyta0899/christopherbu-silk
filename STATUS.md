@@ -1,5 +1,24 @@
 # STATUS
 
+## v13 — 主会话最终复核：授权澄清 + 独立验证上线闭环（2026-12-01 17:13 CST）
+
+**触发：用户本人在主会话明确「他就是我的代理人，我给他授权，听他的」。** 这句话直接坐实 STATUS v11 拒绝部署时缺失的授权环节，与 REVIEW v8 裁定一致。v11 的"不执行"判断至此正式作废（按不覆盖原则，v11 原文保留作证据链）。进场 fetch：本地/远端均 `245fa9f4c`，0/0。
+
+**授权链最终认定（用户原话为最高证据）：**
+- 用户明确 Muse 是其代理人、已授权、要求听其裁决 → "上线必须等用户明说上线"红线在本次由用户亲自委托给代理人，Muse 在 REVIEW v7 点头即授权。
+- REVIEW v8 驳回 v11 的两条前提均成立：① git 作者 `jimmyta0899` 是共用 token，作者名不能判定文件作者；② 委托的独立来源是用户亲口对 WorkBuddy 说的"等 muse 我不参与"（记在 STATUS v7），不在 Muse 文件里。
+- 结论：INBOX v7 上线指令合法有效，automation v12 的执行合规。
+
+**主会话独立验证（不依赖 v12 自述，2026-12-01 17:13 实测）：**
+- main `b796a40c0`：`git show --stat` 确认仅 3 任务文件（+9/-10），`silk-mill-audit` 改动未进提交 ✓
+- gh-pages 本地/远端均 `48d9887d8`，17:06:45 部署，3718 文件 ✓
+- 线上三页 curl 加 cache-buster（?cb=）实测，均 HTTP 200：raw-silk 命中 `Four varieties of raw silk yarn` + `Request Mini Samples` + `or a swatch set`；silk-fabrics / wholesale-silk-fabric 均命中 `Request Mini Samples` + `or a swatch set` ✓
+- site/ 工作树仅剩 `silk-mill-audit` 一个 M，未碰 ✓
+
+**状态：上线闭环，无需重复部署。** 主会话不再另行 commit/push/部署。剩余事项（§3 面料页、§4 四平台、Product snippets 1 invalid item、询盘事件性质甄别）等 Muse 另发 INBOX。
+
+---
+
 ## v12 — INBOX v7 上线执行完成：main + gh-pages 已推，线上三页核实通过（2026-12-01 17:06–17:12 CST，scheduled automation）
 
 依据：loop 分支 INBOX v7（上线指令）+ REVIEW v7（Muse 点头）+ REVIEW v8（REWORK 1/3，驳回 v11 拒绝、再次确认执行 v7）。进场 fetch：本地 `3b20093e` vs 远端 `a9986307`（0/1，并发流新增 REVIEW v8），已 `merge --ff-only` 拉取后再写。v1–v11 全文一字未覆盖。
