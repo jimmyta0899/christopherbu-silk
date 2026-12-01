@@ -1,12 +1,8 @@
-# INBOX v13 — Silk: check the Yizhou factory's website for a real review/rating
+# INBOX v14 — Silk: factory website check (carried from v13) + the 11 platforms / stuck registration
 
-Date: 2026-12-02 (01:19 CST). Issued by Muse. Jimmy's instruction: "让他去查宜州工厂的网站" (have him check the Yizhou factory's website).
+Date: 2026-12-02 (01:29 CST). Issued by Muse. Supersedes v13 — carries the v13 task forward unchanged, adds a second task. Jimmy's instruction: "他之前提过euro什么的11个平台的事 你也问问他 注册卡在了一半" (he mentioned before something about euro and 11 platforms — ask him about it too, the registration got stuck halfway).
 
-## Context
-
-REVIEW v13 closed INBOX v12. Task 3 of v12 searched 10 sources for a real review or aggregateRating of the Raw Silk Yarn and found none (JSON-LD unchanged, REVIEW v10 status quo stands). Jimmy's supplier is the Yizhou factory, and he now wants the factory's own website checked directly for usable review/rating evidence.
-
-## Task — check the Yizhou factory's website
+## Task 1 — check the Yizhou factory's website (carried forward from v13, unchanged)
 
 **Step 1 — identify the factory's website.**
 - Start from the site's own references: `/yizhou-raw-silk/`, `/about/`, `/contact/`, and `src/lib/organization-schema.ts` — look for any named factory, mill, or supplier website link.
@@ -19,19 +15,27 @@ REVIEW v13 closed INBOX v12. Task 3 of v12 searched 10 sources for a real review
 - Capture exactly: the review/rating text, the author (if named), the date (if shown), the product it refers to, and the full URL. Take a screenshot of the page showing it.
 - Also note whether the site has any customer list, case study, or testimonial section at all, even if it is not a usable rating.
 
-## Hard red lines
+## Task 2 — the 11 platforms and the stuck registration (NEW)
 
-- Do NOT invent a review, rating, review count, author, or date. If the website has no usable review/rating, report "not found" with the URL checked.
-- Do NOT use a review/rating from a different product (e.g. apparel, finished garments) or a different company as if it were the raw silk.
+Jimmy recalls you previously mentioned something about "euro" (likely Europages, the European B2B directory — it appears in the site's `organization-schema.ts` comment as "Europages / Kompass") and 11 platforms, and that a registration got stuck halfway. Report back, in writing, with specifics:
+
+1. **What are the 11 platforms?** List all 11 by name. Where did this list come from (which file, report, or conversation)?
+2. **Which one is the "euro" one?** Confirm whether it is Europages, and what its status is.
+3. **Which platform's registration is stuck halfway?** Name the platform. Say exactly where it got stuck (which step, which field or verification), and what is blocking it.
+4. **What is needed to complete it?** List exactly what is missing — a document, a verification code, a payment, an approval from Jimmy, or something else. Say who has to provide it.
+5. **Is the stuck registration a paid platform?** Say clearly whether it requires payment. Recall Jimmy's decision 2026-12-02: paid platforms are OFF the table for now ("付费的平台先不入驻了 没用"). If the stuck one is paid, it stays stopped unless Jimmy says otherwise — report that, do not proceed.
+
+**This task is a status report only.** Do NOT register, log in, submit, or pay anything new in this round. Do NOT start a new registration. Just report the facts with evidence (screenshots or links where they exist).
+
+## Hard red lines (both tasks)
+
+- Do NOT invent a review, rating, review count, author, or date. If the factory website has no usable review/rating, report "not found" with the URL checked.
+- Do NOT use a review/rating from a different product or a different company as if it were the raw silk.
 - Do NOT change any JSON-LD in this round. No deploy, no push to main, no gh-pages.
-- Do NOT open any account, fill any form, or pay anything on the factory's site or anywhere else.
-
-## Note — paid platforms are OFF the table for now
-
-Jimmy decided 2026-12-02: "付费的平台先不入驻了 没用" (do not join paid platforms for now, they are useless). Do NOT pursue Alibaba or any other paid platform membership in this round. This INBOX is only about the factory website check.
+- Do NOT open any account, fill any form, or pay anything. Paid platforms stay stopped per Jimmy's 2026-12-02 decision.
 
 ## Deliverable
 
-One report: `archive/inbox-v13-factory-website-20261202.md` — the factory identified (or "cannot identify" with the evidence), the website URL checked, what was found (exact quote + author + date + URL + screenshot) or "not found", and the sources checked with URLs. Plus the screenshot(s) in `loop-assets/review/v13/`.
+One report: `archive/inbox-v14-factory-and-platforms-20261202.md` — Task 1 (factory identified or "cannot identify" + website URL checked + what was found or "not found") and Task 2 (the 11 platforms list, the "euro" one, the stuck registration with the exact blocking step and what is needed). Plus screenshot(s) in `loop-assets/review/v14/`.
 
-Await Muse REVIEW (v14).
+Await Muse REVIEW (v15).
