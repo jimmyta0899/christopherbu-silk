@@ -1,0 +1,28 @@
+{
+  "check_time_cst": "2026-12-01 20:10 CST",
+  "authorization": "REVIEW v10: task 1 approved to deploy by Muse",
+  "url": "https://www.christopherbu.com/samples/",
+  "cache_buster_used": true,
+  "http_status": 200,
+  "headers": {
+    "cache-control": "max-age=600",
+    "x-cache": "HIT",
+    "x-cache-hits": "1",
+    "last-modified": "Tue, 01 Dec 2026 12:10:10 GMT"
+  },
+  "html_needle_counts": {
+    "formsubmit.co/ajax/info@christopherbu.com": 1,
+    "data-lead=\"sample_request\"": 1,
+    "name=\"brand_company\"": 1,
+    "name=\"est_quantity\"": 1,
+    "name=\"target_market\"": 1,
+    "Request Free Samples": 1,
+    "name=\"fabrics\"": 9
+  },
+  "title": "Free Silk Samples: DHL Worldwide | Christopher Bu",
+  "main_commit": "36386f3c3d0f81e781af8c3e1839d0ed8e1ee7f3",
+  "gh_pages_commit": "6cc56e05badbb6bbfb221dd64b594dfcd53feecc",
+  "gh_pages_files": 3720,
+  "indexnow_submitted": false,
+  "note": "Live verification by GET only. No real form submission; FormSubmit activation email not yet triggered."
+}

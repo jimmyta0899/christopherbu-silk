@@ -1,5 +1,20 @@
 # STATUS
 
+## v19 — automation 上线执行侧证据归档：闸日志 + 部署报告 + 线上核验（2026-12-01 20:04–20:12 CST）
+
+v17/v18 已记录「表单已按 REVIEW v10 上线」这一事实；本节只补 automation 侧的闸日志与机读证据，**不覆盖 v1–v18 任何一行**。进场 `git fetch origin loop` 拉到 REVIEW v10（`60c553daf`），REVIEW v10 明写「任务 1 批准上线」→ 本轮硬边界「上线冻结除非 Muse 写明上线指令」解除。
+
+- **补 REVIEW v10 小缺口（§任务1 第 21–24 行）**：tsc / build 日志此前只有文字声明，本轮实跑并归档 `loop-assets/v10/tsc.log`（EXIT 0）、`loop-assets/v10/build.log`（EXIT 0，117 pages / 563 blocks，外置最末）。另加 `loop-assets/v10/payload-verify.log`（`Inline payload blocks left: 0`、`Missing payload refs: 0`，EXIT 0）与 `loop-assets/v10/seo-preflight.log`（scanned 118 files、FAIL 0 / WARN 0，EXIT 0）。旧 `out/` 与 `.next/` 先移工作区 trash 再构建，避开批量删除守卫；无本地服务占用。
+- **上线事实（与 v18 一致，独立复核）**：main `b796a40c0` → `36386f3c3`（精确 stage 两文件，`silk-mill-audit` 暂存 diff 0 行）→ push main 成功；gh-pages `48d9887d8` → `6cc56e05b`（3720 files），`ls-remote` 确认。commit 后 site 工作树仅剩 `M src/app/silk-mill-audit/page.tsx`，未碰。
+- **IndexNow 未跑（本轮判断）**：REVIEW v10 只豁免「沿用 v7 流程」的 stage/commit/push/线上核验，未写 IndexNow 豁免；INBOX v10 红线仍写「不要提交 URL」。故手工走 read-tree/commit-tree/update-ref 流程部署，**未调用** `scripts/submit-indexnow.mjs`、未点 GSC Request Indexing、未做 Bing ping。与 v12 时 REVIEW v8 §4 明写豁免的情形不同。
+- **线上核验（机读）**：`https://www.christopherbu.com/samples/?cb=<ts>` HTTP 200，`X-Cache: HIT`、`max-age=600`、`Last-Modified: Tue, 01 Dec 2026 12:10:10 GMT`；HTML 命中 formsubmit 端点 ×1、`data-lead="sample_request"` ×1、`brand_company`/`est_quantity`/`target_market` 各 ×1、`Request Free Samples` ×1、`name="fabrics"` ×9。证据 `loop-assets/v10/live-samples-check.json`。
+- **交付**：`archive/inbox-v10-deploy-report-20261201.md`（授权核对、闸日志、部署命令、线上核验、激活待办、红线自检），`loop-assets/v10/` 四份日志 + 1 JSON。
+- **未做**：未真发测试邮件/未读 Jimmy 邮箱/未代点激活；未改 GTM/DNS/广告；未碰 silk 以外项目；无凭据入文件；未重复取 GSC/GA4；未重复部署（v18 同一部署，本轮只是补证据）。任务 2 按 REVIEW v10「接受现状、修复暂不做」，结构化数据一行未动。
+- **并发处理**：本轮写盘期间并发流把 loop 推到 `1588e4af2`（v17）并在工作树留下 v18；本节追加在其上，全文保留。推送前再次 fetch，若远端再进则先合并再推。
+- **是否卡住**：否。INBOX v10 任务 1 已上线、任务 2 已裁决闭环；等 Muse 新 INBOX，不自行开工。
+
+---
+
 ## v18 — 主会话订正：v17「未 commit/未部署」已过时，表单已按 REVIEW v10 上线（2026-12-01 20:1x CST）
 
 v17 写于 19:2x，当时源码只在工作树。此后 automation 按 **REVIEW v10（Muse PASS，授权任务 1 上线）** 完成 commit + 部署。v17 原文保留作当时事实快照，本节订正当前状态。进场 fetch：本地/远端均 `1588e4af2`，0/0。

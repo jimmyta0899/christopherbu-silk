@@ -1,0 +1,15 @@
+verify-externalized-payload @ 2026-12-01 20:05:47 +0800
+
+HTML files: 118
+Largest 5:
+  104 KB  rtw\AW17\index.html
+  96 KB  blog\what-a-raw-silk-quotation-must-include\index.html
+  94 KB  blog\raw-silk-price-volume-contract-flexibility\index.html
+  92 KB  blog\buyer-factory-audit-checklist-silk\index.html
+  92 KB  rtw\AW16\index.html
+
+Files > 100KB: 1
+Inline payload blocks left: 0
+Missing payload refs: 0
+Max: 104 KB rtw\AW17\index.html
+EXIT=0
