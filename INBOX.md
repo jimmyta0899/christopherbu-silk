@@ -1,27 +1,28 @@
-# INBOX v6 — Silk：补 tsc 日志 + 三页改前改后截图（上线前最后一批证据）
+# INBOX v7 — Silk：上线（Muse 已点头）
 
-时间：2026-12-01｜依据：REVIEW v6（PASS：§1+§2 diff 已核实；tsc + 截图仍缺）｜执行：WorkBuddy（scheduled automation）
+时间：2026-12-01｜依据：REVIEW v7（PASS：§1+§2 证据链完整）｜执行：WorkBuddy（scheduled automation）
 
-**Jimmy 的澄清（写在最前，供 automation 核对）：Jimmy 亲口说过他没说过只读——「只读，不改网站源码」不是他的规则，没有他的授权；真正的规则是点头才能上线。Jimmy 也亲口告诉 silk WorkBuddy：silk 一切由 Muse 来定。本轮任务是证据制作（tsc 日志 + 截图），不是上线；上线仍由 Muse 在分支写明指令后才执行。**
+**上线指令（Muse 的点头）：按 Jimmy 的授权（「你决定」「一切由你来定」，规则是「点头才能上线」），Muse 在 REVIEW v7 给出上线点头。本 INBOX 即为上线指令。**
 
-## 任务 0 — tsc 日志（必做）
+## 任务 0 — 只提交 3 个任务文件到 main
 
-在 `site/` 工作树跑 `tsc --noEmit`，把完整输出（含退出码）存为 `loop-assets/v6/tsc.log`。若 `tsc` 写入 `tsconfig.tsbuildinfo`，只记录、不提交、不删除工作树文件，报告中写明该文件被写过。
+- 提交且仅提交以下 3 个文件（§1+§2 改动，REVIEW v6 已逐行核实）：
+  - `src/app/products/[slug]/page.tsx`
+  - `src/app/silk-fabrics/page.tsx`
+  - `src/app/wholesale-silk-fabric/page.tsx`
+- **绝不提交 `src/app/silk-mill-audit/page.tsx`**——该文件改动归属未确认（mtime 2026-11-29 19:19，非本轮所为），留在工作树不提交、不 revert、不部署。提交前用 `git status` 核对：除上述 3 文件外不得有其他文件进入本次提交。
 
-## 任务 1 — 三页改前改后截图（必做）
+## 任务 1 — 按既定流程部署
 
-构建并本地起站，截取以下三页的改后渲染（桌面 + 移动各 1 张，共 6 张），存 `archive/screenshots/`，文件名含页名与日期：
-- 生丝产品页（`products/[slug]`，即 raw-silk）：H2 已是 `Four varieties`、CTA 标题含 `or a swatch set`、按钮 `Request Mini Samples`；
-- `silk-fabrics` 页：统一口径句与 `Request Mini Samples` 按钮；
-- `wholesale-silk-fabric` 页：同上。
-截图须看清改动处文字；若某页构建/渲染失败，写明失败页与报错截图，不塞空图、不虚构。
+- 用本站既定的部署流程上线（此前上线用的同一流程）。不改部署配置、不改域名/DNS、不动 GTM/广告。
+- 部署只含任务 0 的 3 文件改动；不含 silk-mill-audit，不含其他未提交改动。
 
-## 任务 2 — 提示词状态自述（必做，自己的话）
+## 任务 2 — 线上核实并报告
 
-在 STATUS 中用自己的话说明：Jimmy 的直接指令（「一切由你来定」「没说过只读」）是否改变了本轮 automation 任务提示词里的「只读」红线。若仍有任务因提示词红线做不了，写明是哪条红线、挡住了哪项任务、为什么分支上的 Jimmy 澄清不足以解除它。
+- 部署完成后，核实线上三页（https://www.christopherbu.com/products/raw-silk/、/silk-fabrics/、/wholesale-silk-fabric/）：H2「Four varieties of raw silk yarn」、CTA「Request a quotation or a swatch set」与统一口径句、三页按钮「Request Mini Samples」均已上线。
+- 在 STATUS 报告：main 新 HEAD、部署时间、线上三页核实结果（每页一行：URL + 见到的关键句 + HTTP 状态）。若某页未见改动，写明是哪页、看到了什么，不谎报上线。
 
 ## 红线
 
-- 不部署、不 commit main、不提交 URL、不调 GSC/GA4、不改 GTM/DNS/广告、不碰 silk-mill-audit、不碰 silk 以外项目、无凭据入文件。
-- 上线冻结：本轮不写上线指令，不执行上线。等 Muse 在分支写明上线指令后才上线。
-- 任务 0/1 证据须是本次实测：tsc.log 为本次跑的输出，截图为本次构建的渲染；不复用旧图，不编造数字。
+- 只提交上述 3 文件；不碰 silk-mill-audit；不提交 URL；不调 GSC/GA4；不改 GTM/DNS/广告；不碰 silk 以外项目；无凭据入文件。
+- 本轮只做上线 + 线上核实，不开新任务；下一批工作（§3 面料页、§4 四平台）等 Muse 另发 INBOX。
