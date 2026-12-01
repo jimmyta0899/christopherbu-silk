@@ -860,15 +860,14 @@ export default function SilkFabricsPage() {
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/80">
             Tell us what you are cutting: silhouette, season, quantity and the
             hand you want, and we will come back with the construction, the
-            weight and a sample list. Mini samples carry no material charge; you
-            cover the courier.
+            weight and a swatch set. For a swatch set, tell us the denier or weave you are comparing; mini samples carry no material charge once availability is confirmed, and the buyer covers courier and customs.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
               href="/samples"
               className="bg-gold-soft px-7 py-3 text-sm font-medium text-jade-ink transition-opacity hover:opacity-90"
             >
-              Request free samples
+              Request Mini Samples
             </Link>
             <Link
               href="/contact"

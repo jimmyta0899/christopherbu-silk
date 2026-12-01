@@ -160,10 +160,10 @@ export default async function ProductPage({ params }: Props) {
         {product.yarnVariants && product.yarnVariants.length > 0 && (
           <section className="mt-12">
             <h2 className="font-display text-2xl font-medium text-jade-deep">
-              Three varieties of raw silk yarn
+              Four varieties of raw silk yarn
             </h2>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">
-              We stock three varieties of raw silk yarn from a single Yizhou
+              We stock four varieties of raw silk yarn from a single Yizhou
               source, so you can specify the exact yarn your production needs.
             </p>
             <div className="mt-6 grid gap-6 md:grid-cols-3">
@@ -314,12 +314,12 @@ export default async function ProductPage({ params }: Props) {
         {/* CTA */}
         <section className="mt-14 border-t border-line pt-10">
           <h2 className="font-display text-2xl font-medium text-jade-deep">
-            Request a quotation
+            Request a quotation or a swatch set
           </h2>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">
             Tell us your denier or momme, target volume, deadline and
             destination. Our B2B team will respond with a tailored quotation and
-            available certification.
+            available certification. For a swatch set, tell us the denier or weave you are comparing; mini samples carry no material charge once availability is confirmed, and the buyer covers courier and customs.
           </p>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">
             Need a custom width, weight or private-label program? See{" "}
@@ -333,7 +333,7 @@ export default async function ProductPage({ params }: Props) {
               href="/samples"
               className="rounded-full bg-jade px-7 py-3.5 text-sm font-medium text-ivory transition-colors hover:bg-jade-deep"
             >
-              Free Sample
+              Request Mini Samples
             </Link>
             <Link
               href="/contact"

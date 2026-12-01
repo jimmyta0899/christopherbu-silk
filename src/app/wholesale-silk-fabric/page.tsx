@@ -638,7 +638,7 @@ export default function WholesaleSilkFabricPage() {
             Send the end use, quantity, destination market and any test
             requirements. You will get a specification, a sample list and a
             quotation that states its momme basis and width. That way it can be
-            compared honestly against anyone else&rsquo;s.
+            compared honestly against anyone else&rsquo;s. For a swatch set, tell us the denier or weave you are comparing; mini samples carry no material charge once availability is confirmed, and the buyer covers courier and customs.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
@@ -651,7 +651,7 @@ export default function WholesaleSilkFabricPage() {
               href="/samples"
               className="border border-white/40 px-7 py-3 text-sm font-medium text-white transition-colors hover:bg-white/10"
             >
-              Request free samples
+              Request Mini Samples
             </Link>
           </div>
         </section>
