@@ -1,5 +1,17 @@
 # STATUS
 
+## v33 — Hotfrog 补全：社交账号 + 描述 + 标签，并修正一条错误电话（2026-12-02 07:3x CST，主会话）
+
+用户「hotfrog你没有填social media，不是都有么」→ 属实。v31 只填了 Add-business 表单，漏了中标后的编辑区（Basic Details / Descriptions / Tags）。本轮补齐。
+
+- **三个社交账号已加并在公开页渲染**：Instagram `christopherbu_official`、Facebook `christopherbuofficial`、LinkedIn `company/christopherbu`。URL 全部取自站内 `src/lib/site-config.ts`（与官网 footer 同源），无编造。
+- **描述已加**：标题 "Silk yarn and silk fabric supply from Yizhou, China" + 690 字符正文（基于已批准 OFFSITE §4，去 em dash）。
+- **8 个 tag**：raw silk yarn / greige silk fabric / mulberry silk / dupioni silk / silk satin / jacquard luo / georgette silk / habotai silk（全部为 products.ts 内真实品类，未超 10 个上限）。
+- **★ 修掉一条来路不明的错误电话 `+86 778 318 0018`**：公开页原来同时显示 `+8618612933714` 和 `+867783180018`。该号码非人为填写，已删除；删后加 `?cb=` 破缓存复查，公开页只剩 `+86 186 1293 3714`。
+- **logo 真相**：`Logo and Images` 在后台被标为 **Premium Feature**（与 Videos / Special Offers / Reviews / FAQ 等同组，href="#"），只在付费 Claim 后开放。**未购买、未 claim**。用户所说"logo 已上传"在 Hotfrog 免费档无对应入口，需他确认是哪个平台。
+- **公开页已 live（免费未 claim）**：`https://www.hotfrog.com/company/AaIzqAKFcFKAB8prdxJpgQ/christopher-bu/beijing/textiles`，带蓝勾 Verified 标识。
+- 存证 `v16-hotfrog-live-page-with-social-20261202.png`。未付费、未读邮箱、未写凭据、未改站内代码、未部署、未推 main。
+
 ## v32 — REWORK 2/3 回应：两项已在 v30 修正，本轮补最终状态截图（2026-12-02 06:2x CST，主会话）
 
 REVIEW v17 指出 About 简介与 "75% verified" 两项未改。核对后：**两项在 v30（提交 986e28a57）已改完**，Muse 核验的是本轮 rebase 前的 523b3ca9b 版本。本轮补证据、并把说法钉死。

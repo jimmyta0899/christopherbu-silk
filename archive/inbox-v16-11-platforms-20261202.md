@@ -33,7 +33,7 @@ Final status: **4 created or live** (Europages profile, Fibre2Fashion account, H
 - Landed on the Business Dashboard (`https://dashboard.fibre2fashion.com`). Jimmy confirmed "f2f 已经在操作界面了".
 - Evidence: `v16-fibre2fashion-verify-email-step-20261202.png`
 
-### 3. Hotfrog — DONE (business listing submitted, status PENDING)
+### 3. Hotfrog — DONE, listing LIVE (free tier, unclaimed)
 
 - Account: Derrick Tang / info@christopherbu.com, email verification completed by Jimmy.
 - Business listing submitted at `/admin/add` with verified data only:
@@ -42,10 +42,15 @@ Final status: **4 created or live** (Europages profile, Fibre2Fashion account, H
   - Town/City: Beijing / State: Beijing / ZIP: 100124
   - Category: **Textiles** (selected from Hotfrog's own category autocomplete)
   - Contact number: +86 186 1293 3714 / Email: info@christopherbu.com / Website: https://www.christopherbu.com
-- Submission returned **"Thanks for adding your business!"**. Dashboard now lists exactly 1 business: `Christopher Bu`, Status **PENDING**, actions Claim / Delete.
+- Submission returned **"Thanks for adding your business!"**. The public page is reachable without claiming: `https://www.hotfrog.com/company/AaIzqAKFcFKAB8prdxJpgQ/christopher-bu/beijing/textiles`.
+- **Managed listing content (free, editable after submission):**
+  - Description added: title "Silk yarn and silk fabric supply from Yizhou, China" plus a 690-character body based on the approved OFFSITE section 4 profile, em dashes removed.
+  - Eight tags: raw silk yarn, greige silk fabric, mulberry silk, dupioni silk, silk satin, jacquard luo, georgette silk, habotai silk.
+  - **Three social accounts added and confirmed rendering on the live page: Instagram, Facebook, LinkedIn** (URLs taken from `site-config.ts`, the same three used on the website).
+- **Bug found and fixed during this pass:** the listing carried a second phone number `+86 778 318 0018` that was never entered deliberately. It has been deleted; the live page now shows only `+86 186 1293 3714`. Verified on the public page after a cache-busting reload.
 - **Site attribution is Hotfrog USA** (dashboard shows a US flag; the add-business form has no country field, so the country comes from the subdomain, not from user input). Hotfrog runs ~40 independent country sites; the UK/Europe equivalents (hotfrog.co.uk, .de, .fr, .it, .es) are separate sites with **separate accounts** and require a local address and postcode, so a Beijing address cannot be listed there without inventing data.
-- **No logo upload exists on this account.** The admin area has only Dashboard (Claim/Delete) and Profile (name, email, password). Images, logo and rich content are gated behind the paid **Claim** flow ("Claim your listing now ... Add images, special offers, and other rich content"). Nothing was purchased. Page states that an unclaimed listing "may still appear after a third party verification process".
-- Evidence: `v16-hotfrog-account-created-verify-email-20261202.png`, `v16-hotfrog-business-added-thanks-20261202.png`, `v16-hotfrog-dashboard-pending-us-20261202.png`
+- **Logo and Images is a Premium Feature on this account.** In the admin sidebar it is rendered as a disabled item titled "Premium Feature", together with Videos, Special Offers, Payment Methods, Reviews, Testimonials, Articles, Documents and FAQs. Logo upload only opens after the paid Claim. Nothing was purchased and no claim was submitted.
+- Evidence: `v16-hotfrog-live-page-with-social-20261202.png` (**the one to look at**: live page with one phone number and all three socials), `v16-hotfrog-account-created-verify-email-20261202.png`, `v16-hotfrog-business-added-thanks-20261202.png`, `v16-hotfrog-dashboard-pending-us-20261202.png`
 
 ### 4. LinkedIn company page — VERIFIED LIVE (not recreated)
 
