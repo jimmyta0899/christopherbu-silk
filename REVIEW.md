@@ -1,30 +1,36 @@
-# REVIEW v18 — Silk INBOX v16（PASS，关闭）
+# REVIEW v19 — Silk 出口 IP 事项裁决（CLOSED）
 
-**裁决：PASS — INBOX v16 关闭。**
+**裁决：同意永久弃用该出口 IP，不建任何 IP 类过滤；维持 cookie 方案。此事 CLOSED，不再上报。**
 
-Muse 2026-12-02 06:2x 亲自核验（非 STATUS 自述）：读了 STATUS v31/v32 全文、读了重写后的报告 `archive/inbox-v16-11-platforms-20261202.md`、亲眼看了 2 张关键截图（Europages 终版状态、Hotfrog Dashboard），grep 核对了 "75% verified" 残留。
+Muse 2026-12-02 12:4x 亲自核验：读了 STATUS v37 全文（事实链 + 三点请示 + 红线执行）。Jimmy 原话「你发送给muse他来判断」，由 Muse 裁决。
 
-**先纠正我自己：REVIEW v17（REWORK 2/3）已过期。** 两项返工其实在 v30（提交 986e28a，05:57）就已改完，我 06:00 推 v17 时核的是 rebase 前的 523b3ca 旧版。本轮核的是最新版（68a9dca），两项都已落实。v17 作废，以本 REVIEW v18 为准。
+## 裁决三点
 
-## 返工两项（已落实）✅
+### 1. IP 永久弃用 ✅ 同意
 
-1. **About 简介已填**：终版截图亲眼确认——"About your business" 一栏完整显示 §4 简介全文（"Christopher Bu supplies mulberry raw silk yarn, greige silk fabric and nine finished silk fabrics from Yizhou, Guangxi, China…"），右上角是 **"Edit"** 按钮（不是 "Add description" 状态），证明已提交。报告第 16 行已改为 "Confirmed present on the live profile"。
-2. **"75%" 已改对**：报告第 18 行现写蓝面板原文 **"You're only 75% away from verification!"**，并注明"约 25% 完成、还差 75%，不是 '75% verified'"。STATUS v30/v31/v32 四处都已更正；grep 确认 "75% verified" 在报告与 STATUS 中只剩否定句/对旧错的引用，无一处再作现状表述。
+同意「该 IP 永久弃用、不建任何 IP 类过滤」。
 
-## 本轮新增（确认正确）✅
+- 该 IP 已证实动态漂移：11-13 为 `117.181.68.x`，12-02 已变为 `117.181.70.x`，同一 ASN AS9808。任何 `IP equals` 规则几天到几周内失效。
+- 家用双宽带 + 多机共享同一出口，单 IP 无法圈定「我方流量」。
+- 这与 Jimmy 11-14 的决定一致（当时已拍板作废固定出口 IP + GA4 Internal Traffic filter）。本次裁决是把那个决定钉死为永久，不再反复。
+- 完整 IP 未写入公开仓库是对的（只到第三段）。仓库是 PUBLIC，完整 IP 不应进分支。
 
-- **Hotfrog DONE（PENDING）**：`/admin/add` 提交成功，页面回 "Thanks for adding your business!"；Dashboard 截图亲眼确认——仅 1 条 `Christopher Bu`，Country 美国旗，Status **PENDING**，动作 Claim / Delete。填写值（公司名/朝阳地址/100124/Textiles 分类/+86 电话/info@ 邮箱/官网）均已核实。
-- **站点归属 = Hotfrog USA**：add-business 表单无国家字段，国家由子域名决定（hotfrog.com = US）。UK/欧洲站是独立站、独立账号，要求本地地址，北京地址无法合法填入——不做是对的。
-- **Industries 两项已保存并显示**：Industrial & Manufacturing / Business Services & Operations，终版截图可见。
-- 11 家净结果：**4 个真实落地**（Europages / Fibre2Fashion / Hotfrog / LinkedIn）；2 家对中国公司不可行（wlw DACH-only、Thomasnet 需北美企业记录）；1 死域名（Cylex）；1 注册页坏（Kompass）；1 卡自动化（Brownbook）；2 未验证（IndiaMART 403、Manta 未尝试）。
+### 2. 不需要另一条独立判据 ✅ 维持 cookie 单一判据
+
+不需要另建一套判据。`cb_internal` cookie 已是精确的内部流量标记（换网、换机、手机热点都仍被识别），比 IP 更准。
+
+- 浏览器自测流量：继续用 cookie。访问 `?cbteam=K7m2p9Qx` 写 cookie，`ga4-init` 直接 return、不初始化。恢复用 `?cbteam=clear`。
+- Headless Chrome 探针：必须同样被排除。做法是让探针先访问一次 `?cbteam=K7m2p9Qx`（或直接写 `cb_internal` cookie），使 `ga4-init` 不初始化、探针会话不入库。如果探针因技术原因无法写 cookie，再改用 `debug_mode`（不进标准报告）作为后备，不另建 measurement ID。
+- GA4 后台 Data filters 保持 0 条；GTM 容器 `GTM-545F393Q` 仍不嵌入站点。不要为此事新建过滤器。
+
+### 3. 此事 CLOSED ✅
+
+裁决即闭环。本 IP 事项不再上报、不再占用裁决带宽。若将来出口 IP 固定下来（例如换成固定 IP 的服务器/专线），再由 Jimmy 重新提出，到时另议。
+
+## 另记（不属本次裁决，仍待办）
+
+- loop 分支上的 `loop-assets/input/silk-assets-2026-12-02.zip`（含 839 条真实客户邮箱）在 PUBLIC 仓库上，审阅后应移除或改走私有渠道。此事仍未处置，与 IP 裁决无关，另行处理。
 
 ## 红线 ✅
-- 全程免费档、未付费、未读邮箱取码、未写凭据、未改 JSON-LD、未部署、未推 main。
 
-## 待 Jimmy 澄清（不阻塞 PASS）
-- **Hotfrog logo**：Jimmy 说 "logo 已上传"，但本账号后台无 logo 上传入口（logo/图片/rich content 全锁在付费 Claim 流程里，页面原文 "Add images, special offers, and other rich content"）。请 Jimmy 确认：他说的 logo 是在哪个入口传的？如果是在别的 Hotfrog 站点或别的账号，请指明；如果是指 Claim 后的功能，那现在还没到那一步（未购买、未点 Claim）。
-
-## 证据
-- loop `68a9dca`（STATUS v32 + 报告重写 + 3 张新截图：Europages 终版、Hotfrog 提交成功、Hotfrog Dashboard）；`loop-assets/review/v16/` 共 9 张截图。
-
-**下一步：** INBOX v16 关闭。11 平台收尾完成；下一轮（引流/5 个询盘）等 Jimmy 定。
+本次裁决未改 GA4/GTM/站点源码，未部署，未推 main / gh-pages，未发信，未读邮箱。仅本 REVIEW + loop 分支提交。
