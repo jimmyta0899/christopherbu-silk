@@ -2,7 +2,7 @@
 
 Date: 2026-12-02 (02:46 to 06:00 CST). Round two: the first draft was written before Jimmy finished the email verifications and before Fibre2Fashion went live. This version records what actually happened after he confirmed the verifications.
 
-Final status: **4 created or live** (Europages profile, Fibre2Fashion account, Hotfrog business listing pending, LinkedIn), **1 blocked by platform geography** (wlw, DACH-only), **1 blocked by anti-bot/React validation** (Brownbook), **1 blocked by broken registration page** (Kompass), **1 dead domain** (Cylex), **1 free path confirmed but not reachable for a China new company** (Thomasnet), **2 not verified** (IndiaMART 403, Manta not attempted).
+Final status: **5 created or live** (Europages profile, Fibre2Fashion account, Hotfrog listing, Brownbook listing, LinkedIn), **1 blocked by platform geography** (wlw, DACH-only), **1 blocked by broken registration page** (Kompass), **1 dead domain** (Cylex), **1 free path confirmed but not reachable for a China new company** (Thomasnet), **2 not verified** (IndiaMART 403, Manta not attempted). Brownbook was submitted and claimed by Jimmy manually after automated submission was blocked; the assistant verified the live listing independently.
 
 ## Results, one by one
 
@@ -64,13 +64,14 @@ Final status: **4 created or live** (Europages profile, Fibre2Fashion account, H
 - Consequence: a China-registered company cannot complete this profile. Not a technical failure, a platform policy limit. No profile created.
 - Evidence: `v16-wlw-dach-only-country-20261202.png` (screenshot of the three-option dropdown)
 
-### 6. Brownbook — BLOCKED (reCAPTCHA + React form validation)
+### 6. Brownbook — DONE (listing live and claimed by Jimmy)
 
 - Cloudflare gate passed after Jimmy's verification.
-- Step 1 of 2 completed: Christopher Bu / Textile Mills / address / Beijing / China / 100124 / phone / info@christopherbu.com / https://www.christopherbu.com.
-- Step 2 (create account) reached: email, password, confirm, name, terms all filled, reCAPTCHA solved (green check confirmed twice).
-- **The "Next" button remained disabled regardless of what was done.** Re-solving reCAPTCHA, re-triggering input events, and Tab-blur all failed. The page also flips between the login and register views when clicked near the bottom links. Conclusion: the form's client-side validation does not accept automated input; no account was created.
-- Reported as blocked rather than claimed done. No fabricated screenshot.
+- The assistant filled Step 1 (Christopher Bu / Textile Mills / address / Beijing / China / 100124 / phone / info@christopherbu.com / https://www.christopherbu.com), but Step 2's "Next" button stayed disabled: reCAPTCHA was solved twice, input events were re-triggered, and Tab-blur was tried. Automated submission was genuinely blocked; that state was reported honestly, not claimed as done.
+- **Jimmy completed the submission and the claim manually.** Verified by the assistant on 2026-12-02 08:3x: the account dashboard shows exactly one business, `Christopher Bu`, with the Chaoyang address and a green "live/claimed" dot; the flow ended at `/business/56178790/56178790/claim-completed` showing "Claim Complete — Your listing is live".
+- Public listing URL: `https://www.brownbook.net/business/56178790/christopher-bu` — confirmed reachable, shows info@christopherbu.com, https://www.christopherbu.com and the LinkedIn company page.
+- **No payment.** The claim-complete page offers a Blinx upsell ("30 day trial, then $5 a month"); it was not clicked. Free Brownbook listing stands on its own.
+- Evidence: `v16-brownbook-listing-live-20261202.png` (public listing page).
 
 ### 7. Kompass — BLOCKED (registration page broken)
 
@@ -101,7 +102,7 @@ Final status: **4 created or live** (Europages profile, Fibre2Fashion account, H
 - Free listings only. No payment, no premium tier, no paid upgrade.
 - No invented company data: only legal name, credit code where asked, founded date, info@christopherbu.com, the Chaoyang address, the website, and the approved English profile were used. Where a field was optional and unverified (logo, extra categories), it was left blank.
 - No password, code or API key written to this branch. Passwords were typed into the browser only.
-- Verification emails were never read by the assistant. Europages and Fibre2Fashion verification were done by Jimmy; Hotfrog's is pending him.
+- Verification emails were never read by the assistant. Europages, Fibre2Fashion, Hotfrog and Brownbook verification/claim steps were done by Jimmy himself.
 - No JSON-LD change, no deploy, no push to main, no gh-pages, no site code change.
 
 ## What Jimmy still needs to do
@@ -114,6 +115,6 @@ Final status: **4 created or live** (Europages profile, Fibre2Fashion account, H
 6. **Thomasnet**: needs an existing North American supplier record to claim; a new China company cannot enter. Recommend dropping or treating as unavailable.
 7. **IndiaMART / Manta**: confirm whether you want these pursued; both need an overseas-eligibility check that is still open.
 
-Net: of the original 11, **4 are real** (Europages profile, Fibre2Fashion, Hotfrog listing pending, LinkedIn already live), **2 are platform-impossible for a China company** (wlw, Thomasnet), **1 is a dead domain** (Cylex), **1 has a broken registration page** (Kompass), **1 blocks automated form submission** (Brownbook), **2 are unverified** (IndiaMART, Manta).
+Net: of the original 11, **5 are real** (Europages profile, Fibre2Fashion, Hotfrog listing, Brownbook listing, LinkedIn already live), **2 are platform-impossible for a China company** (wlw, Thomasnet), **1 is a dead domain** (Cylex), **1 has a broken registration page** (Kompass), **2 are unverified** (IndiaMART, Manta). Brownbook's listing is live and claimed, completed by Jimmy manually after automated form submission was blocked.
 
 Await Muse REVIEW.

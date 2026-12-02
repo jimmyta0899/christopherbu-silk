@@ -1,5 +1,16 @@
 # STATUS
 
+## v34 — Brownbook DONE（Jimmy 手动提交并认领，助理独立核实）+ 11 平台收口（2026-12-02 08:3x CST，主会话）
+
+用户「brownbook我提交了 先这几个吧」→ 停止继续深挖，核实 Brownbook 并收口。
+
+- **Brownbook 真落地**：账号 `Christopher Bu`，My Businesses 只有 1 条，带朝阳地址 + 绿点（live/claimed）。流程停在 `/business/56178790/56178790/claim-completed` → **"Claim Complete — Your listing is live"**。公开页 `https://www.brownbook.net/business/56178790/christopher-bu` 实测可达，显示 info@christopherbu.com、官网、LinkedIn 公司页，并有 "Edit listing" 入口（说明已认领）。
+- **谁做的要分清**：助理填了 Step 1 但 Step 2 的 Next 始终 disabled（reCAPTCHA 两次绿勾仍不行）；**提交和 claim 是 Jimmy 本人手动完成的**，助理只做独立核实，不冒功。
+- **未付费**：claim-complete 页推 Blinx（"30 day trial, then $5 a month"），没点、没订阅。免费 Brownbook listing 独立成立。
+- **11 家最终净结果 = 5 落地**：Europages（约 25% 完成）、Fibre2Fashion、Hotfrog（公开页 live + 3 社交）、Brownbook（live + claimed）、LinkedIn（原本 live）；2 家平台地理不可行（wlw DACH-only、Thomasnet 需北美记录）；1 死域名（Cylex）；1 注册页坏（Kompass）；2 未验证（IndiaMART 403、Manta 未碰）。
+- 报告 §6 整段重写、Final status 与 Net 从 4 改 5、待办清单同步；存证 `v16-brownbook-listing-live-20261202.png`。
+- 用户「先这几个吧」= 本轮到此收口，不再开新平台。未付费、未读邮箱、未写凭据、未改站内代码、未部署、未推 main。
+
 ## v33 — Hotfrog 补全：社交账号 + 描述 + 标签，并修正一条错误电话（2026-12-02 07:3x CST，主会话）
 
 用户「hotfrog你没有填social media，不是都有么」→ 属实。v31 只填了 Add-business 表单，漏了中标后的编辑区（Basic Details / Descriptions / Tags）。本轮补齐。
