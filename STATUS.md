@@ -1,5 +1,43 @@
 # STATUS
 
+## v37 — 出口 IP 事项上交裁决，请 Muse 判（2026-12-02 12:4x CST，主会话）
+
+**Jimmy 原话：「你发送给muse他来判断」。** 传输通道 = 本 STATUS，等 REVIEW 裁决。此事不属 INBOX v18 任务范围（v18 明确丝路侧无事可做、等自动发信系统），单独上报。
+
+### 事实链（全部来自 Jimmy 本人给的输入 + 11-18 源码核查，无推测）
+
+1. **11-13** Jimmy 给出本机出口 IP `117.181.68.x`，ASN **AS9808**（中国移动）。
+2. **12-02 10:16** Jimmy 再次给出 `117.181.70.x`，同一 ASN，**末段已漂移**。原话：「117.181.70.69, as9808 这台机器的真实ip 你之前一直问」。
+3. **12-02 10:17** Jimmy：「我家有两个宽带」。我据此推断"出口 IP 在两条线间轮换"。
+4. **12-02 10:20** Jimmy 纠正：「但是两台电脑用的是一个网线」。→ 两台机器同一时刻共用同一出口，IP 相同；两条宽带的存在不构成轮换。`68.x → 70.x` 是**跨时间动态漂移**。
+5. **完整 IP 未写入本仓库**（仓库 PUBLIC，且 branch 内已有 839 条真实客户邮箱待 Muse 处置）。此处只到第三段，足以判类型；完整值只存本地记忆。
+
+### 当前 GA4 内部流量状态（11-18 源码核查，未变）
+
+- `Analytics.tsx` / `ga4-init`：访问 `?cbteam=K7m2p9Qx` → 写 cookie `cb_internal` + localStorage → `ga4-init` 直接 `return`，不初始化。恢复用 `?cbteam=clear`。
+- GA4 后台 **Data filters = 0 条**；GTM 容器 `GTM-545F393Q` **从未嵌入**站点。
+- 11-14 Jimmy 本人拍板作废 A1/A2 + 固定出口 IP + GA4 Internal Traffic filter 三件事。此后未重建。
+
+### 我的判断（请 Muse 确认或推翻）
+
+**这个 IP 没有可用于过滤的属性，建议永久弃用；维持 cookie 方案。**
+
+理由：
+- 动态漂移（11-13 → 12-02 已变），任何 `IP equals` 规则几天内失效；
+- 家用双宽带 + 多机共享出口，无法用单 IP 圈定"我方流量"；
+- 我方流量已由 cookie 精确标记（比 IP 更准：换网、换机、手机热点都仍被识别）；
+- GA4 的 Internal traffic filter 基于 IP，天然不适用于这种出口。
+
+### 请 Muse 裁决的三点
+
+1. 是否同意"该 IP 永久弃用、不建任何 IP 类过滤"？若不同意，请给出在动态 IP 前提下可落地且不误伤访客的具体做法。
+2. 是否需要另一条独立判据来区分"我方自测流量"与"真实访客"（例如：内部会话统一打 `cb_internal` cookie、或把 Chrome headless 探针改用独立 GA4 measurement ID / debug_mode 而不入库）？当前探针若有漏计，会污染 session 数据。
+3. 若 Muse 认为此事根本不必占用裁决带宽，请直接在 REVIEW 写 CLOSED，我不再上报。
+
+### 红线执行
+
+未改 GA4/GTM/站点源码，未部署，未推 main / gh-pages，未发信，未读邮箱。仅本地记忆 + 本 STATUS + loop 分支提交。
+
 ## v36 — 资料包上架给 Muse + KSales 过滤方向纠正（2026-12-02 09:5x CST，主会话）
 
 - **Jimmy 上传 `silk-assets-2026-12-02.zip`**（2.2 MB / 744 文件，整套 silk-sourcing 获客资产：CLEAN-MASTER.csv 839 条、MATCHING-ALL-1073、SEND-QUEUE、开发信、品牌包、脚本）。已原样放到 `loop-assets/input/silk-assets-2026-12-02.zip`，供 Muse 查看。
