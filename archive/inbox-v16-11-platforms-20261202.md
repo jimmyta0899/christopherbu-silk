@@ -2,7 +2,7 @@
 
 Date: 2026-12-02 (02:46 to 06:00 CST). Round two: the first draft was written before Jimmy finished the email verifications and before Fibre2Fashion went live. This version records what actually happened after he confirmed the verifications.
 
-Final status: **5 created or live** (Europages profile, Fibre2Fashion account, Hotfrog listing, Brownbook listing, LinkedIn), **1 blocked by platform geography** (wlw, DACH-only), **1 blocked by broken registration page** (Kompass), **1 dead domain** (Cylex), **1 free path confirmed but not reachable for a China new company** (Thomasnet), **2 not verified** (IndiaMART 403, Manta not attempted). Brownbook was submitted and claimed by Jimmy manually after automated submission was blocked; the assistant verified the live listing independently.
+Final status: **6 created or live** (Europages profile, Fibre2Fashion account, Hotfrog listing, Brownbook listing, Kompass/KSales account, LinkedIn), **1 blocked by platform geography** (wlw, DACH-only), **1 dead domain** (Cylex), **1 free path confirmed but not reachable for a China new company** (Thomasnet), **2 not verified** (IndiaMART 403, Manta not attempted). Brownbook and Kompass/KSales registrations were completed by Jimmy himself after the automated paths were blocked; the assistant verified and finished the onboarding where applicable.
 
 ## Results, one by one
 
@@ -73,10 +73,18 @@ Final status: **5 created or live** (Europages profile, Fibre2Fashion account, H
 - **No payment.** The claim-complete page offers a Blinx upsell ("30 day trial, then $5 a month"); it was not clicked. Free Brownbook listing stands on its own.
 - Evidence: `v16-brownbook-listing-live-20261202.png` (public listing page).
 
-### 7. Kompass — BLOCKED (registration page broken)
+### 7. Kompass — DONE (via the new KSales onboarding)
 
-- https://www.kompass.com/en/register/ returns a frame error ("Frame with ID 0 is showing error page") and screenshot timeout. The WorkBuddy built-in browser was also refused by the site earlier.
-- No form reached, nothing submitted. Needs Jimmy to try the page in his own Chrome and confirm whether the free basic listing accepts a China entity.
+- The old entry point `https://www.kompass.com/en/register/` still returns a frame error ("Frame with ID 0 is showing error page"), which is why it was reported blocked earlier.
+- **Jimmy registered through the new KSales/Kompass front end** (`https://app.ksales.ai/onboarding`, login via `account.kompass.com`) and confirmed the account on 2026-12-02 09:0x. The assistant completed the onboarding preferences in his logged-in session:
+  - Company: `Beijing Qingshanyimu Trading Co., Ltd.` (verified legal name).
+  - Company sector: `SEO05` — the only Kompass top-level category containing textiles and clothing. NOTE: this is a bundled label reading "Textiles, Clothing, Leather, Watchmaking, Jewellery". We do **not** trade in leather, watchmaking or jewellery; those three came from Kompass's fixed taxonomy, which has no standalone Textiles option. This was applied only to the KSales onboarding preference, not a published claim of those product lines.
+  - Role: `Sales Admin Director/Manager`.
+  - Prospecting preferences: industry SEO05; decision makers Purchasing Director/Manager, R&D Director/Manager, Production Director/Manager (all relevant to a raw-silk and fabric supplier looking for mills and brands).
+  - Company size filter deliberately left unset to avoid guessing.
+- Result: landed on the KSales Prospects dashboard at `https://app.ksales.ai/prospects` — account `Derrick Tang`, 10 free credits, 40 company prospects and 6 contacts surfaced by the selected criteria. Onboarding completed end to end.
+- **No payment.** Upgrade / Sales Accelerator / Contact credits were not used; the free credit balance is untouched.
+- Evidence: `v16-ksales-kompass-onboarding-done-20261202.png`.
 
 ### 8. Cylex — DEAD
 
@@ -109,12 +117,12 @@ Final status: **5 created or live** (Europages profile, Fibre2Fashion account, H
 
 1. **Hotfrog**: nothing blocking. The listing is submitted and sits PENDING. Optional paid Claim unlocks logo and extra content; not purchased and not recommended without your decision.
 2. **Europages** (optional): upload an approved logo, and if you want 100% verification, enter the SMS code on a phone.
-3. **Kompass**: open the register page in your own Chrome; if it loads, say so and I will fill it.
+3. **Kompass/KSales**: nothing blocking — onboarding done, Prospects dashboard live. Optional: review the 40 prospects for real textile buyers; the current filter is broad (all China, bundled SEO05).
 4. **wlw**: nothing to do — it does not accept China companies. Recommend dropping it from the 11.
 5. **Cylex**: dead domain, drop it.
 6. **Thomasnet**: needs an existing North American supplier record to claim; a new China company cannot enter. Recommend dropping or treating as unavailable.
 7. **IndiaMART / Manta**: confirm whether you want these pursued; both need an overseas-eligibility check that is still open.
 
-Net: of the original 11, **5 are real** (Europages profile, Fibre2Fashion, Hotfrog listing, Brownbook listing, LinkedIn already live), **2 are platform-impossible for a China company** (wlw, Thomasnet), **1 is a dead domain** (Cylex), **1 has a broken registration page** (Kompass), **2 are unverified** (IndiaMART, Manta). Brownbook's listing is live and claimed, completed by Jimmy manually after automated form submission was blocked.
+Net: of the original 11, **6 are real** (Europages profile, Fibre2Fashion, Hotfrog listing, Brownbook listing, Kompass/KSales account, LinkedIn already live), **2 are platform-impossible for a China company** (wlw, Thomasnet), **1 is a dead domain** (Cylex), **2 are unverified** (IndiaMART, Manta). Brownbook's listing is live and claimed, and the Kompass account was registered, both completed by Jimmy manually after automated paths were blocked.
 
 Await Muse REVIEW.

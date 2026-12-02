@@ -1,5 +1,19 @@
 # STATUS
 
+## v35 — Kompass 通过 KSales 新后台落地（2026-12-02 09:0x–09:2x CST，主会话）
+
+用户「https://app.ksales.ai/onboarding 打开注册好了，后台去填吧」→ 旧 kompass.com/en/register 的 frame error 绕过，走 KSales（Kompass 新前端）完成 onboarding。
+
+- **账号落地**：Jimmy 本人注册 + 邮箱确认，助理在他已登录会话里填完 onboarding 三步：
+  - 公司 `Beijing Qingshanyimu Trading Co., Ltd.`（法定全称）
+  - 行业 `SEO05`、角色 `Sales Admin Director/Manager`
+  - 找客户偏好：行业 SEO05 + 决策人 Purchasing / R&D / Production Director-Manager；公司规模不填（避免瞎猜）
+- **用户当场纠正行业口径**：SEO05 全称 "Textiles, Clothing, Leather, Watchmaking, Jewellery"，Leather/Watchmaking/Jewellery 我们不做。核实后确认 Kompass 顶层只有 12 个大类、**没有单独的 Textiles/Clothing**，SEO05 是唯一含面料服装的且拆不开。按用户「和面料衣服相关的可以」保留 SEO05，并在报告里写明三个附带类目是平台固定分类、不是我方业务声明。这一步是 onboarding 偏好，非对外发布档案。
+- **结果**：落到 `https://app.ksales.ai/prospects`，账号 Derrick Tang / 10 free credits / 40 companies / 6 contacts，选中的 3 个决策人 chip 与行业过滤都在。免费档，未用 credits、未点 Upgrade/Contact。
+- **11 家最终净结果 = 6 落地**：Europages、Fibre2Fashion、Hotfrog、Brownbook、Kompass/KSales、LinkedIn；2 家平台地理不可行（wlw DACH-only、Thomasnet 需北美记录）；1 死域名 Cylex；2 未验证（IndiaMART 403、Manta 未碰）。
+- 报告 §7 重写、Final status 与 Net 从 5 改 6、待办清单同步；存证 `v16-ksales-kompass-onboarding-done-20261202.png`。
+- 未付费、未读邮箱取码、未写凭据、未改站内代码、未部署、未推 main。
+
 ## v34 — Brownbook DONE（Jimmy 手动提交并认领，助理独立核实）+ 11 平台收口（2026-12-02 08:3x CST，主会话）
 
 用户「brownbook我提交了 先这几个吧」→ 停止继续深挖，核实 Brownbook 并收口。
