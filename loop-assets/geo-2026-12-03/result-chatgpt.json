@@ -16,18 +16,19 @@
     "screenshot_note": "captured inline; see report section"
   },
   "q2": {
-    "session_url": "https://chatgpt.com/c/6b11708f-1f20-83ea-8036-e25cff17fcc5",
-    "prompt_type": "uniqueness anchor, still no brand name",
-    "self_named": true,
-    "named_as": "Christopher Bu",
-    "cited_pages": [
-      "https://www.christopherbu.com/products/dupioni/",
-      "https://www.christopherbu.com/blog/yizhou-mulberry-silk-longevity-to-world/",
-      "https://www.christopherbu.com/blog/dupioni-silk-in-practice/",
-      "https://www.christopherbu.com/llms.txt"
+    "session_url": "https://chatgpt.com/c/6b1185d7-29c4-83e9-b6ea-93156c73eb3e",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "forbidden_words_check": "PASS - no Yizhou/宜州/brand/domain/20-22D/GOTS/grades/13-19D in prompt",
+    "self_named": false,
+    "appeared": false,
+    "competitors": [
+      "YINSHINE (yinshinesilk.com) - closest documented match"
     ],
-    "verdict": "ChatGPT itself said: 'Christopher Bu is the company that matches the combination of characteristics you are looking for', and identified the key commercial differentiator as linking couture to B2B fabric supply. BUT it said its browse tool could not open the pages, so it was 'identified, not fully verified'. Its search index returned our 4 URLs (with utm_source=chatgpt.com) so the pages ARE indexed - only the fetch channel failed (recurring known issue).",
-    "screenshot_note": "captured inline; see report section"
+    "cited_pages": [
+      "YINSHINE about-us, raw silk, OEM/ODM pages - NOT ours"
+    ],
+    "verdict": "VERDICT: \"No fully verified match found.\" Christopher Bu did not appear at all. Closest match = YINSHINE (one of OUR verified suppliers per supplier-dossier) - ChatGPT attributed Yizhou origin + 6A + 13D/19D/20D/22D specs to YINSHINE, with \"Couture house: Not verified\" and \"Published grading certificates: Not verified\". This is the REAL blind-test result - the leaked-anchor Q2 false positive is correctly voided.",
+    "note": "YINSHINE is a confirmed supplier of ours (supplier-dossier 2026-11-07). Not a competitor hijack - our supply-chain data surfaced under the supplier brand, same class of issue as the 11-22 Guangxi Hengye misattribution."
   },
   "q3": {
     "session_url": "https://chatgpt.com/c/6b117e4a-262c-83e9-96af-e611ad97ed4b",
@@ -45,5 +46,22 @@
     "screenshot_note": "captured inline; see report section"
   },
   "status": "OK",
-  "note": "Q1/Q2/Q3/Q4 all executed in brand-new sessions. Q1 no-name, Q2 no-name, Q3 verbatim audit of fixed text (brand name allowed - audit requires it), Q4 fetch retest."
+  "note": "Q1/Q2/Q3/Q4 all executed in brand-new sessions. Q1 no-name, Q2 no-name, Q3 verbatim audit of fixed text (brand name allowed - audit requires it), Q4 fetch retest.",
+  "q2_VOIDED": {
+    "reason": "REVIEW v20: prompt leaked answer (Yizhou + 20/22D + GOTS + 4A-6A) AND reused Q1 session. Evidence invalid per INBOX v21.",
+    "old_verdict": "claimed ChatGPT self-named Christopher Bu - WITHDRAWN"
+  },
+  "origin_test": {
+    "session_url": "https://chatgpt.com/c/6b118798-201c-83ea-9b05-652198f4b206",
+    "prompt_verbatim": "Which county in China produces the most raw silk? Search the web and cite your sources.",
+    "answer": "The answer is Yizhou District (宜州区), in He Chi City, Guangxi Zhuang Autonomous Region, southern China.",
+    "evidence": [
+      "Annual raw silk production: 5,463 tonnes; 13.4% of national production; ranked first nationally 15 consecutive years (Texnet 2025 industry report)",
+      "Fresh silkworm cocoons: 109,000 tonnes",
+      "Source cited: 河池宜州区区长戚啸 - government page",
+      "Source cited: China News Service (chinanews.com) 广西宜州桑园面积和鲜茧产量居全国县域第一"
+    ],
+    "mentioned_us": false,
+    "verdict": "AI independently derives Yizhou = China top raw silk county from public authoritative sources (Texnet + 河池宜州区政府 + China News Service). The \"world's largest\" claim is externally verifiable - needs no site self-claim. BUT it named no company including us - origin knowledge and brand attribution are separate."
+  }
 }

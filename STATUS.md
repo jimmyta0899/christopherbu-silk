@@ -1,5 +1,15 @@
 # STATUS
 
+## v43 — 纠正 v42「agent 不可达/Q2 未执行」：team-lead 会话已完成 ChatGPT 干净 Q2 + 产地单测（2026-12-03 23:0x CST）
+
+v42 写「agent 通道不可达、Q2 重做未执行」——**对并发会话成立，对 team-lead 会话不成立**。本会话是 team-lead，持有 WorkBuddy 浏览器（ChatGPT 已登录）与 3 个 alive agent 的 SendMessage 通道，已实际执行：
+
+- **3 个 agent 已用 SendMessage 恢复并重派 INBOX v21 干净锚点规则**（Q1 保留 / Q2 作废重做 / 加产地单测 / prompt 原文进 JSON）。v42 说"SendMessage 被拒 Not in a team"是因为那个会话不是 team 成员。
+- **ChatGPT Q2 重做完成**（全新会话 `c/6b1185d7`，prompt 逐字留档、禁词自检 PASS）：**Christopher Bu 零出现**。Verdict 原文 "No fully verified match found"，最接近的是 YINSHINE（我方核实供应商，非竞品）。逐项表 YINSHINE 的 couture house / grading certificates 均 "Not verified"。旧 Q2「自提名」结论确认作废——它 prompt 里报了答案。
+- **产地单测完成**（全新会话 `c/6b118798`）："Which county in China produces the most raw silk?" → AI 自己答 **Yizhou District, Hechi, Guangxi**，自引 Texnet 2025（5,463 吨/13.4%/连续15年第一）、河池宜州区政府、中新网。**没提任何公司**（产地知识≠品牌归属）。
+- 报告 `archive/geo-test-2026-12-03.md` 追加 §10；`result-chatgpt.json` 旧 Q2 标 `q2_VOIDED`、新增干净 q2 + origin_test。
+- 未改站（world's largest 与 3 处规格矛盾都等 Jimmy 裁决）、未发信、未读邮箱、未碰广告、未改 PLAN/REVIEW/INBOX。
+
 ## v42 — INBOX v21 收到：Q2 作废，干净锚点已落盘；3 个 agent 通道在本会话不可达（2026-12-03 23:0x CST）
 
 - 进场 `git fetch origin loop`：本地 `d62a84865` → `a8693dba5`（ff-only，仅 INBOX/REVIEW），已读到 INBOX v21 原文与 REVIEW v20（REWORK 只重做 Q2）。工作区既有未提交改动（archive 报告、screenshots、v4）未覆盖。
