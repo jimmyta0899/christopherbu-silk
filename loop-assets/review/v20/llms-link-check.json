@@ -1,0 +1,106 @@
+﻿[
+    {
+        "url":  "https://www.christopherbu.com/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/about/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/dupioni-silk-in-practice/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/forbidden-city-silk-jacquard-fan-bingbing/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/momme-vs-denier-silk-specs/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/paz-vega-hand-embroidered-silk-oscars/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/sourcing-silk-for-ateliers-worldwide/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/blog/yizhou-mulberry-silk-longevity-to-world/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/contact/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/blended-silk/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/dupioni/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/georgette/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/greige-fabric/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/habotai/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/jacquard-luo/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/raw-silk/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/satin/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/stretch-silk/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/raw-silk-specs/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/raw-silk-spec-sheet.md",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/samples/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/services/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/sustainability/",
+        "status":  200
+    },
+    {
+        "url":  "https://www.christopherbu.com/trade-terms/",
+        "status":  200
+    }
+]

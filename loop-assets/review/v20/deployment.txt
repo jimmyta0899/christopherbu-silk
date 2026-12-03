@@ -1,0 +1,27 @@
+INBOX v20 / Task 1 deployment record
+Time: 2026-12-03 22:10-22:17 CST
+
+Repo: E:\data\2026-10-30-08-37-32\christopherbu-silk\site (main)
+
+Concurrent state on entry:
+- A prior flow had already pushed main 12e03bb53 "Fix llms.txt internal URLs and directory listing status (Muse INBOX v20)" and gh-pages 53cd375d5.
+- That commit already applied the trailing-slash fixes; its line 57 still said Hotfrog "submitted and pending" and hedged Europages/Fibre2Fashion.
+- Kept as-is (INBOX v20: v19 work already done is retained), then added one correction commit.
+
+Main:
+- 12e03bb53 -> a4757812b "Correct llms.txt directory status: all five listings live, Kompass incomplete (Muse INBOX v20)"
+- Only public/llms.txt changed (1 insertion, 1 deletion).
+- Pushed to origin/main; ls-remote = a4757812bf3da6f4ba88271602df5b5bed472b91.
+
+gh-pages:
+- 53cd375d5 -> d55ae74a8 "llms.txt: correct directory listing status per INBOX v20"
+- Single-file update: temp index read from origin/gh-pages, only llms.txt blob replaced (55e08135a2b00a7379b39f18f3bef8d254c20ed0); no other files touched.
+- Pushed to origin/gh-pages; ls-remote = d55ae74a8f112b0e1f39bb0192d3f926c62bd2a3.
+
+Live verification:
+- https://www.christopherbu.com/llms.txt cache-bypassed fetch: HTTP 200, 11,839 chars, Last-Modified Thu, 03 Dec 2026 14:16:06 GMT, X-Cache MISS.
+- Line 57 contains "Business-directory presence, all live" and "Only Kompass / KSales onboarding is incomplete".
+- "in progress" occurrences: 0.
+- All 26 christopherbu.com links in llms.txt return direct HTTP 200 (no redirect), including /raw-silk-spec-sheet.md.
+
+Note: local source public/llms.txt SHA256 07E92D982ACD8A23993F9B9758FDA8CB7AF425A38DBD959B94C0451536577398 (LF).

@@ -1,0 +1,26 @@
+﻿[
+    {
+        "url":  "https://www.christopherbu.com/raw-silk-specs/",
+        "status":  200,
+        "bytes":  54452,
+        "hits":  "20/22,4A,6A,16,19,60 kg"
+    },
+    {
+        "url":  "https://www.christopherbu.com/products/dupioni/",
+        "status":  200,
+        "bytes":  36117,
+        "hits":  "20/22,16,19,114,140,5%,4.34"
+    },
+    {
+        "url":  "https://www.christopherbu.com/yizhou-raw-silk/",
+        "status":  200,
+        "bytes":  61390,
+        "hits":  "20/22,4A,6A,16,19,140"
+    },
+    {
+        "url":  "https://www.christopherbu.com/llms.txt",
+        "status":  200,
+        "bytes":  11942,
+        "hits":  "20/22,4A,6A,16,19,114,140,5%,4.34,60 kg"
+    }
+]

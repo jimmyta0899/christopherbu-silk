@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-03 22:15 CST",
+  "method": "PowerShell Invoke-WebRequest + WebFetch (read-only); no login, no credentials",
+  "targets": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/christopherbu/",
+      "http": 200,
+      "verdict": "live, public company page"
+    },
+    {
+      "name": "Hotfrog",
+      "url": "https://www.hotfrog.com/company/AaIzqAKFcFKAB8prdxJpgQ/christopher-bu/beijing/textiles",
+      "http": "200 via WebFetch render; 403 to PowerShell bot request",
+      "verdict": "live, public listing; page shows 'Verified since 2026-12-01 23:16:51'"
+    },
+    {
+      "name": "Brownbook",
+      "url": "https://www.brownbook.net/business/56178790/christopher-bu",
+      "http": "200 via WebFetch render; 403 to PowerShell bot request",
+      "verdict": "live, public listing; page shows 'Claimed'"
+    },
+    {
+      "name": "Europages",
+      "url": "https://www.europages.co.uk/en/user-frontend/profile",
+      "http": "redirect loop / human-verification wall",
+      "verdict": "account profile destination; no public company-profile URL issued; could not verify public visibility without login"
+    },
+    {
+      "name": "Fibre2Fashion",
+      "url": "https://dashboard.fibre2fashion.com",
+      "http": 403,
+      "verdict": "login-gated dashboard; no public company-profile URL issued"
+    },
+    {
+      "name": "Kompass",
+      "url": null,
+      "http": null,
+      "verdict": "incomplete (KSales onboarding); no public profile URL"
+    }
+  ]
+}

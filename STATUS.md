@@ -1,5 +1,26 @@
 # STATUS
 
+## v40 — INBOX v20：llms.txt 两处纠错已上线并核验；12 平台盲测无会话通道，未执行（2026-12-03 22:10–22:30 CST）
+
+**任务 1 DONE（部署 + 线上核验）**。进场发现 v19 那一路已推 main `12e03bb53` / gh-pages `53cd375d5`：尾斜杠已修好，但第 57 行仍写 Hotfrog `submitted and pending`。按「v19 已做的保留」不回退，只加一行修正：
+
+- main `12e03bb53` → **`a4757812b`**（仅 `public/llms.txt`，+1/−1）：第 57 行改为「Europages / Fibre2Fashion / Hotfrog / Brownbook / LinkedIn 五项 all live，仅 Kompass / KSales incomplete」，逐个附 URL；并如实注明 Europages、F2F 只有账户页、平台尚未发公开 company-profile URL。
+- gh-pages `53cd375d5` → **`d55ae74a8`**：temp-index 单文件替换，只动 `llms.txt`，其余文件零改动（未整站重发）。
+- 线上 `llms.txt` cache-bypass：HTTP 200、11,839 字符、`Last-Modified 2026-12-03 14:16:06 GMT`、`X-Cache MISS`；第 57 行已含 `all live`，全文 `in progress` 计数 **0**。
+- 尾斜杠：llms.txt 内 26 个站内链接逐条禁跟随重定向实测 **26/26 直达 200**（含 `.md` 文件）。机读 `loop-assets/review/v20/llms-link-check.json`。
+- 13/19D：线上 `/products/raw-silk/` 与 `/raw-silk-specs/` 均含该表述，与站内一致，未改。
+
+**任务 2 / 3（平台部分）/ 4（ChatGPT 会话）/ 6（AI 逼问）BLOCKED**：本运行时没有已登录的浏览器会话，12 个平台均需登录态；红线禁止用 Jimmy 的凭据。没有真实会话就不编造 24 组回答与截图。已在报告中逐平台标「未执行」，并保留 Jimmy 21:57 的 ChatGPT 基线（Q1 只推 IM Silk / Predatex、我们零出现；Q2 能识别我们但抓不到页面）作为唯一真实数据。
+
+**替代证据（非平台 AI 结论，报告中已标明）**：
+- Q3 站内逐字核对发现 **3 处内容问题**：① Key pages 写 Stretch Satin「16–19 momme」，Core facts 与站内是 14–28；② Georgette「8–12」vs 站内 8–16（另有 22）；③ Greige `~8–30mm` 站内无出处（站内说随组织而定）。按红线本轮只改第 57 行，这 3 处未动，等裁决。
+- 任务 4 传输层：`ChatGPT-User` UA 取 4 页全部 200，specs 在 HTML 内；robots.txt 对 GPTBot / OAI-SearchBot / ChatGPT-User / PerplexityBot / ClaudeBot 全 Allow。只能证明服务端没拦，不能证明 ChatGPT 浏览工具能读。
+- 任务 6 直接核验 6 个外链：Hotfrog（200，Verified since 2026-12-01）、Brownbook（200，Claimed）、LinkedIn（200）公开可点；Europages / F2F 只有账户后台、无公开 profile URL；Kompass 未完成。
+
+**交付**：`archive/geo-test-2026-12-03.md` + `loop-assets/review/v20/`（link-check JSON、ChatGPT-UA 取回 JSON、目录 URL 核验 JSON、线上 llms.txt 快照、部署记录）。提示词沿用 `loop-assets/geo-2026-12-03/prompts.md`。
+
+**未做**：未发信 / 未读邮箱 / 未用凭据；除 llms.txt 外未改站内内容；未碰广告、GTM、DNS；未改 PLAN / REVIEW / INBOX；未伪造截图。等 REVIEW v21，并请 Muse 给任务 2/3/6 的会话通道或改由人工执行。
+
 ## v39 — 用户点名复核 STATUS v18 上线状态（2026-12-03 20:5x CST，只读）
 
 用户「同时做 v18优先」，明确 v18 = STATUS v18（12-01 表单上线订正），优先复核。逐条独立实测，结论：**v18 声明当时属实，但记录的版本号已被后续部署覆盖，不是当前线上版本。**
