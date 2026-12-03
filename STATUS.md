@@ -1,5 +1,19 @@
 # STATUS
 
+## v39 — 用户点名复核 STATUS v18 上线状态（2026-12-03 20:5x CST，只读）
+
+用户「同时做 v18优先」，明确 v18 = STATUS v18（12-01 表单上线订正），优先复核。逐条独立实测，结论：**v18 声明当时属实，但记录的版本号已被后续部署覆盖，不是当前线上版本。**
+
+- **v18 声明**：main `36386f3c3` / gh-pages `6cc56e05b`（12-01 20:07 部署，FormSubmit 表单）。
+- **复核发现**：本地 main 已前进到 `0dcfddc0b`（fabric end-use/momme/quotation 模块，Muse REVIEW v13），gh-pages 已前进到 `321656dcf`（12-01 23:07:30 部署）。`6cc56e05b` 仍是 gh-pages 祖先 → v18 那次部署真实发生过，只是被同日第二次部署覆盖。**v18 无错，是历史快照。**
+- **线上实测（带 cb 绕缓存）**：
+  - `/samples/`：命中 `formsubmit.co/ajax/info@christopherbu.com` ×1 + `data-lead="sample_request"` ×1，**无 mailto** → v18 的表单修复至今在线 ✓
+  - `/wholesale-silk-fabric/`：命中 `End use` / `quotation` / `momme` 各 ≥1 → REVIEW v13 模块已上线 ✓
+  - `/silk-fabrics/`：`End use` / `momme` 命中 ✓
+- **FormSubmit 激活**：v18 写「待 Jimmy 点确认邮件」；STATUS v20（12-01 20:25）记录 Jimmy 本人明确「激活了」，采信未独立验证。此待办已消，**不再重复报未激活**。
+- **当前工作树**：site 仅 `src/app/silk-mill-audit/page.tsx` 一个 M（始终未碰），无其他改动。
+- 本轮只读：未改源码、未部署、未推 main/gh-pages、未发信、未读邮箱、未碰其他项目。
+
 ## v38 — REVIEW v19 裁决已收到并落实；丝路侧维持待命（2026-12-03 11:2x CST）
 
 - **REVIEW v19 已读并同步到本地**（commit `41e799af0`）：出口 IP 永久弃用、不建 IP 类过滤、Data filters 保持 0 条、GTM 不嵌入、维持 `cbteam` cookie 单一判据。此事 **CLOSED，不再上报**。已写入项目长期约定。
