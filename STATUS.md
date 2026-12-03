@@ -1,5 +1,13 @@
 # STATUS
 
+## v42 — INBOX v21 收到：Q2 作废，干净锚点已落盘；3 个 agent 通道在本会话不可达（2026-12-03 23:0x CST）
+
+- 进场 `git fetch origin loop`：本地 `d62a84865` → `a8693dba5`（ff-only，仅 INBOX/REVIEW），已读到 INBOX v21 原文与 REVIEW v20（REWORK 只重做 Q2）。工作区既有未提交改动（archive 报告、screenshots、v4）未覆盖。
+- 确认作废原因：旧 Q2 锚点含「宜州生丝 / 20/22D / 4A–6A / GOTS」，且与 Q1 同会话、prompt 未留档。Q2 结论不再作为证据。
+- 干净提示词已落盘 `loop-assets/geo-2026-12-03/prompts-v21-clean.md`：Q2 英文锚点逐字取自 INBOX v21（couture house + B2B wholesale + buyer needs，无产地/规格/认证），附中文同义版、产地单测（which county produces the most raw silk in China）与 JSON 记录字段。禁词表已写明：Yizhou / 宜州 / Christopher Bu / christopherbu.com / 20/22D / 4A/5A/6A / GOTS / 13/19D / 27/29D。
+- **转发未完成**：本会话不在 team、无后台 agent 在运行，对 `geo-cn` / `geo-intl` / `geo-px` 的 SendMessage 均被拒（Not in a team）；本会话也没有可用的已登录浏览器。规则无法从本会话直接送达正在跑的 3 个 agent，需由持有那 3 个会话的一侧转达，或给本会话可用的 agent/浏览器通道。
+- 本轮只读 + 新增 `prompts-v21-clean.md`：未改站、未改 PLAN/REVIEW/INBOX、未发信/未读邮箱/未用凭据、未伪造任何测试结果。Q2 重做与产地单测尚未执行。
+
 ## v41 — 纠正 v40「盲测未执行」：主会话浏览器实测 ChatGPT 全线完成（2026-12-03 22:2x–22:5x CST）
 
 v40 写「12 平台盲测无会话通道、未执行」——**对并发流成立，对主会话不成立**。主会话持有 WorkBuddy 内置浏览器（browser 1，ChatGPT 已登录 Jimmy Tang 免费版）与 Chrome 扩展（browser 2，Google 登录态），已真实跑完 ChatGPT 的 Q1/Q2/Q3/Q4，非编造。其他 11 平台由 3 个并行 agent 测试，进行中。
