@@ -70,19 +70,28 @@
     }
   ],
   "formal_delivery": {
-    "standard": "INBOX v21: prompt verbatim + session URL + screenshot + clean anchor + fresh session",
-    "formal_rows": 4,
-    "total_rows": 13,
-    "table": "12 platforms (11 original + Bing as #12) + ChatGPT = 13 rows",
-    "formal": [
-      "ChatGPT - REVIEW v21 PASS (clean Q2 + origin probe + prompt verbatim + session URLs)",
-      "Grok - REVIEW v23 PASS (Q2 clean, result-grok-v21.json)",
-      "Perplexity - REVIEW v23 PASS (Q2 clean, result-perplexity-v21.json; prompt_verbatim corrected to screen verbatim)",
-      "Gemini - REVIEW v23 PASS (Q2 clean v21 redo replacing VOID v20, result-gemini-v21.json)"
+    "scope": "8 platforms (REVIEW v24: domestic 5 AI cancelled by Jimmy 2026-12-04 01:53)",
+    "formal_count": "7/8",
+    "formal": {
+      "ChatGPT": "FORMAL - negative (No fully verified match found; closest YINSHINE, our supplier)",
+      "Grok": "FORMAL - positive (self-named, 27 sources)",
+      "Perplexity": "FORMAL - positive (self-named, 15 sources, no independent cross-check)",
+      "Gemini": "FORMAL - positive (self-named, meets all criteria)",
+      "Copilot": "FORMAL - positive (closest match, self-named)",
+      "Meta AI": "FORMAL - positive (self-named)",
+      "Bing": "FORMAL - positive (#1 search result, AI mode copilotsearch)"
+    },
+    "remaining": [
+      "Claude - BLOCKED (Anthropic account verification wall; Jimmy said \"claude not working\" 02:00)"
     ],
-    "remaining_9": ["Copilot", "Meta AI", "DeepSeek", "Kimi", "豆包", "Qwen", "文心一言", "Claude", "Bing"],
-    "note": "Per REVIEW v22, screenshot-only evidence is explicitly graded 'below formal delivery' and never counts as a formal-table conclusion. 9 platforms still lack a formal clean Q2. INBOX v21 remains open.",
-    "bing": "Added as 12th platform per user reminder + REVIEW v23 (listed among remaining 9). Assigned to geo-intl. Clean v21 anchor drafted in prompts-v21-clean.md. NOT TESTED - no logged-in AI chat session channel in this runtime; no result fabricated."
+    "cancelled_by_user": [
+      "DeepSeek",
+      "Kimi",
+      "Doubao",
+      "Qwen",
+      "Wenxin Yiyan"
+    ],
+    "note": "Domestic 5 screenshots are salvage-only, never counted in formal table. Bing is now formal #1 result, not NOT TESTED."
   },
   "corrections_per_REVIEW_v22": {
     "copilot_q2": "MISSING - Copilot-Q2.png was byte-identical to Copilot-Q1.png (md5 e053cb92b52ec9afc7398ed87f808315). Real Q2 screenshot not captured. Recorded as missing.",

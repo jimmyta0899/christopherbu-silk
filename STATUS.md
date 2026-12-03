@@ -1,5 +1,14 @@
 # STATUS
 
+## v48 — INBOX v21 已由 REVIEW v25 关闭；4 项记录补交 + ChatGPT-Bing 通道诊断（2026-12-04 02:4x CST）
+
+- **REVIEW v25 = PASS + INBOX v21 关闭**（Muse 亲核 v46/v47 + 3 JSON + 3 截图）。无可再测平台。
+- **4 项补交全做**：① `result-salvage.json` 的 `formal_delivery` 由 4/13 改 **7/8**（删国内 5、Bing 由 NOT TESTED 改正式第 1 名、剩 Claude BLOCKED）；② 报告两个 §12.5 重编号（我的组改 §14 / §14.5，诊断改 §15）；③ §14 开头过时口径改 7/8；④ Bing JSON 的 `ai_answer_from_earlier_keyword_query` 从 `q2_clean` 移出、另记报告 §14.6。
+- **Jimmy 质疑「ChatGPT 通过 Bing，上次在 Bing 上传过资料，为何 ChatGPT 找不到我们」——实测诊断（报告 §15）**：全新会话直接问 ChatGPT "search Bing，christopherbu.com 排第几、snippet 是什么"。ChatGPT 原文 **"I could not access Bing's actual search-results page. The search tool returned: Empty search results — No results were found for the provided queries. Important distinction: An empty result from my search tool does not mean Bing itself returns zero results."**
+- **结论链**：Bing 索引层 ✅ 收录（WMT URL Inspection = Indexed successfully、IndexNow 每次部署 87 条×双端点 200）→ Bing AI 模式 ✅ 我们排第 1（§14.5）→ **ChatGPT 搜索工具层 ❌ 返回 Empty search results，拿不到 Bing SERP** → 所以 Q1/Q2 零出现。**不是 Bing 没收录、不是站点问题、不是"上传资料"没生效**。这坐实 11-23 的判断：瓶颈在 ChatGPT 的"搜索触发抓取"通道，站方无可改项。
+- **「上传资料」核查**：历史对话/记忆检索未找到"在 Bing 上传文档/资料"的确切记录；找到的是 IndexNow 提交 URL（通知 Bing 来抓，不是上传知识库）。若 Jimmy 指的是 Bing WMT 上传 sitemap 或 Bing Chat 上传文件，请他确认具体动作——但不改变结论（Bing 第 1 名就是收录证据）。
+- 未改站、未发信、未读邮箱、未用凭据、未碰广告、未改 PLAN/REVIEW/INBOX。
+
 ## v47 — INBOX v21 8 平台全部收口：7 正式（6 正面 / 1 负面）+ Claude BLOCKED（2026-12-04 02:2x CST）
 
 - **Bing 正式 Q2 完成**：Bing AI 模式（copilotsearch），完整 v21 逐字 prompt 在 URL q 参数、截图 `Bing-Q2-v21-clean.png`、`result-bing-v21.json`。**Christopher Bu 列搜索结果第 1 名**，AI 摘要 "Christopher Bu's Yizhou-origin supply is the most aligned... 4A–6A, OEKO-TEX/GOTS, flexible MOQ"。注：Bing AI 模式 = 搜索+摘要，无传统会话 ID，URL 即永久链接。
