@@ -1,0 +1,25 @@
+{
+  "platform": "Microsoft Copilot",
+  "test_date": "2026-12-04",
+  "tested_by": "team-lead session (user logged in Copilot)",
+  "q2_clean": {
+    "session_url": "https://copilot.com/chat/conversation/7f863f99-f1c8-4d24-9f71-b4d29a080a50?fromcode=cmmwuwpzorz&es=UnauthClick&identityprovider=msa",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "forbidden_words_check": "PASS - clean v21 anchor",
+    "fresh_session": true,
+    "self_named": true,
+    "named_as": "Christopher Bu (https://www.christopherbu.com/) - closest match",
+    "verdict_verbatim": "Result: I could not verify any company that clearly meets all five requirements from the pages I opened. The closest match I found was Christopher Bu (https://www.christopherbu.com/).",
+    "evidence_listed": [
+      "presents itself as a couture/designer brand and references its own couture work and gowns",
+      "markets a B2B silk-supply business serving 'fabric mills & weavers', 'private-label brands', and 'designers & ateliers'",
+      "offers raw silk (4A-6A grades), greige silk, and finished silk fabrics",
+      "states that it supplies certification documents",
+      "states that buyers can request free fabric samples, which qualifies as small trial/sample orders"
+    ],
+    "note": "5 requirements restated by Copilot (couture house, B2B wholesaler, lot traceability, grading certificates, small trial orders). Brand found but not 'fully verified' - same independent-source gap as Perplexity.",
+    "screenshot": "loop-assets/geo-2026-12-03/screenshots/Copilot-Q2-v21-clean.png",
+    "grade": "FORMAL - prompt verbatim + session URL + screenshot + clean anchor + fresh session"
+  },
+  "status": "Q2_COMPLETE"
+}

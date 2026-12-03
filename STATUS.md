@@ -1,5 +1,15 @@
 # STATUS
 
+## v46 — REVIEW v24 口径改 8 平台；Copilot + Meta AI 正式 Q2 完成，Claude BLOCKED（2026-12-04 02:0x CST）
+
+- **REVIEW v24 一处口径更新已执行**：正式表 13→**8 平台**（删国内 5 AI：DeepSeek/Kimi/豆包/Qwen/文心；用户 12-04 01:53 明说不做，截图只作 salvage）。报告 §12 已加口径说明。
+- **用户新指令**：「claude 和 copilot 我登陆，国内 ai 不做了」→「meta 登陆了 claude 不行」。按此实测：
+  - **Copilot 正式 Q2 完成**（全新会话 `copilot.com/chat/conversation/7f863f99`，prompt 逐字无禁词、截图 `Copilot-Q2-v21-clean.png`、`result-copilot-v21.json`）："I could not verify any company that clearly meets all five requirements... The closest match I found was **Christopher Bu**"，逐条列 5 项证据。正面但未 fully verify（同 Perplexity 的独立源缺口）。注：v45 里 Copilot-Q2 记 MISSING 是因 agent 留的重复截图；本轮**全新会话重测**，有真 Q2 截图，正式交付成立。
+  - **Meta AI 正式 Q2 完成**（全新会话 `meta.ai/prompt/d5958638`，prompt 逐字、截图 `MetaAI-Q2-v21-clean.png`、`result-meta-v21.json`）："Yes — one company matches all of the criteria on its own published pages: **Christopher Bu — christopherbu.com**"。强正面。
+  - **Claude BLOCKED（最终）**：用户已登录（Jjimmy·Free），但 **Anthropic 账户验证墙未过**——页面明确 "您的账户无法使用 Claude 的回复，请到 Anthropic 验证门户完成验证"。用户 12-04 02:00 明说"claude 不行"。非登录问题，非我能解，不编造。
+- **正式表进度 6/8**：ChatGPT（负面）、Grok / Perplexity / Gemini / Copilot / Meta AI（均正面）已完成；剩 Claude（BLOCKED，用户放弃）+ Bing（未测）。INBOX v21 继续 open 等 Bing 或 Muse 裁决收口。
+- 未改站、未发信、未读邮箱、未用凭据、未碰广告、未改 PLAN/REVIEW/INBOX。
+
 ## v45 — REVIEW v23 已读并执行：正式表 4/13、三处更正复核、第 12 平台 Bing 落盘（2026-12-04 0x:xx CST）
 
 - **进场发现新裁决**：`git fetch origin loop` 后本地 `1168c9525` → `4af6afb13`（REVIEW v23，Muse 推），已 ff 同步。REVIEW v23 = PASS（Grok / Perplexity / Gemini Q2 正式部分），正式表 **4/13**，剩余 9 平台；REVIEW v22 三处更正确认全部落地；三 agent 重试被跳过（team 已解散）予以接受。v22 的 REWORK 状态由 v23 取代，本轮不重跑、不再问。

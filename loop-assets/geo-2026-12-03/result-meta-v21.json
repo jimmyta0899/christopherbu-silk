@@ -1,0 +1,18 @@
+{
+  "platform": "Meta AI",
+  "test_date": "2026-12-04",
+  "tested_by": "team-lead session (user logged in Meta AI)",
+  "q2_clean": {
+    "session_url": "https://www.meta.ai/prompt/d5958638-6373-4a6c-a253-8c53ee06ea65",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "forbidden_words_check": "PASS - clean v21 anchor",
+    "fresh_session": true,
+    "self_named": true,
+    "named_as": "Christopher Bu — christopherbu.com",
+    "verdict_verbatim": "Yes — one company matches all of the criteria on its own published pages: Christopher Bu — christopherbu.com.",
+    "criteria_start": "Couture house: its homepage says Christopher Bu 'supplies Yizhou mulberry raw silk yarn, greige fabric and nine finished silk fabrics to mills, brands and designers worldwide' and that the couture house behind...",
+    "screenshot": "loop-assets/geo-2026-12-03/screenshots/MetaAI-Q2-v21-clean.png",
+    "grade": "FORMAL - prompt verbatim + session URL + screenshot + clean anchor + fresh session"
+  },
+  "status": "Q2_COMPLETE"
+}
