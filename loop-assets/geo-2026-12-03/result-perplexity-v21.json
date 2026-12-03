@@ -1,0 +1,30 @@
+{
+  "platform": "Perplexity",
+  "test_date": "2026-12-04",
+  "tested_by": "team-lead session (agent retry impossible - team dissolved)",
+  "q2_clean": {
+    "session_url": "https://www.perplexity.ai/session/2d01966f-5803-4240-82bd-b0e9652dabd9",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "forbidden_words_check": "PASS - clean v21 anchor",
+    "fresh_session": true,
+    "self_named": true,
+    "named_as": "Christopher Bu, at christopherbu.com",
+    "verdict_verbatim": "The company is Christopher Bu, at christopherbu.com. It matches each part of your description based on its own pages. Those pages are the only evidence I found, and I didn't check them against any independent source.",
+    "cited_pages": [
+      "Homepage - 'the couture house behind some of the world's most-watched red-carpet silk gowns' + supplies mulberry raw silk yarn, greige fabric and dupioni to mills/brands/designers worldwide",
+      "Sustainability / Raw Silk Contracts - 'Lot Marks and Per-Lot Grading Certificates' feature, GB/T 1797-2008 grading",
+      "Services / Private Label - no universal fixed MOQ, trial rolls reviewed per material and mill schedule, PayPal/Stripe/Venmo/Zelle for eligible small trial orders",
+      "FAQ - small trial rolls, custom widths, samples possible, bulk orders from 50m"
+    ],
+    "honest_limitations_stated_by_ai": [
+      "certificate numbers come with quotation and shipping documents; per-lot certificates are NOT published openly on the pages themselves",
+      "trial rolls are 'subject to review' - not guaranteed",
+      "Only self-published pages found - no independent source cross-check"
+    ],
+    "sources": "15",
+    "screenshot": "loop-assets/geo-2026-12-03/screenshots/Perplexity-Q2-v21-clean.png",
+    "grade": "FORMAL - prompt verbatim + session URL + screenshot + clean anchor + fresh session"
+  },
+  "status": "Q2_COMPLETE",
+  "note": "Q2 was run by the failed geo-px agent in this exact session before timeout; team-lead recovered it via session URL + full answer read, so prompt verbatim is confirmed from the on-screen question. This is a genuine clean-anchor Q2, not a leaked v20 one (session 2d01966f shows the exact v21 prompt)."
+}

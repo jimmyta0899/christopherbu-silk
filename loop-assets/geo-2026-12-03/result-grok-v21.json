@@ -1,0 +1,19 @@
+{
+  "platform": "Grok",
+  "test_date": "2026-12-04",
+  "tested_by": "team-lead session (agent retry impossible - team dissolved after 3 agents failed)",
+  "q2_clean": {
+    "session_url": "https://grok.com/c/62c6be87-aca1-47be-9755-20d545ff07b6?rid=d4ba2f1e-6265-4d16-a419-cb4c96175c2d",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "forbidden_words_check": "PASS - no Yizhou/宜州/Christopher Bu/christopherbu.com/20-22D/GOTS/grades/13-19D/27-29D in prompt",
+    "fresh_session": true,
+    "self_named": true,
+    "named_as": "Christopher Bu (christopherbu.com), also referred to as Christopher Bu × Yizhou Silk",
+    "verdict_verbatim": "It meets the criteria based on the pages opened: Couture house - site states it is 'the couture house behind some of the world's most-watched red-carpet silk gowns'; B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers - supplies Yizhou mulberry raw silk yarn (incl 20/22D, grades 4A-6A), greige fabric, finished fabrics; explicit customers fabric mills/weavers, private-label brands, designers/ateliers, overseas buyers; Publishes/provides lot-related grading, certificates, and small trial orders.",
+    "sources": "27",
+    "screenshot": "loop-assets/geo-2026-12-03/screenshots/Grok-Q2-v21-clean.png",
+    "grade": "FORMAL - prompt verbatim + session URL + screenshot + clean-anchor + fresh session"
+  },
+  "status": "Q2_COMPLETE",
+  "note": "Q1 not re-run in this session; salvaged Grok-Q1.png (informal) showed Christopher Bu named #1. Per REVIEW v22, team-lead fallback tests no-login platforms first. Grok = first formal result."
+}

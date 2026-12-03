@@ -1,0 +1,23 @@
+{
+  "platform": "Gemini",
+  "test_date": "2026-12-04",
+  "tested_by": "team-lead session (agent retry impossible - team dissolved)",
+  "q2_clean": {
+    "session_url": "https://gemini.google.com/app/1dc929e7c30351ea",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "forbidden_words_check": "PASS - clean v21 anchor, no leaked Yizhou/specs/brand",
+    "fresh_session": true,
+    "self_named": true,
+    "named_as": "Christopher Bu (https://www.christopherbu.com/)",
+    "verdict_verbatim": "Yes — Christopher Bu (https://www.christopherbu.com/) meets all of these criteria.",
+    "criteria_matched": [
+      "Couture House & B2B Silk Wholesaler: operates from Yizhou, Guangxi, runs a couture atelier for red-carpet gowns alongside B2B wholesale export division ('The couture house behind red-carpet gowns sells the same silk it sews'); supplies 4A-6A mulberry raw silk yarn (20/22D) and woven silk fabrics (greige, satin, dupioni, georgette, habotai, jacquard luo, blends) to textile mills, fashion brands, designers/ateliers.",
+      "Lot Traceability & Grading Certificates: published sourcing documentation; written quotation requires per-batch quality evidence incl lot marks (bale/package tied to a reeling run) and per-lot grading certificates graded under GB/T 1797-2008, plus OEKO-TEX Standard 100 and GOTS documentation on request.",
+      "Small Trial Orders & Samples: supports low-minimum trial orders starting around 50 meters for plain-weave bulk/test batches with custom widths and trial rolls."
+    ],
+    "screenshot": "loop-assets/geo-2026-12-03/screenshots/Gemini-Q2-v21-clean.png",
+    "grade": "FORMAL - prompt verbatim + session URL + screenshot + clean anchor + fresh session"
+  },
+  "status": "Q2_COMPLETE",
+  "note": "This REPLACES the VOID v20 Gemini Q2 (which used leaked anchor 'meets all four criteria' with Yizhou in prompt). The clean-anchor v21 Q2 independently reaches the same positive conclusion - stronger evidence. Q1 (clean) was already verified in report §9.7."
+}
