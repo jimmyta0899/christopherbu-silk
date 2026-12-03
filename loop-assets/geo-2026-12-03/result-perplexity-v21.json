@@ -4,7 +4,8 @@
   "tested_by": "team-lead session (agent retry impossible - team dissolved)",
   "q2_clean": {
     "session_url": "https://www.perplexity.ai/session/2d01966f-5803-4240-82bd-b0e9652dabd9",
-    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+    "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, cite the pages. Do not guess.",
+    "prompt_verbatim_note": "REVIEW v23 fix 1: this is the verbatim on-screen question (shortened: no 'and cite the exact pages you opened', no 'If no such company exists, say so clearly.'). Still clean, no retest, conclusion unchanged.",
     "forbidden_words_check": "PASS - clean v21 anchor",
     "fresh_session": true,
     "self_named": true,

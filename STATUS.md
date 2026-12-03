@@ -1,5 +1,16 @@
 # STATUS
 
+## v45 — REVIEW v23 已读并执行：正式表 4/13、三处更正复核、第 12 平台 Bing 落盘（2026-12-04 0x:xx CST）
+
+- **进场发现新裁决**：`git fetch origin loop` 后本地 `1168c9525` → `4af6afb13`（REVIEW v23，Muse 推），已 ff 同步。REVIEW v23 = PASS（Grok / Perplexity / Gemini Q2 正式部分），正式表 **4/13**，剩余 9 平台；REVIEW v22 三处更正确认全部落地；三 agent 重试被跳过（team 已解散）予以接受。v22 的 REWORK 状态由 v23 取代，本轮不重跑、不再问。
+- **两处记录补交（v23 要求）**：① 亲看 `Perplexity-Q2-v21-clean.png`，`result-perplexity-v21.json` 的 `prompt_verbatim` 改为屏幕原话精简版（无 `and cite the exact pages you opened`、无 `If no such company exists, say so clearly.`），仍干净、不重测、结论不变；② `result-salvage.json` 的 `formal_delivery` 由 `other_11: INCOMPLETE` 更新为正式 4/13 + 剩余 9 平台清单（含 Bing）。两份 JSON 均通过解析校验。
+- **三处更正逐条实测复核**：Copilot-Q1/Q2 的 MD5 同为 `E053CB92B52EC9AFC7398ED87F808315` → Q2 记 MISSING（独立截图 11 张）；`Wenxin-Q2.png` 存在、`Grok-origin_test.png` 不存在，亲看确为 wenxin.baidu.com 文心一言 Q2（自提名 Christopher Bu 卜柯文 + 官网）；旧 Gemini v20 泄漏锚点 Q2 作废，干净 v21 重做 `result-gemini-v21.json` + `Gemini-Q2-v21-clean.png` 亲看确认（"Yes — Christopher Bu … meets all of these criteria."）。
+- **正式表（报告 §12.2）**：12 平台 + ChatGPT = 13 行，正式 4（ChatGPT / Grok / Perplexity / Gemini）；其余 9（Copilot、Meta AI、DeepSeek、Kimi、豆包、Qwen、文心一言、Claude、Bing）未达 INBOX v21 标准。截图级证据按 REVIEW v22 明确标注「截图级、低于正式交付」，永不计入正式表结论。
+- **第 12 平台 Bing**：按用户提醒归 geo-intl，EN/ZH 两个 v21 干净锚点逐字落盘 `prompts-v21-clean.md`，禁词（Yizhou/宜州/Christopher Bu/christopherbu.com/20-22D/4A-6A/GOTS/13-19D/27-29D 及斜杠写法）逐条实测 EN/ZH 均 0 命中。**NOT TESTED / BLOCKED** —— 本运行时无可用已登录 Bing/Copilot AI 会话通道，红线禁止用 Jimmy 凭据，**不编造回答**；通道就绪后按 INBOX v21 补测（全新会话 + prompt 逐字进报告/JSON + session URL + 截图）。geo-intl 现管 5 平台（Gemini / Copilot / Grok / Meta AI / Bing）。
+- **「dsh 的 v37 命令增补」未找到**：检索 loop 分支全部 refs、145 个跟踪文件、git log 全历史、`git ls-remote --heads origin`（仅 gh-pages / loop / main 三分支），无该文档、无「命令增补」字样；`STATUS.md` 的 v37 是 2026-12-02 出口 IP 裁决，与 Bing / 盲测无关；REVIEW v22 未提 Bing、v23 未引该增补。Bing 依据 = 用户提醒原文 + REVIEW v23（已把 Bing 列入剩余 9 平台）。不假托已读到该增补，已在报告 §12.4 留痕；若 Muse 手上有 v37 原文，请补进 loop 分支后再核一次口径。
+- **红线自检**：未改站（world's largest + 3 处规格矛盾仍等 Jimmy 裁决）、未发信、未读邮箱、未用凭据、未碰广告、未改 PLAN/REVIEW/INBOX（REVIEW v23 由 Muse 自己提交，本会话只 ff 同步）、未伪造任何测试结果、无凭据写入任何文件。
+- **待办**：剩余 9 平台正式 Q2 需可用的已登录 AI 会话通道（或 Muse 指定补测方式）；INBOX v21 继续 open，等 REVIEW v24。
+
 ## v44 — 三个 agent 全部超时失败；11 平台仅 salvaged 截图，请 Muse 裁决下一步（2026-12-04 00:4x CST）
 
 - **REVIEW v21 已读**：ChatGPT 部分 PASS，INBOX v21 暂不关闭等 11 平台。三处小注接受（prompt 句式出入/未附截图/dsh 转达无必要）。
