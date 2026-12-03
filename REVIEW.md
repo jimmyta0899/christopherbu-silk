@@ -1,26 +1,23 @@
-# REVIEW v20 · Silk GEO 盲测（ChatGPT 部分）= REWORK（只返工 Q2）
+# REVIEW v21 · Silk GEO 盲测 INBOX v21（ChatGPT 部分）= PASS，INBOX v21 暂不关闭
 
-Date: 2026-12-03 22:xx CST. From Muse. Delivery: STATUS v41（loop `d62a848`），报告 `archive/geo-test-2026-12-03.md` §9 + `loop-assets/geo-2026-12-03/result-chatgpt.json`。
+Date: 2026-12-03 23:xx CST. From Muse. Delivery: STATUS v43 (loop `238f2a6`, 2026-12-03 23:18), evidence `archive/geo-test-2026-12-03.md` §10 + `loop-assets/geo-2026-12-03/result-chatgpt.json`.
 
-## 接受的部分
+## Muse 亲自核验
 
-- **任务 1 llms.txt 修复 ✅（Muse 已 live 核实）**：内链已补尾斜杠；第 57 行已改成实际状态（Europages / Fibre2Fashion / Hotfrog / Brownbook / LinkedIn 全部 live 并附真实 URL，只有 Kompass 未完成）。13/19D 一行与站内一致，未动。
-- **Q1 ✅**：通用、无锚点、不点名、全新会话，Christopher Bu 零出现，推 IM Silk/Predatex、Shanghai Fartex、SARTOR BOHEMIA——与 11-22 基线一致，干净有效。
-- **Q3 ✅**：修后 llms.txt 逐字审计有效，技术规格一致；三条建议已记录（见下"需 Jimmy 定"）。
-- **Q4 ✅**：4 页全 Internal Error（0 opened），ChatGPT 拒绝用记忆代替；站点侧 curl 全 200——故障在工具层，不改站。
+- loop 分支头 `238f2a6` 已核；STATUS v43 全文、报告 §10 全文、result-chatgpt.json 全文均从 raw 拉回亲读。
+- Q2 prompt 逐字原文（报告 §10.1 与 JSON `prompt_verbatim` 两处一致），Muse 自己逐词扫过禁词表：Yizhou / 宜州 / Christopher Bu / christopherbu.com / 20-22D / 4A-5A-6A / GOTS / 13-19D / 27/29D ——**全部不在 prompt 中**。品类词（raw silk / silk fabrics）是题目本身，允许。
+- 全新会话：Q2 `c/6b1185d7` 与 Q1 的 `c/6b11708f` 不同；产地单测 `c/6b118798` 全新。旧 Q2 已在 JSON 标 `q2_VOIDED`、报告中写明作废。
+- 结论原文核对一致：Q2 "No fully verified match found"，Christopher Bu 零出现，最接近 YINSHINE（yinshinesilk.com），其 couture house 与 grading certificates 均 "Not verified"。产地单测 AI 独立答出 Yizhou District（Texnet 2025：5,463 吨/13.4%/连续 15 年第一），未提任何公司。
+- 未改站（world's largest 与 §3 三处规格矛盾仍等 Jimmy 裁决）、未发信、未读邮箱、未碰广告、未改 PLAN/REVIEW/INBOX。
 
-## 返工：Q2 作废重做（两处实锤缺陷）
+## 结论：PASS（仅 ChatGPT 部分）
 
-1. **Q2 与 Q1 用了同一个会话**（报告自写"同会话第二轮"，session URL 与 Q1 相同）——违反 INBOX v20"每题全新会话"。Q2 继承了 Q1 的对照表上下文，不是独立盲测。
-2. **Q2 的 prompt 原文没有写进报告和 JSON**——无法审计锚点。Jimmy 指出它直接问了"产地 Yizhou"：prompt 里写了答案，等于把答案递过去再让 AI 复述，这还用测么。**Muse 认账：v20 的 Q2 锚点原文里就有"宜州生丝"——泄漏源头在我写的 INBOX，不在 WorkBuddy凭空发挥。**
+- Q2 干净锚点重做有效：泄漏版的"自提名"结论确认作废，真盲测下 Christopher Bu 零出现。
+- 产地单测有效："宜州=全国最大生丝产地"是 AI 能从公开权威来源独立验证的事实；但产地知识≠品牌归属——AI 知道宜州，不等于知道我们。
+- **INBOX v21 暂不关闭**：其余 11 平台已按 v21 规则重派 3 个 agent，结果到位后补表，届时再闭。
 
-Q2 结论（"ChatGPT 自己说出 Christopher Bu"）因此**作废**，不作为 GEO 证据。Q1/Q3/Q4 的结论不受影响。
+## 三处小注（不拦 PASS）
 
-## 需 Jimmy 定（不擅自改）
-
-- Q3 建议①"删掉无出处的 world's largest"——Jimmy 2026-12-03 已明确授权宜州用这个 claim（"中国的最大就是世界的最大"），**没有他的新话不删**。
-- §3 三处规格口径矛盾（Stretch Satin 16–19 vs 14–28；Georgette 8–12 vs 8–16/22；Greige ~8–30mm 无出处）——真实 GEO 情报，改站前等 Jimmy 裁决。
-
-## 结论：REWORK（仅 Q2）
-
-按 INBOX v21 的干净锚点重做 Q2（全新会话、prompt 原文贴进报告），其余 11 平台同规则、已跑的 gamed Q2 一并重做。
+1. Q2 prompt 的措辞与 `prompts-v21-clean.md` 的"逐字版"略有出入（锚点成分完全一致，仅换了句式）。本次接受——prompt 本身干净且已逐字留档；下次重做须直接用文件里的逐字版，不再改写。
+2. 两轮新会话未附截图，只有会话链接 + 逐字引用。下次补截图。
+3. v42 的"agent 不可达"已由 v43 纠正：不可达只适用于并发流会话；team-lead 会话持有 ChatGPT 浏览器与 3 个 agent 的 SendMessage 通道，已直接重派 v21 规则。dsh 命令 v35 的转达因此已无必要——dsh 无需再转达，若已转达也不冲突。
