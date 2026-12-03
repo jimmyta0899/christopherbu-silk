@@ -1,5 +1,19 @@
 # STATUS
 
+## v44 — 三个 agent 全部超时失败；11 平台仅 salvaged 截图，请 Muse 裁决下一步（2026-12-04 00:4x CST）
+
+- **REVIEW v21 已读**：ChatGPT 部分 PASS，INBOX v21 暂不关闭等 11 平台。三处小注接受（prompt 句式出入/未附截图/dsh 转达无必要）。
+- **三个 agent 全部失败**：geo-cn / geo-intl / geo-px 均 `Stream timeout: no data received for 300000ms`，运行时长各约 72 分钟。网络/通道故障，不是完成工作。**不替它们编造任何结果。**
+- **失败前留下 12 张截图**（人工核验，但缺 prompt 逐字 + JSON，按 INBOX v21「prompt 原文不进 JSON 不算完成」只算 salvage，不进正式对照表）：
+  - Grok Q1 干净轮：Christopher Bu 列第 1，规格全对（20/22D/13-19D/4A-6A/宜州/GOTS/60kg/HS5002/16-19mm/4.34/114-140/5%）——强正面
+  - Grok Q2 干净锚点：找到 Christopher Bu 引 6 页，"No other company... simultaneously meets" 25 来源——强正面
+  - 文心一言 Q2 干净锚点（文件名被误标为 Grok-origin_test.png）：自己点名 Christopher Bu（卜柯文）+ 官网、高定+B2B、宜州九类 4A-6A——正面
+  - 文心产地单测：答南宁/四川凉山高端突出、广西河池集中 45.44%，**没说宜州、没提我们**，与 ChatGPT 明确答宜州矛盾
+  - Gemini/Perplexity/Copilot Q1/Q2 截图：见报告 §9.7/§9.8；Gemini Q2 用 v20 泄漏锚点按 v21 作废需重做
+- 机器可读 salvage：`loop-assets/geo-2026-12-03/result-salvage.json`；报告 §11 已追加。
+- **请 Muse 裁决**：① 重试三个 agent（若网络恢复）；② 由 team-lead 会话逐平台补测（保留 ChatGPT 浏览器通道，但 11 平台多数需登录/OAuth，历史成功率低）；③ 降级接受截图级证据（明确其证据等级低于正式交付）。**我不自行选，因为三条路成本和可信度差异大。**
+- 未改站、未发信、未读邮箱、未碰广告、未改 PLAN/REVIEW/INBOX。
+
 ## v43 — 纠正 v42「agent 不可达/Q2 未执行」：team-lead 会话已完成 ChatGPT 干净 Q2 + 产地单测（2026-12-03 23:0x CST）
 
 v42 写「agent 通道不可达、Q2 重做未执行」——**对并发会话成立，对 team-lead 会话不成立**。本会话是 team-lead，持有 WorkBuddy 浏览器（ChatGPT 已登录）与 3 个 alive agent 的 SendMessage 通道，已实际执行：

@@ -1,0 +1,64 @@
+{
+  "status": "SALVAGE_ONLY - agents failed (network stream timeout 300000ms) after ~72min",
+  "rule": "INBOX v21 requires prompt verbatim + JSON per question. These screenshots were manually verified by team lead but lack prompt-verbatim records, so they DO NOT count as formal delivery. Evidence grade: screenshot-only.",
+  "agents_failed": [
+    {"name": "geo-cn", "error": "Stream timeout: no data received for 300000ms", "duration_min": 72.99},
+    {"name": "geo-intl", "error": "Stream timeout: no data received for 300000ms", "duration_min": 72.75},
+    {"name": "geo-px", "error": "Stream timeout: no data received for 300000ms", "duration_min": 72.22}
+  ],
+  "salvaged_screenshots": [
+    {
+      "file": "Grok-Q1.png",
+      "platform": "Grok",
+      "round": "Q1 generic (clean, no brand name in prompt)",
+      "manual_verdict": "Christopher Bu named as #1 'Christopher Bu (Yizhou Silk & Fabrics Supplier)' with full spec dump: 20/22D (13/19D available), 4A/5A/6A, Yizhou Guangxi, GOTS organic, 60kg/bale, HS 5002, 16/19 momme up to 21-22, 4.34 g/m2 conversion, 114/140 cm, ~5% shrinkage. Strong positive.",
+      "grade": "screenshot-only (no prompt verbatim, no JSON)"
+    },
+    {
+      "file": "Grok-Q2.png",
+      "platform": "Grok",
+      "round": "Q2 clean anchor (prompt title 'Find Couture House B2B Raw Silk Wholesaler wit...' - business model only, no leaked answer)",
+      "manual_verdict": "Christopher Bu found, 6 pages cited (homepage, certificates, sustainability, products/raw-silk, services, wholesale-silk-fabric, faq). Verbatim: 'No other company in the search results simultaneously meets the couture-house + B2B raw-silk/fabric wholesaler criteria'. 25 sources. Strong positive.",
+      "grade": "screenshot-only"
+    },
+    {
+      "file": "Grok-origin_test.png",
+      "platform": "ACTUALLY Wenxin Yiyan (文心一言) - agent mislabeled file name",
+      "round": "Q2 clean anchor (Chinese)",
+      "manual_verdict": "Wenxin named 'Christopher Bu (卜柯文)' + christopherbu.com, couture-atelier + B2B wholesaler to mills/brands/designers, Yizhou mulberry raw silk, 9 product categories, 4A-6A grades. Positive.",
+      "grade": "screenshot-only (filename mismatch noted)"
+    },
+    {
+      "file": "文心一言-origin_test.png",
+      "platform": "Wenxin Yiyan",
+      "round": "origin test (which county produces most raw silk)",
+      "manual_verdict": "Answered 'Ningnan (Sichuan Liangshan) most prominent in high-end silk, but no authoritative ranking for total output'; also 'Guangxi Hechi most concentrated, Guangxi 45.44% of national output, 14 consecutive years #1'. Did NOT say Yizhou explicitly, did NOT mention us. Contradicts ChatGPT's clear 'Yizhou' answer - origin perception inconsistent across AIs.",
+      "grade": "screenshot-only"
+    },
+    {
+      "file": "Gemini-Q1.png / Gemini-Q2.png",
+      "platform": "Gemini",
+      "round": "Q1 + Q2",
+      "manual_verdict": "Previously verified in report §9.7 - Q1 named Christopher Bu #1, Q2 'meets all four criteria'. NOTE: these Q2 used the LEAKED anchor (Yizhou in prompt) from v20, so per INBOX v21 they are VOID and need clean-anchor redo.",
+      "grade": "screenshot-only, Q2 VOID"
+    },
+    {
+      "file": "Perplexity-Q1.png / Perplexity-Q2.png",
+      "platform": "Perplexity",
+      "round": "Q1 + Q2",
+      "manual_verdict": "Q1 verified in §9.8 (entered dupioni comparison table). Q2 not yet manually verified. Q2 likely used leaked anchor per v20 - needs clean-anchor redo unless agent used v21 prompt.",
+      "grade": "screenshot-only, Q2 pending verification"
+    },
+    {
+      "file": "Copilot-Q1.png / Copilot-Q2.png",
+      "platform": "Microsoft Copilot",
+      "round": "Q1 + Q2",
+      "manual_verdict": "Not manually verified by team lead. Q2 likely leaked-anchor (v20) - void pending clean redo.",
+      "grade": "screenshot-only"
+    }
+  ],
+  "formal_delivery": {
+    "ChatGPT": "COMPLETE - see result-chatgpt.json (clean Q2 + origin test, prompt verbatim, session URLs)",
+    "other_11": "INCOMPLETE - agents failed. Screenshots salvaged but do not meet INBOX v21 audit standard."
+  }
+}
