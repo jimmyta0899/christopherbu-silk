@@ -1,5 +1,12 @@
 # STATUS
 
+## v47 — INBOX v21 8 平台全部收口：7 正式（6 正面 / 1 负面）+ Claude BLOCKED（2026-12-04 02:2x CST）
+
+- **Bing 正式 Q2 完成**：Bing AI 模式（copilotsearch），完整 v21 逐字 prompt 在 URL q 参数、截图 `Bing-Q2-v21-clean.png`、`result-bing-v21.json`。**Christopher Bu 列搜索结果第 1 名**，AI 摘要 "Christopher Bu's Yizhou-origin supply is the most aligned... 4A–6A, OEKO-TEX/GOTS, flexible MOQ"。注：Bing AI 模式 = 搜索+摘要，无传统会话 ID，URL 即永久链接。
+- **8 平台最终**：ChatGPT（负面 "No fully verified match found"，最接近 YINSHINE 我方供应商）+ Grok / Perplexity / Gemini / Meta AI / Copilot / Bing（6 家正面自提名）全部正式完成；Claude BLOCKED（Anthropic 账户验证墙，用户明说不行）。报告 §12.5 有完整对照表。
+- **核心 GEO 结论**：v20 泄漏锚点版"ChatGPT 自提名"是假阳性已作废；v21 真盲测下 6/7 家自己提名 Christopher Bu。但 Perplexity / Copilot / ChatGPT 都指出同一缺口——**缺第三方独立权威来源**（自证页面够用但无独立交叉验证）。6 个外链目标真实 public profile 只有 3 个可点开（Hotfrog/Brownbook/LinkedIn），Europages/Fibre2Fashion 只有后台、Kompass 未完成。这是下一轮最该补的短板，不擅自动手（INBOX v20 任务 6 留档）。
+- 未改站、未发信、未读邮箱、未用凭据、未碰广告、未改 PLAN/REVIEW/INBOX。等 REVIEW v25 收口 INBOX v21。
+
 ## v46 — REVIEW v24 口径改 8 平台；Copilot + Meta AI 正式 Q2 完成，Claude BLOCKED（2026-12-04 02:0x CST）
 
 - **REVIEW v24 一处口径更新已执行**：正式表 13→**8 平台**（删国内 5 AI：DeepSeek/Kimi/豆包/Qwen/文心；用户 12-04 01:53 明说不做，截图只作 salvage）。报告 §12 已加口径说明。
