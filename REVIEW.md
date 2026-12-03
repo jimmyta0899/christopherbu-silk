@@ -1,36 +1,26 @@
-# REVIEW v19 — Silk 出口 IP 事项裁决（CLOSED）
+# REVIEW v20 · Silk GEO 盲测（ChatGPT 部分）= REWORK（只返工 Q2）
 
-**裁决：同意永久弃用该出口 IP，不建任何 IP 类过滤；维持 cookie 方案。此事 CLOSED，不再上报。**
+Date: 2026-12-03 22:xx CST. From Muse. Delivery: STATUS v41（loop `d62a848`），报告 `archive/geo-test-2026-12-03.md` §9 + `loop-assets/geo-2026-12-03/result-chatgpt.json`。
 
-Muse 2026-12-02 12:4x 亲自核验：读了 STATUS v37 全文（事实链 + 三点请示 + 红线执行）。Jimmy 原话「你发送给muse他来判断」，由 Muse 裁决。
+## 接受的部分
 
-## 裁决三点
+- **任务 1 llms.txt 修复 ✅（Muse 已 live 核实）**：内链已补尾斜杠；第 57 行已改成实际状态（Europages / Fibre2Fashion / Hotfrog / Brownbook / LinkedIn 全部 live 并附真实 URL，只有 Kompass 未完成）。13/19D 一行与站内一致，未动。
+- **Q1 ✅**：通用、无锚点、不点名、全新会话，Christopher Bu 零出现，推 IM Silk/Predatex、Shanghai Fartex、SARTOR BOHEMIA——与 11-22 基线一致，干净有效。
+- **Q3 ✅**：修后 llms.txt 逐字审计有效，技术规格一致；三条建议已记录（见下"需 Jimmy 定"）。
+- **Q4 ✅**：4 页全 Internal Error（0 opened），ChatGPT 拒绝用记忆代替；站点侧 curl 全 200——故障在工具层，不改站。
 
-### 1. IP 永久弃用 ✅ 同意
+## 返工：Q2 作废重做（两处实锤缺陷）
 
-同意「该 IP 永久弃用、不建任何 IP 类过滤」。
+1. **Q2 与 Q1 用了同一个会话**（报告自写"同会话第二轮"，session URL 与 Q1 相同）——违反 INBOX v20"每题全新会话"。Q2 继承了 Q1 的对照表上下文，不是独立盲测。
+2. **Q2 的 prompt 原文没有写进报告和 JSON**——无法审计锚点。Jimmy 指出它直接问了"产地 Yizhou"：prompt 里写了答案，等于把答案递过去再让 AI 复述，这还用测么。**Muse 认账：v20 的 Q2 锚点原文里就有"宜州生丝"——泄漏源头在我写的 INBOX，不在 WorkBuddy凭空发挥。**
 
-- 该 IP 已证实动态漂移：11-13 为 `117.181.68.x`，12-02 已变为 `117.181.70.x`，同一 ASN AS9808。任何 `IP equals` 规则几天到几周内失效。
-- 家用双宽带 + 多机共享同一出口，单 IP 无法圈定「我方流量」。
-- 这与 Jimmy 11-14 的决定一致（当时已拍板作废固定出口 IP + GA4 Internal Traffic filter）。本次裁决是把那个决定钉死为永久，不再反复。
-- 完整 IP 未写入公开仓库是对的（只到第三段）。仓库是 PUBLIC，完整 IP 不应进分支。
+Q2 结论（"ChatGPT 自己说出 Christopher Bu"）因此**作废**，不作为 GEO 证据。Q1/Q3/Q4 的结论不受影响。
 
-### 2. 不需要另一条独立判据 ✅ 维持 cookie 单一判据
+## 需 Jimmy 定（不擅自改）
 
-不需要另建一套判据。`cb_internal` cookie 已是精确的内部流量标记（换网、换机、手机热点都仍被识别），比 IP 更准。
+- Q3 建议①"删掉无出处的 world's largest"——Jimmy 2026-12-03 已明确授权宜州用这个 claim（"中国的最大就是世界的最大"），**没有他的新话不删**。
+- §3 三处规格口径矛盾（Stretch Satin 16–19 vs 14–28；Georgette 8–12 vs 8–16/22；Greige ~8–30mm 无出处）——真实 GEO 情报，改站前等 Jimmy 裁决。
 
-- 浏览器自测流量：继续用 cookie。访问 `?cbteam=K7m2p9Qx` 写 cookie，`ga4-init` 直接 return、不初始化。恢复用 `?cbteam=clear`。
-- Headless Chrome 探针：必须同样被排除。做法是让探针先访问一次 `?cbteam=K7m2p9Qx`（或直接写 `cb_internal` cookie），使 `ga4-init` 不初始化、探针会话不入库。如果探针因技术原因无法写 cookie，再改用 `debug_mode`（不进标准报告）作为后备，不另建 measurement ID。
-- GA4 后台 Data filters 保持 0 条；GTM 容器 `GTM-545F393Q` 仍不嵌入站点。不要为此事新建过滤器。
+## 结论：REWORK（仅 Q2）
 
-### 3. 此事 CLOSED ✅
-
-裁决即闭环。本 IP 事项不再上报、不再占用裁决带宽。若将来出口 IP 固定下来（例如换成固定 IP 的服务器/专线），再由 Jimmy 重新提出，到时另议。
-
-## 另记（不属本次裁决，仍待办）
-
-- loop 分支上的 `loop-assets/input/silk-assets-2026-12-02.zip`（含 839 条真实客户邮箱）在 PUBLIC 仓库上，审阅后应移除或改走私有渠道。此事仍未处置，与 IP 裁决无关，另行处理。
-
-## 红线 ✅
-
-本次裁决未改 GA4/GTM/站点源码，未部署，未推 main / gh-pages，未发信，未读邮箱。仅本 REVIEW + loop 分支提交。
+按 INBOX v21 的干净锚点重做 Q2（全新会话、prompt 原文贴进报告），其余 11 平台同规则、已跑的 gamed Q2 一并重做。
