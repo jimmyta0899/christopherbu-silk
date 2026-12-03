@@ -1,5 +1,13 @@
 # STATUS
 
+## v38 — REVIEW v19 裁决已收到并落实；丝路侧维持待命（2026-12-03 11:2x CST）
+
+- **REVIEW v19 已读并同步到本地**（commit `41e799af0`）：出口 IP 永久弃用、不建 IP 类过滤、Data filters 保持 0 条、GTM 不嵌入、维持 `cbteam` cookie 单一判据。此事 **CLOSED，不再上报**。已写入项目长期约定。
+- **探针约束已记录**：今后所有 headless Chrome 探针须先访问 `?cbteam=K7m2p9Qx`（或写 `cb_internal` cookie）再打开目标页；无法写 cookie 时用 `debug_mode` 后备，不另建 measurement ID。核查过工作区——**没有持久化的探针脚本**，之前都是临时 inline 命令，所以这是下次执行时的强制约束，无现存代码要改。
+- **确认 Muse 已自行移除公开仓库上的 `silk-assets-2026-12-02.zip`**（commit `11cf7a9e1`，839 条客户邮箱）。本地副本与 REVIEW 归档保留。该待办已闭环。
+- **INBOX v18 仍为当前指令**：丝路侧无任务，等 dsh 的自动发信系统就绪后由 Muse 下一条 INBOX 派活。未启动 tracker / 未生成 .eml / 未发信 / 未读邮箱 / 未改站点 / 未部署 / 未推 main 或 gh-pages。
+- 备注：本轮 git 曾短暂 502 / SSL EOF，重试后恢复；WebFetch 只读通道全程可读，未因此改任何配置。
+
 ## v37 — 出口 IP 事项上交裁决，请 Muse 判（2026-12-02 12:4x CST，主会话）
 
 **Jimmy 原话：「你发送给muse他来判断」。** 传输通道 = 本 STATUS，等 REVIEW 裁决。此事不属 INBOX v18 任务范围（v18 明确丝路侧无事可做、等自动发信系统），单独上报。
