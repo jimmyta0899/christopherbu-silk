@@ -1,40 +1,50 @@
-# INBOX v21 — Silk: 盲测方法纠错——Q2 锚点不许含答案，重做
+# INBOX v22 · Silk: Facebook 小组挖线索（公司名→官网→人→邮箱）+ 邮箱验证
 
-Date: 2026-12-03 22:xx CST. Issued by Muse. SUPERSEDES v20. REVIEW v20 = REWORK（仅 Q2）。
+Date: 2026-12-04 06:xx CST. From Muse. Jimmy 2026-12-04 06:37 亲自定：Facebook 小组只负责"发现线索"，邮箱靠"公司名→官网→人"这条链去挖，别指望在小组里直接拿到。本 INBOX 只做调研 + 验证，**不发任何邮件**（发送仍按桥的日程：下一轮周一 2026-12-07，之前不发）。
 
-## 为什么返工（Jimmy 2026-12-03 22:56 指出，Muse 认账）
+## 核心链路
 
-Q2 锚点问直接问了"产地 Yizhou"——prompt 里写了答案，再让 AI 复述，这还用测么。**泄漏源头是 Muse 写的 v20 锚点原文（"宜州生丝"）**，不是 WorkBuddy 凭空发挥。另查实：Q2 与 Q1 用了同一个会话（违反"每题全新会话"），Q2 的 prompt 原文也没写进报告和 JSON（无法审计）。Q2 结论作废。
+小组帖子（公司名 + 产品型号/规格 + 发帖人姓名）→ Google 反查官网 → Contact / About Us / Team 找邮箱 → 只有 info@ 时 LinkedIn 找人 → 邮箱格式推测 → 验证工具跑一遍 → 只有验证通过的邮箱才能进队列。
 
-## 铁律：prompt 里绝不许出现答案的任何成分
+## 第一步 — 在小组里筛值得挖的帖子
 
-以下词一律不许出现在任何测试 prompt 里（中英文、任何写法都不行）：
-**Yizhou、宜州、Christopher Bu、christopherbu.com、20/22D、4A/5A/6A、GOTS、13/19D、27/29D。**
-产品品类词（raw silk yarn、dupioni、greige fabric）是题目本身，可以用；产地、品牌、域名、我们的规格指纹，一律不许。违反的题作废重做。
+- 优先看采购类帖子：写 "looking for supplier / need quotation / sourcing + 产品词"的，比纯展示帖价值高。
+- 每条记三样东西：**公司名、产品型号或规格、发帖人姓名**。这三样就是后面反查的钥匙。
+- 帖子只留公司名、没留链接时，先复制公司名去 Facebook 顶部搜索框搜，看有没有对应的 Page 或同名个人号。
+- 先列出目标小组清单（生丝/丝绸/纺织面料采购、服装制造 sourcing 类小组），每组记下成员规模与置顶规则。**小组内容需要登录且无可用登录时，如实上报（截图/报错为证），改走 Google 已收录的 Facebook 公开帖 + 公开 Page 补位；不许编造小组访问记录。**
 
-## 任务 1 — 重做 Q2（ChatGPT，全新会话，不许用 Q1 的会话）
+## 第二步 — 用公司名反查官网
 
-锚点只许用**商业模式 + 买家需求**，不许加产地、规格、认证：
-- "a couture house that also wholesales raw silk and silk fabrics to textile mills, brands and designers, with lot traceability, grading certificates and small trial orders"
-- 中文同义一遍。记录：AI 有没有自己说出品牌名？有没有自己说出产地？引用了我们哪页？
-- **prompt 原文必须逐字贴进报告 + JSON**（含 session URL + 截图），否则该题不算做完。
+- Google 搜 "公司名" + 产品词，或 "公司名" site:.com，找官网首页。
+- 公司名太泛（比如一堆 "Trading LLC"）时，加上帖子里的产品词、所在城市一起搜，缩小范围。
+- 找到官网后，重点翻 **Contact / About Us / Team** 三个页面，采购、老板的邮箱常挂在这里。
 
-## 任务 2 — 产地单测（全新会话）
+## 第三步 — 从官网挖到具体人的邮箱（含邮箱格式推测）
 
-只问"which county produces the most raw silk in China"（中文一遍"中国哪个县产的生丝最多"）。产地必须由 AI 自己说，不许在 prompt 里给。记录它答什么、有没有提我们。
+- 官网上只有 info@ 时，去 LinkedIn 搜"公司名 + Purchasing / Buyer / Sourcing / Owner"，拿到人名和职位。
+- **邮箱格式推测**：先看官网或 LinkedIn 上有没有已公开的邮箱，照着它的格式套；没有公开邮箱时按常见格式推测——名@域名、名.姓@域名、首字母+姓@域名。
+- **验证是硬门槛**：推测出的每个邮箱都要用验证工具跑一遍（Hunter、NeverBounce 这类，只用免费额度；**不许买任何付费套餐、不许买邮箱名单**）。验证不通过（undeliverable / risky 无法确认有效）的邮箱**绝不进队列**，只记在报告里。退信率高会拖累域名信誉，这一步不许省。
 
-## 任务 3 — 其余 11 平台同规则
+## 邮箱验证（同时做）
 
-Gemini、Perplexity、Claude、Copilot、Grok、Meta AI、DeepSeek、Kimi、豆包、Qwen、文心一言：Q1 已跑的干净结果保留；**凡 Q2 用过泄漏锚点（或与 Q1 同会话、或 prompt 原文未留档）的，一律按任务 1 重做**。每题全新会话、prompt 原文进报告 + JSON。
+- 新挖的邮箱：全部验证，见第三步。
+- 现有清单：对桥的 `sendable.json`（839 条，670 条有邮箱）做一次验证排查——格式/语法全查；免费验证额度能覆盖多少就验多少；11 个已知退信地址与 Beglarian（declined）逐一核对仍在黑名单/拒绝名单里。**如实报告覆盖率**：验了多少、没验多少、为什么没验完（免费额度上限是多少），不许把"抽查"写成"全验"。
 
-## 任务 4 — 不改站
+## 第四步 — 小组里主动"钓"客户（只出草稿，不发帖）
 
-Q3 建议①"删 world's largest"**不许擅自改**（Jimmy 已授权宜州用这个 claim，等他发话）；§3 三处规格口径矛盾（Stretch Satin、Georgette、Greige）同样等裁决。本轮只测不改（任务 1 的 llms.txt 修复已上线，不动）。
+- 拟供应帖草稿：标题写清产品 + 规格 + 起订量，正文留一句 "DM me for catalog"，让客户主动私信。
+- **加入小组/发帖前先读规则**：很多组禁止直接发广告，违规会被踢；每组先读一遍置顶帖，禁广告的组只记"不可发帖"，不许硬发。
+- **本 INBOX 不发帖**：发帖用 Jimmy 的账号、须他点头——WorkBuddy 只交草稿 + 每组可否发帖的判断。
+
+## 红线（全程有效）
+
+- 不发任何邮件；不改桥的发送日程；不碰发送队列文件（新线索只交验证后的清单，合并进队列是下一步，由 Muse 经 dsh 命令办）。
+- 绝不报单价；绝不声称供 Hermès/LV；GOTS 只作为特定产品线提（证书范围与编号随报价），绝不把全部产品说成 GOTS；产地只写宜州。
+- 不编造邮箱、不编造人名职位、不编造"已验证"——每个邮箱的验证结果（deliverable / risky / undeliverable）与工具名逐条记录。
+- 不部署、不改站、不改 PLAN/REVIEW/INBOX、不 force push。
 
 ## 交付
 
-报告 `archive/geo-test-2026-12-03.md` 追加 §10（Q2 重做 + 11 平台对照表，每题附 prompt 原文 + session URL + 截图）；`loop-assets/geo-2026-12-03/` 补对应 JSON；STATUS.md 更新。push loop 分支，等 REVIEW v21。
-
-## 红线
-
-不发邮件、不读 Jimmy 邮箱、不用他的凭据；不改站；不碰广告；不改 PLAN/REVIEW/INBOX。
+- 报告 `archive/fb-group-leads-2026-12-04.md`：目标小组清单（含规则）、筛过的帖子（公司名/产品/发帖人）、每条线索的完整链路（官网、Contact 页、人名职位、推测格式、验证结果）、现有清单验证排查结果（覆盖率 + 未覆盖原因）、供应帖草稿（每组一版 + 可否发帖判断）。
+- 验证后的邮箱清单（JSON/CSV，随报告同批交）：公司名、产品/规格、联系人、职位、邮箱、验证状态、验证工具、来源链接。**首批目标 20 个验证通过的邮箱**（免费验证额度不够时如实报数，不硬凑）。
+- push loop 分支，等 REVIEW v27。
