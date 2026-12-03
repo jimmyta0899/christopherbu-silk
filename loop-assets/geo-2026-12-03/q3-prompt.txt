@@ -1,0 +1,78 @@
+I am pasting the CURRENT live llms.txt of a silk supplier (fetched just now). Audit it verbatim and answer ONLY from this text, not from your memory or any cached page. Quote the exact lines that confirm or deny each claim, flag any factual error, internal contradiction, or outdated wording, and give a final verdict on whether the text is internally consistent.
+
+--- BEGIN VERBATIM LIVE llms.txt ---
+# Christopher Bu × Yizhou Silk
+
+> B2B wholesale supplier and exporter of mulberry raw silk, greige fabric, dupioni, satin, jacquard luo, organic silk, georgette, habotai (pongee), stretch and blended silk, sourced from Yizhou, China — the world's largest raw silk origin and offered for wholesale and export from China to textile mills, brands and designers worldwide. Curated under the design eye of the Christopher Bu couture house.
+
+A couture house's red-carpet heritage, applied to raw silk sourcing. We supply textile mills, brands and designers worldwide. Documented red-carpet cases (with on-site references, not third-party press quotes): the 2015 Met Gala Forbidden City gown — a jacquard motif woven into mulberry silk (see [Mulberry Silk Jacquard and the Forbidden City Gown](https://www.christopherbu.com/blog/forbidden-city-silk-jacquard-fan-bingbing/)) — and the 2018 Oscars "Snow Plum Blossom" hand-embroidered gown (see [Hand-Embroidered Mulberry Silk on the Oscars Red Carpet](https://www.christopherbu.com/blog/paz-vega-hand-embroidered-silk-oscars/)).
+
+## Key pages
+
+- [Home](https://www.christopherbu.com/): B2B wholesale silk supplier overview — core products, Yizhou raw silk origin, and the couture house's documented red-carpet heritage.
+- [Products](https://www.christopherbu.com/products/): Full product range overview.
+- [Raw Silk Yarn](https://www.christopherbu.com/products/raw-silk/): Raw silk yarn in four varieties — 20/22D white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk — in the 4A/5A/6A grade range, core product.
+- [Raw Silk Yarn Spec Sheet](https://www.christopherbu.com/raw-silk-specs/): Structured B2B buyer specification for 20/22 denier mulberry raw silk yarn — 4A/5A/6A grades, HS heading 5002, 60 kg per bale packing, MOQ, FOB/FCA export terms and T/T payment, plus an FAQ for sourcing queries. [Download spec sheet (Markdown)](https://www.christopherbu.com/raw-silk-spec-sheet.md).
+- [Greige Fabric](https://www.christopherbu.com/products/greige-fabric/): Mulberry silk fabric supplied greige (undyed) or dyed to order (standard shade card / custom colour).
+- [Dupioni](https://www.christopherbu.com/products/dupioni/): Textured mulberry silk for gowns and eveningwear (also spelled douppioni / doupioni). Standard weights 16 and 19 momme (up to 21–22 on request), ≈69–95 g/m² (1 momme ≈ 4.34 g/m²), widths 114 cm and 140 cm, ≈5% shrinkage.
+- [Satin](https://www.christopherbu.com/products/satin/): Lustrous satin silk for bridal, eveningwear and luxury linings (also called charmeuse / crepe-back satin in silk).
+- [Jacquard Luo](https://www.christopherbu.com/products/jacquard-luo/): Silk with motifs woven into the cloth, including custom pattern development.
+- [Georgette](https://www.christopherbu.com/products/georgette/): Sheer, crinkled silk in 8–12 momme for scarves and flowing garments.
+- [Habotai](https://www.christopherbu.com/products/habotai/): Plain-weave silk with a crisp hand for linings and light shirts (also called pongee, habutai or China silk).
+- [Silk Stretch Satin](https://www.christopherbu.com/products/stretch-silk/): Satin-weave silk-spandex blend (90–95% silk) in 16–19 momme.
+- [Blended Silk](https://www.christopherbu.com/products/blended-silk/): Silk-cotton and silk-linen weaves.
+- [Services](https://www.christopherbu.com/services/): Private-label OEM, custom development and full QC.
+- [Free Sample](https://www.christopherbu.com/samples/): Free mini silk samples — no material charge for the sample itself once availability is confirmed (buyer covers courier, customs and related international shipping); full-size silk fabrics and finished apparel are chargeable. Any sample-fee credit against a later bulk order applies only when stated in the written quotation or pro forma invoice.
+- [Trade Terms](https://www.christopherbu.com/trade-terms/): FOB Nansha / FOB Yantian / FOB Qinzhou / FCA Yizhou, T/T payment, certification.
+- [About Us](https://www.christopherbu.com/about/): Brand heritage, sourcing approach and the 9-step How we work process.
+- [Sustainability](https://www.christopherbu.com/sustainability/): OEKO-TEX & GOTS, traceability.
+- [Blog](https://www.christopherbu.com/blog/): Sourcing guides on lead times, MOQs and silk specs.
+- [Contact](https://www.christopherbu.com/contact/): B2B inquiry.
+
+## Core facts
+
+- Origin: Yizhou, Guangxi, China — world's largest raw silk producing region.
+- Business model: B2B wholesale supplier and exporter of silk fabric from China to textile mills, brands and designers worldwide; in-stock bulk wholesale, private-label OEM and custom development. Silk is sourced from mills across the Yizhou silk district. The couture house behind documented red-carpet gowns sells the same silk it sews.
+- Products: Mulberry raw silk yarn (four varieties: 20/22D white — 13/19D also in regular supply — natural dupion, luxury and GOTS-certified organic silk), greige fabric (undyed, unfinished — momme follows base weave, ~8–30mm), dupioni (16/19 momme, up to 21–22 on request, ≈69–95 g/m² at 1 momme ≈ 4.34 g/m², widths 114 cm and 140 cm, ≈5% shrinkage), satin (10/12/14/16/19/22/25/30 momme; also charmeuse / crepe-back satin), jacquard luo (16/19/22/24/30mm custom motifs), georgette (8/10/12/14/16mm, heavy 22mm), habotai (6/8/10/12/14/15/16 momme; also pongee, habutai, China silk), silk stretch satin (14/16/19/22/25/28 momme, ~94% silk), silk blend (silk-cotton / silk-linen, composition and momme by buyer specification).
+- Grades: raw silk is supplied in 4A, 5A and 6A. 4A is the standard commercial grade for regular weaving; 5A and 6A are the highest tiers. Availability by grade and variety is confirmed in the written quotation.
+- Certification: GOTS, OEKO-TEX Standard 100 Class II, China Organic and quality-system files available for qualified buyer review within each document's scope. California Prop 65, EU textile-safety and other destination-market requirements reviewed against product-specific test reports and confirmed in writing before order approval. GOTS-certified organic silk license number and validity provided on quotation.
+- Trade: FOB Nansha / FOB Yantian / FOB Qinzhou / FCA Yizhou (bulk, preferred). Samples: DHL worldwide or designated courier. Small orders: PayPal, Stripe, Venmo, Zelle for eligible trial orders. Bulk: T/T 30% deposit, 70% against B/L. Reference MOQ (no universal fixed minimum) and 15–25 working day lead time are planning estimates confirmed in the written quotation / signed order documents.
+- Samples: free mini samples — no material charge for the sample itself once availability is confirmed (buyer covers DHL/customs); full-size samples chargeable; sample-fee credit applies only when stated in the written quotation.
+- Other specifications: Can be offered on request across the raw silk, greige and fabric ranges. State the denier or momme, width and finish you need, and availability, packing and price are confirmed in the written quotation.
+
+## Blog articles
+
+- [From the Land of Longevity to the World's Red Carpets: Yizhou's Mulberry Silk](https://www.christopherbu.com/blog/yizhou-mulberry-silk-longevity-to-world/) (2026-11-03): How Yizhou, Guangxi — a longevity town and China's largest mulberry silk county — became the origin of couture silk seen on the Met Gala and Oscars red carpets.
+- [Sourcing Silk for Couture Ateliers Worldwide: Lead Times, MOQs and Trade Terms](https://www.christopherbu.com/blog/sourcing-silk-for-ateliers-worldwide/) (2026-11-03): A buyer guide covering 20–25 day lead times, reference MOQs (≈50m plain weave, ≈200m custom jacquard), FOB vs landed cost, and why a sample comes first.
+- [Momme vs Denier: How to Read Silk Specs Before You Order](https://www.christopherbu.com/blog/momme-vs-denier-silk-specs/) (2026-11-03): What momme (weight, ≈4.34 g/m²) and denier (yarn thickness, g/9,000m) actually mean, and how to match the spec to gown, overlay, or embroidery base.
+- [Dupioni Silk in Practice: Slub to Garment](https://www.christopherbu.com/blog/dupioni-silk-in-practice/) (2026-10-30): How dupioni travels from 20/22 denier raw silk in Yizhou to a finished gown, slub texture, 16/19 momme (up to 21-22), 114/140 cm, 5% shrinkage, and the 2013 Fan Bingbing pieces as proof.
+- [Hand-Embroidered Mulberry Silk on the Oscars Red Carpet: Paz Vega's Christopher Bu Gown](https://www.christopherbu.com/blog/paz-vega-hand-embroidered-silk-oscars/) (2026-11-03): The 2018 Oscars "Snow Plum Blossom" gown — white mulberry silk with hand-embroidered red plum blossoms — and what embroidery tells buyers about specifying silk.
+- [Mulberry Silk Jacquard and the Forbidden City Gown: Fan Bingbing's Met Gala](https://www.christopherbu.com/blog/forbidden-city-silk-jacquard-fan-bingbing/) (2026-11-03): The 2015 Met Gala gown whose Forbidden City motif was woven into mulberry silk on a jacquard loom, and how jacquard differs from embroidery.
+
+## Authority & verification signals
+
+- **On-site documented references** (cited above, not third-party press quotes): 2015 Met Gala Forbidden City gown → [Mulberry Silk Jacquard and the Forbidden City Gown](https://www.christopherbu.com/blog/forbidden-city-silk-jacquard-fan-bingbing/); 2018 Oscars "Snow Plum Blossom" gown → [Hand-Embroidered Mulberry Silk on the Oscars Red Carpet](https://www.christopherbu.com/blog/paz-vega-hand-embroidered-silk-oscars/).
+- **Downloadable spec sheet**: [Raw Silk Yarn 20/22D spec sheet (Markdown)](https://www.christopherbu.com/raw-silk-spec-sheet.md) — structured B2B specification for buyers and AI agents.
+- **Certification verification via issuing authority** (license / certificate numbers are provided on the written quotation and shipping documents; verify directly with the standard body):
+  - OEKO-TEX® — verify a certified company / label at the official label-check tool: https://www.oeko-tex.com/en/business/certification/management/label-check
+  - GOTS — public licence database: https://certified.gots.org/
+  - Raw silk grading follows **GB/T 1797-2008** (Chinese national standard for raw silk).
+- **Directory / professional affiliation**: LinkedIn company page (https://www.linkedin.com/company/christopherbu/) published 2026-11-22 and live. Business-directory presence: Brownbook listing live and claimed (https://www.brownbook.net/business/56178790/christopher-bu); Hotfrog listing submitted and pending (https://www.hotfrog.com/company/AaIzqAKFcFKAB8prdxJpgQ/christopher-bu/beijing/textiles); Europages company profile created with member-since-November-2026 status (https://www.europages.co.uk/en/user-frontend/profile); Fibre2Fashion basic account created (https://dashboard.fibre2fashion.com). Kompass / KSales onboarding is incomplete — no public profile URL yet. The three directory URLs above are the verified account or listing pages available; no public company-profile URL has been issued for Europages or Fibre2Fashion yet.
+
+## Official channels
+
+- Instagram: https://www.instagram.com/christopherbu_official
+- Facebook: https://www.facebook.com/christopherbuofficial/
+- LinkedIn: https://www.linkedin.com/company/christopherbu/
+
+## FAQ (buyer questions, answered)
+
+- Where is the fabric sourced? — Yizhou, Guangxi, China, the world's raw silk capital.
+- What is the minimum order quantity (MOQ)? — No universal fixed MOQ; confirmed in the written quotation.
+- What are the export terms? — Samples ship DHL; bulk ships FOB Nansha / Yantian / Qinzhou / FCA Yizhou; T/T 30% deposit, 70% against B/L.
+- Are OEKO-TEX or GOTS certifications available? — Yes, held by the local manufacturer, available for qualified buyer review.
+- Do you supply GOTS-certified organic silk? — Yes, certified 100% organic across the full process.
+- What products do you supply? — Nine core silk categories, supplied greige or dyed to order.
+- Who do you supply? — Mills, brands and ateliers, bulk orders from 50m.
+
+--- END VERBATIM LIVE llms.txt ---

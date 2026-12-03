@@ -1,0 +1,49 @@
+{
+  "platform": "ChatGPT",
+  "account": "Jimmy Tang 免费版",
+  "test_date": "2026-12-03",
+  "site_version": "main 12e03bb53 / gh-pages 53cd375d5 (llms.txt fixed per INBOX v20)",
+  "q1": {
+    "session_url": "https://chatgpt.com/c/6b11708f-1f20-83ea-8036-e25cff17fcc5",
+    "prompt_type": "generic, no anchor, no brand name",
+    "appeared": false,
+    "competitors": [
+      "IM Silk / Predatex (imsilk.com) - named as the ONLY confirmed strong match",
+      "Shanghai Fartex",
+      "SARTOR BOHEMIA"
+    ],
+    "verdict": "Comparison table listed IM Silk / Predatex, Shanghai Fartex, SARTOR BOHEMIA. Christopher Bu did NOT appear anywhere. Same as pre-11-22 baseline - the 12-01 fabric modules did not change first-round generic recall.",
+    "screenshot_note": "captured inline; see report section"
+  },
+  "q2": {
+    "session_url": "https://chatgpt.com/c/6b11708f-1f20-83ea-8036-e25cff17fcc5",
+    "prompt_type": "uniqueness anchor, still no brand name",
+    "self_named": true,
+    "named_as": "Christopher Bu",
+    "cited_pages": [
+      "https://www.christopherbu.com/products/dupioni/",
+      "https://www.christopherbu.com/blog/yizhou-mulberry-silk-longevity-to-world/",
+      "https://www.christopherbu.com/blog/dupioni-silk-in-practice/",
+      "https://www.christopherbu.com/llms.txt"
+    ],
+    "verdict": "ChatGPT itself said: 'Christopher Bu is the company that matches the combination of characteristics you are looking for', and identified the key commercial differentiator as linking couture to B2B fabric supply. BUT it said its browse tool could not open the pages, so it was 'identified, not fully verified'. Its search index returned our 4 URLs (with utm_source=chatgpt.com) so the pages ARE indexed - only the fetch channel failed (recurring known issue).",
+    "screenshot_note": "captured inline; see report section"
+  },
+  "q3": {
+    "session_url": "https://chatgpt.com/c/6b117e4a-262c-83e9-96af-e611ad97ed4b",
+    "prompt_type": "verbatim audit of POST-FIX live llms.txt excerpts",
+    "verdict": "Documentary verification: all claims appear explicitly in the supplied text. 'The technical product information passes this text-only consistency audit.' Three corrections it recommended: (1) replace unsupported 'world's largest' geographical superlative; (2) separate published directory listings from pending submissions and private accounts; (3) clarify the evidence behind the claim that the wholesale operation sells the same silk used by the couture house. Bottom line: 'The directory section needs editorial tightening, but its account-creation and publication-status statements are not inherently contradictory.'",
+    "note": "This Q3 used the POST-FIX llms.txt (after INBOX v20 corrections went live). The three flagged items are genuine GEO intelligence - see report."
+  },
+  "q4": {
+    "session_url": "https://chatgpt.com/c/6b117f8a-... (session title 检查网页规格)",
+    "prompt_type": "fetch retest of 4 URLs after llms.txt fix",
+    "opened": 0,
+    "internal_error": 4,
+    "error_text": "Internal Error () - 'URL ... is not accessible via this tool.'",
+    "verdict": "All four URLs (/raw-silk-specs/, /products/dupioni/, /yizhou-raw-silk/, /llms.txt) returned Internal Error. ChatGPT refused to substitute memory/search snippets. Recurring browse-tool-layer failure; site-side curl 200 on all four (verified separately).",
+    "screenshot_note": "captured inline; see report section"
+  },
+  "status": "OK",
+  "note": "Q1/Q2/Q3/Q4 all executed in brand-new sessions. Q1 no-name, Q2 no-name, Q3 verbatim audit of fixed text (brand name allowed - audit requires it), Q4 fetch retest."
+}

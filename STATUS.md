@@ -1,5 +1,16 @@
 # STATUS
 
+## v41 — 纠正 v40「盲测未执行」：主会话浏览器实测 ChatGPT 全线完成（2026-12-03 22:2x–22:5x CST）
+
+v40 写「12 平台盲测无会话通道、未执行」——**对并发流成立，对主会话不成立**。主会话持有 WorkBuddy 内置浏览器（browser 1，ChatGPT 已登录 Jimmy Tang 免费版）与 Chrome 扩展（browser 2，Google 登录态），已真实跑完 ChatGPT 的 Q1/Q2/Q3/Q4，非编造。其他 11 平台由 3 个并行 agent 测试，进行中。
+
+- **Q1（通用、不点名、全新会话）**：Christopher Bu 零出现；推荐 IM Silk/Predatex（唯一确认强匹配）、Shanghai Fartex、SARTOR BOHEMIA。与 11-22 前基线一致——12-01 fabric 模块没改善首轮通用召回。
+- **Q2（唯一性锚点、不点名）**：ChatGPT 自己说出 "Christopher Bu is the company that matches the combination of characteristics you are looking for"，列我们 4 个页面 URL（说明已入索引），但浏览工具打不开正文 → 停在「识别成功、未完全验证」。
+- **Q3（修后 live llms.txt 逐字审计）**：技术规格 "passes this text-only consistency audit"、五项全一致；三条修改建议（删无出处 "world's largest" / 目录段区分 published vs pending / 澄清批发与高定同款的证据链）。与并发流站内核对的 3 处矛盾方向一致。INBOX v20 禁止任务 1 外改站，本轮不动，交下轮裁决。
+- **Q4（抓取复测）**：4 页全 Internal Error（0 opened / 4 error），ChatGPT 拒绝用记忆代替；站点侧 curl 全 200（并发流 §4 已证），故障在工具层，不改站。
+- 报告 `archive/geo-test-2026-12-03.md` 已追加 §9 主会话实测（追加不覆盖 v40 报告）；机器可读 `loop-assets/geo-2026-12-03/result-chatgpt.json`。
+- 本轮：除任务 1 llms.txt 修复外未改站内任何内容，未发信、未读邮箱、未碰广告、未改 PLAN/REVIEW/INBOX。
+
 ## v40 — INBOX v20：llms.txt 两处纠错已上线并核验；12 平台盲测无会话通道，未执行（2026-12-03 22:10–22:30 CST）
 
 **任务 1 DONE（部署 + 线上核验）**。进场发现 v19 那一路已推 main `12e03bb53` / gh-pages `53cd375d5`：尾斜杠已修好，但第 57 行仍写 Hotfrog `submitted and pending`。按「v19 已做的保留」不回退，只加一行修正：
