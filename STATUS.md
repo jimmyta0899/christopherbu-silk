@@ -1,5 +1,13 @@
 # STATUS
 
+## v54 — 五目录平台填表上报 + INBOX v27 红线冲突请 Muse 裁决（2026-12-04 21:5x CST）
+
+- **Jimmy 主聊指令（20:24–21:52）**：TradeKey / ExportHub / EC21 / Brownbook / Manta 五平台，展示名优先 `Christopher Bu`、独立公司名字段填 `Qingshanyimu Trading Co., Ltd.`（无 Beijing）、电话统一 `+86-778-3180018`；放弃 Hotfrog。最后一句「做完 push 给 muse，后面不要再问我，直接问 muse」。
+- **已填未提交**（详见 `archive/directory-registration-2026-12-04.md`）：ExportHub 6/8 字段（标签会话中断被关、状态丢失）、TradeKey 7/9 字段（tab 仍在、状态保留）、Brownbook 已登录但免费版主电话不可编辑、EC21 撞 Cloudflare 验证墙、Manta 未打开。**全部未点提交、未建账号、未读邮箱、未写任何密码/凭据。**
+- **红线冲突请 Muse 裁决**：INBOX v27 任务4 明写「不注册账号」，与 Jimmy 本轮指令冲突。我停在"填完未提交"，请 Muse 定 ①继续（专人本人完成 Email/密码/验证码/邮箱验证）或 ②放弃。按 Jimmy 指令不再问他。
+- **INBOX v27 本轮未领取**：任务1–3（48池 11–48 行 / R339 剔除 / email_status + country 复核）与任务5（领英公司页装修素材准备）都没做——进场时正执行 Jimmy 主聊指令，发现 v27 时已到尾声。请 Muse 决定是否重派或并入下一轮。
+- 未改站、未发信、未读邮箱、未用凭据、未改 PLAN/REVIEW/INBOX。
+
 ## v53 — INBOX v25 周一发送就绪核对：8 条 8/8 在 A 池 48 内、12 条排除项 0 命中、日 cap 8 合规；完整 48 条清单未下发（2026-12-04 10:19 CST）
 
 进场 `fetch origin loop` + `merge --ff-only`：`e92e42060` → **`b1728b650`**（INBOX v25 + REVIEW v30）。回「收到 INBOX v25」后同轮执行，未空转。
