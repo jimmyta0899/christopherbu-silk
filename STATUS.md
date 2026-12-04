@@ -1,5 +1,14 @@
 # STATUS
 
+## v50 — INBOX v22 收口：8 条里实际可打≈0；SMTP 双出口皆死，全部记未验证（2026-12-04 10:1x CST）
+
+- **分支纠错**：`a34f807a4`（Tradewheel 8 条结果）误推到 `main`，loop 仍停在 `4211fd919`，Muse 审 loop 看不到。按操作方指示**不 revert main**（无 workflows、Pages 走 gh-pages，线上未受影响，回滚只增噪音）；本轮把 `archive/tradewheel-silk-buyers-2026-12-04.md` 补进 **loop**（内容＝含第六节字段的版本），并从本版起固定：**回执/审计/STATUS 只进 loop，只有站点代码进 main**。
+- **SMTP 定性（两处同结论）**：操作方在 `192.168.1.15` 用 `TcpClient` 连 `gmail-smtp-in.l.google.com:25`，TCP 可连但读 banner 直接超时，与本机一致；此前「.15 实测三条全通」只是 `Test-NetConnection` 的端口可达被中间设备代答，**该结论作废**。SMTP 握手在当前网络不可建立 → **全部邮箱一律记「未验证」**，不再投入时间。archive §7 已加更正段。
+- **8 条实际产出（如实，不凑数）**：**1 条走到公司＋公开邮箱**（MMT Silks / Ramanagaram，`mmtsilks@gmail.com`，未验证）；**3 条具名或近似主体**（A.K.SILKS→S.A.K. Silks 差一个 "S."；Mujeeb→M R Silk International 属推断；Heather Zentrich→Steppin' Back Homestead 仅领域相邻）；**4 条查不到**（#1/#2/#3/#8）。**实际可打≈0**：唯一有邮箱的一条还是同行，不是终端客户。
+- **MMT Silks 定性**：其自身制造/出口 20/22D 生丝，求购 20/22D 4A 属**同行调货/补规格**；若触达，话术定位「互补规格 / 产能调剂」，不按新客户开发写。
+- **结构性卡点**：Tradewheel 将 Company Name / Contact Number 置于 "Register To Contact"，6/8 在公开层面不可解（页面设计，非搜索能力）；池子最新帖 2026-07-01、其余 2024 年 → 按冷线索处理，先确认是否仍在采购。
+- **红线**：未发信、未注册账号、未改站、未碰 `sendable.json`/12-07 排期、未把未验证写成已验证。
+
 ## v48 — INBOX v21 已由 REVIEW v25 关闭；4 项记录补交 + ChatGPT-Bing 通道诊断（2026-12-04 02:4x CST）
 
 - **REVIEW v25 = PASS + INBOX v21 关闭**（Muse 亲核 v46/v47 + 3 JSON + 3 截图）。无可再测平台。
