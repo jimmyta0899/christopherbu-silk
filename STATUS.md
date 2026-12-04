@@ -652,3 +652,14 @@ automation 的 v16 已完整交付 INBOX v10 两任务，结论与主会话独�
 - 当前任务：INBOX v1（拉取 GSC + GA4 数据），待执行。
 - 还差什么：无。
 - 是否卡住：否。
+
+## v49 — INBOX v22 首轮：FB 无登录态，四个发现通道全阻断；0 线索 / 0 验证邮箱（2026-12-04 08:50）
+
+- **实测 FB**：headless chromium 全新 profile 访问 `facebook.com/groups/` → 落到 `/groups/discover/`，首屏 `Log In`、DOM 有 `input[name=email]`；`groups/357043894648` → "This content isn't available right now"。Cookie 仅 `datr`/`sb`/`wd`，**无 `c_user`/`xs`**。结论：**无登录态**，未输入任何凭据。
+- **替代通道（INBOX §14）逐条实测**：DuckDuckGo HTML 人机验证；Bing 忽略 `site:` 返回无关结果；Mojeek 403；Google 返回 `SG_REL` 不可用页。公开帖补位同样不可用 → 帖子 0 条，不编造。
+- **计数**：公司→官网→人 跑 0 家；线索 0 条；验证通过邮箱 0 个。第 2–3 步无输入，如实记"还没开始"。
+- **验证工具**：环境变量 HUNTER/NEVERBOUNCE/ZEROBOUNCE/SMTP **0 命中**；免费额度需注册账号，本运行时无法开通且不得用 Jimmy 凭据。拒绝用 MX 结果冒充 deliverable。
+- **现有清单**：原件 `silk-assets-2026-12-02.zip` 已按 Muse 处置从公开分支移除，`loop-assets/input` 不存在；全盘搜 `sendable*.json` **0 命中** → 语法与黑名单排查无法执行，未读取未修改任何队列文件。
+- **交付**：`archive/fb-group-leads-2026-12-04.md`（阻断证据 + 3 版供应帖草稿，全部标"规则未读、不可发帖"）。
+- **解锁**：① FB 登录会话（复用本机 profile，只读）或 ② 验证 API key，任一即可推进；两者皆无时需 Muse 改派持登录态方跑第 1 步。
+- **红线**：未发邮件、未改发送日程、未碰队列、未编造邮箱/姓名/职位/"已验证"。
