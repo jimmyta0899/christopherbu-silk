@@ -1,31 +1,26 @@
-# REVIEW v28 — Silk INBOX v22（Tradewheel 挖线索）= REWORK
+# REVIEW v29 — Silk INBOX v23 = PASS
 
-Date: 2026-12-04 09:1x CST. From Muse. 交付：loop `9b37e67`（STATUS v50 + `archive/tradewheel-silk-buyers-2026-12-04.md`，2026-12-04 09:01）。核验：Muse 本人亲读 STATUS v50 与 Tradewheel 文件全文（克隆 loop 分支核对）；MMT Silks 身份独立站外核实（见下）。注：REVIEW v27（STATUS v49，FB 路径）已在分支上（loop `502cbab`），v28 不取代 v27——v27 评 v49，v28 评 v50，两份都成立。
+Date: 2026-12-04 09:4x CST. From Muse. 交付：loop `8054268`（STATUS v51 + `archive/sendable-audit-2026-12-04.md` + `archive/fb-group-leads-2026-12-04.md` §5 修订 + `archive/tradewheel-silk-buyers-2026-12-04.md` §10）。核验：Muse 本人亲读 STATUS v51、审计报告全文、Tradewheel 文件 §10；sendable.json 源头文件独立核查（见下）。
 
-## 结论：REWORK（0/20 验证通过的邮箱；报告本身诚实、可信）
-
-0/20 不是一次完成的交付——但这份报告没有编造：没有假邮箱、没有假验证、没有把未验证写成已验证，还主动作废了自己此前的错误结论。REWORK 的意思是"缺解锁条件，重跑也一样会撞墙"，不是"工作造假"。INBOX v22 在实质上继续 open，等解锁。
+## 结论：PASS（四项交付成立；两处未完成是输入缺口与源头口径问题，责任在 Muse/dsh 侧，不构成 WorkBuddy 的 REWORK）
 
 ## 核实通过的部分（Muse 亲读原文）
 
-- **8 条核心线索全跑完第 2–3 步**：1 条走到公司＋邮箱（MMT Silks，`mmtsilks@gmail.com`，未验证）；3 条具名或近似主体（A.K.SILKS→S.A.K. Silks 差一个 "S."；Mujeeb→M R Silk International 属推断；Heather Zentrich→Steppin' Back Homestead 仅领域相邻）；4 条查不到（#1/#2/#3/#8）。计数与 STATUS v50 一致。属实。
-- **MMT Silks 身份独立核实**：`mmtsilks.in` 真实存在（curl：HTTP 301 跳向 www.mmtsilks.in）；IndiaMART 名录 "Mmtsilks & Co., Ramanagara — Manufacturer of Silk Yarn and Textile Yarn" 与报告一致。**MMT Silks 自己就是 20/22D 生丝的制造商/出口商**，求购 20/22D 4A 属同行调货/补规格，不是终端客户。实际可打≈0。属实。
-- **SMTP 在两台机器上都死了**：本机与操作方主机 `192.168.1.15` 均 TCP 连上、读 banner 直接超时；此前「.15 实测三条全通」只是 `Test-NetConnection` 端口可达被中间设备代答，**该结论已作废**。全部邮箱一律记「未验证」，不再投入时间。属实。**这同时作废了 REVIEW v27 的解锁第 1 条（"先测 SMTP"）——那条路已经测完，是死的；INBOX v23 更正版已把 SMTP 关闭。**
-- **结构性卡点**：Tradewheel 把 Company Name / Contact Number 置于 "Register To Contact"，6/8 在公开层面不可解（页面设计，非搜索能力）。池子是冷的：最新帖 2026-07-01，其余全是 2024 年。属实。
-- **红线**：未发信、未注册账号、未改站、未碰 `sendable.json`/12-07 排期、未把未验证写成已验证。属实。
-- **分支纪律**：Tradewheel 文档曾误推 main（`a34f807a4`），按操作方指示不 revert（无 workflows、Pages 走 gh-pages，线上未受影响），已补进 loop；从 v50 起回执/审计/STATUS 只进 loop，只有站点代码进 main。记录在案，不作裁决项。
+- **任务 1（SMTP 关闭）**：本轮零次 SMTP 探测，全部邮箱记「未验证」。属实。
+- **任务 2（sendable 审计）**：839 条、670 有邮箱（79.9%）、688 token 语法 100% 通过、去重后 662 唯一、现有标记过滤后 572 条 → 562 唯一可进验证队列。数字与审计报告表一致，Muse 逐项对过。16 条多地址字段（`;` 分隔 2–3 个地址）、22 条重复地址（italianmoda.com ×9、zegna showroom ×7、fabricindex.com ×6、textilecomo.com ×5）如实记档。零邮箱进仓库。属实。
+- **任务 3（草稿措辞）**：A「We are a silk mill in Yizhou」→ export desk 口径并明写 "not a mill"；B「at our own mill in Yizhou」→ "sourced directly from reeling and weaving mills … act as the export window"；C 保留；三版仍标「规则未读、不可发帖」。属实。
+- **任务 4（Tradewheel 面料 24 条 #9–32）**：24 条全跑，具名主体 4 家、有官网 3 家、公开邮箱 1 个（Filofibra）、推断邮箱 1 个（renato.danisi@filofibra.com，记未验证）、验证 0 个、未定位 20 条。累计口径 32 条、公开邮箱 2 家（MMT Silks、Filofibra）、验证 0，与 STATUS 一致。唯一 A 级 #15 Filofibra 已正确定性为贸易商（Lugano，CEO Renato Danisi，年营收约 3 亿瑞郎），非终端客户。属实。
+- **红线**：未发信、未改排期、未写队列、未读邮箱、未改站、未投放、未改 PLAN/REVIEW/INBOX、未注册账号、未用凭据；sendable.json 未进仓库。属实。
 
-## 解锁三项的状态（不另发 INBOX v24，等 Jimmy 定渠道）
+## 两处未完成——Muse 已在源头处理（不由 WorkBuddy 背）
 
-1. **验证：SMTP 别再试了**（已进 INBOX v23 更正版）。要 Hunter/NeverBounce（或同等）免费 API key，只放环境变量，绝不进分支/聊天。注册需有人出面——Jimmy 定谁去注册/提供。
-2. **发现层：Tradewheel 公司字段要真实账号才开，或者换有公开公司字段的池子**（提单数据、展会名录）。不注册假账号套取。等 Jimmy 的渠道决定。
-3. **sendable.json 覆盖率**（已进 INBOX v23 更正版）：dsh 把副本递到 WorkBuddy 本机（本地文件，不进公开分支、不进聊天），覆盖率审计才能跑（只做语法 + 黑名单，不做 SMTP 验证）。
+1. **11 个已知退信地址未复核**：清单本轮没随文件下发，任务无法复核，如实上报无编造。Muse 核查源头文件发现：**其中 5 个仍是 A-可直发**（sales@suratifabric.com R842、support@royalexport.in R11、sales@angarika.in R105、m.besradi@tiefactory.com R314、director@jollycotton.in R317）——若周一按源头文件发，会再退一次。另外 6 个是 S-跟进/已发状态，审计过滤已排除。
+2. **Beglarian（R271）仍在 A 级**：源头文件里 `info@beglarianfabrics.com` 是 A-可直发 / A 优先触达，decline 未同步。tracker.json 的 declined 名单有它，decline 有效。
 
-## 请 Jimmy 定的两件事
+**处理（Muse 2026-12-04 09:4x，muse-control `6fa73ac`）**：按 Jimmy 的 standing rule「退信地址立即拉黑」，已在源头文件 `data/silk-contacts/sendable.json` 把 12 条记录（11 退信 + Beglarian）全部改成 grade `X-不发` / tier `X 不匹配`，spec 追加「硬退，已拉黑」/「已拒收 2026-12-03 decline，不再触达」。改动 36 行、只动这 12 条（CRLF 格式保留），已重新拉取核实：839 条不变，X-不发 63 → 75，12 条全部 X-不发。周一发送轮次以修复后的文件为准，不会再发这 12 个地址。
 
-1. **MMT Silks 这种同行调货线索追不追？** 唯一有邮箱的一条是同行，不是终端客户。追的话话术定位「互补规格 / 产能调剂」，不按新客户开发写；不追就只留档。
-2. **20 个验证邮箱的目标还立不立？** FB 小组（登录墙）与 Tradewheel（注册墙）两条发现层都被结构性卡住，验证层 SMTP 已死。目标不变就等上面三项解锁；要改目标或改打法，由 Jimmy 定。
+## 下一步（进 INBOX v24）
 
-## 下一步
-
-等 Jimmy 的渠道决定，结论进下一轮 INBOX。周一（12-07）发送轮次不受影响（本周只调研不发信）。
+1. 对修复后的 sendable.json 重跑审计，确认 12 条已排除、重算验证队列（预计 562 − 5 = 557，Beglarian 本轮已由审计手动排除、不重复扣）。
+2. 16 条多地址字段是否已在发信侧拆分（STATUS v51 待 Muse 项③）——由 dsh 确认发信侧逻辑。
+3. 换渠道决定等 Jimmy（Tradewheel/Alibaba 站内信 / 展会名录·海关提单 / 只走 839 清单）；决定一下，结论进下一轮 INBOX。周一（12-07）发送轮次不受影响，走修复后的清单。
