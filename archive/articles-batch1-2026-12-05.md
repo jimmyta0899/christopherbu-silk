@@ -38,7 +38,7 @@ Four questions do most of the work:
 3. Which properties were assessed, and by whom?
 4. Does the certificate travel with the shipment, or is it issued on request afterward?
 
-We provide grading certificates and inspection reports per lot, on request. We do not describe the internal testing methods of the mills we work with as if they were our own laboratory results. If your quality team needs a particular test protocol, state it in the RFQ and we will confirm in writing whether it can be met before you commit to a order.
+We provide grading certificates and inspection reports per lot, on request. We do not describe the internal testing methods of the mills we work with as if they were our own laboratory results. If your quality team needs a particular test protocol, state it in the RFQ and we will confirm in writing whether it can be met before you commit to an order.
 
 ### Where the rest of the specification sits
 
@@ -64,7 +64,7 @@ Five variables get fixed before we quote: grade (4A, 5A or 6A), finished momme (
 
 ### Momme is a finished-fabric weight
 
-One momme equals 4.34 g/m², measured on finished fabric. That qualifier is not decorative. Degumming removes 22 to 28% of the weight of the greige fabric, so a 22 momme greige cloth finishes at roughly 16 to 17 momme. If your tech pack says "22 momme" and the mill reads it as greige, the fabric that arrives will not be the fabric you drew.
+One momme equals 4.34 g/m², measured on finished fabric. That qualifier is not decorative. Degumming removes 22 to 28% of the weight of the greige fabric, so a 22 momme greige cloth finishes at roughly 16 to 17 momme. If your tech pack says "22 momme" and the mills we work with read it as greige, the fabric that arrives will not be the fabric you drew.
 
 So the first line of any momme conversation is: finished or greige? We quote finished momme. When we state 16, 19 or 22 momme for Dupioni, those are finished values, with 22 as the top of that band.
 
@@ -193,7 +193,7 @@ Five variables are fixed at the start of every order: grade (4A, 5A or 6A), fini
 
 ### The two widths we quote
 
-We supply 114 cm and 140 cm. Two constructions are restricted: Habotai comes only at 114 cm, and Stretch Satin comes only at 140 cm. Charmeuse, Crepe de Chine, Georgette, Satin, Crepe-backed satins and the other constructions in our range are available at either width, subject to the written quotation.
+We supply 114 cm and 140 cm. Two constructions are restricted: Habotai comes only at 114 cm, and Stretch Satin comes only at 140 cm. Charmeuse, Crepe de Chine, Georgette, Satin and the other constructions in our range are available at either width, subject to the written quotation.
 
 That restriction is not negotiable by asking for it. If your program calls for Habotai at 140 cm, the design has to change, not the order. Catching this before sampling is worth more than any price discussion later.
 

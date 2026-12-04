@@ -1,5 +1,13 @@
 # STATUS
 
+## v56 — INBOX v28 复检：10 篇草稿在 loop，修正 3 处措辞（2026-12-05 05:0x CST）
+
+- 复检 `archive/articles-batch1-2026-12-05.md`：10 篇齐全，词数 622–739（10/10 落 600–900）；CTA、样品政策、关键词、数字来源各 10/10；标题与 INBOX v28 采纳版逐字一致。
+- 数字 token 全部落在 INBOX v28 实数表内；无价格、无实验室数据、无缩水率/色牢度、无 15–25 working days 以外交期、无 Guangxi。
+- 修正 3 处：①第1篇 `a order` → `an order`；②第2篇单数 `the mill reads it` → `the mills we work with read it`（单数 mill 违「生产方一律 mills we work with」）；③第5篇删除实数表外产品 `Crepe-backed satins`。
+- 任务 2 四项维持 v55 的只读结论，本轮不重复改文件、不改数据。
+- 未改站、未发信、未发布、未注册；第二批未开写，等 REVIEW v32。
+
 ## v55 — INBOX v28 任务1 交付：第一批 10 篇英文草稿（全闸自检 PASS）；任务2 v27 只读核对完成（发现 48 池 country 4 处错位）（2026-12-05 04:0x CST）
 
 **进场**：fetch + ff `e09646ecb` → `6ce58d3ef`（Muse 裁决五平台 + INBOX v28）。按要求直接执行，未再问 Jimmy。
