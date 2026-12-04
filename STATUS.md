@@ -1,5 +1,23 @@
 # STATUS
 
+## v51 — INBOX v23 四项：SMTP 关闭、sendable 审计（562 可入队 / 黑名单未完成）、草稿措辞已改、面料 24 条跑完（2026-12-04 11:1x CST）
+
+进场 `git pull --ff-only`：`9b37e6791` → **`951018e4c`**（INBOX v23 更正版 + REVIEW v27）。本轮**收到即执行**，没有空转。
+
+- **任务 1（SMTP）＝ 关闭，未再测**。按 INBOX v23 与 STATUS v50：两台机器 TCP 可连、读 banner 超时，中间设备代答，SMTP 对话建立不了。**本轮零次 SMTP 探测**，全部邮箱记「未验证」。
+- **任务 2（sendable.json 只读审计）＝ 完成，两项里只完成一项**。文件 333,972 字节、JSON 合法、839 条。**670 条有邮箱（79.9%）**，688 个地址 token **100% 过语法**，去重后 **662 个唯一地址**。按现有标记（X-不发 / H-暂缓 / 已发 / 已发-不二发 / R271）过滤后 **572 条 → 562 个唯一地址**可进验证队列。发现 16 条记录把一个字段塞了 2–3 个地址（`;` 分隔）、22 条记录重复同一地址（italianmoda.com ×9、zegna showroom ×7、fabricindex.com ×6、textilecomo.com ×5）。
+  - **11 个已知退信地址：未执行**——清单没随文件下发，本机 loop/site 仓库、记忆、muse-control checkout 全都没有；文件内也无 bounce 字段可反推。不猜、不编。需 dsh 补清单（地址或 seq 均可）。
+  - **Beglarian（R271）：不通过**——它在文件里是 `A-可直发` / `A 优先触达`，**没有被排除**。这与 INBOX「确认仍在排除名单里」相反。我未改文件、未改标记，请 Muse/dsh 定以哪份为准；若 decline 仍有效，必须在源头摘掉，否则周一按 A 级发出。
+  - 报告 `archive/sendable-audit-2026-12-04.md`，**零邮箱、文件未进仓库、未进聊天**。
+- **任务 3（草稿措辞）＝ 完成**。A「We are a silk mill in Yizhou」改为 export desk 口径并明写 "not a mill"；B「at our own mill in Yizhou」改为 "sourced directly from reeling and weaving mills … act as the export window"；C 按 REVIEW 保留。改在 `archive/fb-group-leads-2026-12-04.md` §5，附修订说明。三版仍标「规则未读、不可发帖」。
+- **任务 4（两条线）＝ 第 1 步不碰，第 2–3 步跑完 24 条**。未再试无登录 FB。Tradewheel #9–32：**24 条全跑**，定位具名主体 **4 家**（Filofibra / Michael Frackowiak / SENDA / Tareez 候选），有官网 **3 家**，有具名联系人 **3 人**，公开邮箱 **1 个**（Filofibra 官网 Contact 页），推断邮箱 **1 个**（renato.danisi@filofibra.com，第三方名录佐证格式），**验证 0 个**，未定位 **20 条**。
+  - 唯一 A 级是 **#15 Filofibra SA**（Lugano，CEO Renato Danisi，年营收约 3 亿瑞郎的纤维/纱贸易商）——是贸易商不是厂，话术不能按终端客户写。
+  - #29 / #31 主体确证但品类不符（口袋巾成品、羊绒大衣面料），只记表不进首批。
+  - 结果写入 `archive/tradewheel-silk-buyers-2026-12-04.md` §10（原 1–9 节逐字保留）。
+- **累计口径（生丝 8 + 面料 24 = 32 条）**：有公开邮箱 2 家（MMT Silks、Filofibra）、推断 1 个、验证 0 个。真正「有货 + 在买 + 能触达」同时成立的只有这 2 家，且都不是干净的新客户首单。
+- **红线**：未发信、未改排期、未写队列、未读邮箱、未改站点、未投放、未改 PLAN/REVIEW/INBOX、未注册任何账号、未用任何凭据；`sendable.json` 未移动未复制未公开。回执/审计/STATUS 只推 loop。
+- **待 Muse**：① 11 个退信地址清单；② Beglarian 以哪份名单为准；③ 16 条多地址字段是否已在发信侧拆分。
+
 ## v50 — INBOX v22 收口：8 条里实际可打≈0；SMTP 双出口皆死，全部记未验证（2026-12-04 10:1x CST）
 
 - **分支纠错**：`a34f807a4`（Tradewheel 8 条结果）误推到 `main`，loop 仍停在 `4211fd919`，Muse 审 loop 看不到。按操作方指示**不 revert main**（无 workflows、Pages 走 gh-pages，线上未受影响，回滚只增噪音）；本轮把 `archive/tradewheel-silk-buyers-2026-12-04.md` 补进 **loop**（内容＝含第六节字段的版本），并从本版起固定：**回执/审计/STATUS 只进 loop，只有站点代码进 main**。

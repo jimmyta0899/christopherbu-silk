@@ -173,3 +173,65 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File <脚本路径> -Addresse
 - 未编造公司名、人名、职位、邮箱：查不到即写「未查到」，疑似即标 C 并写明依据。
 - 价格/产地/认证口径未变（无单价、无 Hermès/LV、GOTS 只对特定线带证书范围编号、产地只宜州）。
 - 本轮净产出：**1 条可发信线索（MMT Silks，邮箱未验证）＋2 条具名主体（A.K.SILKS、Mujeeb）＋1 条美国丝绵个体**；8 条中 0 条通过 SMTP 验证。
+
+---
+
+## 十、INBOX v23 任务 4：坯绸/面料买家 #9–32 第 2–3 步（2026-12-04 11:0x CST）
+
+> 范围：第二节「坯绸 / 面料采购」#9–25 与第三节「成品 / 深加工」#26–32，共 24 条。方法：姓名 + 国家 + 需求关键词做公开反查 → 命中主体后找 Contact/About/Team → 有官网邮箱的照格式推断，无参照的写「无法推断」。**SMTP 不可用，所有邮箱一律「未验证」，不进队列。**
+
+### 10.1 汇总（先给数）
+
+| 指标 | 实测 |
+|---|---|
+| 跑了几条 | **24**（#9–32 全覆盖） |
+| 定位到具名主体 | **4**（#15 Filofibra、#29 Michael Frackowiak、#31 SENDA、#11 Tareez 为候选） |
+| 有可核实官网 | **3**（filofibra.com、michaelfrackowiak.com、tareezfashion.com） |
+| 有具名联系人/职位 | **3**（Renato Danisi / CEO；Michael Frackowiak / 主理人；Afshaan Sheikh / 创始人） |
+| 拿到公开邮箱 | **1 家 1 个**（Filofibra 官网 Contact 页） |
+| 推断出邮箱 | **1 个**（Renato Danisi，格式有第三方名录佐证，未验证） |
+| 通过验证 | **0**（SMTP 已关闭，不测） |
+| 未定位 | **20** |
+
+### 10.2 逐条结果
+
+登记口径：**A** = 官网 + 公开邮箱双确认；**B** = 主体确证但无邮箱；**C** = 疑似主体（名称/身份未确认）；**D** = 未查到。
+
+| # | 买家 | 国家 | 公司（等级） | 联系人 / 职位 | 邮箱 | 来源 |
+|---|---|---|---|---|---|---|
+| 9 | Vamshi Krishna | 印度 | 未查到（D） | — | — | 公开搜索只命中同名「Sri Vamshi Krishna Industries」（Nizamabad，大米出口，Panjiva/ImportGenius 提单可证）与 Dharmavaram 的「Vamsi Krishna Silks」（纱丽零售，涉 2014 年刑案文书）。两者都与「luxury clothing line 买 19–22mm 坯绸」不符，不指认。 |
+| 10 | Doina Onofrei | 摩尔多瓦 | 未查到（D） | — | — | Tradewheel 侧标 Email Verified，但姓名公开检索无商业主体（命中的是摩尔多瓦已故歌手 Doina Aldea-Teodorovici 与一家家具公司 Doina Studio BK）。 |
+| 11 | Afshan Sheikh | 巴基斯坦 | **Tareez（C）**，tareezfashion.com | Afshaan Sheikh / 创始人 | 未查到（About 页无邮箱） | 名字差一个 a（Afshan vs Afshaan）；品牌 2005 年创立、巴基斯坦、做南亚手工服饰，需求（8–16 momme、3000–5000 m/色）与其体量不匹配，仅列候选。 |
+| 12 | Kanishka | 阿联酋 | 未查到（D） | — | — | 检索命中的 Kanishka Silks / Kanishka Collections 均为印度出口商（成衣、内衣），非阿联酋买方。 |
+| 13 | Abdullah Karayaka | 土耳其 | 未查到（D） | — | — | Tradewheel 土耳其买家目录确认其 2025-04-04 发帖「14 momme / 140 cm / 6A / 120 gsm」，但无公司线索；同名检索命中的是 Kara Fiber 的 Abdullah Kara，非同一人。 |
+| 14 | Hena Abbasi | 印度 | 未查到（D） | — | — | 目录页确认原文（10,000 m、8–10mm、44"、目标 $4.2/m），无主体。 |
+| 15 | Danisi Renato | 瑞士 | **Filofibra SA（A）**，Lugano，filofibra.com | **Renato Danisi / CEO**（Kompass、维基德文条目双证） | 公开：`filofibra@filofibra.com`（官网 Contact 页）；推断：`renato.danisi@filofibra.com`（第三方名录 soopage 列出，未验证） | 官网 Contact：Riva Caccia 1/A, 6900 Lugano；Tel +41 91 985 78 11。公司 1967 年成立、家族企业、年营收约 3 亿瑞郎、年贸易量 7.5 万吨纤维 + 2.5 万吨纱。**注意：这是纤维/纱贸易商，不是织造厂**——他既买也卖，可能是同行/竞争对手，也可能是互补货源，话术不能按「终端客户」写。 |
+| 16 | Morante Borja | 西班牙 | 未查到（D） | — | — | 目录确认西班牙、43/44"、16/19/22/25/30、bedding 用途，无主体。 |
+| 17 | Carpio Martinez Estanislao | 西班牙/EU | 未查到（D） | — | — | 帖子自述「we are manufacturer」，要 non-woven raw silk + 全套证书；姓名检索零商业命中（命中的是秘鲁/西班牙的无关同名或相似名）。 |
+| 18 | Parvez Khatri | 印度 | 未查到（D） | — | — | 同名命中 Parvez Textiles（手织地毯）、Parvez Garments（针织短裤）、Parvez Embroidery Karkhana（刺绣代工），均非丝绸面料采购方，不指认。 |
+| 19 | Deivid Cunha | 巴西 | 未查到（D） | — | — | 检索无商业主体；「210 density for tie」需求本身也偏成品领带用料。 |
+| 20 | Satya Vijayan | 马来西亚 | 未查到（D） | — | — | 目录确认 2026-10-28 发帖（10mm georgette + 金线 + 银 Lurex、114 cm），姓名检索全为无关同名。 |
+| 21 | Maryam | 尼日利亚 | 未查到（D） | — | — | 只有名，无姓、无公司，不可唯一化。 |
+| 22 | rahul | 印度 | 未查到（D） | — | — | 只有名；该帖同时在目录里以「Yupeng Guo（德国）」出现，署名不一致，按不可靠处理。 |
+| 23 | Imran Ali | 阿联酋 | 未查到（D） | — | — | 目录确认国家与 2026-04-25 日期（jacquard / high-end silk，bulk），姓名过于常见。 |
+| 24 | Annie Le | 美国 | 未查到（D） | — | — | 同名检索命中的是 Gucci Greater China 的 merchandising 高管与一位加州个人进口记录，均无法与「每月采购 100% silk」对应。 |
+| 25 | VIRGIE TODOR | 澳大利亚 | 未查到（D） | — | — | 目录确认 2026-05-07 发帖（要 variety/spec/价格/MOQ），姓名检索零商业命中。 |
+| 26 | Mansoor Al-Ketbi | 阿联酋 | 未查到（D）；**品类不匹配** | — | — | 要 3 套 19mm 睡衣（成品）。同名公开人物是阿布扎比投资局 COO，与本帖无关，不指认。 |
+| 27 | Marvin | — | 未查到（D）；品类不匹配 | — | — | 只有名，2 套睡衣。 |
+| 28 | Deborah | — | 未查到（D）；品类不匹配 | — | — | 只有名，slip/眼罩。 |
+| 29 | Mike Frackowiak | 英国 | **Michael Frackowiak（B）**，michaelfrackowiak.com；早年为 Men's Finest Pocket Square（利物浦） | Michael Frackowiak / 主理人、裁缝 | 未查到（站内只有预约表单，无公开邮箱） | 2015 年 Midlands Traveller 专访 + LinkedIn 文章 + 现官网三处一致。**品类不匹配**：他要 50 件定制印花口袋巾（成品），不是坯绸。 |
+| 30 | Amy Borg | — | 未查到（D） | — | — | 只要 charmeuse 色卡本，无公司线索。 |
+| 31 | Can Irzik | 土耳其 | **SENDA（B）**，伊斯坦布尔 | **Can Irzık / Founder & Managing Partner** | 未查到（未找到官网/公开邮箱） | 帖子正文自述「design-led apparel manufacturing and sourcing platform based in Istanbul」；Tradewheel 侧 Email Verified、Member since Oct 2026、Trust 88。**品类偏外**：找 450gsm 羊绒/羊绒混纺大衣面料，丝绸只占混纺一角。 |
+| 32 | Donna Felix-Francis | 圣卢西亚 | 未查到（D） | — | — | 目录确认 2026-04-26 发帖（定制规格、大批量、要成本价），姓名检索零商业命中。 |
+
+### 10.3 逐条依据里值得记的三件事
+
+1. **#15 是这批里唯一「官网 + 公开邮箱」双确认的**，但它是**贸易商**（纤维/纱），不是终端织造厂。3 亿瑞郎体量、7.5 万吨/年，谈判地位与我们不对等；如果触达，定位应是「中国宜州产区的稳定供货方」，而不是「求订单的供应商」。
+2. **#29 / #31 主体确证但需求不在我们的品类**（口袋巾成品、羊绒大衣面料）。记进表是为了不重复劳动，不建议进首批触达名单。
+3. **20 条 D 不是搜索没做，是 Tradewheel 的结构决定的**：Company Name / Contact Number 一律 "Register To Contact"，姓名栏又多为真名或个人名。同一批里能反查到主体的 4 条，全部是「姓名恰好等于公司名」或「帖子正文自报公司」（#31）。要继续提高命中，只能换有公司字段的池子或走站内信——两条都需 Jimmy 点头（红线：换渠道未授权）。
+
+### 10.4 与 #1–8 的合并口径
+
+- 生丝 8 条 + 面料 24 条 = **32 条**；有公开邮箱的主体累计 **2 家**（MMT Silks、Filofibra），推断邮箱 1 个（Renato Danisi），**验证通过 0 个**。
+- 真正符合「我们有货、他在买、且能触达」三条同时成立的，目前只有 **Filofibra**（面料）与 **MMT Silks**（生丝，且是同行调货）——两条都不是干净的「新客户首单」。
+- 剩余 30 条要么主体不明，要么品类不符，不建议在 12-07 轮次里占发送额度。

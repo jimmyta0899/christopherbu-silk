@@ -82,15 +82,15 @@
 
 ### A. 采购 / sourcing 类小组
 
-> **Title:** Mulberry raw silk, dupion & noil — mill-direct from Yizhou, Guangxi (spec sheet on request)
+> **Title:** Mulberry raw silk, dupion & noil — sourced direct from Yizhou mills, Guangxi (spec sheet on request)
 >
-> We are a silk mill in Yizhou, Guangxi, China, producing mulberry raw silk yarn (20/22D and other counts), dupion and silk noil for weavers and garment makers. GOTS-certified lines are available for specific products only; certificate scope and number are issued with the quotation. If you are comparing suppliers for an upcoming order, DM me for the specification sheet and MOQ.
+> We are the export desk for silk mills in Yizhou, Guangxi, China, supplying mulberry raw silk yarn (20/22D and other counts), dupion and silk noil to weavers and garment makers. We are an exporter, not a mill: the reeling and weaving is done by our partner mills in the Yizhou district, and we handle specification, grading and export. GOTS-certified lines are available for specific products only; certificate scope and number are issued with the quotation. If you are comparing suppliers for an upcoming order, DM me for the specification sheet and MOQ.
 
 ### B. 制造 / OEM / 服装厂类小组
 
-> **Title:** Silk fabric & yarn for garment production — mill in Guangxi, OEM/wholesale enquiries welcome
+> **Title:** Silk fabric & yarn for garment production — sourced from Yizhou mills, Guangxi; OEM/wholesale enquiries welcome
 >
-> We produce mulberry silk yarn, dupion and silk noil at our own mill in Yizhou, Guangxi. We work with garment makers on specification-led orders: count, width, finish and packing agreed before production. GOTS applies only to designated product lines, and the certificate scope travels with the quotation. DM me for the spec sheet and MOQ; no prices posted here.
+> We supply mulberry silk yarn, dupion and silk noil sourced directly from reeling and weaving mills in Yizhou, Guangxi, and act as the export window for those mills. We work with garment makers on specification-led orders: count, width, finish and packing agreed before production. GOTS applies only to designated product lines, and the certificate scope travels with the quotation. DM me for the spec sheet and MOQ; no prices posted here.
 
 ### C. 批发 / 面料零售类小组
 
@@ -99,6 +99,8 @@
 > Mill-direct silk from Yizhou, Guangxi: dupion, silk noil and mulberry raw silk yarn, supplied by the roll or by weight. Swatch cards and specification sheets available on request; GOTS-certified lines are limited to specific products, with certificate scope confirmed per quotation. If you stock silk, DM me for the catalog and MOQ.
 
 三版都守住：不报单价、不称供 Hermès/LV、GOTS 只对指定产品线且证书范围随报价、产地只写宜州。
+
+**措辞修订（2026-12-04，按 REVIEW v27 §1 / INBOX v23 任务 3）**：A、B 两版原来写 "We are a silk mill in Yizhou" / "at our own mill in Yizhou"，与 §0.1 身份口径冲突——Qingshanyimu 是宜州丝绸业务的出口主体，不是工厂。已改为出口主体口径（export desk / export window，明写 "not a mill"、货源来自宜州合作工厂）。C 版 "Mill-direct silk from Yizhou" 按 REVIEW 明文保留（指货源直出，不称自己是厂）。三版仍标：规则未读、不可发帖。
 
 ---
 
