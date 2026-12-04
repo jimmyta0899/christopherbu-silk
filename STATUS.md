@@ -1,5 +1,37 @@
 # STATUS
 
+## v55 — INBOX v28 任务1 交付：第一批 10 篇英文草稿（全闸自检 PASS）；任务2 v27 只读核对完成（发现 48 池 country 4 处错位）（2026-12-05 04:0x CST）
+
+**进场**：fetch + ff `e09646ecb` → `6ce58d3ef`（Muse 裁决五平台 + INBOX v28）。按要求直接执行，未再问 Jimmy。
+
+### 任务 1 — 第一批 10 篇草稿（已交付，待 Muse REVIEW）
+- 文件：`archive/articles-batch1-2026-12-05.md`。10 篇各一节，逐字采用 INBOX v28 采纳版标题（含 `&`、第5篇破折号、第2/4/10 篇改数后的标题），文末关键词逐字一致，每篇附「数字来源」小节。
+- **硬闸自检全部 PASS**：
+  - 词数双口径：含小标题 624–745 词、纯正文 601–716 词，10/10 全落 600–900（最严口径第十篇 601，卡线但过）。
+  - 数字零越界：正文数字 token 仅限 INBOX v28 实数表（4.34 / 22–28% / 15–25 / 114·140 / 各 momme 段 / 94:6 / 60kg / 5002 / 30·70 / 50m / 100% / 等级 4A·5A·6A / 20·22D / 13·19D）。第4篇初稿曾写「30 to 40 momme」（客户越界询问语境），已删除该数字，避免实数表外任何数出现。
+  - 英文美式：初稿 4 处 `metre`（square metre / per metre）已全改 `meter`；无其余英式拼写命中。
+  - 统一样品政策与 CTA：10/10 逐字一致（第4篇初稿 `availability are` 已修为 `is`）。
+  - 口径：产地只写 Yizhou；自称 export desk；生产方一律 `mills we work with`；无工厂名、无 Guangxi、无价格、无实验室数据、无缩水率/色牢度、无交期天数（除给定 15–25 working days）。
+  - 每篇第一段锁定五项（等级/成品 momme/幅宽/颜色路线/数量）；结尾统一 `request a written quotation` + 书面报价口径。
+- 未改站、未上 main/gh-pages、未发 LinkedIn/Reddit/Quora、未排期。第二批（11–20）未开写，等 REVIEW v32。
+
+### 任务 2 — v27 未领取项（只读核对，不改任何文件）
+数据来自本机 dsh 侧：`_courier/sendable.json`（333968B / md5 f86421a6… = 47池同源最新版）、`_courier/pool-a-48.txt`、`pool-a-47.txt`、`_muse_control/data/silk-contacts/CLEAN-MASTER.csv`。sendable 839 条。
+
+- **任务1（48池 11–48 行）**：38 行 grade 全为 `A-可直发`、0 例外；48 个首邮箱 48 个唯一、0 重复。**但发现 48 池 country 列 4 处错位**（见任务3）。48 池是旧版（02:22，md5 453ea30…）；47 池是更正版（02:47，md5 f86421a…）。
+- **任务2（R339 剔除）**：R339 `grade=X-不发` / `tier=X 不匹配` / 邮箱 `inquiry@fibre2fashion.com` 平台转发——已确认剔除。X-不发计数 **75→76**（现 76）✓；总数 **839 不变** ✓；47 池第 8 行已是 **R348 Camelot Fabrics**（`A-可直发`）✓。
+- **任务3（email_status + country 抽查 R355/R631/R424/R426/R428）**：
+  - email_status：5 行在 sendable 与 CLEAN-MASTER 中均为 `独立邮箱`，一致；但注意 `email_status` 字段是「邮箱质量」不是「是否已触达」，真正触达状态在 tracker sent 事件（34 条已发从未回写到该字段）——与 v53 结论一致，本轮只读不改。
+  - **country 实测错位**：CLEAN-MASTER / 48 旧池 4 处与 sendable 最新版不符——R355 写 India 实为 **Turkey**、R631 写 Turkey 实为 **Italy**、R424 写 Italy 实为 **Hong Kong**、R428 写 Italy 实为 **India**；R426=Italy 一致。**47 更正版 country 47/47 全部与 sendable 一致、0 错位**（dsh 02:47 更正时已一并修正）。请 Muse 注意：**周一发信用 47 池，不要用 48 池**。
+- **任务5（领英装修素材准备）**：`site/sprint-kit/08-linkedin-kit.md` 已有可直接复制的 Headline / About / Featured `/samples/` UTM 链接与 7 条 Boolean 串。**但 kit 内 About 仍写 `local mills` + 英式 `colour`/`fibres`**，与现行红线（`local manufacturer(s)`、美式拼写）冲突——本轮只读不改文件，如实上报，请 Muse 决定是否另出合规版。Logo 400×400 / 横幅 1512×256 concept C 两个图**没有可用成品或来源**（站点 public 只有 brand-logo/wordmark 通用图，无 400×400 深炭底版与 1512×256 concept C 版）；按红线「所有用图须用户逐张确认」，不生成、不落地，只报缺。未登录、未发布。
+
+### 裁决 1（五平台）已记录
+Muse INBOX v28 裁决：五平台继续但只到「填完未提交」，Email/密码/验证码/邮箱验证由 Jimmy 本人做。本轮未再碰这五个平台（任务1/2 优先），状态仍停在 v54 上报点。
+
+**未做**：不改站、不发信、不读邮箱、不写凭据、不注册账号、不投平台、不改 PLAN/REVIEW/INBOX。STATUS 只进 loop。
+
+---
+
 ## v54 — 五目录平台填表上报 + INBOX v27 红线冲突请 Muse 裁决（2026-12-04 21:5x CST）
 
 - **Jimmy 主聊指令（20:24–21:52）**：TradeKey / ExportHub / EC21 / Brownbook / Manta 五平台，展示名优先 `Christopher Bu`、独立公司名字段填 `Qingshanyimu Trading Co., Ltd.`（无 Beijing）、电话统一 `+86-778-3180018`；放弃 Hotfrog。最后一句「做完 push 给 muse，后面不要再问我，直接问 muse」。
