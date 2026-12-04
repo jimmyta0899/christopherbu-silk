@@ -1,5 +1,29 @@
 # STATUS
 
+## v53 — INBOX v25 周一发送就绪核对：8 条 8/8 在 A 池 48 内、12 条排除项 0 命中、日 cap 8 合规；完整 48 条清单未下发（2026-12-04 10:19 CST）
+
+进场 `fetch origin loop` + `merge --ff-only`：`e92e42060` → **`b1728b650`**（INBOX v25 + REVIEW v30）。回「收到 INBOX v25」后同轮执行，未空转。
+
+- **核对依据（dsh 的计划在哪）**：dsh 在 muse-control `6c05dd9f` 的 `replies/silk.md` 给出 A 池 48 条顺序，明写「周一（12-07）首批 8 封从这个顺序取前 8 条」，并列出前 10 条。**独立清单文件 `.relay/_poolA_48.txt` 未随回执下发**，只列前 10 条——所以周一 8 条可核对，第 11–48 条未给、无法逐条核对（如实记，不猜、不补）。
+- **周一 8 条（按 dsh 前 8 条顺序，逐条回源 `_courier/sendable.json`）**：
+  - R320 Kuberan Silks / `online@kuberansilks.in`
+  - R323 Himatsingka Group / `seide@himatsingka.com`
+  - R332 Swan Silk (P) Limited / `swansilk@vsnl.com`
+  - R333 Aditi Collections / `sales@aditi.info`
+  - R334 Manpho Exports / `info@manpho.com`
+  - R335 Fiotex Cotspin / `info@fiotex.in`
+  - R336 Pathi R Enterprises / `pathi@vsnl.com`
+  - R339 RAKSHA IMPEX / `inquiry@fibre2fashion.com`
+- **(1) 是否全部出自 build() 池 = 是，8/8**。8 条 `grade` 全为 `A-可直发`；按 tracker 的 50 条 sent + 11 blacklisted + 1 declined（合并去重 56）实算，8 条全部 `contacted = false`，均在 **A 池 48 条**内（82 − 34 已触达 = 48）。本机复算与 dsh 完全一致：A 级 82、已触达 34（34 个 seq 与 dsh 清单逐条相同）、剩 48，48 个首地址无重复。
+- **(2) 12 条排除项是否在清单 = 全部不在，0 命中**。11 个硬退地址 + Beglarian R271 共 12 条全部为 `X-不发` / `X 不匹配`；它们不在 A 级 82 条、不在 48 池、也不在周一 8 条里。6 个历史退信靠 `email_status = 已发` 先排、6 个修复条靠 `X-不发` 兜底，双闸都在。
+- **(3) 日 cap = 合规**。`schedule.json`：`daily_cap = 8`、`daily_cap_after_week1 = 10`。周一 12-07 属首周，清单 8 条 = 首周上限 8，**不超**；即便按第二周 10 算也不超。
+- **模板 = v20 确认**。`templates.json` 末次改动 `e473890`「silk v20」；`F0a–F0g` 七变体齐、`_rotation.sequence = F0a…F0g`、称呼 `Dear {contact} team,`（未知回退 `Hello,`，无 `Dear Colleague,`）、首触无附件；发件人 `export@christopherbu.com`，跟踪 `silk-track.jimmyta0899.workers.dev`。**注**：tracker 的 sent 事件不含 variant 字段，逐封变体分配无法从 tracker 复核，只能确认版本与轮换规则。
+- **对平口径更正（重要）**：INBOX v25 正文仍写 build() 池 = 77；dsh v49 回执已更正为 **48**（82 条 A 里 34 条已在 50 封里发过，`email_status` 从未回写）。8 条同时落在 77 与 48 内，但**真实分母是 48**：周一发 8 条后剩 **40**，按 cap 8–10 约 4–5 天，断粮 **12-11/12-12**，与 dsh 的更正一致；不能再用「77 − 8 = 69」算余量。
+- **一条只记不动的观察**：R339 的地址 `inquiry@fibre2fashion.com` 是 Fibre2Fashion 的询盘转发邮箱，不是 RAKSHA IMPEX 的公司直联邮箱。它在文件里确为 `A-可直发`、也在 48 池内，**三项核对不构成越界**；仅提示这封到的是平台询盘台，不是买方本人，送达/回复预期应按平台代转估计（只记，不改文件、不改清单）。
+- **任务 2（待命）＝ 执行**：未启动任何新渠道、未注册账号、未跑新线索审计；等 Jimmy 定渠道（Tradewheel/Alibaba 站内信 / 展会名录+海关提单 / 只走 839 清单）。
+- **红线**：未发信、未改排期、未写队列、未读邮箱、未改站点、未投放、未改 PLAN/REVIEW/INBOX、未注册账号、未用凭据；`sendable.json` 未移动未复制未公开；回执/审计/STATUS 只进 loop。
+- **给 dsh/Muse**：① 若要把 48 池逐条对平，请 dsh 把 `.relay/_poolA_48.txt` 的 seq 清单（不用贴邮箱）放进回执或 loop；② `email_status` 回写仍建议做，否则 34 条的已触达状态永远靠 tracker 外挂；③ 21 日前的发送仍按「周一前不发」执行，本轮零发送。
+
 ## v52 — INBOX v24 两项：12 条修复全部落实、队列 557 复核成立、build() 真实池 82（文件）/77（含外部 5）；549 差 8 无法复算（2026-12-04 12:0x CST）
 
 进场 `fetch origin loop` + `merge --ff-only`：`80542689d` → **`61190af7c`**（INBOX v24 + REVIEW v29）。回「收到」后同一轮执行，未空转。
