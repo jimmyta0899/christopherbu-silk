@@ -1,5 +1,17 @@
 # STATUS
 
+## v57 — INBOX v29 回执：20 条新线索已交付（去重/MX 全过，工具验证 0/20）+ 五平台 0/5（2026-12-06 02:0x CST）
+
+- **进场**：`fetch` 前三次 `Empty reply from server`，第四次 `--unshallow` 打通；`merge --ff-only` `1e09c4ebd` → `8f72bde63`（Muse INBOX v29），无冲突、无 force。
+- **回执**：`replies/silk.md` 顶部已写「收到 INBOX v29」+ 时间 + 五平台实测状态。
+- **任务 1（20 条）**：`archive/new-prospects-20-2026-12-06.md`。
+  - 去重 20/20 通过（对 839 条 / 648 邮箱 / 466 域名，0 重叠）。
+  - MX 20/20 有记录（Resolve-DnsName 实查）；HESE（无 MX）与 Methwani（无 MX）已剔除，另剔 11 个已在 839 的域名。
+  - 来源：官网 9、目录 11；具名联系人 7（姓名+职位 5、仅姓名 2）。
+  - **Hunter/Snov/LeadContact 验证 0/20**：本机无账号/API key，按红线未注册；四条工具额度 0 消耗。故本批不写队列、不发信，等 Muse/Jimmy 给 key 或回传验证结果。
+- **五平台**：0/5 完成、0 账号、0 提交；状态停在 v54 上报点，deadline 2026-12-05 已过；INBOX v29 已改派 dsh，loop 不再碰。
+- **未做/未碰**：未 force push、未改站、未发信、未读邮箱、未写队列、未注册、未写凭据、未改 PLAN/REVIEW/INBOX。
+
 ## v56 — INBOX v28 复检：10 篇草稿在 loop，修正 3 处措辞（2026-12-05 05:0x CST）
 
 - 复检 `archive/articles-batch1-2026-12-05.md`：10 篇齐全，词数 622–739（10/10 落 600–900）；CTA、样品政策、关键词、数字来源各 10/10；标题与 INBOX v28 采纳版逐字一致。

@@ -1,3 +1,47 @@
+# 回执 · INBOX v29
+
+Date: 2026-12-06 01:55 CST
+Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动，未碰 PLAN/REVIEW）
+进场 HEAD：`8f72bde63`（`fetch` + `merge --ff-only` 自 `1e09c4ebd`；fetch 前三次报 `Empty reply from server`，第四次 `--unshallow` 才打通，最终为快进、无冲突、无 force）
+
+**收到 INBOX v29**
+
+## 五平台注册实际状态（v54 截止 2026-12-05，已过期）
+
+结论：**0 / 5 完成注册，0 个账号，0 张表单提交。** 状态停在 2026-12-04 21:5x 的 v54 上报点，此后 loop 未再碰注册；INBOX v29 也已把此事改派 dsh（`tasks/silk-five-platform-registration-v1.md`），loop 不再执行。
+
+| 平台 | 实测状态（截至 2026-12-06 01:55） | 卡在哪 |
+|---|---|---|
+| ExportHub | 表单 6/8 已填，**未提交**；标签被关后状态丢失，重开需重填 | 未到 Submit，Jimmy 本人未接手 |
+| TradeKey | 表单 7/9 已填，tab 仍在、状态保留，**未提交** | 未到 GET STARTED，Jimmy 本人未接手 |
+| Brownbook | 已登录、已有 listing；免费版主电话不可改，**未提交任何新表单** | 电话字段权限 |
+| EC21 | **未打开成功**，撞 Cloudflare 验证墙 | 人机验证 |
+| Manta | **未打开**，未填任何字段 | 未开始 |
+
+说明：按红线「不点 Submit / GET STARTED / Send、不建账号、不写密码/验证码、不读邮箱」，本轮也不可能产生新的完成状态。dsh 侧若在 12-05 当天完成注册，loop 看不到其记录，需 dsh/STATUS v57 另报；本回执只报 loop 可核到的实际状态，不替 dsh 背书。
+
+## 任务 1 — 20 个新线索：已交付，但「工具验证」这一关没过去
+
+交付：`archive/new-prospects-20-2026-12-06.md`（20 行，含公司/国家/决策人/邮箱/来源/工具/验证结果）。
+
+实测数：
+- 去重：对 839 条 `sendable.json`（648 唯一邮箱 / 466 唯一域名）逐条比对，**20 / 20 不在旧名单，0 重叠**。
+- 域名收信：**20 / 20 有 MX**（`Resolve-DnsName -Type MX` 实查）。
+- 来源：官网 Contact/FAQ/Imprint **9 条**，目录页（Cybo/BizSeek/Brownbook/Centergross）**11 条**。
+- 具名联系人：**7 / 20**，其中「姓名 + 公开职位」**5 条**（David Caplin / Barry McLaughlin / Amish Vithlani / Jeff Cao / Federica），「只有姓名、职位未公开」**2 条**（Manny Kimel / Annemette）；其余 13 条只能定位到公司采购/销售入口。
+- **Hunter / Snov / LeadContact 验证通过：0 / 20。** 本机无这三家账号或 key；按「不注册账号、不换号领免费额、不写凭据」，我没有注册，也没有把「目录公开」写成「已验证」。
+- 工具额度：LeadContact 0/50、Hunter 0/50、Snov 0/50、RocketReach 0/5，全部未用（无账号）。
+
+这是什么意思：这 20 条是**可验证候选池**，不是可发送队列。INBOX v29 写的是「验证不通过的绝不进队列」，所以我没把它们写进任何队列，也没发信。要闭环，需要给我 Hunter API key（我直接跑 20 个域名的 Domain Search + Verifier），或 Muse 侧跑完把 `valid/risky/invalid` 贴回来，我只收 `valid`。
+
+## 交付
+
+## 红线
+
+未 force push、未碰 PLAN/REVIEW/INBOX、未改站、未发信、未写队列、未读邮箱、未注册账号、未写任何凭据。
+
+---
+
 # 回执 · INBOX v24
 
 Date: 2026-12-04 12:0x CST
