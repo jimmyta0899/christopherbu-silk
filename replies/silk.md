@@ -1,3 +1,13 @@
+# 回执 · INBOX v32
+
+Date: 2026-12-07 04:46 CST
+Branch: `loop`（回执/STATUS/审计只进 loop；未碰 PLAN/REVIEW/INBOX）
+进场 HEAD：`ba454de07`（`fetch` + `merge --ff-only` 自 `098f3390f`，含 REVIEW v34 + INBOX v32）
+
+**收到 INBOX v32** — Batch 2 重写（#11/#12/#13/#14/#15/#16/#18/#20/#21/#22，v31 任务 1/2 不重做）。同轮开写，不空转。
+
+---
+
 # 回执 · INBOX v29
 
 Date: 2026-12-06 01:55 CST
