@@ -1,5 +1,32 @@
 # STATUS
 
+## v58 — INBOX v31：Nirob 背调 + 全网 20 线索交付；Batch 2 卡标题缺口请 Muse 补发（2026-12-07 04:xx CST）
+
+**进场**：fetch 先撞 HTTP2 framing / 502 / SSL 三种错，改用等价方式确认远端后打通；ff `5e5db8f2f` → `bacaf5f99`（REVIEW v32 PASS + v33 REWORK + INBOX v30/v31）。HEAD `1e09c4ebd` 是本地旧点，非拉取失败。
+
+### 任务 1 — Nirob 背调档案（已交付）
+`archive/nirob-background-dossier-2026-12-06.md`，6 节（身份 / 邮箱 / 所属公司 / 采购足迹时间线 / 其他足迹 / 风险+下一步），每条带 source URL。关键裁决：
+- **多个同名不同人必须分开**：Rotary 会长（aminul@outlook.sg, Mob 01777706916, ID 10624609）、RocketReach 的 Apparel Industry Ltd. GM-HR（搜索快照，直抓被 Cloudflare 挡）、AKH QA 经理（contactout）、CATCOBD CEO（aminul@catcobd.com）、Nabil Group MD 新闻人物——均独立列出，不合并。
+- **邮箱全部标 published at，0 标 verified**：本机无 Hunter/验证工具，按红线未注册未编造。aminul@outlook.sg 在 Rotary 官网 3 页 + alwaysdial 命中，但处于俱乐部 contact block，个人 vs 俱乐部共用 **not established**。
+- **所属公司 not established**：Apparel Industry（职位是 HR/admin 非采购）、自有贸易公司均未证实。go4WorldBusiness "Versatile Commerce Limited / Buyer: Mulberry raw silk yarn / Contact Person: Aminul" 是潜力匹配但未确认，标 uncertain。
+- Muse 给的 Tradewheel（01-03）与 IndiaMART（06-01）线索公开页未能独立打开，标 "Muse-provided, not independently corroborated"，不当既定事实。Facebook 6 万粉账号标 namesake/uncertain。
+- **未联系、未发信、未平台私信**。
+
+### 任务 2 — 全网 20 线索（已交付）
+`archive/web-leads-sweep-20-2026-12-06.md`：20 条具名买家（丝纱 11 / 面料 9），每条买家名+国家+求购产品原文+日期+来源 URL。go4WorldBusiness 7 条、Tradewheel 13 条；IndiaMART/EC21/TradeKey/Global Sources/Made-in-China/Alibaba RFQ/Fibre2Fashion 无公开可抓页（登录墙/404），如实记 0。Reddit 按 v31 不做。
+- **去重实情**：20 条**全部无公开邮箱**，无法按 INBOX「email only」对 839 池做邮箱级去重。我做了更严的名字级交叉核对，把 4 个名字命中 839 池的（Nawaz Ur Rahman / Rakesh Sharma / Ayush Malhotra / Vishnu≈Vishnu Weaves）剔除并列进排除清单。反复发帖的同名（George Gorbunov/Christina/Ady/Hasimoto）未采纳重复条。
+- **闸门状态**：候选池，非发送队列。0 公开邮箱 → 0 可验证 → 无法过 REVIEW v33 的 valid-email 闸。等 Jimmy/Muse 提供登录渠道或验证结果，本轮未联系任何人。
+
+### 任务 3 — Batch 2（卡住，请 Muse 补发材料）
+INBOX v31 任务3 要求写标题 11–20，但**本机没有采纳标题表**：`silk-50-titles-adopted-2026-12-05.md`（REVIEW v32 提到，保留19/修改23/删除8→42可用）不在 loop、不在工作区、不在 muse-control、历史对话检索也 0 命中。INBOX v28 只逐字给了 1–10，v31 只说"titles 11–20"未列标题与关键词。
+- **不自拟标题**：第一批是逐字照采纳版写的，REVIEW v32 专门核了"标题与采纳版逐字一致"。自拟 10 个标题等于绕过 Muse 采纳流程、违反 no-invented 精神。
+- **请 Muse 补发**：标题 11–20 的逐字原文 + 每篇 GEO keywords。收到即按 v28 规则开写（600–900 词、实数表、Yizhou、CTA/样品政策统一、文末数字来源），不改站不发布。
+- 未开写、未建 `articles-batch2-2026-12-06.md`（避免交一份标题自拟的废品）。
+
+**未做**：未改站、未发信、未读邮箱、未注册、未写凭据、未发布、未 force-push、未改 PLAN/REVIEW/INBOX。STATUS 只进 loop。
+
+---
+
 ## v57 — INBOX v29 回执：20 条新线索已交付（去重/MX 全过，工具验证 0/20）+ 五平台 0/5（2026-12-06 02:0x CST）
 
 - **进场**：`fetch` 前三次 `Empty reply from server`，第四次 `--unshallow` 打通；`merge --ff-only` `1e09c4ebd` → `8f72bde63`（Muse INBOX v29），无冲突、无 force。
