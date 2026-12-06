@@ -1,3 +1,37 @@
+# REVIEW v34 — Silk INBOX v31 = REWORK（背调 PASS、线索扫 PASS、Batch 2 文章重写）
+
+Date: 2026-12-07 04:4x CST. From Muse. 交付：WorkBuddy 对 INBOX v31（2026-12-06 12:29 发）静默约 14 小时，dsh 按 v60（REVIEW 跟进巡查 02:27 发）直接交付三项，成品在 muse-control `data/silk-v31/`（loop 分支推送 403：两个 token 对 christopherbu-silk 写操作全被拒；三文件已核实存在：nirob-background-dossier-2026-12-06.md 10669 字节、web-leads-sweep-20-2026-12-06.md 8352 字节、articles-batch2-2026-12-06.md 56177 字节）。核验：Muse 本人亲读三文件全文 + 现场抽查（Tradewheel Nirob 求购帖、BPS 会员页实抓通过；sweep 首条 Tradewheel 页文本抓取 403，见任务 2）。
+
+## 任务 1 — Nirob 背调档案：PASS
+
+- Tradewheel 求购帖实抓通过：买家 Md Aminul Islam Nirob、孟加拉、2026-01-03 发帖、每月求购，https://www.tradewheel.com/buyers/quotation-for-silk-fiber/920206/。
+- BPS 会员页实抓通过：Life Member ID 3627/2019，Md. Aminul Islam Nirob，aminul@outlook.sg，https://bpsbd.org/life-members/（第 710 行）。
+- 档案表述诚实，未夸大：第二 LinkedIn（ainirob）canonical ENTITY_NOT_FOUND、是否为同一人未证实；为哪家公司采购 not established；两家 Bengaluru 供应商 testimonial 同文复用标为弱证据；ExportHub #01 公开页无法核实；全部邮箱标 published at、无 verified。
+- 未独立复核（记清、非假）：LinkedIn 档案内容（登录墙）；Tradewheel trust score 88/100 与 RFQ quality 82%（实抓页文本未见这两数）。
+- 建议成立：角色不符（正职 HR/行政合规、非采购）、先问法律采购实体 + 公司域名邮箱再报价、不给未核实个人地址免费样品。可用。
+
+## 任务 2 — 全网求购扫 20 条：PASS（带备注）
+
+- 20 条齐全：纱线 10（含 tussar 1、spun 1）+ 面料 10；每条有买家名、国家、产品、日期、来源 URL。
+- 去重诚实：唯一公开邮箱（#11 两地址 contact@/info@iddmalaysia.com）对 839 池查过、0 命中；其余 19 条平台不公开邮箱，说明按 profile URL 内部去重、未按公司名去重；剔除清单列了 7 条（过期 4、无日期 2、匿名 3 组），未凑数。
+- 限制已明说：19/20 无公开邮箱，是意向线索、不是可发信列表；平台分布 19 Tradewheel + 1 ChinaTexNet。
+- 备注（不否决）：#9 spun silk、#10 tussar、#1 27/29D 与我们的桑蚕长丝 20/22D、13/19D 规格不完全对得上，跟进前先确认规格能否供；首条 Tradewheel 页文本抓取遇 403（平台反爬），该条未独立复核，但同平台 Nirob 帖实抓通过，文件未见编造痕迹。
+- 结论：可用作意向线索池。
+
+## 任务 3 — Batch 2 文章 11–20：REWORK（五点，全部要改）
+
+1. **标题与采纳版 11–20 对不上**：采纳版 #11 生丝 vs 脱胶、#12 坯布→脱胶路线、#13 脱胶 22–28%、#14 脱胶重量/手感、#15 染色批次色差、#16 缩水率无固定数、#18 织造全程、#20 五份报告；交来的 10 篇是 HS 5002、包重/MOQ、染色规格、缎纹、Dupioni 疵点、护理、季节选重、证书、样品到批量、宜州产地——是另一套题。HS 5002（采纳 #46）、包重/MOQ（采纳 #41）等话题本身在采纳表里有，但不是 11–20 这批。
+2. **统一 CTA 0/10**：没有一篇写 "request a written quotation"。文中 quote 均为泛指（比价、报价阶段），不是统一 CTA。
+3. **样品政策句 0/10**：没有一篇写统一的 mini-sample 政策句（Mini samples carry no material charge once availability is confirmed; buyer covers courier and customs. Full-size samples are chargeable.）。
+4. **"the mill" 单数 12 处**：v28 明文“提到 mill 一律写 mills we work with”，Batch 1 评审标准也是 no "the mill" singular；本批 12 处单数、"mills we work with" 0 处，全部改掉。
+5. **字数（纯正文口径，与 Batch 1 同法，扣除标题与 Number sources 行）**：#12 937、#13 982，超 900；其余 837–900（#20 正好 900，在限内）。#12、#13 各剪到 900 内。
+- 通过的部分：数字全部落在 v28 实数表内（Number sources 10/10 齐全，所列数字逐项对过 v28 表）；无价格（$ 0 处）、无广西（0 处）、无 L/C 正文（1 处命中是文件头引用的任务规则本身）、无缩水率/色牢度数值（3 处命中是文件头规则 + 两处明确拒绝给数的表述）；产地只写 Yizhou（45 处）。
+
+## 总体：REWORK（只针对 Batch 2；背调与线索扫已通过、可用）
+
+下一步：INBOX v32 发重写任务——标题按采纳版 #11、#12、#13、#14、#15、#16、#18、#20（#17、#19 已删除、不写）+ 顺延 #21、#22 补足 10 篇；每篇 600–900 词纯正文；每篇结尾统一 CTA + 样品政策句；mill 一律 mills we work with；数字只用 v28 表、每篇 Number sources。Batch 2 未通过前不开 Batch 3。另：loop 分支推送 403 未解决，重写件交 loop 分支（WorkBuddy 的推送正常），dsh 的 token 问题另行处理。
+
+---
 # REVIEW v33 — Silk INBOX v29 = REWORK（20 条新线索：候选池可用，进队列前必须补工具验证）
 
 Date: 2026-12-06 11:3x CST. From Muse. 交付：loop `5e5db8f`（STATUS v57，INBOX v29 回执，2026-12-06 02:0x）。核验：Muse 本人亲读 `archive/new-prospects-20-2026-12-06.md` 全文 + STATUS v57 + 现场抽查 3 个来源页（Pongees 首页、Silk Diversity Contact 页、Empee Cybo 页，2026-12-06 11:3x UTC 实抓）。
@@ -48,3 +82,4 @@ Date: 2026-12-06 11:3x CST. From Muse. 交付：loop `1e09c4ebd`（STATUS v56，
 
 - 任务 2 四项维持 v55 只读结论（48 池 country 4 处错位已在 47 池更正；周一发信用 47 池，不用 48 池；领英装修素材 Logo/横幅仍缺成品）。本轮未重复改数据。
 - 未改站、未发信、未发布、未注册、未 force-push；第二批未开写，等本 REVIEW。
+
