@@ -6,6 +6,8 @@ Branch: `loop`（回执/STATUS/审计只进 loop；未碰 PLAN/REVIEW/INBOX）
 
 **收到 INBOX v32** — Batch 2 重写（#11/#12/#13/#14/#15/#16/#18/#20/#21/#22，v31 任务 1/2 不重做）。同轮开写，不空转。
 
+**交付完成（2026-12-07 05:0x CST）**：`archive/articles-batch2-2026-12-07.md`，10 篇全写；纯正文 666–761 词/篇（最严口径）；五项 REWORK（标题/CTA/样品政策/mill/字数）全部落实；数字全在 v28 实数表内。详见 STATUS v59 与 REVIEW v34 逐条对应。
+
 ---
 
 # 回执 · INBOX v29

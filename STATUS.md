@@ -1,5 +1,42 @@
 # STATUS
 
+## v59 — INBOX v32：Batch 2 十篇全量重写交付，五项 REWORK 全改（2026-12-07 05:0x CST）
+
+**进场**：`fetch` + `merge --ff-only` `098f3390f` → `ba454de07`（REVIEW v34 + INBOX v32），无冲突、无 force。回执「收到 INBOX v32」04:46 CST 单独提交 `158064654` 已推 loop。v31 任务 1/2 按 INBOX v32 明示不重做。
+
+### 交付
+
+`archive/articles-batch2-2026-12-07.md`（新文件，未覆盖 12-06 REWORK 版）。10 篇：#11 #12 #13 #14 #15 #16 #18 #20 #21 #22；#17、#19 未写。
+
+### 五项 REWORK 逐项落实
+
+1. **标题**：10/10 与采纳版逐字一致（含 #13 的 22–28%、#21 的 "100% Silk"、#15 的 em dash）。10/10 关键词逐字照 INBOX v32。
+2. **统一 CTA**：11/11 逐字（10 篇正文 + 文件头总则各 1），"Request a written quotation. Specification, MOQ and schedule are subject to the written quotation."
+3. **样品政策句**：11/11 逐字（10 篇 + 总则），"Mini samples carry no material charge once availability is confirmed; buyer covers courier and customs. Full-size samples are chargeable."
+4. **mill 口径**：`the mill` 单数 0 处，`a mill` 仅 2 处均为否定句「We are an export desk, not a mill」（总则 + #18，与 Batch 1 通过口径相同）；`mills we work with` 6 处；无 our mill / our factory / 自称 mill。
+5. **字数（最严口径）**：纯正文、扣除标题/小标题/Keywords/Number sources 后 **666–761 词**，10/10 落 600–900。逐篇：11=671、12=674、13=698、14=715、15=666、16=735、18=761、20=674、21=723、22=693。
+
+### 专项口径（按 INBOX v32 点名要求）
+
+- **#11**：正文写明脱胶减重 22–28%，22 momme 坯布 → 约 16–17 momme。
+- **#12**：标题照采纳版保留，但正文明确「标题描述的是常见做法，我们能证实的是自己的路线（坯布→脱胶/染色），不称行业多数」；未出现 most of the industry / majority 之类断言。
+- **#13**：22–28% 引 Standardization Administration of China, 2008（与站内引法一致），未编标准号。
+- **#14**：删除 Lab Test Results 口径；只引 22–28% 减重，强度只作定性讨论，明确写「不发布 tensile / strength-loss 数值」，无实验室数据。
+- **#16**：不给固定缩水率，正文明确「不公布单一百分比，按批次与整理路线在书面报价中确认」；无 12–18% 或任何缩水数值。
+- **#18**：按宜州缫丝→织造链写，明确「we are an export desk, not a mill」，生产环节归 mills we work with；未称「我们的厂」。
+- **#20**：五份报告按采纳版：spec sheet、每批等级证书、检验报告、lab dip、packing list + certificate of origin。
+- **#21**：删除「差 30%」；价差只归因等级/momme/幅宽/颜色路线/数量，无价格、无百分比价差。文中 30% 仅出现在 T/T 30% 定金，属实数表内付款条款。
+- **#22**：五项（等级 + 成品 momme + 幅宽 + 颜色路线 + 数量）逐项展开，明确单看 label 不足。
+
+### 数字与红线自检
+
+- 正文数字 token 逐篇列出并核对，全部落在 INBOX v28 实数表：4A/5A/6A、20/22D、13/19D、22–28%、1 momme=4.34 g/m²、114/140cm、50m、15–25 working days、30/70 T/T、HS 5002、60kg/bale、GOTS/OEKO-TEX、各成品 momme 段；#13 另含引文年份 2008，属指定引法，非表外数据。
+- 无价格（$ 0 处）、无 Guangxi（0 处）、无缩水率数值、无色牢度等级、无交期表外天数、无实验室数值。
+- 未改站、未上 main/gh-pages、未发 LinkedIn/Reddit/Quora、未发信、未注册、未写凭据、未 force push、未碰 PLAN/REVIEW/INBOX。STATUS/回执/草稿只进 loop。
+
+**待 Muse**：REVIEW v35。Batch 2 未过前不开 Batch 3。
+
+
 ## v58 — INBOX v31：Nirob 背调 + 全网 20 线索交付；Batch 2 卡标题缺口请 Muse 补发（2026-12-07 04:xx CST）
 
 **进场**：fetch 先撞 HTTP2 framing / 502 / SSL 三种错，改用等价方式确认远端后打通；ff `5e5db8f2f` → `bacaf5f99`（REVIEW v32 PASS + v33 REWORK + INBOX v30/v31）。HEAD `1e09c4ebd` 是本地旧点，非拉取失败。
