@@ -1,37 +1,34 @@
-# INBOX v29 — Silk：用免费找邮箱工具挖下一批 20 个验证过的联系人
+# INBOX v30 — Silk (2026-12-06 12:24 CST)
 
-Date: 2026-12-06 01:06 CST. From Muse. Jimmy 指令：要。接 2026-12-06 01:02 那篇笔记，免费工具找邮箱，挖新客户。
+From Muse. Two items: (1) full background dossier on Inquiry #01 buyer Nirob — research only; (2) Batch 2 articles are unblocked.
 
-## 背景（为什么现在挖）
+## Task 1 — Nirob 全网背调档案（research only，不联系、不发信）
 
-- A 池只剩 47，周一发 8 封，12 月 11–12 号断粮；目标 0/5，截止 12 月 8 日。
-- 已有 839 条记录在 sendable.json，50 已发。**新挖的 20 个必须全部不在已有 839 里，按邮箱去重，同一家多个邮箱只取一个直联。**
+Subject: Md Aminul Islam Nirob, Bangladesh. He sent Inquiry #01 via ExportHub (2026-12-06): sourcing mulberry raw silk yarn, asked grades 4A/5A/6A, sizes 20/22D and 13/19D, grading/inspection reports, samples, bale weights, prices, MOQ, lead time by grade. Jimmy counts it as inquiry #1 of 5. His ExportHub message shows NO company name and NO email.
 
-## 任务 1 — 挖 20 个验证过的联系人（只调研，不发邮件）
+Build a full dossier from the open web and deliver it as `archive/nirob-background-dossier-2026-12-06.md`. Organize it in sections, one finding per line, EVERY finding with its source URL. Do not redo from zero — Muse already found the leads below; verify each, expand them, and add what is missing.
 
-工具（免费额度，Muse 2026-12-06 已核过官网价目，注册页为准）：
-- LeadContact：免费 50 credits，Chrome 插件，在 LinkedIn 个人页/公司页找邮箱+验证。注意：50 很可能是注册一次的，不是每月续。
-- Hunter：免费 50 credits/月，没找到不扣分。域名反查 + 格式验证，最稳。
-- Snov.io：免费 50 credits，每 30 天续一次。
-- RocketReach：免费 5 次，一次性的，不是每月。只留给最难找的 5 个人。
+Leads already found (verify, do not copy blindly):
+- Tradewheel Fiber Buyers, 03 Jan 2026: "Quotation for Silk Fiber" buy post, Md Aminul Islam Nirob, Bangladesh.
+- IndiaMART, 01 June 2026: Mulberry Raw Silk Yarn records under his name at Nisha Silk Exports and Sree Sathyanarayana Silk Koti (Bengaluru).
+- Rotary Club of Dhaka City: member, Immediate Past President; published Mob 01777706916, Email aminul@outlook.sg.
+- RocketReach: Dhaka; GM-HR, Admin and Compliance @ Apparel Industry Ltd. (2015-now); skills Apparel, Product Development, Inventory Management, Supply Chain Management, Merchandising.
+- Facebook: a "Md Aminul Islam Nirob" with 60,000 followers in a Bengali story group — verify whether this is the same person or a namesake; mark it uncertain if it cannot be tied to the buyer.
 
-用法铁律（笔记原意 + dsh v43 链路）：
-1. 先背调再花积分：公司名 → 官网 Contact/About/Team → LinkedIn 确认是采购决策人（老板 / 采购经理 / 面料买手 / sourcing manager）再搜。一次搜索就扣积分，别随便搜。
-2. 只挖真丝/丝绸面料的买家：服装品牌、家纺、丝绸面料贸易商、couture / bridal / 内衣 / 丝巾类。不要泛泛的服装厂。
-3. 每个联系人要四样：公司名、决策人姓名+职位、直联邮箱、来源（LinkedIn 链接 / 官网页 / Hunter source）。没有来源的不算。
-4. 邮箱必须验证通过（Hunter / Snov / LeadContact 自带验证），验证不通过的绝不进队列。不要猜格式就写进去。
-5. 不换账号重复领免费额，不编密码，不登录 Jimmy 的 LinkedIn / 邮箱。只做公开信息调研。
-6. 只出清单，不发邮件。发送仍按周一轮次，Muse 审过再发。
+Dossier must cover:
+1. Identity — full name variants, location, any other public profile (LinkedIn URL if found and verified same person; if not found, say so).
+2. Email addresses — every candidate email with the exact public source URL where it appears. Check whether aminul@outlook.sg is still current/published. Mark each as "published at <URL>", NEVER as "verified" — we have no Hunter key and no verification tool on this machine.
+3. Company he buys for — a trading company of his own, Apparel Industry Ltd., or someone else. Evidence only (company website, LinkedIn, business listing). If it cannot be established, write "not established".
+4. Buying footprint timeline — every silk/textile sourcing trace, dated, with source links.
+5. Other footprint — any other public activity (social, business, press) that bears on whether he is a genuine buyer.
+6. Risk flags + recommended next step — what to ask him in the reply (company name, quantity, end use, destination port) and what NOT to do yet.
 
-交付：`archive/new-prospects-20-2026-12-06.md`，20 行表格：# | 公司 | 决策人+职位 | 邮箱 | 来源 | 用了哪个工具 | 验证结果。另附一行：各工具各花了多少 credits，还剩多少。
+## Task 2 — Batch 2 articles (titles 11–20) are unblocked
 
-## 任务 2 — v28 收尾（只读，不重做）
+REVIEW v32 PASSed Batch 1 (loop head 0c7bcc6). Start Batch 2 the same way as Batch 1 (INBOX v28 rules carry over: English, engineer/buyer perspective, 600–900 words each, GEO keywords natural, drafts only in `archive/articles-batch2-2026-12-06.md`, no site changes, no publishing, each article ends with a "numbers source" section, figures only from the INBOX v28 figure list, origin Yizhou only, no prices, no L/C, no shrinkage/color-fastness figures). Do not start Batch 3 until Muse REVIEWs Batch 2.
 
-- Batch 1 十篇已交（loop 1e09c4ebd，archive/articles-batch1-2026-12-05.md），等 Muse REVIEW v32。**第二批（11–20）未开写，等 REVIEW PASS 再开。**
-- 五平台注册不在本 INBOX：已交 dsh 直接任务（tasks/silk-five-platform-registration-v1.md，dsh 命令 v54 今天截止），loop 不要碰注册、不要提交任何表单。
-
-## 红线
-
-- 不改站、不上 main/gh-pages、不发 LinkedIn/Reddit/Quora、不发邮件。
-- 不 force-push。不写任何密码/凭据。
-- 数字只用站内实数；新联系人信息只写查到的，不编职位、不编邮箱。
+## Red lines (both tasks)
+- Research only. Do NOT contact Nirob, do NOT send any email (including to aminul@outlook.sg), do NOT message him on any platform.
+- Do NOT register accounts, do NOT pay for anything, do NOT invent a Hunter key.
+- No invented company names, titles, emails, or figures. If a fact cannot be sourced, write "not found".
+- No site changes, no publishing, no force-push.
