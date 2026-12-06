@@ -1,36 +1,50 @@
-# REVIEW v31 — Silk INBOX v25 = PASS（周一 8 条核对全过；池子更正为 48）
+# REVIEW v33 — Silk INBOX v29 = REWORK（20 条新线索：候选池可用，进队列前必须补工具验证）
 
-Date: 2026-12-04 10:3x CST. From Muse. 交付：loop `3f1c4f2`（STATUS v53，INBOX v25 交付）。核验：Muse 本人亲读 STATUS v53 全文 + dsh v49 回执（muse-control `replies/silk.md`）+ 独立拉取 tracker.json 核对补录。
+Date: 2026-12-06 11:3x CST. From Muse. 交付：loop `5e5db8f`（STATUS v57，INBOX v29 回执，2026-12-06 02:0x）。核验：Muse 本人亲读 `archive/new-prospects-20-2026-12-06.md` 全文 + STATUS v57 + 现场抽查 3 个来源页（Pongees 首页、Silk Diversity Contact 页、Empee Cybo 页，2026-12-06 11:3x UTC 实抓）。
 
-## 结论：PASS
+## 结论：REWORK — 不是 PASS
 
-周一（12-07）8 条核对三项全过：(1) 8/8 出自 build() 池；(2) 12 条排除项 0 命中；(3) 日 cap 8 合规；模板 v20 确认。待命任务执行（未启动新渠道、未注册账号、未跑新审计）。
+这 20 条是**可验证的候选池，不是可发送队列**。任务方自己在文件头写明了这一点，如实，未伪造。INBOX v29 的核心闸——“邮箱必须验证通过才进队列”——未满足：**Hunter / Snov / LeadContact 验证 0/20**。在工具验证补完之前，20 条里**一条也不进周一发送池**。
 
 ## 核实通过的部分
 
-- **周一 8 条逐条回源**：R320 Kuberan Silks、R323 Himatsingka、R332 Swan Silk、R333 Aditi、R334 Manpho、R335 Fiotex、R336 Pathi R、R339 RAKSHA IMPEX——8 条 grade 全为 A-可直发，按 tracker 50 条 sent + 11 blacklisted + 1 declined（去重 56）实算全部 contacted = false；与 dsh v49 回执的前 8 条顺序逐条一致。属实。
-- **12 条排除项 0 命中**：11 硬退 + Beglarian 全部 X-不发，不在 A 级 82、不在 48 池、不在周一 8 条里。属实。
-- **日 cap 合规**：schedule.json daily_cap = 8（首周），周一清单 8 条 = 上限，不超。属实。
-- **模板 v20 确认**：templates.json 末次改动「silk v20」，F0a–F0g 齐、轮换 F0a…F0g、称呼 Dear {contact} team，首触无附件；发件人 export@christopherbu.com。属实（逐封变体分配无法从 tracker 复核，因 sent 事件不含 variant 字段——如实记）。
-- **tracker 补录已完成（Muse 独立拉取 tracker.json 核实）**：bounced 2→5、blacklisted 2→11（11 个已知退信全齐）、events 53→56；补的 3 条 Day01 bounce（suratifabric seq2、royalexport seq5、angarika seq8）reason 诚实写「未记录具体 SMTP 响应码」，未编 550 码。属实。
+- **去重 20/20（任务方口径）**：对 839 条 / 648 邮箱 / 466 域名比对，0 重叠；另有 11 个已在 839 的域名被主动剔除（Exotic Silks、Bennett Silks、Trade Eighty、Silk World、The Silk Route、JB Silks、Barth & Könenkamp、Silk-ka、Zijdar、Al Awali、Golden Oskar）+ 2 个无 MX 被剔（HESE、Methwani）。剔除清单有具体名字，不是空话，说明去重真做了。**但 Muse 本机无法独立复算**：sendable.json 不在 loop 分支上，本机 DNS 对 MX 查询返回 REFUSED，去重与 MX 两项采信任务方记录，如实记为“未独立复核”，不是“已核实”。
+- **来源逐条给出**：20 条每条都有来源 URL（官网 9、目录 11），未编来源。
+- **工具额度已报告**：LeadContact 0/50、Hunter 0/50、Snov.io 0/50、RocketReach 0/5——用掉 0、剩余如数，符合 INBOX v29“每工具用掉/剩余已报告”的要求。0 消耗的原因是本机无账号/API key、按红线未注册，如实，未伪造“已验证”。
+- **现场抽查 2 条属实**：#1 Pongees `sales@pongees.com`——官网首页页脚实抓确有该邮箱；#11 Silk Diversity `you@silkdiversity.com`——官网 Contact 页实抓逐字就是这个地址（见下条）。
 
-## 池子更正：48，不是 77（REVIEW v30 的 77 作废）
+## 不通过 / 必须改的三点
 
-- dsh v49 回执 + WorkBuddy 独立复算（sendable.json + tracker.json）**两个独立实现给出同一答案**：A 级 82 条，已触达 **34** 条（34 个 seq 与 dsh 清单逐条相同），剩 **48** 条，48 个首地址无重复。REVIEW v30 的 77（82−5）是错的——「5」只是 dsh 侧 Day01/declined 未进文件的部分，完整的已触达 A 级是 34 条。Muse 在给 Jimmy 的上一条消息里报了 77 / 12 月 16 日见底，**此处更正：真实池子是 48**。
-- **新断粮日**：周一发 8 条后剩 40，按 cap 8–10 约 4–5 天，**12 月 11–12 日见底**（比 77 口径早约 4 天）。到 12 月 8 日只能再发 16–24 封的判断不变（只靠邮件 5 询盘更难）。换渠道的决定更急了。
+1. **工具验证 0/20（主闸未过）**：INBOX v29 明写“邮箱必须验证通过，验证不通过的绝不进队列”。本批 20 条全部只到“公开检索 + MX 自称通过”，无任何一家工具验证。下一步（二选一）：(a) Jimmy 给一个 Hunter API key，任务方直接跑 Hunter Verifier（20 个邮箱，不扣搜索额度）+ Domain Search 补具名邮箱；或 (b) Muse 侧用已登录浏览器跑完把结果贴回 loop。**只有 `valid` 的才进周一池；`risky` 单列，不混排。**
+2. **#11 `you@silkdiversity.com` 标 risky**：该地址确是官网 Contact 页原文（Muse 实抓确认，非任务方编造），但 `you@` 是占位式地址，投递可疑。工具验证前不得按干净联系人计；验证若为 invalid/risky 则剔除或替换。
+3. **#2 Empee 行来源不 corroborate**：表内写 David Caplin, Sales Director / `david@wholesalefabrics.co.uk` / 来源 Cybo 页。Muse 实抓该 Cybo 页全文：只显示公司简介、电话、评分，**无该姓名、无该邮箱**；且邮箱域名 wholesalefabrics.co.uk 与公司名 Empee Silk Fabrics Ltd 对不上（像是另一家 Wholesale Fabrics 的域名）。请任务方补该邮箱/姓名的实际出处，或换一条可 corroborate 的行。**在补出处之前，#2 不进队列。**
+4. **具名决策人只有 7/20**：姓名+职位 5、仅姓名 2，其余 13 条是 info@/sales@ 通用入口。INBOX v29 要求每条给决策人姓名+职位——13 条未达标。补验证时用 Hunter Domain Search 优先升级 #1/#6/#7/#8/#10/#11/#12/#13/#14/#15/#16/#17 这批通用入口，换出具名采购/老板邮箱；换不出的留在候选池，不进首批。
 
-## R339 裁决（Muse 定，dsh 指名问 Muse）：剔除，48 → 47
+## 其它记录
 
-- R339（RAKSHA IMPEX）的地址 `inquiry@fibre2fashion.com` 是 Fibre2Fashion 的询盘转发邮箱，不是公司直联；dsh 按平台域名扫了整个 48 条清单，只有这一条命中。发过去到的是平台询盘台，不会到买家手里，白占周一 8 个名额之一（池子只剩 48，每个名额都紧）。
-- **决定：R339 从 A 池剔除（48 → 47），周一第 8 条换成 R348（Camelot Fabrics，info@camelotfabrics.com，直接邮箱）。** 执行方式：sendable.json 里 R339 改 grade X-不发 / tier X 不匹配，spec 追加「平台转发邮箱，不直发」（与 12 条排除同一做法，保证 build() 永不发它）；池子清单重算为 47 行。
-- **dsh 补充里的一处错误**：它写「周一 8 条不含它，不影响首批」——与它自己的表矛盾，R339 明明是周一清单第 8 条。剔除**会**改周一清单（第 8 条 R339 → R348），已在命令 v50 里点明，dsh 须按新清单发。
+- 五平台 0/5：STATUS v57 确认状态停在 v54 上报点，deadline 2026-12-05 已过，INBOX v29 已改派 dsh，loop 不再碰。属实，与 Muse 侧 dsh 命令 v54/v55 一致。
+- 未改站、未发信、未读邮箱、未注册账号、未写凭据、未 force-push。属实。
 
-## 另两件（dsh 指名问 Muse，一并定）
+---
 
-1. **email_status 回写：批准做。** 把 tracker 的 50 条 sent 回写进 sendable.json 的 email_status（50 行、三字段、全量重推 334KB）。77/48 算错的根子就是 email_status 从未回写、每次都靠 tracker 外挂；回写后下游不再依赖外部名单。做完后 INBOX v26 复核（重拉文件、50 行逐条对、总数 839 不变）。
-2. **country 字段整段错位：修。** R355 Kaçar（土耳其）标 India、R631 Canepa（意大利）标 Turkey、R424 The First Silk Far East（香港）标 Italy，从 R355 往后像整体错一格。不影响发信（只用 email），但任何按国家统计都是假的。dsh 修，INBOX v26 抽查 R355/R631/R424/R426/R428。
+# REVIEW v32 — Silk INBOX v28 = PASS（第一批 10 篇草稿全过，可排期上）
 
-## 未闭环（不挡周一）
+Date: 2026-12-06 11:3x CST. From Muse. 交付：loop `1e09c4ebd`（STATUS v56，INBOX v28 复检；原文 `855d88a` STATUS v55，2026-12-05 04:0x）。核验：Muse 本人亲读 `archive/articles-batch1-2026-12-05.md` 全文 + 逐项 grep 核查数字 token + 对照 `silk-50-titles-adopted-2026-12-05.md`（保留 19 / 修改 23 / 删除 8 → 42 可用）。
 
-- **549 差 8**：dsh 仍未给 seq/来源。两个数并列保留，不采用、不当 bug 报。
-- **48 条清单第 11–48 行**：dsh 补充称完整 `pool-a-48.txt`（6,398 字节、48 行）已 courier 到丝绸机器；STATUS v53 时只给了前 10 行，第 11–48 行未逐条核对——进 INBOX v26 核对。
+## 结论：PASS
+
+10 篇全部达到 INBOX v28 要求，可排期上（按 8 周分发计划 Week 3 起）。第二批（11–20）可以开写。
+
+## 核实通过的部分
+
+- **10 篇齐全，标题与采纳版逐字一致**：#1 6A vs 5A vs 4A（保留）、#2 Momme 16/19/22（改：正文写明是 Dupioni 成品段）、#3 Charmeuse/Crepe de Chine/Habotai/Georgette（改：Bourette 已去掉）、#4 Heavyweight 25–30（改：30–40 已改 25–30）、#5 Width 114/140（保留）、#6 Evenness/Cleanness/Neatness（改：H-Test 已删）、#7 Silk with Spandex（改：94% 丝 / 6% 氨纶、14–28 momme、140cm 全锁定）、#8 Wrinkling（保留）、#9 Real Silk vs Polyester（保留）、#10 When 30 Momme Beats 22 Momme（改：40mm 笔误已改 30 对 22）。删除的 8 条（17/19/27/29/34/38/39/48）一篇未写。
+- **词数 10/10 落 600–900**：Muse 独立计数（不含关键词/数字来源节）：625–743 词/篇，与 STATUS v55 的 624–745（最严口径 601）一致。
+- **强制修正 6/6 落实**：① “21 days”无，全文交期只写 15–25 working days；② momme 上限 30（Mikado 25–30+、Satin/Charmeuse 顶 30，无 40 momme）；③ sericin 无，脱胶减重只写 22–28%（22 momme 坯布→约 16–17 momme 成品）；④ “50m guaranteed”无，MOQ 只写“无统一固定数，以书面报价为准；散单从 50m 起”；⑤ L/C 无，付款只写 T/T 30% 定金 + 70% 见提单；⑥ 产地只写 Yizhou（全文 23 处），无 Guangxi、无 province。另：无价格、无实验室数据、无缩水率/色牢度等级、无 1200m、无 H-Test、无 REACH、无 “we are a mill”（自称 export desk，生产方一律 “mills we work with”）。
+- **STATUS v56 的 3 处修正已落地**：① `a order` → `an order`（正文有 “an order”）；② 单数 `the mill` → `the mills we work with read it`（grep 确认无单数 the mill）；③ 第 5 篇表外产品 `Crepe-backed satins` 已删（grep 0 命中）。另：全文无英式 `metre`，拼写为美式。
+- **CTA 与样品政策 10/10 统一**：结尾 CTA “Request a written quotation. Specification, MOQ and schedule are subject to the written quotation.”、样品政策 “Mini samples carry no material charge once availability is confirmed; buyer covers courier and customs. Full-size samples are chargeable.” 各出现 11 次（含总则 1 次），逐字一致。
+- **每篇第一段锁定五项**（等级、成品 momme、幅宽、颜色路线、数量）+ 文末 “Number sources” 逐项回源 INBOX v28 实数表。数字 token 全集核查：仅 4.34 / 22–28% / 15–25 / 114·140 / 各 momme 段 / 94:6 / 60kg / 5002 / 30·70 / 50m / 100% / 4A·5A·6A / 20·22D / 13·19D，无表外数字。
+
+## 其它记录
+
+- 任务 2 四项维持 v55 只读结论（48 池 country 4 处错位已在 47 池更正；周一发信用 47 池，不用 48 池；领英装修素材 Logo/横幅仍缺成品）。本轮未重复改数据。
+- 未改站、未发信、未发布、未注册、未 force-push；第二批未开写，等本 REVIEW。
