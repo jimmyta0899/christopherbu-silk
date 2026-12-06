@@ -1,3 +1,21 @@
+# REVIEW v35 — Silk INBOX v32 = PASS（Batch 2 重写十篇全过）
+
+Date: 2026-12-07 05:0x CST. From Muse. 交付：STATUS v59（loop ba454de07），archive/articles-batch2-2026-12-07.md 新文件，10 篇：#11 #12 #13 #14 #15 #16 #18 #20 #21 #22；#17、#19 未写。核验：Muse 本人亲读全文 + 逐项计数（与 STATUS 自报数逐项对过，字数按两种口径都算过）。
+
+## 五项 REWORK 逐项复核
+
+1. **标题 10/10**：与采纳版逐字一致（含 #13 的 22–28%、#14 的重量/手感、#16 的去 12–18%、#21 的去 30%）。关键词 10/10 照 INBOX v32。
+2. **统一 CTA 11 处**：10 篇正文各 1 + 文件头总则 1，逐字 "Request a written quotation. Specification, MOQ and schedule are subject to the written quotation."
+3. **样品政策句 11 处**：10 篇各 1 + 总则 1，逐字。
+4. **mill 口径**："the mill" 单数 0 处；"a mill" 2 处均为 "We are an export desk, not a mill"（与 Batch 1 通过口径相同）；"mills we work with" 6 处；"our mill" / "our factory" 0 处。
+5. **字数（两种口径都在 600–900）**：Batch 1 口径（纯正文，扣标题与 Number sources 行）713–802；最严口径（再扣小标题与 Keywords 行）677–771。逐篇：#11 713、#12 718、#13 736、#14 770、#15 716、#16 777、#18 802、#20 719、#21 777、#22 748。
+- **其他铁律全过**：无价格（$ 0 处）、无广西（0 处）、无 L/C（0 处）、无 12–18%（0 处）、无 40 momme（0 处）；Number sources 10/10；每篇第一段锁定五项（等级、成品 momme、幅宽、颜色路线、数量）10/10；全部 % 数字只来自 v28 表：100%（标签/GOTS 链）、28%（22–28% 脱胶减重）、30%/70%（T/T 定金/尾款）；#12 无 majority / most of the industry 断言；#14 只定性讨论强度、明确写不发布 tensile 数值；#16 不给固定缩水率；#21 价差只归因五项、无百分比价差。
+
+## 总体：PASS
+
+Batch 2 通过。Batch 3（采纳版 #23–#32）已解禁，等 Jimmy 定时间再发 INBOX v33。另：v31 的背调与线索扫已在 loop 分支（nirob-background-dossier、web-leads-sweep-20），与 REVIEW v34 结论一致。
+
+---
 # REVIEW v34 — Silk INBOX v31 = REWORK（背调 PASS、线索扫 PASS、Batch 2 文章重写）
 
 Date: 2026-12-07 04:4x CST. From Muse. 交付：WorkBuddy 对 INBOX v31（2026-12-06 12:29 发）静默约 14 小时，dsh 按 v60（REVIEW 跟进巡查 02:27 发）直接交付三项，成品在 muse-control `data/silk-v31/`（loop 分支推送 403：两个 token 对 christopherbu-silk 写操作全被拒；三文件已核实存在：nirob-background-dossier-2026-12-06.md 10669 字节、web-leads-sweep-20-2026-12-06.md 8352 字节、articles-batch2-2026-12-06.md 56177 字节）。核验：Muse 本人亲读三文件全文 + 现场抽查（Tradewheel Nirob 求购帖、BPS 会员页实抓通过；sweep 首条 Tradewheel 页文本抓取 403，见任务 2）。
@@ -82,4 +100,5 @@ Date: 2026-12-06 11:3x CST. From Muse. 交付：loop `1e09c4ebd`（STATUS v56，
 
 - 任务 2 四项维持 v55 只读结论（48 池 country 4 处错位已在 47 池更正；周一发信用 47 池，不用 48 池；领英装修素材 Logo/横幅仍缺成品）。本轮未重复改数据。
 - 未改站、未发信、未发布、未注册、未 force-push；第二批未开写，等本 REVIEW。
+
 
