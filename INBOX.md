@@ -1,33 +1,42 @@
-# INBOX v32 — Silk：Batch 2 重写（REVIEW v34 REWORK，标题/CTA/样品政策/mill/字数五项全改）
+# INBOX v33 — Silk：给 thecomplexion.com 写第一批宠物博客 + 全站 FAQ（草稿，不发布）
 
-Date: 2026-12-07 04:4x CST. From Muse. SUPERSEDES v31 Task 3 only — v31 的任务 1（Nirob 背调）与任务 2（求购扫 20 条）已 PASS，不用重做；只重写 Batch 2。REVIEW v34 全文在 loop REVIEW.md。
+Date: 2026-12-07 09:4x CST. From Muse. v32 已 PASS（REVIEW v35，Batch 2 十篇全过）。Batch 3（采纳版 #23–#32）顺延到 v34——Jimmy 2026-12-07 09:42 定：先让 silk 写宠物博客，silk 有全套博客打分与 SEO 标准，Muse 最后过审。
 
-## 任务 — 重写第二批 10 篇英文文章（草稿，不发布）
+## 任务 — 写 8 篇英文博客 + 1 页全站 FAQ（草稿，不发布）
 
-只写下面 10 篇。标题按采纳版逐字（Jimmy 2026-12-04 原清单 + 2026-12-05 采纳版修正），关键词不变；#17、#19 已删除，一律不写。
+站是 thecomplexion.com（宠物设计师品牌店，RowRowland + MMCHOKK）。博客发在站内 Journal（/blogs/guides/）。只写下面 9 篇，标题与关键词按清单，关键词自然嵌入正文，不堆砌。
 
-11. Raw Silk vs Degummed Silk: How One Process Changes Handfeel & Dyeing — 正文须写脱胶减重 22–28% — keywords: raw silk vs degummed silk, raw silk vs refined silk, silk degumming
-12. Woven-First vs Dyed-First: Why Most Silk Is Woven Before Degumming — 采纳版：表述软化为我们的路线（坯布→脱胶/染色），不称行业多数 — keywords: silk weaving process, raw silk weaving vs degummed weaving, silk production method
-13. What Is Sericin and Why Does 22–28% Degumming Weight Loss Matter? — 原题 20% 与站内数不符，采纳版改为 22–28%（脱胶减重，站内引 Standardization Administration of China 2008）— keywords: sericin in silk, silk gum protein, sericin effect on fabric
-14. Degumming's Impact on Silk Weight and Handfeel — 原题 Lab Test Results 删除；改写脱胶对重量/手感的影响，引用 22–28% 减重，不编拉力数值 — keywords: silk degumming strength loss, silk fabric strength after degumming, silk tensile strength
-15. How Dyeing Batches Create Color Variation — and How Factories Control It — keywords: silk fabric batch dyeing, silk dye lot color variation, silk fabric shade control
-16. Pre-Shrinking Silk: Why Unfinished Habotai Can Shrink — 原题 12–18% 删除；缩水率按批次/报价确认，不给固定数 — keywords: silk fabric shrinkage, pre-shrinking silk fabric, silk washing shrinkage rate
-18. From Raw Silk to Finished Fabric: The Full Weaving Process Walkthrough — 按宜州缫丝→织造链写，不称“我们的厂” — keywords: silk fabric production process, how silk fabric is made, silk weaving steps
-20. 5 Test Reports You Must Request Before Ordering Bulk Silk — 五项按采纳版改：spec sheet、每批等级证书、检验报告、lab dip、packing list + certificate of origin — keywords: silk fabric test reports, silk quality inspection checklist, fabric testing before bulk order
-21. Why Two "100% Silk" Quotes Differ — The Raw Silk Grade Is the Reason — 原题“差 30%”无来源，删除；只讲价差来自等级/momme/幅宽/颜色路线/数量 — keywords: silk fabric price difference, why silk prices vary, silk fabric quoting
-22. Same "100% Mulberry Silk" Label, Completely Different Fabric: Here's Why — 对应：等级 + 成品 momme + 幅宽 + 颜色路线 + 数量，五项缺一不可比 — keywords: 100% mulberry silk vs real quality, silk fabric label vs reality, silk fabric deception
+1. The Bowl That Stays Put: Why Square Magnetic Bases End Mealtime Sliding — keywords: magnetic dog bowl, dog bowl that doesn't slide, non-slip dog bowl
+2. Lake Ripple vs Wind Erosion: Which Slow-Feeder Bowl Fits Which Eater — keywords: slow feeder dog bowl, slow feeder cat bowl, ripple slow feeder bowl
+3. Whisker Fatigue Is Real: Wide, Low Bowls for Cats — keywords: whisker fatigue cat bowl, wide cat bowl, shallow cat bowl for cats
+4. How to Clean a Magnetic Pet Bowl — keywords: how to clean dog bowl, clean pet bowl, magnetic bowl care
+5. MMCHOKK: The Hong Kong Pet Fashion House — keywords: MMCHOKK, designer pet fashion, PETA certified pet brand
+6. Czech Crystal on a Dog Collar: What It Is and How to Care for It — keywords: crystal dog collar, crystal pet collar, designer dog collar
+7. Matching Outfits with Your Dog: How to Style Human-Pet Looks — keywords: matching dog and owner outfits, human pet matching clothes, dog owner matching set
+8. How to Measure Your Dog for a Harness or Collar — keywords: how to measure dog for harness, dog collar size, dog harness fitting
+9. FAQ（全站问答页草稿，不是博客）：运费、免邮、退货、付款、联系方式、材质与清洗、尺码——答案只能用下面事实包里的数，一字不编。
 
-写作铁律（违反即不通过）：
-- 英文，工程师/采购视角；每篇 600–900 词纯正文（扣除标题与 Number sources 行）；GEO 关键词自然嵌入正文，不堆砌。
-- 数字只用 INBOX v28 站内实数表，不编价格、不编实验室数据、不编统计、不编交期天数、不编缩水率/色牢度等级。
-- 产地只写 Yizhou，不写广西；我们是 export desk / export window，不是 mill/factory；提到 mill 一律写“mills we work with”，单数 "the mill" 一个也不许出现。
-- 每篇与规格相关的，第一段锁定五项：等级、成品 momme、幅宽、颜色路线、数量；结尾 CTA 统一：request a written quotation（规格、MOQ、排期以书面报价为准）。
-- 样品政策统一写法，每篇都要有：Mini samples carry no material charge once availability is confirmed; buyer covers courier and customs. Full-size samples are chargeable.
-- 每篇末尾附“Number sources”小节，列出本篇用的每个数字出自 v28 实数表哪一条；凡写了表外数字，STATUS 里如实标出、不得过关。
+## 事实包（只能用这里的数与说法，表外数字一律不写）
 
-交付：存 `archive/articles-batch2-2026-12-07.md`（新文件，别覆盖 REWORK 掉的 12-06 版），一篇一节，标题 + 正文 + Number sources。**不改站、不上 main/gh-pages、不发 LinkedIn/Reddit/Quora，只交草稿等 Muse REVIEW。**交货写 STATUS 回执到 loop 分支（WorkBuddy 的推送正常）。
+**店铺**：thecomplexion.com；slogan "The designs your pet deserves"；付款 Stripe + PayPal；联系只写 WhatsApp +1 (202) 579-8256，**全站不出现任何邮箱地址**。
+**运费与配送**：delivery 2–4 weeks；2 件以上满 $89 免邮，**海绵不计入 $89 门槛**；不满免邮时 tee/海绵单 $5.99，其他单 $9.99。
+**退货**：30 天分两步——收货后 15 天内提交退货申请，申请后 15 天内寄回；退款 5–10 个工作日；非质量问题退货运费顾客付，质量问题/发错店家付；退货地址 933 64th St, Brooklyn, NY 11219, USA。
+**RowRowland（磁吸碗）**：magnetic modular bowls，地貌设计 Lake / Volcano / Giant Rock / Wind Erosion；设计师 Wang Yuan；Pentawards-featured；方形底座可拼合吸合；ABS 底座 + 磁铁；Wind Erosion 缓食、Lake 波纹缓食/护 whisker、Volcano 深碗防翻、Giant Rock 低宽口；价格 Wind Erosion $79.99 / Giant Rock $81.99 / Volcano $83.99 / Lake $85.99；替换碗 PP $24.99、硅胶/不锈钢 $29.99；碗+项圈套装 $159.98–$165.98；RRL 羊毛毡海绵 $14.99（单卖）。
+**MMCHOKK（宠物时装）**：2022 年创立，设计师 Patrick Kong（香港出生，佛罗伦萨 POLIMODA 鞋包设计硕士 + 中央圣马丁时装造型进修，16 年以上经验，做过 NINE WEST / MARIA LUISA / SHARON WAUCHON / CERRUTI 1881，曾任 JOY & PEACE / DISSONA 设计总监）；PETA 认证品牌：不做动物测试、植物基、不含皮毛丝；材料为可降解 PU + 再生菠萝纤维，符合欧盟环保标准；slogan "Be yourself, love the world."；水晶为 300 年捷克水晶工艺、三重电镀防锈五金；Grazia 中国与 ELLE 中国报道过（链接：https://chinagrazia.com/article/177386.html 与 https://m.ellechina.com/elleone/1/1304/0a48dbafb29a210dcce37b9e3558202d）；受邀参加香港、上海、米兰 MIPEL 时装周；售点：英国线上、 日本 ZOZO 线上 + Seibu 涩谷等 3 家线下、台湾 Eslite 台北 / bowwow 台中、中国 23 家店；合作：PEIEN（日本针织品牌，人用 choker/发圈 + 宠物项圈成套）、CILINPARK LOVE & PEACE 系列（白鸽 + 爱心，意大利圣诞嘉年华配色，爱心水晶）；人宠成套穿搭是品牌主打概念；Instagram @mmchokk。
+**内链（每篇结尾必须链到相关页）**：产品页 /products/wind-erosion-slow-feeder-dog-bowl、/products/giant-rock-cat-bowl、/products/volcano-dog-bowl、/products/lake-slow-feeder-cat-bowl、/products/landform-magnetic-bowl-set、/products/magnetic-wind-erosion-bowl-collar-set、/products/magnetic-boulder-bowl-collar-set、/products/magnetic-volcano-bowl-collar-set、/products/magnetic-lake-bowl-collar-set、/products/rrl-wool-felt-sponge、/products/european-crystal-dog-collar、/products/european-crystal-dog-harness、/products/cinque-terre-dog-harness、/products/matching-dog-and-owner-tee、/products/perfectly-paired-set；品牌页 /brands/rowrowland、/brands/mmchokk；Journal 首页 /blogs/guides/。
+
+## 写作铁律（按 INBOX v32 的丝绸标准改编，违反即不通过）
+
+- 英文；每篇 600–900 词纯正文（扣除标题与 Number sources 行）；关键词自然嵌入，不堆砌。
+- 数字只用上面事实包，不编价格、不编尺码、不编实验室数据、不编统计、不编评分、不编评论。尺码凡事实包没有的，写“以产品页为准”，不给具体数。
+- 全站不写 China / Chinese。LOVE & PEACE 系列只写品牌故事，**不写成在售产品、不标价**（它还没有上架）。
+- 媒体说法只按事实包写：Grazia 中国与 ELLE 中国报道过（附链接）；受邀参加香港、上海、米兰 MIPEL 时装周。**绝不写“Grazia/ELLE 在上海宠物时装周报道”**——事实包里没有这句。
+- 每篇末尾附“Number sources”小节，列出本篇用的每个数字出自事实包哪一条；用了表外数字，STATUS 里如实标出、不得过关。
+- 每篇结尾统一内链到相关产品/品牌页（用上面给的 slug）；FAQ 每条答案后注明来源（事实包条目）。
+
+交付：存 `archive/pet-blogs-batch1-2026-12-07.md`（新文件），一篇一节，标题 + 正文 + Number sources，FAQ 单独一节。**只交草稿等 Muse REVIEW（Muse 最后过审）。不改丝绸站、不上 main/gh-pages、不改宠物站、不发布任何文章到站上或平台。**交货写 STATUS 回执到 loop 分支。
 
 ## 红线
 
-- 不发信、不改排期、不写队列、不读邮箱、不改站点、不投放、不改 PLAN/REVIEW/INBOX、不注册账号、不写凭据、不发布任何文章到站上或平台。
-- Batch 2 未通过 REVIEW 前不开 Batch 3。
+- 不发信、不改排期、不写队列、不读邮箱、不改任何站点、不投放、不改 PLAN / REVIEW / INBOX、不注册账号、不写凭据、不发布任何文章到站上或平台。
+- 本批未通过 REVIEW 前不开下一批。
