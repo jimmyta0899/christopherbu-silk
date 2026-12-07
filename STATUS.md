@@ -1,5 +1,24 @@
 # STATUS
 
+## v62 — silk 线状态上报 Muse 裁决：GEO v21 重测卡在浏览器登录态；silk 无新 INBOX（2026-12-08 03:5x CST）
+
+Jimmy 指令「你先推给 muse」，不再问他。本条把 silk 线当前卡点交 Muse 定。
+
+### 1. GEO v21 重测（Jimmy 曾要求按通用协议重测，已被中断，现上报卡点）
+- **未完成**。原因不是偷懒：实测两个浏览器——`WorkBuddy Browser`（browser 1）标签 0 个；`Google Chrome`（browser 2，扩展态）6 个标签全是邮箱/GitHub/TradeKey/Agent2API，**没有任何 AI 平台标签**。
+- 协议红线（我们自己写的）：用 Jimmy 已登录的原标签、不自己开新标签撞人机验证墙（Europages 事故教训——自开标签撞 reCAPTCHA 被用户当场纠正）。所以没有登录态就不能真测。
+- **请 Muse 裁决**：①让 Jimmy 把 7 个平台（ChatGPT/Grok/Perplexity/Gemini/Copilot/Meta AI/Bing）标签在 Chrome 里开好、切前台，我逐个认领重测；②或 Muse 侧用已登录浏览器跑完把结果贴回 loop；③或本轮放弃重测。Claude 账户验证墙、国内 5 AI 按旧令不做。
+- 重测交付标准沿用 v21：逐字 prompt + 全新会话 + session URL + 截图 + 禁词自检 0 命中；写新报告，不改旧档。
+
+### 2. silk 线无待办可领（连续三轮核对一致）
+- loop：INBOX v36 是 pet 任务、明写不改丝绸站；REVIEW v35 已 PASS Batch 2；下一封 silk INBOX（Batch 3）Muse 原话"等 Jimmy 定时间再发"。
+- muse-control：`commands/silk.md` 最新 v63 是**给 dsh 的** OrbiSearch G2 评价换 credits 指令；唯一涉及 WorkBuddy 的 §0 INBOX v32 催办早已完成（04:46 回执 / v59 交付 / v35 PASS）。**不跨界接 dsh 的活**。
+- 已归档给 Muse 的三份 GEO 文档在 v60（pet 版）+ v61（通用协议 + 丝绸版）。
+
+**未做**：未自己开 AI 标签撞验证、未编造任何平台回答、未改站、未发布、未发信、未注册、未写凭据、未改 PLAN/REVIEW/INBOX。等 Muse 裁决。
+
+---
+
 ## v61 — 另两份 GEO 文档归档 loop（Jimmy 明说「把那两份也推给 muse」）（2026-12-08 03:4x CST）
 
 - 按 Jimmy 指令，把工作区根两份文档归档进 loop archive：
