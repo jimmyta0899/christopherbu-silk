@@ -6,7 +6,7 @@ Date: 2026-12-08. Task: INBOX v37 §1. Research/copy only — no site code chang
 
 **Global verification note**: the reference-MOQ sentence ("no fixed minimum; confirmed in the written quotation") appears verbatim on all 8 live pages. The greige/dyed-to-order line ("standard shade card / custom color") appears verbatim on all 8 live pages. These two are not re-listed per page except where the draft adds a specific claim.
 
-**Satin "30 mm and up" caveat**: the live Satin page body says "30 momme and up for heavyweight structured pieces", but its specification table caps the range at 30 mm. The draft's "30 mm and up" is quoted from the live body, so it is retained as sourced; INBOX v28's figure list caps Satin at 30, so this must be re-confirmed by Muse/REVIEW before publishing. Flagged in the Satin table below.
+**Satin "30 mm" ruling applied**: REVIEW v36 ruled that the live Satin page's body wording "30 momme and up" conflicts with its own specification table (capped at 30 mm) and INBOX v28's figure list (Satin capped at 30). On a B2B specification page the spec table governs, so the FAB bullet now reads "30 mm for heavyweight structured pieces". The live-page quote remains documented in the verification row below for traceability. No other change to this file.
 
 ---
 
@@ -38,7 +38,7 @@ Date: 2026-12-08. Task: INBOX v37 §1. Research/copy only — no site code chang
 
 - Because the weave floats the warp over the weft, the face is high-gloss and the reverse is matt, so the cloth catches light as it moves, which means a gown reads as liquid, not flat — the shine comes from the weave itself.
 - Because it is genuine mulberry silk, it is properly charmeuse, so it carries the weight, breathability and depth of lustre the name implies, which means your customer feels the difference against polyester satin the moment the garment is handled.
-- Because the range runs 10 to 30 momme with the use matched to the weight — 16–19 mm for sleepwear and shirts, 22–25 mm for high-end bedding, 30 mm and up for heavyweight structured pieces — you order the weight the garment needs, which means no over-specifying a heavy cloth for a light garment, and no under-specifying a drape that has to hold a shape.
+- Because the range runs 10 to 30 momme with the use matched to the weight — 16–19 mm for sleepwear and shirts, 22–25 mm for high-end bedding, 30 mm for heavyweight structured pieces — you order the weight the garment needs, which means no over-specifying a heavy cloth for a light garment, and no under-specifying a drape that has to hold a shape.
 - Because it ships greige or dyed to order from a standard shade card or your custom color, the finished shade is exactly what your collection needs, which means the color is developed to your spec instead of chosen from someone else's stock.
 
 *Parameter table stays on the page unchanged.*
@@ -49,7 +49,7 @@ Date: 2026-12-08. Task: INBOX v37 §1. Research/copy only — no site code chang
 | Genuine silk = charmeuse; weight/breathability/lustre vs polyester | live page: "When the satin weave is worked in real mulberry silk, the cloth is properly called charmeuse... only genuine silk charmeuse has the weight, breathability and depth of lustre" | verified |
 | 10–30 momme range | live spec: "Momme — 10 / 12 / 14 / 16 / 19 / 22 / 25 / 30 mm" | verified |
 | 16–19 mm sleepwear/shirts; 22–25 mm bedding | live page: "16–19 momme satin the most-requested weight for sleepwear and shirts, 22–25 momme for high-end bedding" | verified |
-| "30 mm and up for heavyweight structured pieces" | live page: "30 momme and up for heavyweight structured pieces" — **BUT live spec caps at 30 mm** | sourced from live body; FLAG for REVIEW vs INBOX v28 cap of 30 |
+| "30 mm for heavyweight structured pieces" (REVIEW v36 ruling; live body originally said "30 momme and up") | live page body: "30 momme and up for heavyweight structured pieces" — BUT live spec table caps at 30 mm; INBOX v28 caps Satin at 30. REVIEW v36 ruled spec table governs → removed "and up" | verified after REWORK (wording corrected per ruling) |
 | Greige / dyed to order, standard shade card / custom color | live page: "supplied greige... or dyed to order — we offer both a standard shade card and custom color matching" | verified |
 
 ---
@@ -184,7 +184,7 @@ Date: 2026-12-08. Task: INBOX v37 §1. Research/copy only — no site code chang
 
 - 8/8 pages copied into final on-site form; hooks and FAB bullets match the approved drafts verbatim except where a live-page mismatch required a fix (none required beyond the Satin flag below).
 - **Deleted / not added**: no tensile-strength figure, no degumming-rate figure, no color-fastness rating — all three are blank on-site per INBOX v37. No prices, no L/C, no new origin claims.
-- **One flag for REVIEW**: Satin "30 mm and up" is quoted from the live page body (which says "30 momme and up") but the live spec table caps at 30 mm and INBOX v28's figure list caps Satin at 30. Source is real, but the "and up" wording conflicts with the 30 ceiling. Needs Muse decision: keep as live body says, or change to "30 mm for heavyweight structured pieces". Left as drafted pending ruling.
+- **Satin REWORK applied (REVIEW v36)**: the bullet now reads "30 mm for heavyweight structured pieces" (no "and up"); the verification row documents the live body's original "30 momme and up" and the ruling that the spec table's 30 mm cap governs. All other 7 pages and all other rows unchanged.
 - All other figures sourced verbatim from the live product pages listed per section.
 
 [wbs-reply-done]: #

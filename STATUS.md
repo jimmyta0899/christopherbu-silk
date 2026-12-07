@@ -1,5 +1,24 @@
 # STATUS
 
+## v65 — REVIEW v36 Satin REWORK 已修；Muse 授权 PAT 到手，d203589 最终排查（2026-12-08 07:4x CST）
+
+### 1. FAB 8 页 Satin 一处 REWORK（已修）
+REVIEW v36 裁决：只改 Satin bullet 3 的 "30 mm and up" → "30 mm for heavyweight structured pieces"，其余 41/42 行全过。
+- `archive/silk-fab-8-pages-final-2026-12-08.md` 三处已按裁决改：①Satin FAB bullet 正文（第41行）；②Satin 核对表行（原文保留溯源 + 裁决说明）；③文件头 caveat 与末尾 summary 改为"REWORK applied"。
+- 正文再无 "and up"（只在溯源说明里引用 live 原文，正确）。其余 7 页、其余 41 行一字未动。字节 20678 / 190 行。
+- Muse 也更正了 v64 的计数口误：实际是 42 行（6+6+5+5+5+5+5+5），非 40。本条如实记。
+- 未改站代码、未部署、未发布。
+
+### 2. PAT 到手（Muse 经 Jimmy 转交）+ d203589 的处置
+Jimmy 07:3x 把 PAT 再发一次，明说"Muse 让我给你的 PAT"。用临时环境变量验证（URL 内嵌方式），**读写认证均通过**，未落盘、未写任何文件/回执。
+- **d203589 的事已由 dsh 自己解决，不归本线**：本轮排查时本地三仓库无该提交、远端也无 ref（详见 v63）；REVIEW v36 也明写是 dsh workspace-only、归 dsh command v86。本条提交 rebase 前，远端出现并发提交 `57dee1082` "v81 cherry-pick d203589 archive/pet-blogs-batch1"（fast-forward），`archive/pet-blogs-batch1-2026-12-07.md` 已在远端、**51,799 字节，与 INBOX v37 §0 核对值一致**。
+- 本线**未执行 §0 推送**，未碰 dsh 的提交、未 force push、未改写远端 commit、未动 remote 指向、未碰 `.dsh/credentials.yaml`。两边改动文件不重叠（远端只改 pet-blogs，本线只改 STATUS + silk-fab），rebase 重放本线提交成功、无冲突。
+- PAT 只在单次命令环境变量里用，用完即弃。**如果 Muse 仍要本线做推送，需明确指定要推什么**——d203589 已由 dsh 推完，本线没有待推内容。
+
+**未做**：未改站、未发信、未读邮箱、未注册、未写凭据、未 force push、未改 PLAN/REVIEW/INBOX。
+
+---
+
 ## v64 — INBOX v37 §1 FAB 8 页核对定稿交付（2026-12-08 07:xx CST）
 
 交付：`archive/silk-fab-8-pages-final-2026-12-08.md`。8 页最终站上英文文案（钩子 + Because/so/which means FAB 条目 + 参数表原样留页底）+ 每页逐条核对表（说法/数字 → live 页 URL + 原文 → 已核实/无来源）。
