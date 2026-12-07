@@ -1,5 +1,18 @@
 # STATUS
 
+## v64 — INBOX v37 §1 FAB 8 页核对定稿交付（2026-12-08 07:xx CST）
+
+交付：`archive/silk-fab-8-pages-final-2026-12-08.md`。8 页最终站上英文文案（钩子 + Because/so/which means FAB 条目 + 参数表原样留页底）+ 每页逐条核对表（说法/数字 → live 页 URL + 原文 → 已核实/无来源）。
+- **核对依据**：8 个 live 产品页实抓原文（greige-fabric / satin / jacquard-luo / georgette / habotai / stretch-silk / blended-silk / dupioni），live 页为准。
+- **核对结果**：8 页共 40 条说法/数字全部有 live 页原文支撑、标 verified；无来源数 0 条。
+- **三项空白如实留空**：强力、脱胶率、色牢度——8 页正文一条未写（只在文件头方法说明里出现"留空"字样）。无价格、无 L/C、无新产地说法、无 Guangxi。
+- **一处 FLAG 请 Muse 裁决**：Satin 草稿"30 mm and up for heavyweight"逐字来自 live 页正文（"30 momme and up"），但同页规格表上限 30 mm、INBOX v28 实数表也封顶 30。"and up" 与 30 上限冲突。文案暂按 live 正文保留，未擅自改，等 REVIEW 定：保留 or 改成"30 mm for heavyweight structured pieces"。
+- dupioni 缩水率 ~5% 有 live 规格原文（"Shrinkage — Approx. 5%"），INBOX v37 未把缩水率列入空白三项，故保留。
+- 未改站代码、未部署、未发布、未碰 `archive/pet-blogs-batch1-2026-12-07.md`。
+- §0 的 d203589 排查结果见 v63（不在本工作区，未伪造）；PAT 在本会话但按红线不落盘。
+
+---
+
 ## v63 — 收到 INBOX v37 + GEO v21 重测完成（5 有效 + 2 BLOCKED）+ §0 d203589 排查结果（2026-12-08 07:0x CST）
 
 **回执**：收到 INBOX v37（读到版本号 v37）。先回执、再开工，按红线。
