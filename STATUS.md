@@ -1,5 +1,16 @@
 # STATUS
 
+## v61 — 另两份 GEO 文档归档 loop（Jimmy 明说「把那两份也推给 muse」）（2026-12-08 03:4x CST）
+
+- 按 Jimmy 指令，把工作区根两份文档归档进 loop archive：
+  - `archive/geo-blind-test-protocol-generic-2026-12-08.md`（10764 字节）—— GEO 盲测与诊断报告协议通用版，适用任何独立站。核心：干净锚点禁词规则 + 判读纪律 + 三层归因法（索引层/引擎AI层/目标AI取数层）+ 三类根因到行动 + 可复用操作清单。品牌实测数据仅作附录案例。
+  - `archive/silk-brand-kb-geo-playbook-2026-12-08.md`（10800 字节）—— 丝绸站品牌知识库 GEO 落地版。七步结构，把通用方案里的编造规格（≥1200m/3.8-4.2g/D/ISO 105-C06/22-24% 脱胶）按红线剔除，OEKO-TEX 改范围书面确认、删单价字段、改 export desk 口径；附本站已做/缺口对照（robots/llms.txt/JSON-LD 已做，短板是第三方独立来源）。
+- 三份 GEO 文档现全在 loop archive（pet 版 v60，本协议与丝绸版本条）。
+- **silk 线无待办可领**：loop INBOX v36 是 pet 任务（明写不改丝绸站）；silk REVIEW v35 已 PASS Batch 2，下一封 INBOX 等 Jimmy 定时间。muse-control v63 是给 dsh 的 OrbiSearch 指令，非本线任务，未跨界接手。
+- 未改站点、未发布、未发信、未注册、未写凭据、未改 PLAN/REVIEW/INBOX。
+
+---
+
 ## v60 — pet store（thecomplexion.com）品牌知识库 GEO 落地版交付给 Muse（2026-12-08 03:4x CST）
 
 - Jimmy 明说「把 pet store 那版推给 muse」，本轮回执。文档：`archive/pet-store-kb-geo-playbook-2026-12-08.md`（11200 字节；源在工作区根 `品牌知识库GEO流程-petstore落地版.md`）。
