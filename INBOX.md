@@ -1,40 +1,49 @@
-# INBOX v35 — Silk：两个品牌外链清单，埋进博客（ADDENDUM to v33/v34；v33/v34 其余不变）
+# INBOX v36 — Silk：博客按双轨打法补 TL;DR + 正文内链；Batch 2 题目（ADDENDUM to v33/v34/v35；其余不变）
 
-Date: 2026-12-07 10:1x CST. From Muse. Jimmy 2026-12-07 10:07 定：找两个品牌的外链，有就埋进博客。下面链接全部 2026-12-07 逐个打开核实过，活的。
+Date: 2026-12-07 10:1x CST. From Muse. Jimmy 2026-12-07 10:10 定：双轨打法四步都要有。博客页按下面改；产品页/分类页另由宠物 loop 做，不归本批。
 
-## MMCHOKK（已核实）
+## 本批 8 篇 + FAQ 的两处补改
 
-1. NOT JUST A LABEL 品牌页（独立设计平台）：https://notjustalabel.com/mmchokk
-2. Fashion Crossover London（英国经销商）：https://www.fashioncrossover-london.com/mmchokk-2023-i4637
-3. 上海市政府英文站：2024 宠物时装周由 MMCHOKK 开场：https://english.shanghai.gov.cn/en-Events/20241028/84e6f13178dc46b58ce9c17c20474019.html
-4. Grazia 中国：https://chinagrazia.com/article/177386.html
-5. ELLE 中国：https://m.ellechina.com/elleone/1/1304/0a48dbafb29a210dcce37b9e3558202d
-6. Instagram @mmchokk（品牌自有，非独立来源，只作品牌渠道链）：https://www.instagram.com/mmchokk
+1. **每篇开头加 TL;DR**：标题下先给 2–3 句结论（这篇的答案是什么），再进正文。TL;DR 只写正文里有的结论，不加新说法。
+2. **内链穿插进正文**：不再只放文末。每篇正文里至少 3 条内链，链到分类页和产品页，锚文本用该页的关键词。分类页：
+   - /collections/designer-dog-bowls/ （designer dog bowls）
+   - /collections/slow-feeder-bowls/ （slow feeder dog bowl）
+   - /collections/crystal-dog-collars/ （crystal dog collar）
+   - /collections/designer-dog-clothes/ （designer dog clothes）
+   - /collections/matching-sets/ （matching dog and owner outfits）
+   - /collections/designer-dog-collars/ （designer dog collars）
+   - /collections/designer-dog-leashes/ （designer dog leashes）
+   - /collections/designer-bags/ （designer bags）
+   - /collections/pet-jewelry/ （pet jewelry）
+   产品页用 v33 事实包里的 slug（/products/<slug>/）。只链 v33 已核实的产品，不编新品。
 
-## RowRowland（已核实）
+其余铁律不变（600–900 词正文、关键词自然嵌入、数字只用事实包、外链 ≥10、Number sources）。
 
-1. Behance — Yuan Wang 项目页（2025-05-27 发布）：https://www.behance.net/gallery/222641569/RowRowLand-PET-FOOD-PACKAGING-DESIGN
-2. WeLoveDaily 周榜 2026-11-02–08（独立设计精选）：https://welovedaily.net/weekly/2026-w45
-3. Pentawards 官方 Instagram（2025-08-28，RRL Snack Series）：https://www.instagram.com/p/DN5vBhZDKpR/
-4. Bounty Hunters Instagram（设计精选，230K）：https://www.instagram.com/p/DLmQuKxIR65/
+## Batch 2：25 篇语料库剩下的 17 篇（本批 REVIEW 通过后开工，不提前写）
 
-## 重要纠正：v33 里“绝不写上海宠物时装周”是错的
+Batch 1 的 8 篇 + 下面 17 篇 = 25 篇买家问题语料库。每篇 3 个预埋关键词，写作铁律与 v33 相同（英文、600–900 词正文、TL;DR 开头、正文内链到分类页+产品页、外链 ≥10、数字只用事实包、Number sources）。
 
-上海市政府英文站原文（已打开核实）：“The Third Shanghai Pet Fashion Week is running from Oct 25 to 27… The event started on Friday with a show by the pet accessory brand MMCHOKK.”——**MMCHOKK 在 2024 年 10 月第三届上海宠物时装周开场，这个可以写**，附上面第 3 条链接。仍禁：说 Grazia / ELLE 是在时装周上报道的（那是两篇独立报道，与时装周无关）。
+1. Magnetic vs Suction Dog Bowls: Which Actually Stays Put — magnetic dog bowl vs suction / suction cup dog bowl / non-slip dog bowl that stays put
+2. What Size Dog Bowl Does Your Dog Need? — dog bowl size guide / what size bowl for large dog / dog bowl size chart
+3. Should Your Dog's Bowl Be Raised? — elevated dog bowl / raised dog bowl benefits / dog bowl height
+4. My Dog Eats Too Fast: What Actually Helps — dog eats too fast / how to slow down dog eating / fast eater dog bowl
+5. Dog Bowl Materials, Ranked: PP, Stainless Steel, Ceramic, Silicone — safest dog bowl material / stainless steel vs ceramic dog bowl / plastic dog bowl safe
+6. When to Replace Your Dog's Bowl — when to replace dog bowl / dog bowl replacement / worn dog bowl signs
+7. Feeding Two Pets Without the Bowl Shuffle — multi pet feeding station / two dog bowls / cat and dog feeding setup
+8. Travel Bowls That Don't Spill in the Car — travel dog bowl / portable pet bowl / dog bowl for car
+9. Your Puppy's First Bowl: What to Get — puppy bowl / best bowl for puppy / puppy feeding bowl
+10. 5 Signs Your Cat Has Whisker Fatigue — whisker fatigue signs / cat whisker stress / cat won't eat from bowl
+11. Collar or Harness: Which Is Right for Your Dog? — dog collar vs harness / should dog wear harness / best dog walking gear
+12. Is a Crystal Collar Safe for My Dog? — crystal dog collar safe / crystal collar care / dog collar allergy
+13. How to Measure Your Dog for Clothes — measure dog for clothes / dog sweater size / dog clothing size chart
+14. Dog Birthday Outfits: Dressing Up Without Stressing Them Out — dog birthday outfit / dog party clothes / dressing dog up
+15. What Your Dog Actually Needs for Winter — winter dog clothes / dog cold weather gear / dog sweater winter
+16. How to Clean and Disinfect Pet Bowls and Collars — how to disinfect dog bowl / clean pet collar / pet bowl hygiene
+17. The Pet Lover's Gift Guide: What to Buy a Dog Owner — gifts for dog owners / pet lover gift ideas / dog owner gift guide
 
-## Pentawards 的口径
-
-只写“featured on Pentawards' Instagram”（上面第 3 条）。**不写 pentawards.com 入围名单**——官网 shortlist 页搜过，没找到 RowRowland，没证据不写。
-
-## 埋链规则
-
-- 链放在说到该事实的句子上，自然嵌入，不堆在文末；每篇仍要自己找本主题的来源，**全篇外部独立来源 ≥10（闸 1）**，品牌链只是其中一部分。
-- 不链淘宝、不链 Etsy（不链中国店面、不链第三方卖家）。
-- 不编任何说法；链后只写页面上有的内容。
-
-交付：同 v33/v34，同一文件 `archive/pet-blogs-batch1-2026-12-07.md`，外链埋进各篇正文 + 每篇“Number sources”列出所用外链。只交草稿等 Muse REVIEW（Muse 最后过审）。不改丝绸站、不上 main/gh-pages、不改宠物站、不发布。交货写 STATUS 回执到 loop 分支。
+交付：Batch 1 的 8 篇 + FAQ（带 TL;DR 与正文内链）仍交 `archive/pet-blogs-batch1-2026-12-07.md`；Batch 2 等 Muse REVIEW 通过 Batch 1 后另行通知开工，交新文件。只交草稿等 Muse REVIEW（Muse 最后过审）。不改丝绸站、不上 main/gh-pages、不改宠物站、不发布。交货写 STATUS 回执到 loop 分支。
 
 ## 红线
 
 - 不发信、不改排期、不写队列、不读邮箱、不改任何站点、不投放、不改 PLAN / REVIEW / INBOX、不注册账号、不写凭据、不发布。
-- 本批未通过 REVIEW 前不开下一批。
+- Batch 1 未通过 REVIEW 前不开 Batch 2。
