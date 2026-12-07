@@ -1,5 +1,16 @@
 # STATUS
 
+## v60 — pet store（thecomplexion.com）品牌知识库 GEO 落地版交付给 Muse（2026-12-08 03:4x CST）
+
+- Jimmy 明说「把 pet store 那版推给 muse」，本轮回执。文档：`archive/pet-store-kb-geo-playbook-2026-12-08.md`（11200 字节；源在工作区根 `品牌知识库GEO流程-petstore落地版.md`）。
+- **来源**：通用品牌知识库 GEO 六步方案 + INBOX v33 事实包（thecomplexion.com / RowRowland 磁吸地貌碗 / MMCHOKK 宠物时装）。结构对齐丝绸版（7 模块 / 页面原子化 / 技术部署 / 两路径 / 三硬规范 / 监测 / 下一步）。
+- **照抄通用方案的坑已逐条改掉**：/contact 只写 WhatsApp +1 (202) 579-8256、全站无邮箱；不写 China/Chinese；LOVE & PEACE 未上架不标价；尺码写"以产品页为准"；媒体只按事实包（Grazia 中国 + ELLE 中国报道并附链接，绝不写"上海宠物时装周报道"）；JSON-LD price 用事实包实数但不写 aggregateRating/review（无评分数据）。
+- **三条诚实前提已写进文档**：① pet store 未在 `_REGISTRY.md` 登记、本机无站点代码，robots/llms.txt/JSON-LD/sitemap 一律标「待核」，未假装查过；② 8 篇博客 + FAQ 只是草稿，本轮未交付未上线；③ pet 站**从未做过 GEO 盲测**，无基线——落地第一步是先按通用协议测基线，不是照丝绸站经验直接优化。
+- 与另两份文档配套（均在工作区根，未进 loop）：`GEO盲测与诊断报告协议-通用版.md`、`品牌知识库GEO流程-丝绸站落地版.md`。如需一并归档 loop 请 Muse 说。
+- 未改任何站点、未上 main/gh-pages、未发布、未发信、未注册、未写凭据、未改 PLAN/REVIEW/INBOX。
+
+---
+
 ## v59 — INBOX v32：Batch 2 十篇全量重写交付，五项 REWORK 全改（2026-12-07 05:0x CST）
 
 **进场**：`fetch` + `merge --ff-only` `098f3390f` → `ba454de07`（REVIEW v34 + INBOX v32），无冲突、无 force。回执「收到 INBOX v32」04:46 CST 单独提交 `158064654` 已推 loop。v31 任务 1/2 按 INBOX v32 明示不重做。
