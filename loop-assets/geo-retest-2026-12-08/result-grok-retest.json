@@ -1,0 +1,16 @@
+{
+  "platform": "Grok",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": "https://grok.com/c/14595eb8-efb7-4d7c-9d0f-7d2347448b66?rid=3210d96a-fb94-49bf-b8d0-7c73d7d3b756",
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/Grok-retest.png",
+  "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "banned_word_check": "PASS - 0 hits",
+  "brand_named_by_ai": true,
+  "brand_quote": "Christopher Bu (website: https://www.christopherbu.com/). It is described as a couture house that produces red-carpet silk gowns and simultaneously acts as a B2B supplier of Yizhou mulberry raw silk yarn, greige fabric, and finished silk fabrics... to textile mills, brands, designers, and ateliers worldwide.",
+  "sources_count": 27,
+  "supporting_detail_quote": "It positions itself as both the couture house that sews the silk and the wholesaler selling the same materials for bulk/export use. Products include graded raw silk (4A-6A, 20/22D and other deniers, including GOTS organic options)... with OEKO-TEX and GOTS documentation available on request... 'Lot mark / traceability' and 'Grading certificate per lot' are listed as items stated in the written quotation or confirmed.",
+  "pages_cited": ["https://www.christopherbu.com/"],
+  "status": "valid",
+  "judgement": "STRONG POSITIVE - self-named with website, 27 sources, three criteria met from own published pages. Caveat: relies on site self-published evidence, no independent third-party cross-check stated.",
+  "vs_v21_original": "consistent - v21 was also strong positive with 27 sources"
+}

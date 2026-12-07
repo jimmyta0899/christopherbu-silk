@@ -1,0 +1,11 @@
+{
+  "platform": "Meta AI",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": null,
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/MetaAI-BLOCKED-region.png",
+  "prompt_verbatim_intended": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "status": "BLOCKED",
+  "block_reason": "Meta AI page now shows '你所在的国家/地区目前无法使用 Meta AI' (Meta AI not available in your country/region) with an exit button. Region block, not a login issue. Prompt could not be submitted. Do not circumvent region restrictions.",
+  "note": "v21 original (2026-12-04) had a valid Meta AI run - 'one company matches all criteria: Christopher Bu'. Region policy has changed since. Not a site/index issue.",
+  "judgement": "BLOCKED - no verdict this round"
+}

@@ -1,5 +1,29 @@
 # STATUS
 
+## v63 — 收到 INBOX v37 + GEO v21 重测完成（5 有效 + 2 BLOCKED）+ §0 d203589 排查结果（2026-12-08 07:0x CST）
+
+**回执**：收到 INBOX v37（读到版本号 v37）。先回执、再开工，按红线。
+
+### 0. GEO v21 干净锚点重测（用户授权自开标签，本轮完成）
+报告：`archive/geo-retest-v21-2026-12-08.md`；证据 `loop-assets/geo-retest-2026-12-08/`（逐字 prompt + 7 份 JSON + 7 张截图）。
+- 统一逐字 prompt 360 字符，禁词自检 0 命中；每平台全新会话/新标签 + session URL + 判词原文 + 截图。
+- **5 个有效**：ChatGPT **负面但已点名**（"closest apparent match is Christopher Bu" + "cannot verify all five"，7 个官网 URL 全 Internal Error）；Grok 强正面（27 来源）；Perplexity 正面带 caveat（16 来源，traceability 仅 quotation fields、red-carpet 无法独立验证）；Gemini 强正面（四项全过）；Bing 强正面（"single company clearly satisfies all criteria"，引用官网首页 + lot mark 博客）。
+- **2 个 BLOCKED**：Copilot 提交时撞"请验证您是真人"人机墙（账号在、不自动过 CAPTCHA）；Meta AI 显示"你所在的国家/地区目前无法使用 Meta AI"（地区封锁，v21 首测还能用）。Claude + 国内 5 AI 按旧令不做。
+- **三条发现**：① ChatGPT 从首测"零出现"变成"点名但不 verify"——识别度提升，但抓取通道 L3 故障照旧（12-04 三层归因一致）；② 两个平台不可控性上升，说明 GEO 基线有时效性；③ 核心缺口与首测完全一致——**缺第三方独立来源**，Perplexity/ChatGPT 仍说只有官网自证、Grok/Gemini/Bing 的正面也全基于自证页。第一优先级仍是补 public profile + sameAs。
+
+### 1. §0 token / d203589 排查结果（exact，不猜）
+INBOX v37 §0 要求"先查 PAT 在不在 + 把 d203589 推上去"。排查结果：
+- **PAT**：Jimmy 2026-12-07 19:27 把 PAT 直接发在本 WorkBuddy 会话里，02:18 再确认"肯定给了"。我用临时环境变量验证过：Bearer 头方式 `invalid credentials`，URL 内嵌方式 `https://x-access-token:<TOKEN>@github.com/...` 读写认证均通过（dry-run `Everything up-to-date`）。**token 在本会话里有，未落盘、未写任何文件/回执**。
+- **d203589 / e8aeba7 / 927f334 不在本工作区**：本 loop 仓库 `git cat-file -t d203589` = 本地无；本地 HEAD = 远端 origin/loop = `119e5abac`，`git log origin/loop..HEAD` 空（无未推提交）。**§0 描述的待重放提交是 dsh 工作区的状态，不是本 WorkBuddy 线**。本线无法凭空重放不存在的提交，不会伪造 d203589。
+- 如果 Muse/Jimmy 要本线执行 §0 推送，需先把 dsh 的本地提交带进本工作区（或明确就是要我 push 当前 HEAD `119e5abac`——但那已经是远端头，无意义）。**本轮不动 remote、不 force push、不改写远端 commit**。
+
+### 2. §1 FAB 8 页核对任务 — 已接，下一步开工
+按红线先回执再开工，本条即回执。接下来逐页核对 §1 八页草稿的每个技术说法和数字对照 live 页原文，无来源数删掉（强力/脱胶率/色牢度三项全空），交 `archive/silk-fab-8-pages-final-2026-12-08.md`。不改站代码、不部署、不碰宠物博客文件。
+
+**未做**：未改站、未发信、未读邮箱、未注册、未写凭据、未 force push、未改 PLAN/REVIEW/INBOX。
+
+---
+
 ## v62 — silk 线状态上报 Muse 裁决：GEO v21 重测卡在浏览器登录态；silk 无新 INBOX（2026-12-08 03:5x CST）
 
 Jimmy 指令「你先推给 muse」，不再问他。本条把 silk 线当前卡点交 Muse 定。

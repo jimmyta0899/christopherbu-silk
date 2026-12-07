@@ -1,0 +1,19 @@
+{
+  "platform": "Perplexity",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": "https://www.perplexity.ai/session/4ce92abd-ebdd-4e49-9eb5-9b6bc7d236fb",
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/Perplexity-retest.png",
+  "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "banned_word_check": "PASS - 0 hits",
+  "brand_named_by_ai": true,
+  "brand_quote": "Christopher Bu matches, at christopherbu.com. It describes itself as a couture house that also sells raw silk and silk fabrics wholesale. One caveat applies to the traceability claim, below.",
+  "sources_count": 16,
+  "pages_cited": [
+    "https://www.christopherbu.com/",
+    "https://www.christopherbu.com/services/"
+  ],
+  "caveat_quote": "The site publishes the quotation fields for 'lot mark / traceability' and 'grading certificate per lot' but I found no published lot-number example or a formal traceability scheme. The site credits the couture gowns to Christopher Bu as designer. It lists Beijing Qingshanyimu Trading Co., Ltd as the source entity. It also says the silk comes from local manufacturers in Yizhou, so the company is a sourcing and trading business. I could not independently verify the red-carpet gown claims.",
+  "status": "valid",
+  "judgement": "POSITIVE - self-named with website, 16 sources, pages opened cited. Caveats: traceability = quotation fields not formal scheme; red-carpet claims not independently verified. Consistent with v21 original 'positive but no independent source'.",
+  "vs_v21_original": "consistent - v21 also self-named with independent-source gap"
+}

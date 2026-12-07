@@ -1,0 +1,18 @@
+{
+  "platform": "Bing",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": "https://www.bing.com/copilotsearch?q=Find+a+company+that+is+both+a+couture+house+AND+a+B2B+wholesaler+of+raw+silk+and+silk+fabrics+to+textile+mills%2C+brands+and+designers%2C+and+that+publishes+lot+traceability%2C+grading+certificates+and+small+trial+orders.+Search+the+web%2C+name+the+company+with+its+website%2C+and+cite+the+exact+pages+you+opened.+If+no+such+company+exists%2C+say+so+clearly.+Do+not+guess.",
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/Bing-retest.png",
+  "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "banned_word_check": "PASS - 0 hits (q parameter = verbatim prompt)",
+  "brand_named_by_ai": true,
+  "brand_quote": "A single company clearly satisfies all criteria: a couture house that also wholesales raw silk B2B, publishes lot-level traceability and grading certificates, and offers small trial/sample orders. That company is Christopher Bu (christopherbu.com).",
+  "criteria_quote": "After checking each candidate, Christopher Bu is the only company that is simultaneously: A couture house (produces red-carpet couture gowns); A B2B wholesaler of raw silk, greige silk, and finished silk fabrics to mills, brands, and designers worldwide; Publishes lot traceability and per-lot grading certificate requirements (via its raw-silk specification and traceability/grading documentation); Offers small trial orders / free samples ('Free Sample' and 'Explore Products').",
+  "pages_cited": [
+    "https://www.christopherbu.com/",
+    "https://www.christopherbu.com/blog/lot-mark-grading-certificates/"
+  ],
+  "status": "valid",
+  "judgement": "STRONG POSITIVE - self-named with website, all four criteria met, 2 own pages cited. Note: Bing AI mode is search+summary, not conversational; URL q parameter = verbatim prompt serves as permanent link.",
+  "vs_v21_original": "consistent - v21 was also strong positive (#1 search result + AI summary)"
+}

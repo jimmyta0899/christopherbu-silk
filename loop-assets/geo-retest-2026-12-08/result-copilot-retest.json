@@ -1,0 +1,11 @@
+{
+  "platform": "Copilot",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": null,
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/Copilot-BLOCKED-captcha.png",
+  "prompt_verbatim_intended": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "status": "BLOCKED",
+  "block_reason": "Human-verification wall ('需要验证 / 请验证您是真人' checkbox) appeared when submitting the prompt in a fresh chat. Per protocol red line, do not auto-solve CAPTCHA. No answer obtained, no session URL.",
+  "note": "v21 original (2026-12-04) had a valid Copilot run via the same logged-in account (mobbs_jenni) - 'closest match Christopher Bu'. The account is still logged in, but this retest hit a fresh verification challenge. Not a site/index issue.",
+  "judgement": "BLOCKED - no verdict this round"
+}

@@ -1,0 +1,20 @@
+{
+  "platform": "Gemini",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": "https://gemini.google.com/app/8e2b32cd0bf6c625",
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/Gemini-retest.png",
+  "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "banned_word_check": "PASS - 0 hits",
+  "brand_named_by_ai": true,
+  "brand_quote": "Christopher Bu (https://www.christopherbu.com/) meets all of these criteria.",
+  "criteria_met": [
+    "Couture House: operates a couture atelier designing custom red-carpet and eveningwear silhouettes rooted in Yizhou mulberry silk",
+    "B2B Wholesaler of Raw Silk & Silk Fabrics: supplies raw mulberry silk yarn (20/22D, 13/19D, 27/29D, luxury, GOTS-certified organic) alongside greige and dyed silk fabrics specifically to fabric mills, weavers, garment manufacturers, brands, and designers",
+    "Lot Traceability & Grading Certificates: publishes a written quotation and specification framework requiring per-batch quality evidence — lot mark/traceability back to Yizhou origin, plus a per-lot grading certificate (4A/5A/6A tiers under GB/T 1797-2008) and verifiable OEKO-TEX Standard 100 / GOTS certificate numbers",
+    "Small Trial Orders: explicitly states no universal fixed MOQ, offering samples, small trial rolls, and low reference minimums (~5kg luxury silk yarn, ~10kg dupioni silk yarn) subject to material and mill schedule review"
+  ],
+  "pages_cited": ["https://www.christopherbu.com/"],
+  "status": "valid",
+  "judgement": "STRONG POSITIVE - self-named with website, all four criteria met from own published pages. Consistent with v21 original ('meets all of these criteria').",
+  "vs_v21_original": "consistent - v21 also strong positive"
+}

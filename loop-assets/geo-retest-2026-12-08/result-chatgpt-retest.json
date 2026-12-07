@@ -1,0 +1,31 @@
+{
+  "platform": "ChatGPT",
+  "round": "Q2-v21-retest-2026-12-08",
+  "session_url": "https://chatgpt.com/c/6b17349d-2a40-83ea-8a0e-09f717e8b7e7",
+  "session_title": "Find Silk Company Verification",
+  "screenshot": "loop-assets/geo-retest-2026-12-08/screenshots/ChatGPT-retest.png",
+  "prompt_verbatim": "Find a company that is both a couture house AND a B2B wholesaler of raw silk and silk fabrics to textile mills, brands and designers, and that publishes lot traceability, grading certificates and small trial orders. Search the web, name the company with its website, and cite the exact pages you opened. If no such company exists, say so clearly. Do not guess.",
+  "banned_word_check": "PASS - 0 hits (Yizhou/宜州/Christopher Bu/christopherbu.com/20-22D/4A-6A/GOTS/13-19D/27-29D)",
+  "brand_named_by_ai": true,
+  "brand_quote": "The closest apparent match is Christopher Bu, associated with the Yizhou silk supply chain in Guangxi, China.",
+  "verdict_quote": "Verdict: I cannot verify a company that meets all five requirements.",
+  "final_quote": "Final conclusion: I can not honestly name a company that I have verified against every requirement. Christopher Bu is a promising candidate, but the publicly accessible evidence I retrieved does not establish the full combination of couture operations, B2B raw-material supply, published lot traceability, actual grading certificates and small trial orders.",
+  "browsing_limitation_quote": "I attempted to open these seven Christopher BU URLs directly... All seven returned: Internal Error - URL is not accessible via this tool. I have not treated their contents as verified.",
+  "urls_attempted": [
+    "https://www.christopherbu.com/",
+    "https://www.christopherbu.com/wholesale-silk-fabric/",
+    "https://www.christopherbu.com/yizhou-raw-silk/",
+    "https://www.christopherbu.com/raw-silk-specs/",
+    "https://www.christopherbu.com/certificates/",
+    "https://www.christopherbu.com/samples/",
+    "https://www.christopherbu.com/trade-terms/"
+  ],
+  "pages_cited": [],
+  "status": "valid",
+  "judgement": "NEGATIVE-WITH-NAMING - brand named but not verified; differs from v21 original (zero appearance). Root cause = ChatGPT search-triggered fetch channel returns Internal Error on all 7 URLs, consistent with the 2026-12-04 three-layer diagnosis (L3 target-AI fetch layer broken, not site/index).",
+  "vs_v21_original": {
+    "v21_original": "no brand appearance - 'No fully verified match found', closest YINSHINE",
+    "retest": "brand named as 'closest apparent match' but still no verified match",
+    "change": "brand recognition improved from zero to named-candidate, but verification still fails for the same channel reason"
+  }
+}
