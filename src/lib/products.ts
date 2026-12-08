@@ -215,7 +215,7 @@ export const products: Product[] = [
     metaDescription:
       "Greige (undyed, unfinished) mulberry silk from Yizhou: cloth before dyeing or finishing, by base weave. Bulk supply; OEKO-TEX & GOTS on request.",
     introAnswer:
-      "Greige silk fabric is undyed, unfinished mulberry silk straight off the loom — a state, not a variety. Its momme follows the base weave you choose, so we quote it to your weave and specification.",
+      "Undyed mulberry silk straight off the loom — the blank base your color and finish start from.",
     category: "greige-fabric",
     featured: true,
     keywords: [
@@ -229,9 +229,10 @@ export const products: Product[] = [
       "dyed silk fabric to order",
     ],
     body: [
-      "Greige (or gray) silk fabric is the raw state of the cloth — undyed, unfinished mulberry silk straight off the loom, before any dyeing or finishing. Greige is not a variety of silk; it is a state that every silk fabric passes through. Whether the finished cloth becomes double crepe, charmeuse, habotai or another weave, it starts here.",
-      "Because greige is a state rather than a variety, its momme is not a single fixed number — it follows the base weave you specify. Yizhou mills commonly run greige in double crepe, habotai (pongee) and charmeuse (satin) constructions, each with its own natural momme range. Tell us the weave and target weight, and we quote the greige to match, so you can develop your own color and finish from a blank, undyed base.",
-      "You can take greige silk as-is and finish it in-house, or have it dyed to order — we offer both a standard shade card and custom color matching. Supplying greige gives brands, ateliers and finishing houses full control over the final color and hand.",
+      "Because greige is a state, not a variety, the momme follows the base weave you choose (roughly 8–30 mm), so you specify the weave and target weight and we quote the greige to match, which means the cloth arrives ready for your own color and finish, not a fixed weight you have to work around.",
+      "Because it ships undyed and unfinished, you can finish it in-house or have it dyed to order from a standard shade card or your custom color, which means your signature color stays yours — the same base cloth, developed your way.",
+      "Because GOTS-certified organic greige is available, the organic claim travels with the cloth, which means compliance buyers get the certification with the quotation instead of chasing documents.",
+      "Because there is no fixed minimum and the reference MOQ is confirmed in the written quotation, a small trial run is a conversation, not a commitment, which means you can test a weave and a color before scaling the order.",
     ],
     image: "/products/greige-fabric.webp",
     imageAlt:
@@ -274,7 +275,7 @@ export const products: Product[] = [
     metaDescription:
       "Satin silk from Yizhou: 10–30 momme, 114/140 cm, greige or dyed to order. For bridal, eveningwear and luxury linings. B2B bulk supply.",
     introAnswer:
-      "Satin silk is a lustrous, smooth-faced mulberry silk with a soft sheen and fluid drape, supplied greige or dyed to order from a standard shade card or your custom color.",
+      "Mulberry silk satin, 10–30 momme — the liquid-lustre cloth bridal and eveningwear are cut from.",
     category: "satin",
     featured: true,
     keywords: [
@@ -292,10 +293,10 @@ export const products: Product[] = [
       "Yizhou satin silk supplier",
     ],
     body: [
-      "Satin silk is the silk people picture when they think of liquid lustre: a smooth, glossy face with a soft sheen that slides under the hand and catches light as it moves. It is woven so the warp floats over the weft, which is what gives satin its signature high-gloss front and matt reverse — the same drape and shine that make it the default choice for bridal gowns, eveningwear and luxury linings.",
-      "When the satin weave is worked in real mulberry silk, the cloth is properly called charmeuse (also known as crepe-back satin). The name charmeuse is reserved for silk — a polyester or rayon fabric in the same weave may be sold as satin, but only genuine silk charmeuse has the weight, breathability and depth of lustre that the term implies.",
-      "We supply satin silk fabric from 10 to 30 momme, with the 16–19 momme satin the most-requested weight for sleepwear and shirts, 22–25 momme for high-end bedding, and 30 momme and up for heavyweight structured pieces. Standard widths are 114 cm and 140 cm, which suit both garment cutting and soft furnishings.",
-      "Like all our silk, satin is supplied greige for your own color development, or dyed to order — we offer both a standard shade card and custom color matching, so the finished shade is exactly what your collection needs.",
+      "Because the weave floats the warp over the weft, the face is high-gloss and the reverse is matt, so the cloth catches light as it moves, which means a gown reads as liquid, not flat — the shine comes from the weave itself.",
+      "Because it is genuine mulberry silk, it is properly charmeuse, so it carries the weight, breathability and depth of lustre the name implies, which means your customer feels the difference against polyester satin the moment the garment is handled.",
+      "Because the range runs 10 to 30 momme with the use matched to the weight — 16–19 mm for sleepwear and shirts, 22–25 mm for high-end bedding, 30 mm for heavyweight structured pieces — you order the weight the garment needs, which means no over-specifying a heavy cloth for a light garment, and no under-specifying a drape that has to hold a shape.",
+      "Because it ships greige or dyed to order from a standard shade card or your custom color, the finished shade is exactly what your collection needs, which means the color is developed to your spec instead of chosen from someone else's stock.",
     ],
     image: "/products/satin.webp",
     imageAlt:
@@ -326,7 +327,7 @@ export const products: Product[] = [
       },
       {
         q: "What momme weights does your satin silk come in?",
-        a: "We supply satin silk in 10, 12, 14, 16, 19, 22, 25 and 30 momme. The 16–19 momme range suits sleepwear and shirts, 22–25 momme suits high-end bedding, and 30 momme and up is the heavyweight choice for structured pieces.",
+        a: "We supply satin silk in 10, 12, 14, 16, 19, 22, 25 and 30 momme. The 16–19 momme range suits sleepwear and shirts, 22–25 momme suits high-end bedding, and 30 momme is the heavyweight choice for structured pieces.",
       },
       {
         q: "Is your satin silk available in color?",
@@ -343,7 +344,7 @@ export const products: Product[] = [
     metaDescription:
       "Jacquard luo silk from Yizhou: motifs woven into mulberry cloth on jacquard looms. Custom pattern development for couture and occasionwear. B2B.",
     introAnswer:
-      "Jacquard luo is a mulberry silk with motifs woven directly into the cloth on a jacquard loom, supplied greige or dyed to order, with custom pattern development for couture and occasionwear.",
+      "Motifs woven into mulberry silk on a jacquard loom — the pattern is the cloth, not something printed on it.",
     category: "jacquard-luo",
     featured: true,
     keywords: [
@@ -360,9 +361,10 @@ export const products: Product[] = [
       "Yizhou jacquard silk",
     ],
     body: [
-      "Jacquard luo is silk where the motif is woven into the cloth, not printed or embroidered on top of it. A jacquard loom raises and lowers individual warp threads to form the pattern as the fabric is woven, so the design is part of the cloth itself — which is exactly how the gold-and-green motif of the Forbidden City gown Fan Bingbing wore to the 2015 Met Gala was made.",
-      "Because the pattern is in the weave, jacquard luo holds a crisp, dimensional motif that survives wear and does not fade or peel the way a print can. It is the fabric of choice for couture and occasionwear where the motif is the point of the garment.",
-      "Custom pattern development is available: we can weave your own motif, from a house motif to a commissioned artwork. Custom jacquard carries a higher minimum because cutting a new card and setting the loom has to be spread over enough cloth — contact our team to discuss your pattern.",
+      "Because the loom raises and lowers individual warp threads to form the pattern as the fabric is woven, the motif is part of the cloth itself, so it holds a crisp, dimensional motif that survives wear, which means the design does not fade or peel the way a print can.",
+      "Because custom pattern development is available — from a house motif to a commissioned artwork — your motif can be woven, not just bought off the shelf, which means the cloth carries your brand's own pattern instead of a stock design anyone can buy.",
+      "Because a custom jacquard carries a higher minimum (cutting a new card and setting the loom has to be spread over enough cloth), the reference MOQ is confirmed in the written quotation, which means you know the real minimum before you commit to a custom run.",
+      "Because it is supplied greige or dyed to order, including multi-color jacquard where motif and ground are woven in different colors, the finished color is developed to your spec, which means a two-color motif arrives as woven, not as two separate processes.",
     ],
     image: "/products/jacquard-luo.webp",
     imageAlt:
@@ -410,7 +412,7 @@ export const products: Product[] = [
     metaDescription:
       "Georgette silk from Yizhou: sheer crinkled mulberry, 8–16 momme, 114/140 cm. For scarves, summer wear and flowing dresses. B2B bulk supply.",
     introAnswer:
-      "Georgette is a sheer, crinkled mulberry silk with a slight crepe texture and flowing drape, supplied greige or dyed to order for scarves, summer wear and airy garments.",
+      "Sheer, crinkled mulberry georgette, 8–16 momme — the cloth that floats instead of clinging.",
     category: "georgette",
     featured: true,
     keywords: [
@@ -428,9 +430,9 @@ export const products: Product[] = [
       "Yizhou georgette supplier",
     ],
     body: [
-      "Georgette is a sheer, lightweight mulberry silk woven from highly twisted yarns, which gives it a subtle crinkle and a soft, flowing drape that floats rather than clings. It is the classic choice for scarves, summer dresses and any garment where airy movement is the point.",
-      "We supply georgette silk from 8 to 16 momme, with heavier 22 momme georgette available for outerwear. The 8–12 momme range is the classic sheer, floaty weight; 14–16 momme gives enough body for garments, and heavy 22 momme georgette is used for jackets. Standard widths are 114 cm and 140 cm.",
-      "Like all our silk, georgette is supplied greige for your own color development, or dyed to order from a standard shade card or your custom color.",
+      "Because it is woven from highly twisted yarns, the cloth has a subtle crinkle and a soft, flowing drape that floats rather than clings, which means a scarf or summer dress moves with air instead of sticking to the body.",
+      "Because the range runs 8 to 16 momme — 8–12 mm the classic sheer, floaty weight, 14–16 mm with enough body for garments, and a heavy 22 mm for jackets — you pick the weight by the garment, which means a scarf stays sheer and a jacket gets the body it needs from the same family of cloth.",
+      "Because it is supplied greige or dyed to order from a standard shade card or your custom color, the color is developed to your spec, which means a summer collection gets its exact shade instead of a stock color.",
     ],
     image: "/products/georgette.webp",
     imageAlt:
@@ -473,7 +475,7 @@ export const products: Product[] = [
     metaDescription:
       "Habotai (pongee/China silk) from Yizhou: 6–16 momme plain-weave mulberry, 114 cm, crisp hand. For linings, scarves, light shirts. B2B bulk supply.",
     introAnswer:
-      "Habotai (also known as pongee or China silk) is a plain-weave mulberry silk with a crisp, firm hand and a subtle texture, supplied greige or dyed to order for linings, scarves and light shirts.",
+      "Plain-weave mulberry habotai, 6–16 momme, 114 cm — the crisp silk that holds its shape.",
     category: "habotai",
     featured: true,
     keywords: [
@@ -496,10 +498,10 @@ export const products: Product[] = [
       "Yizhou habotai supplier",
     ],
     body: [
-      "Habotai — also spelled habutai and often called pongee or China silk — is a plain-weave mulberry silk with a crisp, slightly firm hand and a fine, even surface. Unlike the liquid drape of satin, habotai holds its shape, which makes it the workhorse silk for linings, scarves and light shirts where structure and durability matter more than lustre.",
-      "The name pongee is used interchangeably with habotai in much of the trade. Strictly, pongee once referred to the slightly heavier, ribbed silks from China's Shandong and Honan provinces, while habotai is the classic lightweight Japanese plain-weave. In today's B2B market the two names cover the same family of crisp, plain-weave silk linings, so we list the fabric under its most searched name — habotai — and keep pongee as a synonym.",
-      "We supply habotai (pongee) silk from 6 to 16 momme, in a 114 cm width. The 6–8 momme range is the classic scarf and lining weight, 10–12 momme suits shirts, and 14–16 momme gives a firmer, more durable cloth for heavier shirts and light outerwear.",
-      "Habotai is supplied greige for your own color development, or dyed to order from a standard shade card or your custom color.",
+      "Because it is a plain weave with a crisp, slightly firm hand and a fine, even surface, habotai holds its shape where satin would drape away, which means a lining stays put and a light shirt keeps its line instead of collapsing.",
+      "Because the range runs 6 to 16 momme — 6–8 mm the classic scarf and lining weight, 10–12 mm for shirts, 14–16 mm firmer for heavier shirts and light outerwear — you order the weight the piece needs, which means a lining is not cut from a shirting weight and a shirt is not cut from a lining weight.",
+      "Because it comes in a 114 cm width, the cutting layout is set to one width, which means your pattern maker works to a single width instead of re-laying the marker.",
+      "Because it is supplied greige or dyed to order from a standard shade card or your custom color, the finished shade matches your collection, which means the lining color is yours, not whatever the mill had in stock.",
     ],
     image: "/products/pongee.webp",
     imageAlt:
@@ -546,7 +548,7 @@ export const products: Product[] = [
     metaDescription:
       "Stretch satin from Yizhou: mulberry-spandex satin weave, 14–28 momme, 140 cm, comfort stretch. Luminous face for bridal and eveningwear. B2B.",
     introAnswer:
-      "Silk stretch satin is a satin-weave blend of mulberry silk with spandex, keeping the luminous satin face while adding stretch and recovery, supplied greige or dyed to order from 14 to 28 momme.",
+      "Silk stretch satin, 14–28 momme, 140 cm — the luminous satin face, with stretch that forgives the cut.",
     category: "stretch-silk",
     featured: true,
     keywords: [
@@ -562,9 +564,10 @@ export const products: Product[] = [
       "Yizhou stretch satin supplier",
     ],
     body: [
-      "Silk stretch satin keeps the luminous, glossy face of satin while adding spandex for recovery and ease of movement. The satin weave gives it the liquid sheen and fluid drape of classic silk satin; the spandex forgives the cut, so fitted dresses, slips and occasionwear move with the body instead of against it.",
-      "We supply silk stretch satin from 14 to 28 momme, in a 140 cm width. The silk content stays dominant — typically around 94% silk with 6% spandex, or 93% silk with 7% spandex — so the fabric reads and wears as satin, with the spandex there only to add stretch and recovery.",
-      "Silk stretch satin is supplied greige for your own color development, or dyed to order from a standard shade card or your custom color.",
+      "Because the silk content stays dominant — typically around 94% silk with 6% spandex, or 93% silk with 7% spandex — the fabric reads and wears as satin, which means the customer feels silk, not a synthetic stretch cloth with a satin look.",
+      "Because the spandex adds stretch and recovery to the satin weave, a fitted dress moves with the body instead of against it, which means the garment forgives the cut — it fits more bodies without a pattern change.",
+      "Because the range runs 14 to 28 momme in a 140 cm width, the weight and the width are set for fitted and occasionwear cutting, which means one cloth covers slips, dresses and blouses without switching suppliers.",
+      "Because it is supplied greige or dyed to order from a standard shade card or your custom color, the finished shade is developed to your spec, which means the color matches the rest of your satin program instead of arriving as a near-miss.",
     ],
     image: "/products/stretch-silk.webp",
     imageAlt:
@@ -610,7 +613,7 @@ export const products: Product[] = [
     metaDescription:
       "Blended silk from Yizhou: silk-cotton and silk-linen weaves, 114/140 cm. Cotton or linen comfort with silk's sheen. For shirts and summer wear. B2B.",
     introAnswer:
-      "Blended silk combines mulberry silk with cotton or linen, pairing silk's sheen and softness with the comfort and breathability of natural fibers.",
+      "Mulberry silk blended with cotton or linen — silk's sheen, with the breathability of a natural fiber.",
     category: "blended-silk",
     featured: true,
     keywords: [
@@ -625,10 +628,10 @@ export const products: Product[] = [
       "Yizhou blended silk supplier",
     ],
     body: [
-      "Silk blend pairs mulberry silk with cotton or linen, combining silk's sheen and softness with the breathability and matte comfort of natural fibers. Silk-cotton leans soft and easy-care, while silk-linen adds texture and a cool, crisp hand for warm-weather wear.",
-      "Because a blend contains a second fiber, its momme and hand depend on the exact composition — and a blended fabric's stated momme reflects the total cloth weight, not pure silk weight. For that reason we do not quote fixed technical parameters up front. Tell us your target composition (for example a silk/cotton or silk/linen ratio) and the momme you want, and we will source or develop the blend to that specification.",
-      "Both silk and cotton are natural, biodegradable fibers, so silk blends offer a more responsible alternative to synthetic mixes — breathable, temperature-regulating and gentle on the skin, with silk's natural sheen removing the need for chemical shine finishes.",
-      "Silk blend is supplied greige for your own color development, or dyed to order from a standard shade card or your custom color.",
+      "Because silk-cotton leans soft and easy-care while silk-linen adds texture and a cool, crisp hand, the blend is chosen by the garment, which means a summer shirt gets linen's cool hand and an everyday blouse gets cotton's easy care — the same silk sheen, two different wears.",
+      "Because both silk and cotton are natural, biodegradable fibers, the blend is a more responsible alternative to synthetic mixes, which means a breathable, temperature-regulating cloth that is gentle on the skin, with silk's natural sheen removing the need for a chemical shine finish.",
+      "Because the composition and momme are specified by you — tell us the fiber ratio and target momme and we source or develop the blend to that specification — the cloth is built to your spec, which means the balance of lustre, drape and breathability is set by your garment, not by a stock blend.",
+      "Because the stated momme reflects the total cloth weight, not pure silk weight, the number you order is the number you cut, which means no surprise when the cloth arrives heavier or lighter than the silk content suggested.",
     ],
     image: "/products/silk-blend.webp",
     imageAlt:
@@ -681,7 +684,7 @@ export const products: Product[] = [
     metaDescription:
       "Dupioni silk with signature slub texture from Yizhou: 16/19 momme (up to 22), 114/140 cm. For evening gowns, bridal and structured couture. B2B.",
     introAnswer:
-      "Dupioni silk is a textured mulberry silk with a distinctive slubbed surface, widely used for evening gowns, bridal wear and structured couture garments. Available in 16 and 19 momme, up to 21–22 momme.",
+      "Double-cocoon dupioni, 16–19 momme — bold slubs, a sculptural drape, and a two-tone shimmer no solid dye can match.",
     category: "dupioni",
     featured: true,
     keywords: [
@@ -699,10 +702,11 @@ export const products: Product[] = [
       "Yizhou dupioni supplier",
     ],
     body: [
-      "Silk dupioni is a tightly woven, crisp silk fabric made by pairing a fine standard silk yarn in the warp with an uneven yarn reeled from two or more entangled cocoons in the weft. Those double-cocoon threads — called dupion threads — are thicker and more irregular than standard silk, and that is exactly what creates dupioni's signature look: bold, prominent slubs running across the grain, exceptional body, and a stiff, sculptural drape. The name appears in several spellings across the trade — dupioni, douppioni, doupion, dupion and doppione — and all refer to the same fabric.",
-      "Dupioni is prized for evening wear, bridal gowns and special-occasion garments, as well as light home decorating. Because the weft and warp are often woven in different colors, it carries a natural two-tone iridescence that shifts as the fabric catches light — a subtle luxury that solid-dyed silks cannot match.",
-      "Traditional, high-quality dupioni is hand-woven, which adds to its characteristic irregularity and heavier weight; more affordable versions are now machine-woven. The white Thai-style silk is a natural fiber, so a finished piece may carry minor variations and irregularities in the weave. These are a mark of a fine silk yarn, not defects, and should not be treated as such.",
-      "We supply 19 momme dupioni — the most-requested weight for gowns and bridal — alongside a 16 momme option in 114 and 140 cm widths, with heavier 21–22 momme available on request. As a Yizhou dupioni supplier, we ship greige as standard, or dyed to order from a standard shade card or your custom color, with shrinkage around 5% accounted for in cutting.",
+      "Because the weft is an uneven yarn reeled from two or more entangled cocoons, the cloth carries bold, prominent slubs across the grain, which means the texture is the design — a gown reads as dupioni from across the room, not as a plain silk.",
+      "Because the warp and weft are often woven in different colors, the cloth carries a natural two-tone iridescence that shifts as it catches light, which means the color changes with movement — a subtle luxury a solid-dyed silk cannot match.",
+      "Because it is a tightly woven, crisp silk with exceptional body and a stiff, sculptural drape, a gown holds its shape, which means the silhouette you cut is the silhouette the customer sees — the cloth does the structuring, not the underlining.",
+      "Because shrinkage is around 5% and accounted for in cutting, the finished piece measures as cut, which means the size you pattern is the size that arrives — no re-cut after the first wash.",
+      "Because 19 momme is the most-requested weight for gowns and bridal, with 16 momme for blouses, linings and softer structured pieces and heavier 21–22 momme on request, you order the weight the garment needs, which means a bridal gown gets the body it needs and a blouse does not arrive over-built.",
     ],
     image: "/products/dupioni2.webp",
     imageAlt:
