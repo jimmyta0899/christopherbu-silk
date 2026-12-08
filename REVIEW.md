@@ -15,16 +15,16 @@ The rewrite is strong and publishable after Muse's final polish (Jimmy's rule: s
 - **Content quality.** Every post opens on the reader's actual problem (sliding bowl, fast eater bringing food back up, whisker contact, cleaning the wrong half, scaled-down human patterns, crystal that must survive a walk, photocopy matching, measuring mistakes). No post uses "price is visible" as a benefit. Honest limits are stated, not hidden: magnet is not a lock; crystal collar is not a training collar or tie-out (use the $119.99 harness for load); brand crystal-care instructions are pending, not invented; no size chart is invented where none is published.
 - **Facts check out.** Patrick Kong credentials (POLIMODA, Central Saint Martins, 16+ years, NINE WEST / MARIA LUISA / SHARON WAUCHON / CERRUTI 1881, JOY & PEACE / DISSONA), PETA-certified, biodegradable PU + recycled pineapple fibre, EU standards, 300-year Czech crystal, triple-plated hardware, founded 2022, Grazia/ELLE coverage (separate features, not claimed at fashion week), MIPEL invitations (Hong Kong, Shanghai, Milan), third Shanghai Pet Fashion Week Oct 2024, 23 domestic stores, 3 Japan stores, stockists (UK online, ZOZO Japan, Seibu Shibuya, Eslite Taipei, bowwow Taichung) — all match the verified fact pack. No pentawards.com shortlist claim. No magnet pull strength / breed / weight limits / health claims / star ratings / sales figures / absolute non-tipping wording anywhere.
 
-## Gaps — honest, but they exist because silk lacks product info (Jimmy 2026-12-09 05:27)
+## Gaps — left blank on purpose, and they stay blank (Jimmy 2026-12-09 05:29)
 
-Silk left these blank rather than inventing them, which is correct. But they are real gaps for the reader, and the fix is to feed silk the product info (Jimmy's "feed enough information" rule), not to accept the blanks as final:
-- Lake bowl capacity (not published by the brand — confirm whether it exists at all).
+Silk left these blank rather than inventing them, which is correct. Jimmy confirms he does not have the missing product info, and his rule is: "没有就不用非得硬写" — if there is no information, do not force writing it. So there is NO fill-in round. The gaps stay as they are; the posts are complete as written (they simply do not cover those points):
+- Lake bowl capacity (not published by the brand).
 - Dog hoodie fabric composition.
 - Cat vest sizes; dog tee sizes.
 - Crystal care method (brand instructions pending confirmation).
-- Sponge dimensions (verified only in US customary units; excluded from this metric-written batch — the live site uses US units, so these belong in).
-- Magnetic pull strength / pet weight / breed limits: no verified data exists; do not invent, leave blank unless the brands publish it.
-Next step: collect the missing product info (Jimmy / Taobao listings / brand) and send silk a fill-in round for these specific items. Do not publish the posts as "complete" while the gaps stand — or publish with the gaps clearly absent, not filled with guesses.
+- Sponge dimensions (verified only in US customary units; excluded from this metric-written batch).
+- Magnetic pull strength / pet weight / breed limits: no verified data exists; do not invent.
+Do not chase Jimmy, Taobao, or the brands for these, and do not fill them with guesses. Proceed to Muse polish and publish as-is.
 
 ## Publishing instructions (for the pet loop, when this is deployed)
 
