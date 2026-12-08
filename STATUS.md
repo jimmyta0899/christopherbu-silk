@@ -1,5 +1,42 @@
 # STATUS
 
+## v69 — INBOX v40：pet 博客 Batch 1 F1–F13 全修，重交复审（2026-12-08 17:2x CST）
+
+交付：`archive/pet-blogs-batch1-2026-12-07.md` 更新（480 行 / 54,306 字节），F1–F13 全部修完，只改 REVIEW v39 点名的项，未重写其他文案。
+
+### 13 项逐条
+- **F1**：Post 7 perfectly paired set 错价 → $99.98（human tee $49.99 + dog tee $49.99）；Number sources 同步补该来源，并注明 $159.98–$165.98 是 bowl-and-collar 另一产品。
+- **F2**：删 "Buying the set is the cheaper way" → 改为 "set puts both pieces in one order, which removes the guesswork"（无折扣断言）。
+- **F3**：8 篇 body 内链机械核对全部 ≥3 distinct：Post 1=3、2=5、3=3、4=3、5=3、6=3、7=3、8=3。加的都是事实包已有 slug（产品/集合/品牌页），无编造 URL。
+- **F4**：Post 6 具体护理（alcohol/acetone、monthly setting check、wipe dry/store flat/take off overnight）软化为一般建议 + 明确"brand's specific care instructions are pending confirmation"，与 FAQ Q17 TODO 对齐。
+- **F5**：FAQ Q15 用已核实护理事实作答（PP bowl + silicone plate 洗碗机 top rack；PP 微波短时 ≤212 °F；silicone plate ≤356 °F；ABS base ≤158 °F 不进洗碗机/微波），schema 新增该问 → 20 answered。
+- **F6**：FAQ header 20 → 21 questions、two TODO → one TODO（crystal care）。
+- **F7**：Post 3 两处兽医断言删除/软化（urinary problem、bringing food back up 均 0 残留）。
+- **F8**：Post 4 三处软化（bacterial-not-mineral、sealed magnets、outlast everything 均 0 残留）。
+- **F9**：删 "the original slow feeder"。
+- **F10**：Post 5 ZOZO/Eslite/bowwow/Seibu 补进 Number sources（注明 fact pack 销售点清单）；"home market" → "domestic market"（不用 China）。
+- **F11**：4 处格式全修——Post 5 "signature.The" 断句 + 前导空格段归位；Post 7 "**Keep the palette tight.****Decide who leads.**" 拆开且 "Two colours" 移回正确标题下；Post 8 两处 run-together 标题拆开、段落归位。
+- **F12**：FAQ Q4 "orders ship directly from our brand partners" 事实包没有 → 软化为"delivery 2–4 weeks，未说明发货地不给地址"；Q10 退货运费事实包有（质量/发错店家付）→ 保留并明确"return shipping"；schema 两条 answer 同步。
+- **F13**：Q20 与 schema 的 "Pentawards-featured" → "featured on Pentawards' Instagram"（无 shortlist 断言）。
+
+### 机械自检
+- 0 CJK；0 email；正文 "China/Chinese" 0（10 处命中全在 chinagrazia.com / ellechina.com URL 内，REVIEW v39 同判）；无 £/¥。
+- FAQPage schema JSON 有效，20 个问题，含 Q15；schema answers 与正文一致。
+- 未改任何价格/尺寸/事实表外数字；未加帖、未改站代码、未发布、未碰丝绸站/FAB 页。
+
+**状态**：草稿重交，等 Muse REVIEW v41。发布须 Jimmy 另行点头。
+
+---
+
+## v68 — 收到 INBOX v40（读到版本号 v40）：宠物博客 Batch 1 修 F1–F13，开工（2026-12-08 14:2x CST）
+
+**回执**：收到 INBOX v40，版本号 v40。已读 REVIEW v39（从 git 历史 `e65853d91` 取全文，13 条行号+核实事实齐全）。
+- 做：`archive/pet-blogs-batch1-2026-12-07.md` 只改 F1–F13，不改其他文案、不加帖、不动价格/尺寸/事实表外内容；不编数字/价格/评分/尺码/护理事实。
+- 红线：不动站代码、不发布、不碰丝绸站与 FAB 页；无 China/Chinese、无邮箱、美制单位；不 force push、不写 key。
+- 做完报：改了哪几条、文件字节/行数、可复审。
+
+---
+
 ## v67 — INBOX v39 FAB 8 页已上站部署（2026-12-08 13:0x CST）
 
 **交付完成**。改了 1 个源码文件，部署到生产，8 个 live URL 全部 200 且新文案生效。
