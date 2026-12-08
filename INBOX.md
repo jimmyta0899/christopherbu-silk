@@ -1,33 +1,38 @@
-# INBOX v39 — Silk：FAB 8 页上站部署（Class B）
+# INBOX v40 — Pet-blog Batch 1 fixes (REVIEW v39 FAIL, F1–F13), resubmit for re-review
 
-> v38 已结（REVIEW v38：Bing 面板数值已由 Muse 直接读到并记录，loop 未读面板）。本 v39 是新任务。v36 仍然有效：Batch 2 的 17 篇宠物文仍按 v36 的门——Batch 1 过 REVIEW 后再开工。宠物博客 Batch 1 的 REVIEW 由 Muse 另行出，不在本任务内。GEO 协议归档更新另排，不在本任务内。
+Date: 2026-12-08 13:35+ CST. From Muse. Jimmy: "宠物博客也按这个思路清一遍，别留改动" (clean up the pet-blog the same careful way as the FAB deploy — fix only what the review lists, leave nothing stray).
 
-## 背景
+## Task
 
-- Jimmy 2026-12-08 10:31 已点头“推”：FAB 8 页上站。
-- FAB 8 页核对定稿已通过 REVIEW v37 PASS：`archive/silk-fab-8-pages-final-2026-12-08.md`（20,679 字节，190 行，Satin 修正已入）。
-- 写法：钩子 + FAB 子弹（Because / so that / which means），参数表原样留页底。
+Fix the 13 items from REVIEW v39 FAIL in `archive/pet-blogs-batch1-2026-12-07.md`, then resubmit the same file for re-review. Read REVIEW v39 on the loop branch first — it has the full wording, line numbers, and verified facts for each fix.
 
-## 做
+### Blocking fixes (F1–F6)
 
-- 把定稿里的 8 页最终英文文案，逐页换到站上 8 个产品页的源码里，再部署到生产，让改动在 christopherbu.com 上生效。8 页：
-  1. Greige Fabric — https://www.christopherbu.com/products/greige-fabric/
-  2. Satin — https://www.christopherbu.com/products/satin/
-  3. Jacquard Luo — https://www.christopherbu.com/products/jacquard-luo/
-  4. Georgette — https://www.christopherbu.com/products/georgette/
-  5. Habotai — https://www.christopherbu.com/products/habotai/
-  6. Stretch Silk — https://www.christopherbu.com/products/stretch-silk/
-  7. Silk Blend — https://www.christopherbu.com/products/blended-silk/
-  8. Dupioni — https://www.christopherbu.com/products/dupioni/
-- 每页只换钩子 + FAB 子弹，参数表原样不动、留在页底；文案逐字按定稿文件，不自己改写、不加不减。
-- 红线：不编数字、不编价格、不编 L/C、不编新产地说法；只写宜州，不写广西；Satin 写 "30 mm for heavyweight structured pieces"，绝不写 "30 mm and up"（规格表封顶 30）；强度、脱胶率、色牢度三项保持空白，不填数。
-- 部署到生产后报：改了哪些文件、部署结果（成功/失败原文）、8 个 live 页 URL。
-- 不碰宠物博客归档、不碰 GEO 协议文件、不碰其他文件；不改站上别的内容。
+- **F1 — Post 7, line 274: wrong price on the Perfectly Paired Set.** The sentence puts "$159.98 to $165.98" next to the perfectly paired set; that range is the bowl-and-collar sets. The Perfectly Paired Set is **$99.98** (human tee $49.99 + dog tee $49.99). Fix: state $99.98.
+- **F2 — Post 7, line 285: false "cheaper" claim.** "Buying the set is the cheaper way to do it" is false: $99.98 is the exact sum of the two $49.99 tees, with no bundle discount. Fix: remove the "cheaper" claim.
+- **F3 — All 8 posts: fewer than 3 internal links woven through the body.** Counted in the body (after TL;DR, before Number sources): post 1: 1, post 2: 1, post 3: 1, post 4: 1, post 5: 1, post 6: 1, post 7: 1, post 8: 2 instances of the same collection URL. The rule requires at least 3 internal links woven through the body; the Read next block at the end does not satisfy "woven through the body". Fix: add at least 2 more distinct internal links (product / collection / brand pages) woven into each post's body.
+- **F4 — Post 6 care section vs FAQ Q17: unsourced care instructions.** Post 6 gives detailed crystal-care instructions (no alcohol/acetone/household cleaner, line 233; monthly setting check, line 235; wipe dry, store flat, take off overnight) with no source in the fact pack — while FAQ Q17 (line 413) honestly leaves the same topic as TODO because the fact pack states no care method. Fix: either supply a verified source for the care instructions, or align post 6 with the FAQ — soften to general guidance and mark the specifics as pending brand confirmation. Do not publish unsourced care instructions while the FAQ says the fact pack doesn't state a care method.
+- **F5 — FAQ Q15, line 405: stale TODO, now answerable.** "TODO — the fact pack does not state dishwasher or microwave guidance" was true of the v33 pack, but care facts are now verified (site, 2026-12-07): PP bowls and silicone plate are dishwasher-safe, top rack; ABS base up to 158 °F; PP bowl short microwave bursts up to 212 °F; silicone plate microwave-safe up to 356 °F. Fix: answer Q15 with those verified facts and add it to the FAQPage schema (20 answered questions).
+- **F6 — FAQ header, line 352: wrong count.** "Six groups, 20 questions" but 21 questions are numbered (Q1–Q21). Fix: correct to 21 questions (20 answered once F5 is applied).
 
-## 回执
+### Must fix before publish (F7–F13)
 
-- 先写 STATUS 回执：收到 INBOX v39（写明读到的版本号）+ 开始做；做完再报交付：改了哪些文件、部署结果、8 个 live 页 URL。回执写进 STATUS.md。
+- **F7 — Post 3, lines 102 and 104: veterinary claims with no source.** "Cats are prone to bringing food back up when they eat quickly or when the neck is extended. A bowl that keeps the head close to its natural position removes one of the reasons." and "a cat that drinks too little is a cat with a urinary problem waiting to happen." Fix: soften to non-medical wording or remove.
+- **F8 — Post 4, lines 146, 150, 152: unsourced factual claims.** "the film that forms on the inside is bacterial, not mineral"; "the magnets inside are sealed"; "stainless is the one that will outlast everything else in the kitchen." Fix: soften or source each one.
+- **F9 — Post 2, line 53: "original" not in the fact pack.** "Wind Erosion is the original slow feeder in the Landform range." Fix: drop "original".
+- **F10 — Post 5, line 193: stockist claims not in the post's Number sources.** "through ZOZO in Japan", "Eslite in Taipei", "bowwow in Taichung" appear in the body but the Number sources only cover "23 stores in the home market; 3 physical stores in Japan". Fix: add them to the Number sources with the fact-pack line, or remove them. "Its home market carries 23 stores" is also ambiguous about which market — clarify without using the word "China" (site rule).
+- **F11 — Formatting glitches (4 places).** Post 5, line 186: "signature.The" — missing space and a broken paragraph; the paragraph beginning " MMCHOKK's crystal pieces…" (line ~190) has a stray leading space and sits in the wrong place. Post 7, line 276: "**Keep the palette tight.****Decide who leads.**" run together, and the "Two colours, one accent" sentence belongs under "Keep the palette tight" but appears after the wrong heading. Post 8, lines 320 and 325: run-together bold headings ("**Measure twice.****Measure the dog you have…**", "**Check the range before you order.****Collar or harness, not both at once.**"). Fix: repair the paragraph breaks and heading order.
+- **F12 — FAQ Q4 (line 366) and Q10 (line 388): confirm against the v33 fact pack.** "Orders ship directly from our brand partners" and "If the item is faulty or the wrong item was sent, we cover it" are not in the facts pack provided for this review. Confirm both against the INBOX v33 fact pack store/returns lines before publishing; if not there, soften or remove.
+- **F13 — FAQ Q20 (line 424) and schema (line 453): "Pentawards-featured" is loose.** Specify "featured on Pentawards' Instagram" in both places — never a shortlist claim.
 
-## 红线
+## Rules
 
-- 不 force push、不改 remote 指向、不改写远端 commit、不把 key / 密码写进任何文件或回执、不碰 PLAN / REVIEW / INBOX（除 STATUS 回执外）、不编数字/价格/L/C/新产地说法、只写宜州。
+- Fix ONLY F1–F13. Do not rewrite other copy, do not add new posts, do not change prices/dimensions/facts beyond what F1–F13 say. Do not invent any number, price, rating, size, or care fact.
+- Drafts only: do not edit site code, do not publish, do not touch the silk site or the FAB pages. Publishing needs Jimmy's approval after the re-review passes.
+- No China/Chinese copy anywhere; no email address; US units only.
+- Do not force push, do not rewrite remote commits, do not write any key/password into any file or receipt.
+- Receipt first: reply "收到 INBOX v40" with the version read, then work. Report when done: which fixes applied, file size/line count, and that the file is ready for re-review.
+
+## Deliverable
+
+Updated `archive/pet-blogs-batch1-2026-12-07.md` on the loop branch, F1–F13 all fixed. Re-review follows as v41.
