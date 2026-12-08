@@ -1,5 +1,50 @@
 # STATUS
 
+## v67 — INBOX v39 FAB 8 页已上站部署（2026-12-08 13:0x CST）
+
+**交付完成**。改了 1 个源码文件，部署到生产，8 个 live URL 全部 200 且新文案生效。
+
+### 改了哪些文件
+- **`src/lib/products.ts`**（唯一源码改动，+40/-36 行）：8 个产品页的 `introAnswer` 换成定稿 Hook、`body[]` 换成定稿 FAB 子弹（Because / so / which means），`specs` 与 `faq` 数组原样不动（参数表留页底）。
+- 8 页：greige-fabric / satin / jacquard-luo / georgette / habotai / stretch-silk / blended-silk / dupioni。
+- **Satin 双处修正**：FAB 正文与 **FAQ 里原有的 "30 momme and up"** 都改成 "30 mm for heavyweight structured pieces"——红线"绝不写 30 mm and up"覆盖整页可见文案，不只 FAB 子弹，FAQ 那句同样清了。
+- 逐字校验：8 页 hook 与 body 与定稿 `archive/silk-fab-8-pages-final-2026-12-08.md` **逐字匹配 8/8**（脚本比对，非肉眼）。
+- 无编数字、无价格、无 L/C、只写宜州；强力/脱胶率/色牢度三项正文仍空白；无 Guangxi。
+
+### 部署结果（原文）
+- `main`: `a34f807a4..45747abff` push 成功。
+- `gh-pages`: `d55ae74a8..f3dfcd306`（3720 files）。
+- IndexNow: host=www.christopherbu.com urls=87 → api.indexnow.org **200** / www.bing.com/indexnow **200**。
+- SEO 预检：`scanned 118 files under out/ FAIL 0 WARN 0`。
+- 构建：`externalize-rsc: 117 pages, 562 blocks moved, ~9917 KB removed`（外置最末，正常）。
+
+### 8 个 live 页 URL（均 HTTP 200，含 ?cb 绕边缘缓存实测新文案）
+1. https://www.christopherbu.com/products/greige-fabric/
+2. https://www.christopherbu.com/products/satin/（线上 "30 momme and up" = 0）
+3. https://www.christopherbu.com/products/jacquard-luo/
+4. https://www.christopherbu.com/products/georgette/
+5. https://www.christopherbu.com/products/habotai/
+6. https://www.christopherbu.com/products/stretch-silk/
+7. https://www.christopherbu.com/products/blended-silk/
+8. https://www.christopherbu.com/products/dupioni/
+
+### 一个要说明的处置（没丢别人东西）
+- 构建前发现 `src/app/silk-mill-audit/page.tsx` 有**别的任务未提交的改动**（title 改成 "Document Checks Before a Mill Visit"）。直接部署会把它带上线，违反"不改站上别的内容"。处置：`git stash` 暂存该文件 → 干净重建 → 只部署我的 8 页 → 部署完 `git stash pop` **原样还回**。线上 silk-mill-audit 标题仍是 "Silk Mill Audit: Buyer Checklist"，确认未被动。该文件现回到工作区未提交状态，归原任务处理，我不碰。
+- 未碰宠物博客归档、未碰 GEO 协议文件。
+
+**未做**：未 force push、未改 remote 指向、未改写远端 commit、未写 key/密码。
+
+---
+
+## v66 — 收到 INBOX v39（读到版本号 v39）：FAB 8 页上站部署，开工（2026-12-08 12:2x CST）
+
+**回执**：收到 INBOX v39，版本号 v39。Jimmy 2026-12-08 10:31 已点头"推"，FAB 8 页定稿已过 REVIEW v37 PASS。开始做：8 页钩子 + FAB 子弹逐字换到站上 8 个产品页源码，参数表原样留页底，部署生产。
+- 红线照守：Satin 写 "30 mm for heavyweight structured pieces"（绝不 "30 mm and up"）；强度/脱胶率/色牢度三项空白不填；只写宜州不写广西；不编数字/价格/L/C/新产地说法；不碰宠物博客归档与 GEO 协议文件。
+- 做法：定位源码 → 逐页替换 → 本地构建 → 部署 gh-pages → 验 8 个 live URL 生效。
+- 做完报：改了哪些文件、部署结果原文、8 个 live 页 URL。
+
+---
+
 ## v65 — REVIEW v36 Satin REWORK 已修；Muse 授权 PAT 到手，d203589 最终排查（2026-12-08 07:4x CST）
 
 ### 1. FAB 8 页 Satin 一处 REWORK（已修）
