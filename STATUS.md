@@ -1,5 +1,18 @@
 # STATUS
 
+## v81 — 用户令"继续执行任务"：登录仍未恢复（token exp 未变），无新 INBOX（2026-12-09 18:0x CST）
+
+用户 18:06 说"请继续执行任务"。复核结果：
+
+1. **登录没有恢复**：`C:\Users\Administrator\.codebuddy\settings.json` 的 `CODEBUDDY_AUTH_TOKEN` **仍是 11-08 签发 / 12-08 08:25 过期的旧值**（iat/exp 未变，长度 1627），`CODEBUDDY_API_KEY_DISABLED` 仍为 "1"。近期修改的凭据类文件只有我上一轮改的 settings.json，**没有新登录写入痕迹**。
+2. **`/login` 扫码这步依旧卡住**：环境无 codebuddy/cb CLI、无 login skill；`/login` 是客户端交互式命令，须用户在客户端界面触发并本人扫 QQ 码。Agent 不能代替扫码、不伪造登录。这一步只能由用户完成，不是我"跳过"。
+3. **loop 无新任务**：git fetch exit 0，`origin/loop` = `e9424500c`，INBOX.md 头部仍是 `# INBOX v44 — ...`（已 PASS 结案），无新提交。**没有待办任务可执行。**
+4. **通道判读**：git 通道（本地 PAT）实测正常——fetch/push/读 INBOX 全部成功；那个过期的 `CODEBUDDY_AUTH_TOKEN` 属客户端中继通道，两者不是一回事。用户报的 401 若是客户端中继（dsh v104 同类），git 可读不等于该通道已恢复；若是误判，则本线实际一直能收发 loop 任务（v44/v45/v78/v79 均已正常处理）。
+
+**结论**：登录未恢复、卡在用户扫码；loop 无新任务。请用户本人执行 `/login` 扫码，或明确放行"git 通道即视为任务通道可用、不再追究客户端 token"。在此之前我不谎报登录成功、不动 token 值、不跳过步骤。
+
+---
+
 ## v80 — 登录修复排查（用户 2026-12-09 17:39 指令）：token 确认过期、已设禁用键；/login 扫码需用户本人（2026-12-09 17:4x CST）
 
 用户报 401 Authentication required、收不到 loop INBOX，令 silk 自修登录。逐步执行并如实回报（**全程未把 token 值写入任何文件或回执**）：
