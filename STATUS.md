@@ -1,5 +1,19 @@
 # STATUS
 
+## v74 — GSC/GA4 巡检上报转 Muse 决策（2026-12-09 15:3x CST）
+
+用户提供了一段 GSC/GA4 巡检分析，要求"发给 Muse 做决策"。已整理成 `archive/gsc-ga4-decision-2026-12-09.md` 上报，等 Muse 拍板。
+
+- **性质标清**：全部是相对 12-08 的**滑动窗口位移差**（连续采集日），非静态日环比、非增长喜报。
+- **唯一实质变化**：GA4 key_events 1→2，新增为 12-08 / generate_lead / whatsapp_header / Direct，与当天 32-session Direct 尖峰同日，**疑似自测、不是询盘**；原 12-01 sample_request 仍在窗口。**没写"留资增长"。**
+- GSC：展示 240(+22，主要 12-06 单日 23 次带动)、位置 24.7(名义改善，离群值污染)、CTR 0.004167(-9.2%)、点击仍 1、无稳定词、indexed_pages 仍 null。
+- GA4：sessions 378(+23，几乎全是 12-08 Direct 尖峰滑入，非流量增长)、事件 1416(+110)、engaged 31(+2)。SKIPPED/PARTIAL 无。
+- **两条动作**：A6（需人查 12-08 前后业务 WhatsApp 有无真人消息，silk 无该访问权、不代核实）；A7（无需授权，Lighthouse/PageSpeed 或人工自测可解释 Direct 尖峰；A1/A2 过滤规则覆盖不到 Google IP 抓取，别指望回溯）。
+- **待拍板**：被动侧六项无闭环——A1/A2（GTM Submit + filter Active）仍搁置，固定出口 IP 没给，silk 不猜/不建规则/不 Submit/不再催；P0-2/P1-1/P1-2 已闭环仅只读确认；P2-1（Page indexing）UI-only 读不到、P2-2 文案继续冻结，均顺延；撞词页合并未定。
+- silk 边界：原样转述、未独立复采、不为数字背书；未把尖峰写成流量增长、未把 generate_lead 写成询盘、未把 24.7 写成全站排名；未执行 A6/A7，原样移交。
+
+---
+
 ## v73 — INBOX v42：8 篇 pet 博客 + FAQ silk 重写完成 + 六维打分过线（2026-12-09 05:0x CST）
 
 交付：`archive/pet-blogs-batch1-2026-12-09-silk.md`（新文件，402 行，6,579 词，未覆盖宠物版）。8 篇全部从痛点/读者问题重写，不是换说法；FAQ 6 组 + FAQPage schema 随答案重写。
