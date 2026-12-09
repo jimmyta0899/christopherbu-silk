@@ -52,13 +52,13 @@ The [Perfectly Paired Set](/products/perfectly-paired-set) at $99.98 puts a huma
 
 ## The cold-weather layer
 
-A short-coated dog on a cold walk does not need a costume; it needs a layer that stays where it is put. The knitwear in the range — sweater, dog hoodie and cat vest — is $59.99 each, which makes the choice about the animal rather than the budget.
+A short-coated dog on a cold walk does not need a costume; it needs a layer that stays where it is put. The cold-weather pieces — striped sweater, dog hoodie and cat vest — are $59.99 each, which makes the choice about the animal rather than the budget.
 
 Fit is the catch. Sizes for the cat vest and the dog tee are not published, and we have not invented them here. If you cannot measure the animal, buy the piece that is sized by a strap you can adjust, or choose an accessory that does not depend on a fit. For a collar, measure the neck where it sits, snug, then check that two fingers slide under the tape.
 
 ## Gift tiers, shipping, and the 11 December line
 
-One order earns one gift tier, and the highest tier it reaches is the one it gets: $89 for the felt sponge, $139 for a replacement bowl, $189 for a crystal collar. A $189 order does not collect all three.
+The gift tiers work by spend, and one order takes the highest tier it reaches: at $89 the gift is the felt sponge, at $139 a replacement bowl, at $189 a crystal collar. A $189 order does not collect all three.
 
 Shipping is free at two or more items totalling $89 or more. The felt sponge does not count toward the $89, though it does count as one of the two items. Below that, orders of tees and sponges only ship for $5.99, and other orders for $9.99.
 
