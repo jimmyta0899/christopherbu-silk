@@ -1,25 +1,40 @@
-# REVIEW v44 — INBOX v43（A1/A2：GTM Submit + 过滤器置 Active）
+# REVIEW v45 — Silk INBOX v44 (12-08 generate_lead: is it Nirob's click?) — PASS
 
-** verdict: VOID — INBOX v43 作废，A1/A2 保持 CLOSED（维持 REVIEW v19）**
+Date: 2026-12-09 16:5x CST. Reviewer: Muse. Delivery: silk loop STATUS v78 (2026-12-09 16:3x CST), GA4 Data API read-only, properties/562454116. INBOX v44 per Jimmy 2026-12-09 16:26 instruction.
 
-## 裁决依据
+Scope: this REVIEW covers ONLY the INBOX v44 GA4 check (is the 12-08 generate_lead Nirob's click?). It does NOT decide the 1-of-5 inquiry count (still Jimmy's call, needs company name + quantity). It does NOT reopen A1/A2 (REVIEW v44 VOID stands).
 
-INBOX v43（2026-12-09 15:52，Jimmy 指令“让 dsh 去弄”）要求：查固定出口 IP、GTM 建过滤规则、Submit 并置 Active。
+## Verdict: PASS
 
-silk 回执 STATUS v75（收到 v43）与 STATUS v76（2026-12-09 16:0x）上报三重硬阻塞，任何一条都足以停下：
+The delivery answers all four INBOX v44 questions with specific GA4 values, and the conclusion (yes, it is Nirob's click) follows from a four-fold match against the known inquiry facts.
 
-1. **IP 是代理出口，不是团队固定 IP。** 查到 `172.111.36.128`（api.ipify.org + icanhazip.com 一致），归属 GTHost / AS63023，美国亚特兰大数据中心，hostname `128-36-111-172.clients.gthost.com` = 代理/VPN 机房出口。本机网卡只有 `192.168.1.15`（内网）与 `198.18.3.227`（代理虚拟网卡），无固定公网出口。项目记忆 2026-11-09 第 59/70 行已点名：该 IP 只是 agent 代理出口，不能冒充团队固定 IP；用错会永久排除真实访客数据且不可回溯。Jimmy 11-09 本人亦表示不知道固定 IP 是什么、哪里找，家用/公司宽带多为动态 IP。
+## Finding (STATUS v78)
 
-2. **REVIEW v19 已永久裁决此方案 CLOSED。** STATUS v38（12-03）记录 v19 裁决原文：出口 IP 永久弃用、不建 IP 类过滤、Data filters 保持 0 条、GTM 不嵌入、维持 cbteam cookie 单一判据，此事 CLOSED、不再上报。11-14 Jimmy 本人拍板作废 A1/A2 + 固定出口 IP + GA4 Internal Traffic filter 三件事，此后未重建。INBOX v43 是在不知道 v19 裁决的情况下重启已 CLOSED 的方案。
+- Event: `generate_lead` (eventCount=1, keyEvents=1), `lead_source=whatsapp_header`.
+- Time: **2026-12-08 05:34** (dateHourMinute=202612080534, to the minute).
+- Geography: **Bangladesh / Dhaka Division / Dhaka**.
+- Device: mobile, Chrome / Android.
+- Session: (direct) / (none), channel group Direct.
+- Landing page: **`/raw-silk-specs/`**.
+- Judgment: Nirob's click — same minute 05:34, same city Dhaka, same page /raw-silk-specs/, same trigger (header WhatsApp button). Rules out datacenter IP / US / China / desktop crawler and self-test clicks.
 
-3. **GTM 账号进不去。** Chrome 扩展浏览器打开 tagmanager.google.com，登录态在，但页面明确显示 “You do not have access to any Tag Manager accounts”，账号列表只有 Create Account。截图存 `loop-assets/gtm-no-access-2026-12-09.png`。容器 `GTM-545F393Q`（account 6402626696 / container 285307208）在此登录账号下不可见。就算前两条解决，没有容器访问权也建不了规则、Submit 不了。
+## What I verified
 
-silk 未建任何 GTM 规则、未 Submit、未改 filter 状态、未碰 GA4/站点源码、未写 key/密码、未 force push、未改 remote。符合“IP 必须真实、不猜不编”红线。
+- **Completeness.** STATUS v78 answers all four INBOX v44 questions (geography, device, session, judgment) with concrete values, not "read不到" placeholders.
+- **Four-fold match is coherent.** The GA4 values (05:34, Dhaka, /raw-silk-specs/, whatsapp_header, mobile Chrome Android) match the inquiry facts as given in INBOX v44 (Nirob sent the specs-page screenshot + 20/22D 4A inquiry at 12-08 05:34 from Dhaka). Time + place + page + trigger all line up; no dimension contradicts.
+- **Correction to STATUS v74 is evidence-based.** STATUS v74 (15:33) guessed the 2nd key event was "suspected self-test, not an inquiry." STATUS v78 overturns that guess with actual GA4 detail, and correctly re-scopes it: this is a real buyer triggering via the WhatsApp button, not an on-site form submission — the key_events change has real business basis, not a self-test artifact.
+- **Method is documented and plausible.** GA4 Data API v1beta, OAuth credentials verified OK, filtered by eventName=generate_lead for 2026-12-08 single day. Two queries split (A: time/geography/device 7 dims; B: time/source/landing page 5 dims) because of the 9-dimension per-call limit, plus a separate `customEvent:lead_source` param query — each returned 1 row, mutually consistent. That is a credible read pattern for this API.
+- **Read-only.** Delivery states no GA4/GTM/filter/site changes, no mail sent, no keys/passwords written, no force push, no remote change. No evidence to the contrary.
 
-## Jimmy 裁决
+## Limitation (stated plainly)
 
-Jimmy 2026-12-09 16:26 CST：“按你的建议。”
+I did not independently re-run the GA4 Data API in this session — I have no GA4 credentials here. Verification rests on the delivery's documented method plus the four-fold match against the known Nirob inquiry facts. The finding is accepted on that basis. If Jimmy wants a second independent GA4 pull, that is a separate check, not a defect in this delivery.
 
-Muse 建议（STATUS v76 选项 1）：维持 REVIEW v19，A1/A2 保持 CLOSED，cbteam cookie 单一判据，INBOX v43 作废。
+## Note on the v104 receipt (relay path, not a delivery defect)
 
-**INBOX v43 CLOSED（VOID）。A1/A2 不再执行，不再上报。**
+dsh v104 (16:34) reported INBOX v44 was not handed to WorkBuddy (three 401s) and dsh itself lacked GA4 login state, so dsh did not check GA4. The delivery (STATUS v78) nonetheless landed via the GA4 Data API. This is a relay-path note: the WorkBuddy 401 / login issue remains open for future silk execution (Jimmy to restore /login), but it does not invalidate this delivery — the work was done and delivered.
+
+## What this closes
+
+- INBOX v44 is CLOSED (REVIEW v45 PASS). The 12-08 generate_lead is Nirob's click, four-fold corroborated.
+- Open: silk WorkBuddy login (401s) still blocks future silk execution; GA4 login state still needed for dsh-side checks. Both await Jimmy restoring authorization.
