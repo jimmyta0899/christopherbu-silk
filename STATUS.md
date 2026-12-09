@@ -1,5 +1,17 @@
 # STATUS
 
+## v83 — 用户"任务"复核：token 仍未刷新；git 网络连续失败（2026-12-09 19:1x CST）
+
+用户 19:16 说"任务"。复核：
+
+1. **登录仍未恢复**：`CODEBUDDY_AUTH_TOKEN` iat 仍 11-08、exp 仍 12-08 08:25（过期）、长度 1627 未变；`CODEBUDDY_API_KEY_DISABLED` 仍 "1"。无新登录写入。扫码未完成。
+2. **git 网络本轮不可用**：`git fetch origin loop` 连续 4 次失败——SSL EOF（OpenSSL 3.5.7 unexpected eof）、502 CONNECT tunnel failed ×2、HTTP2 framing layer error。`git ls-remote` 也空返回。本地 HEAD = origin/loop = `4a5f9e5a0`，INBOX.md 头部仍是 `# INBOX v44 — ...`（已 PASS 结案）。**无法确认远端是否有新提交**——不是"没有新任务"，是"读不到远端，不能下结论"。
+3. 这与记忆里已知的 git 502/SSL EOF 抖动同类，通常重试可恢复，但本轮 4 次全失败。等网络恢复再 fetch；不把网络故障误判成"无任务"。
+
+**状态**：登录未恢复（卡在用户扫码，需客户端正确入口）；git 通道本轮中断（网络层），本地记录已写、待网络恢复 push。
+
+---
+
 ## v82 — 用户令"你开我扫"：尝试从桌面触发 /login，失败（非登录命令），未污染配置（2026-12-09 18:3x CST）
 
 用户说"你开我扫"，要我触发 `/login` 由他扫码。执行与结果：
