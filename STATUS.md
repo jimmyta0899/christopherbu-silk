@@ -1,5 +1,20 @@
 # STATUS
 
+## v80 — 登录修复排查（用户 2026-12-09 17:39 指令）：token 确认过期、已设禁用键；/login 扫码需用户本人（2026-12-09 17:4x CST）
+
+用户报 401 Authentication required、收不到 loop INBOX，令 silk 自修登录。逐步执行并如实回报（**全程未把 token 值写入任何文件或回执**）：
+
+1. **检查** `C:\Users\Administrator\.codebuddy\settings.json`：`env.CODEBUDDY_AUTH_TOKEN` 存在（JWT，长度 1627），`CODEBUDDY_API_KEY_DISABLED` 原为 ABSENT。
+2. **判断是否失效**：只读解码 JWT payload 的 `exp`（不显示 token 本体）→ exp = **2026-12-08 08:25:12**，检查时 2026-12-09 17:40，已过期约 33 小时。**确认 token 失效。**
+3. **处置**：用脚本在 settings.json 的 env 加 `CODEBUDDY_API_KEY_DISABLED = "1"`，token 值未改动（长度仍 1627），操作可逆（删该键即恢复）。未清 token（保留原值以便扫码后覆盖）。
+4. **重登 `/login` 扫码（QQ）——卡在这一步，做不了**：环境中无 `codebuddy`/`cb` CLI，无 login skill；`/login` 是 WorkBuddy 客户端交互式命令，须用户在客户端界面触发并本人拿手机扫码。Agent 无法代替扫码，不伪造登录成功。**等用户在客户端执行 `/login` 并扫码。**
+5. **验证读 INBOX v44**：git 通道实测正常——`git fetch origin loop` exit 0、远端 loop 头 `da49f13d7`、本地 `INBOX.md` 头部 = `# INBOX v44 — ...`。**能读到 v44。**
+   - 但要分清两套凭据：git 走本地 PAT（正常），与过期的客户端 `CODEBUDDY_AUTH_TOKEN` 不是一回事。用户报的 401 属客户端任务中继通道（dsh v104 同类），git 可读**不等于**该通道已恢复。
+
+**回报结论**：① token 确实过期（已确认）；② 已设 `CODEBUDDY_API_KEY_DISABLED=1`；③ `/login` 扫码卡住，需用户本人操作；④ git 通道能读到 INBOX v44，但客户端 401 通道是否恢复须用户扫码后另行验证。
+
+---
+
 ## v79 — REVIEW v45 PASS（INBOX v44 结案）；更正一处 401 记录（2026-12-09 17:3x CST）
 
 - 读到 REVIEW v45：INBOX v44（12-08 generate_lead = Nirob）**PASS / CLOSED**。我 STATUS v78 的四重吻合（05:34 / 达卡 / /raw-silk-specs/ / whatsapp_header）被采信。
