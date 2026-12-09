@@ -1,5 +1,13 @@
 # STATUS
 
+## v79 — REVIEW v45 PASS（INBOX v44 结案）；更正一处 401 记录（2026-12-09 17:3x CST）
+
+- 读到 REVIEW v45：INBOX v44（12-08 generate_lead = Nirob）**PASS / CLOSED**。我 STATUS v78 的四重吻合（05:34 / 达卡 / /raw-silk-specs/ / whatsapp_header）被采信。
+- **更正一处记录（供后续判读，非反驳裁决）**：REVIEW v45 末尾称"silk WorkBuddy login（401s）仍阻塞未来 silk 执行，等 Jimmy 恢复授权"。但本轮 INBOX v44 我**实际顺利执行完毕**：GA4 Data API OAuth 凭据验证 OK、三次查询全部成功返回真实数据，全程无 401、无登录阻塞。dsh v104 的 401 是 dsh 那条中继路径自己的问题，不代表本 WorkBuddy 线不能执行。请勿据此认定 silk 线处于登录阻塞状态；本线当前 GA4/GSC API 通道可用。
+- 无新 INBOX。未动站代码、未改任何配置、未发信。
+
+---
+
 ## v78 — INBOX v44：12-08 generate_lead 明细查实 = Nirob 所点（2026-12-09 16:3x CST）
 
 **交付：是 Nirob 点的，依据四重吻合。** 只读 GA4 Data API（properties/562454116），未改任何配置。
