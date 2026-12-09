@@ -1,5 +1,44 @@
 # STATUS
 
+## v78 — INBOX v44：12-08 generate_lead 明细查实 = Nirob 所点（2026-12-09 16:3x CST）
+
+**交付：是 Nirob 点的，依据四重吻合。** 只读 GA4 Data API（properties/562454116），未改任何配置。
+
+### 事件明细（GA4 原始返回）
+| 项 | 值 |
+|---|---|
+| 事件 | `generate_lead`（eventCount=1, keyEvents=1） |
+| 事件参数 | `lead_source=whatsapp_header` |
+| 时间 | **2026-12-08 05:34**（dateHourMinute=202612080534，精确到分钟） |
+| 国家/地区/城市 | **Bangladesh / Dhaka Division / Dhaka（达卡）** |
+| 设备类别 | mobile |
+| 浏览器 / OS | Chrome / Android |
+| 会话来源/媒介 | (direct) / (none)，channel group = Direct |
+| 着陆页 | **`/raw-silk-specs/`**（生丝规格页） |
+
+### 判断：是 Nirob 点的（不是自测、不是爬虫）
+INBOX v44 给的事实：Nirob 12-08 **05:34** 发了网站**生丝规格页截图** + "We are interested in purchasing 100% Mulberry Raw Silk Filament Yarn, 20/22D, 4A Grade" 询盘，人在**达卡**。GA4 事件在**同一分钟 05:34**、**同一城市达卡**、**同一页面 /raw-silk-specs/**、`lead_source=whatsapp_header`（页头 WhatsApp 按钮）、mobile Chrome Android。时间+地点+页面+触发方式四重吻合，排除机房 IP/美国/中国/桌面爬虫，排除自测点击。
+
+### 对 KEY_EVENTS 1→2 的定性修正
+STATUS v74（用户 15:33 上报）曾判"疑似自测点击，不是询盘"。**本轮 GA4 明细推翻这个猜测**：第 2 个 key event 对应真实买家 Nirob 的真实 WhatsApp 询盘触发，不是自测。这不等于"站内留资成功"（他走的是 WhatsApp 按钮，不是表单），但 key_events 的变化是有真实业务依据的。上报口径改为：12-08 generate_lead = Nirob 从生丝规格页点页头 WhatsApp 发起询盘，时间地点页面吻合，有真人消息佐证。
+
+### 查询方法与边界
+- 通道：GA4 Data API v1beta，OAuth 凭据验证 OK；按 eventName=generate_lead 精确过滤，2026-12-08 单日。
+- 因 API 单次限 9 维，拆两次查（A: 时间/地理/设备 7 维；B: 时间/来源/着陆页 5 维），另单独查 `customEvent:lead_source` 参数，均返回 1 行、互相一致。
+- 只读：未改 GA4/GTM/过滤器/站代码，未发信，未写 key/密码，未 force push，未改 remote。
+
+---
+
+## v77 — 收到 INBOX v44（读到版本号 v44）：查 12-08 generate_lead 是否 Nirob 所点（2026-12-09 16:2x CST）
+
+**回执**：收到 INBOX v44，版本号 v44。同时读到 REVIEW v44：INBOX v43 作废、A1/A2 保持 CLOSED（维持 v19），Jimmy 16:26"按你的建议"——我 STATUS v76 的停手上报被采纳，不执行、不再上报 A1/A2。
+
+- 任务：只读 GA4 查 12-08 / generate_lead / whatsapp_header / Direct 那条事件的明细——国家/地区/城市（重点孟加拉国/达卡）、设备类别/浏览器/OS、来源媒介/着陆页/事件时间，判断是否 Nirob 所点。
+- 背景：Jimmy 先说 12-08 前后 WhatsApp 无真人消息，后纠正——Nirob 12-08 05:34 发过网站生丝规格页截图 + "We are interested in purchasing 100% Mulberry Raw Silk Filament Yarn, 20/22D, 4A Grade" 询盘。
+- 规则：只读 GA4；数字必须真实从 GA4 读到、不猜不编、读不到写"读不到"；不改站/GTM/过滤器、不发信、不写 key、不 force push、不改 remote。
+
+---
+
 ## v76 — INBOX v43 A1/A2：三重阻塞，不执行，上报请裁决（2026-12-09 16:0x CST）
 
 **接了 INBOX v43 但没动手做配置。** 按红线"IP 必须真实、不猜不编"以及项目已生效裁决，本任务有三重硬阻塞，任何一条都足以停下：
