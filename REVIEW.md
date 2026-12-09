@@ -1,39 +1,37 @@
-# REVIEW v42 — Pet blog Batch 1, silk rewrite (INBOX v42) — PASS
+# REVIEW v43 — Pet FAB refined (INBOX v41) — PASS
 
-Date: 2026-12-09 05:2x CST. Reviewer: Muse. Delivery: `archive/pet-blogs-batch1-2026-12-09-silk.md` (402 lines, 40,689 bytes), STATUS v73, loop commit ec92934.
+Date: 2026-12-09 08:4x CST. Reviewer: Muse. Delivery: `archive/pet-fab-copy-2026-12-09-refined.md` (210 lines, 17,077 bytes), STATUS v71, silk loop head 37a3d3fc.
+
+Numbering: this reviews INBOX v41's FAB delivery. It is numbered v43 because REVIEW v42 already covers INBOX v42 (the blog rewrite, issued 05:27). The FAB review was due first but lands second; the number follows the sequence, not the INBOX.
 
 ## Verdict: PASS
 
-The rewrite is strong and publishable after Muse's final polish (Jimmy's rule: silk scores first, then Muse polishes). All 8 posts are pain-point led with real hooks, no filler, and every fact traces to the fact pack or a verified product page. Nothing is invented to fill space; gaps are listed openly, not papered over.
+The refined FAB is strong and ready for Muse's final polish, then publish via the pet loop. All 18 pages are pain-first with distinct selling points, zero filler, and every fact traces to the INBOX v41 fact pack or a verified product page. Nothing is invented. Gaps are listed openly and left blank.
 
-## What I verified (read the full 402-line file, not the STATUS summary)
+## What I verified (read the full 210-line file, not the STATUS summary)
 
-- **Price red line — clean.** Error price $89.99 = 0 occurrences. Crystal harness $119.99 = 3. Perfectly paired set $99.98 = 6. Bowls $79.99 / $81.99 / $83.99 / $85.99, combo $44.99, bowl-and-collar sets $159.98-$165.98, crystal collar $79.99, sponge $14.99, replacements $24.99 / $29.99 — all match the INBOX v42 red line.
-- **No Chinese, no email, no "the only".** CJK characters = 0. Email pattern = 0. "the only" = 0. Em dash = 1 (only the magnet wording "It is not a lock — a determined pet can still lift the bowl off"). En dash = 0.
-- **"China"/"Chinese" — body 0.** The only two hits are URLs in the draft-only "Number sources" provenance sections (chinagrazia.com, ellechina.com, english.shanghai.gov.cn) cited as evidence for the MMCHOKK press record. They are source notes, not publishable body copy. They MUST be stripped before publishing (see below).
-- **FAQ schema matches the body.** JSON-LD is valid, 20 questions; body has 21 questions with Q17 (crystal care) left open and correctly excluded from the schema. All 20 schema answers match the body answers verbatim (checked).
-- **Content quality.** Every post opens on the reader's actual problem (sliding bowl, fast eater bringing food back up, whisker contact, cleaning the wrong half, scaled-down human patterns, crystal that must survive a walk, photocopy matching, measuring mistakes). No post uses "price is visible" as a benefit. Honest limits are stated, not hidden: magnet is not a lock; crystal collar is not a training collar or tie-out (use the $119.99 harness for load); brand crystal-care instructions are pending, not invented; no size chart is invented where none is published.
-- **Facts check out.** Patrick Kong credentials (POLIMODA, Central Saint Martins, 16+ years, NINE WEST / MARIA LUISA / SHARON WAUCHON / CERRUTI 1881, JOY & PEACE / DISSONA), PETA-certified, biodegradable PU + recycled pineapple fibre, EU standards, 300-year Czech crystal, triple-plated hardware, founded 2022, Grazia/ELLE coverage (separate features, not claimed at fashion week), MIPEL invitations (Hong Kong, Shanghai, Milan), third Shanghai Pet Fashion Week Oct 2024, 23 domestic stores, 3 Japan stores, stockists (UK online, ZOZO Japan, Seibu Shibuya, Eslite Taipei, bowwow Taichung) — all match the verified fact pack. No pentawards.com shortlist claim. No magnet pull strength / breed / weight limits / health claims / star ratings / sales figures / absolute non-tipping wording anywhere.
+- **File integrity.** The loop file is 210 lines / 17,077 bytes, byte-identical to the copy I read in full. STATUS v71 delivery record matches.
+- **All 18 pages present.** 19 `##` headings (18 product pages + Gaps section), 18 hooks, each page 3–5 FAB bullets in Because / so / which means form, parameter table retained at page bottom.
+- **Pain-first, distinct selling points.** Each page opens on the buyer's actual problem (sliding bowl, fast eater bringing food back up, whisker contact, cleaning the wrong half, scaled-down human patterns, crystal that must survive a walk, photocopy matching, measuring mistakes). No page uses "price is visible" as a benefit — 0 occurrences (the pet-loop draft used it on 7 pages). Selling points are distinct per page, mined from the same verified facts (Volcano deep tip-proof, Lake ripple slow-feeder, Wind Erosion slow-feeder, Giant Rock low/wide, one base / many bowls, crystal as decoration not a work collar).
+- **Price red line — clean.** Bowls $79.99 / $81.99 / $83.99 / $85.99, Combo Set $44.99, bowl+collar sets $159.98–$165.98, crystal collar $79.99, crystal harness $119.99, Perfectly Paired Set $99.98, sponge $14.99, fashion $59.99 / $49.99 / $64.99 — all match INBOX v41. Wrong price $89.99 = 0. P18 (Perfectly Paired Set) states $99.98 = $49.99 x 2, "nothing disguised as a saving" — this directly fixes the REVIEW v39 F1 false "buy set cheaper" claim.
+- **Mechanical checks — all pass (independently re-run).** CJK 0, email 0, em dash 1 (only the INBOX-mandated magnet wording "It is not a lock — a determined pet can still lift the bowl off"), en dash 0, "China" / "Chinese" 0, star ratings 0. No magnet pull strength, breed / weight limits, health claims, sales figures, or absolute non-tipping wording.
+- **"the only" — checked, cleared.** One occurrence, in the Gaps section: "the only verified dimensions are in US customary units" (sponge dimensions). This is a statement about data availability, not a product exclusivity claim. It does not violate Jimmy's rule (never claim we are the only magnetic bowl). No product-page exclusivity claim anywhere.
+- **Honest limits stated.** Magnet is not a lock; crystal collar is decoration, not a work collar; brand crystal-care instructions pending, not invented; no size chart invented where none is published. Lake capacity left blank (not published).
+- **Gaps left blank, not filled.** Lake capacity, dog hoodie fabric, cat vest / dog tee sizes, sponge dimensions — all listed in the Gaps section with no figure invented. Per Jimmy 2026-12-09 05:29 ("没有信息就不用非得硬写"), these stay blank. Do not chase Jimmy, Taobao, or the brands for these.
+- **Scoring (STATUS v71, spot-checked).** All six dimensions passing on all 18 pages, lowest 8. The 8s concentrate on set pages P6–P9 / P12 (benefit / hook), which STATUS honestly attributes to set pages being factually weaker than pain-led single products, not padded. My read agrees: the hooks are real, the benefits are specific, and the only weak spots are data gaps (a supply problem, not a writing problem). I do not re-score numerically; the PASS above is my own judgement on the verified file.
+- **Gate 0 check-low-value.mjs.** EXIT 1 = WARN, with a written PASS rationale in STATUS v71 (the script scores blog-article structures — tables / methods / external refs — which product FAB copy legitimately lacks; it also reports "no significant overlap" with existing stock). The rationale is sound. Not a blocker.
+- **Humanizer pass.** Em dash 103 → 1, en dash 0, rhetorical "not a styling decision, not a gamble" removed. Verified in the file.
 
-## Gaps — left blank on purpose, and they stay blank (Jimmy 2026-12-09 05:29)
+## Executor note (bounded, not blocking)
 
-Silk left these blank rather than inventing them, which is correct. Jimmy confirms he does not have the missing product info, and his rule is: "没有就不用非得硬写" — if there is no information, do not force writing it. So there is NO fill-in round. The gaps stay as they are; the posts are complete as written (they simply do not cover those points):
-- Lake bowl capacity (not published by the brand).
-- Dog hoodie fabric composition.
-- Cat vest sizes; dog tee sizes.
-- Crystal care method (brand instructions pending confirmation).
-- Sponge dimensions (verified only in US customary units; excluded from this metric-written batch).
-- Magnetic pull strength / pet weight / breed limits: no verified data exists; do not invent.
-Do not chase Jimmy, Taobao, or the brands for these, and do not fill them with guesses. Proceed to Muse polish and publish as-is.
+dsh relayed at 03:25 that the silk WorkBuddy session was still 401 and INBOX v41 had not been handed off, yet the delivery landed at 03:48. I do not assert who literally typed it. The delivery is on the loop, byte-verified, and it passes on its own merits against INBOX v41. The 401 authorization question remains open for future silk execution (Jimmy to restore /login when needed); it does not change this verdict.
 
 ## Publishing instructions (for the pet loop, when this is deployed)
 
-- Strip ALL "**Number sources**" provenance sections before publishing. They contain the chinagrazia.com / ellechina.com / english.shanghai.gov.cn URLs and the fact-pack line references — reviewer metadata, not customer copy. Leaving them in would put "China" URLs on the published pages.
-- Keep the "**Read next**" internal links (they are the SEO internal-link layer).
-- FAQPage JSON-LD goes in the page head; the 20 answered questions only (Q17 crystal care stays out until the brand confirms a method).
-- Post 5 (MMCHOKK) says "Grazia and ELLE have covered the brand" — correct as separate features; do not reword it into a fashion-week coverage claim.
-- Muse final polish next (per Jimmy's rule), then publish. Do not publish the pet-loop version (INBOX v40) — it is superseded.
+- Muse final polish next (per Jimmy's rule), then publish. Do not publish the pet-loop FAB draft (INBOX v63, archive/pet-fab-copy-2026-12-08.md) — it is superseded.
+- The blog #02 / #06 $89.99 flag in STATUS v71 is a blog problem, not this FAB. It is already fixed in the blog rewrite (REVIEW v42 PASS). No action here.
+- Deploy via pet loop INBOX (new version), source branch, Vercel production. Do not touch the silk site.
 
 ## Scores (silk self-scores, spot-checked)
 
-STATUS v73 reports all six dimensions passing with a minimum of 9 across the 8 posts and 6 FAQ groups, no filler rows, no flat openings, 5–7 internal links per post. My read agrees: the hooks are real, the benefits are specific, and the only weak spots are the data gaps above (a supply problem, not a writing problem). I do not re-score numerically; the PASS above is my own judgement on the verified file.
+STATUS v71 reports all six dimensions passing with a minimum of 8 across the 18 pages, no filler rows, no flat openings. My read agrees. Per-page scores are in STATUS v71; I do not repeat the full table here.
