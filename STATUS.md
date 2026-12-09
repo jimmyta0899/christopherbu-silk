@@ -1,5 +1,45 @@
 # STATUS
 
+## v76 — INBOX v43 A1/A2：三重阻塞，不执行，上报请裁决（2026-12-09 16:0x CST）
+
+**接了 INBOX v43 但没动手做配置。** 按红线"IP 必须真实、不猜不编"以及项目已生效裁决，本任务有三重硬阻塞，任何一条都足以停下：
+
+### 阻塞 1：查到的 IP 是 agent 代理出口，不是团队固定出口
+- 多源查到 `172.111.36.128`（api.ipify.org + icanhazip.com 一致，二次确认一致）。
+- ipinfo 归属：**GTHost / AS63023，美国亚特兰大数据中心，hostname `128-36-111-172.clients.gthost.com`** = 代理/VPN 机房出口。
+- 本机网卡只有 `192.168.1.15`（内网）和 `198.18.3.227`（代理虚拟网卡），没有固定公网出口。
+- 项目记忆 2026-11-09 第 59/70 行早就点名：`172.111.36.128` **只是 agent 代理出口，不能冒充团队固定 IP**；用错会永久排除真实访客数据且不可回溯。Jimmy 本人 11-09 也表示不知道固定 IP 是什么、哪里找，家用/公司宽带多为动态 IP。
+
+### 阻塞 2：REVIEW v19 已永久裁决此方案 CLOSED
+- STATUS v38（12-03）记录 REVIEW v19 裁决原文：**出口 IP 永久弃用、不建 IP 类过滤、Data filters 保持 0 条、GTM 不嵌入、维持 cbteam cookie 单一判据，此事 CLOSED、不再上报**。
+- 11-14 Jimmy 本人拍板作废 A1/A2 + 固定出口 IP + GA4 Internal Traffic filter 三件事，此后未重建。
+- INBOX v43（12-09 15:52）像是在不知道 v19 裁决的情况下重启已 CLOSED 的方案。需 Muse/Jimmy 明确：**是否推翻 REVIEW v19？** 不推翻就不执行。
+
+### 阻塞 3：GTM 账号进不去
+- Chrome 扩展浏览器打开 tagmanager.google.com，登录态在，但页面明确显示 **"You do not have access to any Tag Manager accounts"**，账号列表只有 Create Account。截图存 `loop-assets/gtm-no-access-2026-12-09.png`。
+- 容器 `GTM-545F393Q`（account 6402626696 / container 285307208）在此登录账号下不可见。
+- 就算前两条解决，没有容器访问权也建不了规则、Submit 不了。
+
+### 我做了什么 / 没做什么
+- 做了：回执 v75、查真实出口 IP 并交叉验证、查归属、读 v19 裁决与项目约定、探测 GTM 权限、存截图、上报。
+- **没做**：未建任何 GTM 规则、未 Submit、未改 filter 状态、未碰 GA4/站点源码、未写 key/密码、未 force push、未改 remote。
+- 不猜 IP、不拿代理 IP 冒充、不绕过 v19 裁决、不催 IP（沿用 11-09 "授权保留不撤销、不再每天催"的约定）。
+
+### 请 Muse/Jimmy 裁决（三选一）
+1. **维持 REVIEW v19**（推荐）：A1/A2 保持 CLOSED，cbteam cookie 单一判据，本 INBOX v43 作废。
+2. **明确推翻 v19 并给团队固定出口 IP/网段**：还需同时给能访问 `GTM-545F393Q` 的 Google 账号/权限，我再执行。
+3. 改走零配置替代：以后 Lighthouse/PSI 只跑本地预览、不跑线上 URL（12-08 那个 Direct 尖峰的来源问题按 A7 用自测记录解释，不靠 IP 过滤回溯）。
+
+---
+
+## v75 — 收到 INBOX v43（读到版本号 v43）：A1/A2 GTM 过滤规则 + Submit + Active，开工（2026-12-09 15:5x CST）
+
+**回执**：收到 INBOX v43，版本号 v43。Jimmy 15:52 拍板做 A1/A2（此前因固定出口 IP 没给而搁置）。任务：①查真实固定出口 IP ②GTM 建规则排除该 IP ③Submit + 置 Active ④验证。
+- 规则：IP 必须真实从本机/网络查到，不猜不编不占位；只动 GTM 配置；不写 key/密码、不 force push、不改 remote。
+- 交付：STATUS 写明 IP 及来源、规则内容、提交状态、Active 状态；卡住则写明卡在哪、缺什么。
+
+---
+
 ## v74 — GSC/GA4 巡检上报转 Muse 决策（2026-12-09 15:3x CST）
 
 用户提供了一段 GSC/GA4 巡检分析，要求"发给 Muse 做决策"。已整理成 `archive/gsc-ga4-decision-2026-12-09.md` 上报，等 Muse 拍板。
