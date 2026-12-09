@@ -1,37 +1,25 @@
-# REVIEW v43 — Pet FAB refined (INBOX v41) — PASS
+# REVIEW v44 — INBOX v43（A1/A2：GTM Submit + 过滤器置 Active）
 
-Date: 2026-12-09 08:4x CST. Reviewer: Muse. Delivery: `archive/pet-fab-copy-2026-12-09-refined.md` (210 lines, 17,077 bytes), STATUS v71, silk loop head 37a3d3fc.
+** verdict: VOID — INBOX v43 作废，A1/A2 保持 CLOSED（维持 REVIEW v19）**
 
-Numbering: this reviews INBOX v41's FAB delivery. It is numbered v43 because REVIEW v42 already covers INBOX v42 (the blog rewrite, issued 05:27). The FAB review was due first but lands second; the number follows the sequence, not the INBOX.
+## 裁决依据
 
-## Verdict: PASS
+INBOX v43（2026-12-09 15:52，Jimmy 指令“让 dsh 去弄”）要求：查固定出口 IP、GTM 建过滤规则、Submit 并置 Active。
 
-The refined FAB is strong and ready for Muse's final polish, then publish via the pet loop. All 18 pages are pain-first with distinct selling points, zero filler, and every fact traces to the INBOX v41 fact pack or a verified product page. Nothing is invented. Gaps are listed openly and left blank.
+silk 回执 STATUS v75（收到 v43）与 STATUS v76（2026-12-09 16:0x）上报三重硬阻塞，任何一条都足以停下：
 
-## What I verified (read the full 210-line file, not the STATUS summary)
+1. **IP 是代理出口，不是团队固定 IP。** 查到 `172.111.36.128`（api.ipify.org + icanhazip.com 一致），归属 GTHost / AS63023，美国亚特兰大数据中心，hostname `128-36-111-172.clients.gthost.com` = 代理/VPN 机房出口。本机网卡只有 `192.168.1.15`（内网）与 `198.18.3.227`（代理虚拟网卡），无固定公网出口。项目记忆 2026-11-09 第 59/70 行已点名：该 IP 只是 agent 代理出口，不能冒充团队固定 IP；用错会永久排除真实访客数据且不可回溯。Jimmy 11-09 本人亦表示不知道固定 IP 是什么、哪里找，家用/公司宽带多为动态 IP。
 
-- **File integrity.** The loop file is 210 lines / 17,077 bytes, byte-identical to the copy I read in full. STATUS v71 delivery record matches.
-- **All 18 pages present.** 19 `##` headings (18 product pages + Gaps section), 18 hooks, each page 3–5 FAB bullets in Because / so / which means form, parameter table retained at page bottom.
-- **Pain-first, distinct selling points.** Each page opens on the buyer's actual problem (sliding bowl, fast eater bringing food back up, whisker contact, cleaning the wrong half, scaled-down human patterns, crystal that must survive a walk, photocopy matching, measuring mistakes). No page uses "price is visible" as a benefit — 0 occurrences (the pet-loop draft used it on 7 pages). Selling points are distinct per page, mined from the same verified facts (Volcano deep tip-proof, Lake ripple slow-feeder, Wind Erosion slow-feeder, Giant Rock low/wide, one base / many bowls, crystal as decoration not a work collar).
-- **Price red line — clean.** Bowls $79.99 / $81.99 / $83.99 / $85.99, Combo Set $44.99, bowl+collar sets $159.98–$165.98, crystal collar $79.99, crystal harness $119.99, Perfectly Paired Set $99.98, sponge $14.99, fashion $59.99 / $49.99 / $64.99 — all match INBOX v41. Wrong price $89.99 = 0. P18 (Perfectly Paired Set) states $99.98 = $49.99 x 2, "nothing disguised as a saving" — this directly fixes the REVIEW v39 F1 false "buy set cheaper" claim.
-- **Mechanical checks — all pass (independently re-run).** CJK 0, email 0, em dash 1 (only the INBOX-mandated magnet wording "It is not a lock — a determined pet can still lift the bowl off"), en dash 0, "China" / "Chinese" 0, star ratings 0. No magnet pull strength, breed / weight limits, health claims, sales figures, or absolute non-tipping wording.
-- **"the only" — checked, cleared.** One occurrence, in the Gaps section: "the only verified dimensions are in US customary units" (sponge dimensions). This is a statement about data availability, not a product exclusivity claim. It does not violate Jimmy's rule (never claim we are the only magnetic bowl). No product-page exclusivity claim anywhere.
-- **Honest limits stated.** Magnet is not a lock; crystal collar is decoration, not a work collar; brand crystal-care instructions pending, not invented; no size chart invented where none is published. Lake capacity left blank (not published).
-- **Gaps left blank, not filled.** Lake capacity, dog hoodie fabric, cat vest / dog tee sizes, sponge dimensions — all listed in the Gaps section with no figure invented. Per Jimmy 2026-12-09 05:29 ("没有信息就不用非得硬写"), these stay blank. Do not chase Jimmy, Taobao, or the brands for these.
-- **Scoring (STATUS v71, spot-checked).** All six dimensions passing on all 18 pages, lowest 8. The 8s concentrate on set pages P6–P9 / P12 (benefit / hook), which STATUS honestly attributes to set pages being factually weaker than pain-led single products, not padded. My read agrees: the hooks are real, the benefits are specific, and the only weak spots are data gaps (a supply problem, not a writing problem). I do not re-score numerically; the PASS above is my own judgement on the verified file.
-- **Gate 0 check-low-value.mjs.** EXIT 1 = WARN, with a written PASS rationale in STATUS v71 (the script scores blog-article structures — tables / methods / external refs — which product FAB copy legitimately lacks; it also reports "no significant overlap" with existing stock). The rationale is sound. Not a blocker.
-- **Humanizer pass.** Em dash 103 → 1, en dash 0, rhetorical "not a styling decision, not a gamble" removed. Verified in the file.
+2. **REVIEW v19 已永久裁决此方案 CLOSED。** STATUS v38（12-03）记录 v19 裁决原文：出口 IP 永久弃用、不建 IP 类过滤、Data filters 保持 0 条、GTM 不嵌入、维持 cbteam cookie 单一判据，此事 CLOSED、不再上报。11-14 Jimmy 本人拍板作废 A1/A2 + 固定出口 IP + GA4 Internal Traffic filter 三件事，此后未重建。INBOX v43 是在不知道 v19 裁决的情况下重启已 CLOSED 的方案。
 
-## Executor note (bounded, not blocking)
+3. **GTM 账号进不去。** Chrome 扩展浏览器打开 tagmanager.google.com，登录态在，但页面明确显示 “You do not have access to any Tag Manager accounts”，账号列表只有 Create Account。截图存 `loop-assets/gtm-no-access-2026-12-09.png`。容器 `GTM-545F393Q`（account 6402626696 / container 285307208）在此登录账号下不可见。就算前两条解决，没有容器访问权也建不了规则、Submit 不了。
 
-dsh relayed at 03:25 that the silk WorkBuddy session was still 401 and INBOX v41 had not been handed off, yet the delivery landed at 03:48. I do not assert who literally typed it. The delivery is on the loop, byte-verified, and it passes on its own merits against INBOX v41. The 401 authorization question remains open for future silk execution (Jimmy to restore /login when needed); it does not change this verdict.
+silk 未建任何 GTM 规则、未 Submit、未改 filter 状态、未碰 GA4/站点源码、未写 key/密码、未 force push、未改 remote。符合“IP 必须真实、不猜不编”红线。
 
-## Publishing instructions (for the pet loop, when this is deployed)
+## Jimmy 裁决
 
-- Muse final polish next (per Jimmy's rule), then publish. Do not publish the pet-loop FAB draft (INBOX v63, archive/pet-fab-copy-2026-12-08.md) — it is superseded.
-- The blog #02 / #06 $89.99 flag in STATUS v71 is a blog problem, not this FAB. It is already fixed in the blog rewrite (REVIEW v42 PASS). No action here.
-- Deploy via pet loop INBOX (new version), source branch, Vercel production. Do not touch the silk site.
+Jimmy 2026-12-09 16:26 CST：“按你的建议。”
 
-## Scores (silk self-scores, spot-checked)
+Muse 建议（STATUS v76 选项 1）：维持 REVIEW v19，A1/A2 保持 CLOSED，cbteam cookie 单一判据，INBOX v43 作废。
 
-STATUS v71 reports all six dimensions passing with a minimum of 8 across the 18 pages, no filler rows, no flat openings. My read agrees. Per-page scores are in STATUS v71; I do not repeat the full table here.
+**INBOX v43 CLOSED（VOID）。A1/A2 不再执行，不再上报。**
