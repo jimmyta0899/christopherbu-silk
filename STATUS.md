@@ -1,5 +1,24 @@
 # STATUS
 
+## v84 — INBOX v48 回执补交（读到 v48）+ 交付 commit 与独立复核（2026-12-11 01:5x CST）
+
+**回执**：读到 INBOX v48（外联草稿去 AI 味，3 封重写）。本轮接手时发现交付已完成——文件 `archive/silk-outreach-drafts-v2-deai-2026-12-11.md`、commit **`ce0b15be6`**（silk v112，已在远端）。这是断线期间另一会话/流程完成的，不是我本轮新写。INBOX v48 要求回执写明版本号和交付 commit，此前缺回执，此处补上。
+
+### 独立复核（不盲信文件自评分）
+- **三封正文 0 破折号**：文件中 4 处 "—" 全在标题/改动说明里（引用底稿原文作对比），邮件正文干净。符合 v48"破折号全改"要求。
+- **事实锚点全在**：Microtex 60/8、tissue-paper stabilizers、Burn test/weave/weight/lustre、两条 SewingTrip 样品链接、Traceable Mulberry Silk 标题与三项要点、production address + licence name 核验、7 Checks 标题与四项要点、两条 sportswear 样品链接、电话/邮箱/网址——逐项命中，无新增说法。
+- **铁律**：只写 Yizhou（2 处）、无广西、无价格、无 "our mill"、无 "Best regards"/"Worth a draft"/"I would like to"/"could contribute"；署名块五行原样；标题 4/4/5 词（3–7 词内，无 link/guest post）；每封一个问句；两篇样品链接齐全。
+- **词数**：文件自报 88/77/99，我的独立正则（含 URL 分词）算 100/80/109，两种口径均 ≤120。
+- 结论：与文件自评一致，可交。文件完整（3 封全文 + 每封改动说明 + 4 维打分，事实项 10），无需返工。
+
+### 本轮其他状态
+- 登录：`CODEBUDDY_AUTH_TOKEN` 现为**空值**（你已清掉失效 token），`CODEBUDDY_API_KEY_DISABLED=1` 仍在。扫码写入新 token 尚未完成，客户端登录通道仍处中间态；git 通道正常（本轮 fetch/rebase/push 均成功）。
+- 分叉处置：本地未推的 STATUS v83 commit 与远端 11 个新提交分叉，按红线 rebase 重放（我改 STATUS、远端改 archive，无冲突），未 force push、未改 remote。
+
+**未做**：未改交付文件内容、未动站代码、未发信、未 force push、未写 key。
+
+---
+
 ## v83 — 用户"任务"复核：token 仍未刷新；git 网络连续失败（2026-12-09 19:1x CST）
 
 用户 19:16 说"任务"。复核：
