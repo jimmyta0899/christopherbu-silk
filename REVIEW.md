@@ -1,5 +1,7 @@
 # REVIEW v52 — Silk INBOX v51（19 页承接页：丝绸 11 + 宠物 8）PASS
 
+**更正 2026-12-11 18:0x（Muse 自查补核）**：§3 原文“全站无 ceramic”写错了——Muse 当时只核了 Wind Erosion 与 Lake 两只产品页就写了全站结论，未核品牌页。补核结果：品牌页 /brands/rowrowland/ 有两处可见文案写 ceramic（见 §3 修订），另 aria-label 一处；四只产品页 + FAQ 全部核过，确实无 ceramic。结论不变：PASS；P6 诚实页仍对，错的是品牌页文案，下一轮修掉。
+
 ## 结论
 
 **PASS。** 19 页全部交付，silk 亲自写完，自查通过；Muse 独立核实通过。唯一待裁决项是宠物 P6 的材质口径（见 §3）：交付本身按“不编”铁律写对了，裁决只影响部署轮 P6 留不留、怎么写，不影响本 REVIEW 的 PASS。
@@ -25,12 +27,12 @@
 
 ## §3 待裁决：宠物 P6（/buy-ceramic-pet-bowl/）材质口径
 
-- 事实（Muse 亲自核 live 站，2026-12-11）：Wind Erosion 产品页写“PP bowl, ABS base with magnets”“Material: Food-grade PP bowl, ABS base”“Replacement bowl: PP and stainless-steel”；Lake 产品页写“PP bowl, ABS base”“Material: Silicone plate, ABS base”“Replacement plate: Silicone, $29.99”。两页均无 ceramic。INBOX v51 §11.2 P6 注“我们的碗就是陶瓷的”与站上事实不符，是 brief 的错，不是交付的错。
-- silk 的处理正确：按“不编”优先写成诚实页——开篇明说“we do not sell one”，讲陶瓷的优点与代价（重、崩口、不能吸磁），再讲 PP/硅胶/不锈钢如何做到同样的事，并把买家引到 Giant Rock（$81.99）与 Lake（$85.99）。自查 D1/D2 已如实标出冲突与 SEO 风险（用户找陶瓷、我们递 PP，转化会低于其他 7 页），并请 Muse 裁决。
-- 裁决留给 Jimmy（部署轮按裁决执行）：（a）保留诚实页（Muse 推荐：站上参数就是 ground truth，诚实页还能接住“陶瓷”搜索并转化一部分买家）；（b）下掉 P6（“buy ceramic pet bowl”本就是我们不卖的产品，改投其他词）；（c）改成陶瓷口径（须先改站上四只碗 + FAQ 的材质说法——Muse 不建议，产品参数不是文案能改的）。
+- 事实（Muse 亲自核 live 站，2026-12-11，补核 18:0x）：四只碗产品页（Wind Erosion、Lake、Giant Rock、Volcano）+ FAQ 全部核过，均无 ceramic：PP 碗/硅胶盘 + ABS 底座 + 不锈钢/PP/硅胶替换件。但品牌页 /brands/rowrowland/ 有两处可见文案写 ceramic——(1)“The result is the Landform Series: food-grade ceramic pieces shaped like terrain, all snapping onto one magnetic base.”(2)“A magnetic base and ceramic bowls that move with your routine.”——另有同一句的 SVG aria-label（“One magnetic base with four ceramic bowls”）与 RSC 序列化重复；海绵博客的“how to clean a ceramic dog bowl”是通用问句，不指我们的碗。INBOX v51 §11.2 P6 注“我们的碗就是陶瓷的”来源就是品牌页这两句。站上自己打架：产品数据说 PP/ABS，品牌页说 ceramic。
+- silk 的处理正确：按“不编”优先写成诚实页——开篇明说“we do not sell one”，讲陶瓷的优点与代价（重、崩口、不能吸磁），再讲 PP/硅胶/不锈钢如何做到同样的事（轻、可洗碗、能吸磁、底座薄而方、可拼合），并把买家引到 Giant Rock（$81.99）与 Lake（$85.99）。自查 D1/D2 已如实标出冲突与 SEO 风险（用户找陶瓷、我们递 PP，转化会低于其他 7 页），并请 Muse 裁决。
+- Jimmy 2026-12-11 17:53 裁决：保留诚实页，我们的东西相对于陶瓷的优点可以写（P6 已这么写，见上）。品牌页两处 ceramic 文案在部署轮顺手改掉（改成 PP/ABS 口径，与产品数据一致）。
 - 除 P6 外其余 18 页无待裁决项。
 
 ## §4 下一步
 
-- 本 REVIEW 通过后，等 Jimmy 定 P6 口径，再派部署轮 INBOX：19 页（或按裁决调整后的页数）上站 + 逐页 Lighthouse / Claude SEO 跑分（两项 ≥95 才算过，低于 95 返工重测）。
+- Jimmy 已裁决（保留诚实页 + 品牌页改掉）。下一步派部署轮 INBOX：19 页上站 + 品牌页 ceramic 两处 + aria-label 改成 PP/ABS 口径 + 逐页 Lighthouse / Claude SEO 跑分（两项 ≥95 才算过，低于 95 返工重测）。
 - INBOX v51 闭环。
