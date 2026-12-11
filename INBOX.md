@@ -1,6 +1,8 @@
-# INBOX v49 — 丝绸站承接页：A 档缺口词 11 页内容 + SEO 规范
+# INBOX v50 — 丝绸站承接页：A 档缺口词 11 页内容 + SEO 规范（累计重述 v49，追加 silk 亲自写 + 95 分门槛）
 
 ## §0 任务与数字口径
+
+**本版 v50 累计重述 v49 全部内容，追加 §8（silk 亲自写）与 §9（95 分门槛 + Lighthouse/Claude SEO 验收）。v49 作废，以 v50 为准。**
 
 给 christopherbu.com 写 11 个承接页（landing pages），覆盖 A 档买家词的缺口。做完这些页是以后投广告的前提：页面必须能接询盘，不是只做排名。
 
@@ -117,12 +119,24 @@
 
 ## §6 交付与回执
 
-- 交付文件：`archive/silk-landing-pages-11-2026-12-11.md`（loop 分支）。内容：11 页全文案（每页：URL、title、meta description、H1、正文、FAQ、JSON-LD 三件套、图路径 + alt、内链表）+ §1 总表复核 + llms.txt 增补 11 条。另附自查表：每页逐项打勾——主目标词在 title/H1/首屏；WhatsApp 按钮首屏 + 报价段；FAQ 4–6 条；JSON-LD 三件套齐；无编造数字（无 FOB/MOQ/证书号/工厂名）；产地只写宜州；图全有 alt；内链通（§1 复用页全链上 + 至少 2 个其他站内页）。
+- 交付文件：`archive/silk-landing-pages-11-2026-12-11.md`（loop 分支）。内容：11 页全文案（每页：URL、title、meta description、H1、正文、FAQ、JSON-LD 三件套、图路径 + alt、内链表）+ §1 总表复核 + llms.txt 增补 11 条。另附自查表：每页逐项打勾——主目标词在 title/H1/首屏；WhatsApp 按钮首屏 + 报价段；FAQ 4–6 条；JSON-LD 三件套齐；无编造数字（无 FOB/MOQ/证书号/工厂名）；产地只写宜州；图全有 alt；内链通（§1 复用页全链上 + 至少 2 个其他站内页）；写稿按 §9 的 95 分标准（标题/meta/H1/结构/内链 + 轻量无阻塞）。
 - 自查不通过的页不得算交付；数字/事实存疑处留空并在自查表里标出来，不编。
-- 回执写 `replies/silk.md`，写明：读到的 INBOX 版本（v49）、交付文件 commit、11 页是否齐、字数、自查表结果。只走 source 分支（loop），不动主站、不部署。
-- 本 INBOX 不含 B 档词、不含部署；部署另派 INBOX。
+- 回执写 `replies/silk.md`，写明：读到的 INBOX 版本（v50）、交付文件 commit、11 页是否齐、字数、自查表结果。只走 source 分支（loop），不动主站、不部署。
+- 本 INBOX 不含 B 档词、不含部署；部署另派 INBOX（部署轮含 Lighthouse + Claude SEO 跑分，见 §9）。
 
-## §7 溯源
+## §8 写作主体：silk 亲自写
+
+- 11 页全文案由 silk（WorkBuddy）亲自写。dsh 只负责转达与回执，不代写；Muse 只审，不写。
+- 若 silk 写不了、卡住、缺资料，报回 Muse（回执里写明卡在哪、缺什么），不转交他人代写，不由 dsh 顶上写。
+
+## §9 95 分门槛与验收（Lighthouse + Claude SEO）
+
+- 门槛：上站后每页跑 Lighthouse（Performance）+ Claude SEO，两项都要 ≥95 才算过；低于 95 的页返工重测，直到过线。
+- 写稿时就要按 95 分标准写：标题/meta/H1/结构/内链按 Claude SEO 满分要素写（主目标词在 title/H1/首屏、meta 150–160 字符、FAQ + FAQPage、内链三角）；图片、结构按 Lighthouse Performance 要求写（轻量、无渲染阻塞、图有尺寸与 alt、不堆外部资源）。
+- 正式跑分在上站后（部署轮 INBOX 含跑分任务：11 页逐页 Lighthouse + Claude SEO，低于 95 的页列出扣分原因并返工）。本 INBOX 交付时附 §6 自查表，不跑正式分。
+- 博客的旧门槛（Lighthouse >94、Claude SEO 94）不适用于这 11 页；这 11 页的门槛是两项 ≥95。
+
+## §10 溯源
 
 - 词库：`~/workspace/seo/silk-keywords-us-b2b-2026-12-11.csv`（730 条，A 档 235 / B 档 495）；原始 954 词 `silk-keywords-2026-12-11.csv`；种子 `silk-seeds.txt`；脚本 `keyword-autocomplete.py`；站上 87 页 `sitemap.xml`（实拉）。Muse 聚类脚本 `~/workspace/seo/cluster-gap.py` + 核对脚本 `~/workspace/seo/landing-pages-plan.py`（129 条逐条核对：每条恰好分到一页，无遗漏、无重复）。
 - 事实清单来源：站上 live 页 + 三十封信原文 + FAB 八页参数（`~/workspace/goals/5/files/silk-fab-8-pages-params-2026-12-08.md`）；证书/报告缺口 2026-12-08 已核实（无现成批次证书在手）。
