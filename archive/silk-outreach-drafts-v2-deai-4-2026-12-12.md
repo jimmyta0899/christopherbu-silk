@@ -44,13 +44,13 @@ https://www.christopherbu.com
 **收件**: info@savjetnica.com（联系页实时渲染明文）
 **标题（6 词）**: A silk article for your readers
 
-**正文（93 词）**:
+**正文（91 词）**:
 
 Hello Savjetnica team,
 
 Your Domaćinstvo section covers the practical side of home and bedding, where fabric choice matters every night.
 
-I would like to contribute one article: "How to Recognise Real Mulberry Silk — and Why It Matters for Bedding." It covers simple at-home checks, sleep comfort, and care.
+I'd like to contribute one article: "How to Recognise Real Mulberry Silk: and Why It Matters for Bedding." It covers simple at-home checks, sleep comfort, and care.
 
 Two samples of my writing:
 https://www.christopherbu.com/blog/how-to-read-a-silk-swatch-card/
@@ -66,7 +66,7 @@ Tel: +86-778-3180018
 Email: jimmy@christopherbu.com
 https://www.christopherbu.com
 
-**词数复核**: 正文 93 词；含署名 107 词。
+**词数复核**: 正文 91 词；含署名 105 词。
 **相对 v1 改了什么**: 标题从长标题压到 6 词并去掉 "Guest article idea"；开头点名真实栏目 Domaćinstvo；全文只保留客座文一个请求，保留可安排克罗地亚语版；样品换成 how-to-read-a-silk-swatch-card 与 yizhou-mulberry-silk-longevity-to-world 两篇。
 
 ---
@@ -76,13 +76,13 @@ https://www.christopherbu.com
 **收件**: inquiry@resortssupplies.com（页面 Get In Touch 联系区 + 页脚确认）
 **标题（5 词）**: Silk-blend bedding for hotel buyers
 
-**正文（97 词）**:
+**正文（96 词）**:
 
 Hello DERBAL team,
 
 The "Your Questions Answered: Planning & Procurement" section speaks to buyers who standardise across properties. Fabric is one of the hardest categories to get right.
 
-I would like to contribute one article: "What Hotel Buyers Should Check in Silk-Blend Bedding and Towels." It covers verifying real mulberry silk content, which blends survive commercial laundering, and what to ask a source before a bulk order.
+I'd like to contribute one article: "What Hotel Buyers Should Check in Silk-Blend Bedding and Towels." It covers verifying real mulberry silk content, which blends survive commercial laundering, and what to ask a source before a bulk order.
 
 Two samples of my writing:
 https://www.christopherbu.com/blog/raw-silk-grade-4a-5a-6a-explained/
@@ -98,7 +98,7 @@ Tel: +86-778-3180018
 Email: jimmy@christopherbu.com
 https://www.christopherbu.com
 
-**词数复核**: 正文 97 词；含署名 111 词。
+**词数复核**: 正文 96 词；含署名 110 词。
 **相对 v1 改了什么**: 标题从 11 词压到 5 词；删掉“短专家 note / 资源链接也行”的第二选项，只留一篇 resource article；开头点名真实栏目 "Your Questions Answered: Planning & Procurement"；样品换成 raw-silk-grade 与 sourcing-silk-for-ateliers 两篇。
 
 ---
@@ -108,13 +108,13 @@ https://www.christopherbu.com
 **收件**: sales6@creditocean.com（联系页 E-mail 栏明文两次）
 **标题（4 词）**: From cocoon to yarn
 
-**正文（100 词）**:
+**正文（99 词）**:
 
 Hello Creditocean team,
 
 Your Helpful Guides and machine pages for cords, tapes, laces, and narrow fabrics speak to readers who care how fibre becomes yarn.
 
-I would like to contribute one industry piece: "From Cocoon to Yarn: How Raw Silk Is Graded Before It Reaches the Loom." It explains mulberry silk grading, why lot consistency matters to weavers, and what changes when yarn is destined for high-end fabric.
+I'd like to contribute one industry piece: "From Cocoon to Yarn: How Raw Silk Is Graded Before It Reaches the Loom." It explains mulberry silk grading, why lot consistency matters to weavers, and what changes when yarn is destined for high-end fabric.
 
 Two samples of my writing:
 https://www.christopherbu.com/blog/raw-silk-grade-4a-5a-6a-explained/
@@ -130,7 +130,7 @@ Tel: +86-778-3180018
 Email: jimmy@christopherbu.com
 https://www.christopherbu.com
 
-**词数复核**: 正文 100 词；含署名 114 词。
+**词数复核**: 正文 99 词；含署名 113 词。
 **相对 v1 改了什么**: 标题从 9 词且含 banned 词 "link" 改为 4 词 "From cocoon to yarn"；删掉“简单资源链接也行”的第二选项，只留一篇行业资源文；开头点名真实栏目 Helpful Guides 与 cord / tapes / laces / narrow fabrics 机器页；样品换成 raw-silk-grade 与 momme-vs-denier 两篇。
 
 ---
@@ -142,8 +142,8 @@ https://www.christopherbu.com
 | 收件已核实 | ✓ xdknitwear@gmail.com（§1 live） | ✓ info@savjetnica.com（§1 live） | ✓ inquiry@resortssupplies.com（§1 live） | ✓ sales6@creditocean.com（§1 live） |
 | 标题词数 3–7 | ✓ 4 | ✓ 6 | ✓ 5 | ✓ 4 |
 | 标题无 "link"/"guest post" | ✓ | ✓ | ✓ | ✓ |
-| 正文词数 ≤120（逐词重数） | ✓ 89 | ✓ 93 | ✓ 97 | ✓ 100 |
-| 含署名总词数 ≤120 | ✓ 103 | ✓ 107 | ✓ 111 | ✓ 114 |
+| 正文词数 ≤120（逐词重数） | ✓ 89 | ✓ 91 | ✓ 96 | ✓ 99 |
+| 含署名总词数 ≤120 | ✓ 103 | ✓ 105 | ✓ 110 | ✓ 113 |
 | 第一行点名真实页面/栏目 | ✓ cashmere yarn guide + gauge selection | ✓ Domaćinstvo 栏目 | ✓ Your Questions Answered: Planning & Procurement 栏目 | ✓ Helpful Guides + 机器分类页 |
 | 一事一问 | ✓ 只提同行纱线参考 | ✓ 只提客座文 | ✓ 只提一篇 resource article | ✓ 只提一篇行业资源文 |
 | 样品链接 A 返回 200 | ✓ momme-vs-denier | ✓ how-to-read-a-silk-swatch-card | ✓ raw-silk-grade | ✓ raw-silk-grade |
