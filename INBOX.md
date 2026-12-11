@@ -1,4 +1,77 @@
-# INBOX v50 — 丝绸站承接页：A 档缺口词 11 页内容 + SEO 规范（累计重述 v49，追加 silk 亲自写 + 95 分门槛）
+# INBOX v51 — 宠物站承接页：A 档缺口词 8 页内容 + SEO 规范（累计重述 v50，追加宠物 8 页）
+
+## §0 本版说明
+
+**本版 v51 累计重述 v50 全部内容（附录：11 页丝绸稿），追加 §11（宠物站 8 页承接页稿）。v50 作废，以 v51 为准。v50 的 11 页丝绸稿照原样写，宠物 8 页按 §11 写。两部分都由 silk 亲自写（§8 规则同样适用），都按 §9 的 95 分标准写。**
+
+交付：丝绸 11 页交付 `archive/silk-landing-pages-11-2026-12-11.md`（不变）；宠物 8 页另交付 `archive/pet-landing-pages-8-2026-12-11.md`（loop 分支）。宠物稿写完后由 Muse 带到宠物 loop 建页，不在本 INBOX 上站。
+
+## §11 宠物站 8 页承接页（thecomplexion.com）
+
+词库 `~/workspace/seo/pet-keywords-us-2026-12-11.csv`（A 档 94 条）；站上 106 页（`~/workspace/seo/pet-sitemap.xml` 实拉）。A 档 10 条已有对应页，84 条缺口；84 条里 41 条聚成 8 页，43 条不建页（§11.3 排除清单）。Muse 已机械核对：41 条每条恰好分到一页，无遗漏、无重复。B 档 1,983 条是博客选题池，不在本任务内。
+
+### §11.1 8 页总表
+
+| 页 | URL（新建） | 标题（Title/H1 方向） | 主目标词 | 内链现有页 |
+|----|-----------|----------------|---------|-----------|
+| P1 | /buy-slow-feeder-dog-bowl/ | Where to Buy a Slow Feeder Dog Bowl | where to buy a slow feeder dog bowl | 四只碗产品页、/collections/designer-dog-bowls/ |
+| P2 | /buy-dog-bowl-online/ | Buy Dog Bowl Online | buy dog bowl online | 四只碗产品页、/collections/designer-dog-bowls/ |
+| P3 | /dog-bowl-price/ | Dog Bowl Price | dog bowl price | 四只碗产品页、/collections/designer-dog-bowls/ |
+| P4 | /buy-cat-bowl/ | Cat Bowls for Sale | cat bowls for sale | Giant Rock/Boulder 产品页、/collections/designer-dog-bowls/ |
+| P5 | /cat-bowl-price/ | Cat Bowl Price | cat bowl price | Giant Rock/Boulder 产品页 |
+| P6 | /buy-ceramic-pet-bowl/ | Buy Ceramic Pet Bowl | buy ceramic pet bowl | 四只碗产品页、/brands/rowrowland/ |
+| P7 | /buy-dog-collar-online/ | Buy Dog Collar Online | buy dog collar online | /products/european-crystal-dog-collar/、/collections/designer-dog-bowls/ |
+| P8 | /dog-collar-price/ | Dog Collar Prices | dog collar prices | /products/european-crystal-dog-collar/、/products/european-crystal-dog-harness/ |
+
+### §11.2 每页目标词全量清单（41 条，一字不改）
+
+主目标词是每页的第一目标，必须出现在 title、H1、首屏第一段。其余词要在正文、副标题或 FAQ 中自然出现，不得堆砌。
+
+**P1 /buy-slow-feeder-dog-bowl/（3 条）：** where can i buy a slow feeder dog bowl；where to buy a slow feeder dog bowl；where to buy slow feeder dog bowls。
+注：buy slow feeder dog bowl 本身已有产品页承接，本页接 where-to-buy 变体，内链到四只碗产品页。
+
+**P2 /buy-dog-bowl-online/（10 条）：** buy dog bowl online；dog bowl buy online；buy water bowl；where to buy pet bowl；dog bowl for sale；food bowl for sale；dog water bowl for sale；water bowl for sale；dog feeder for sale；pet bowls for sale。
+
+**P3 /dog-bowl-price/（7 条）：** dog bowl price；dog food bowl price；pet bowl price；pet food bowl price；price water bowl；water bowl price；cheap dog bowls for sale。
+注：我们的碗 $79.99–$85.99，并不便宜。页上写真实价，不装便宜，讲价里含什么（磁吸底座、防滑、慢食设计）。
+
+**P4 /buy-cat-bowl/（6 条）：** cat bowls for sale；best place to buy cat bowls；buy cat food bowl；buy cat water bowl；cat bowl for sale；where can i buy cat bowls。
+注：buy cat bowl 本身已有产品页（Giant Rock/Boulder）承接。
+
+**P5 /cat-bowl-price/（3 条）：** cat bowl price；cat food bowl price；cat water bowl price。
+
+**P6 /buy-ceramic-pet-bowl/（2 条）：** buy ceramic pet bowl；buy ceramic cat bowl。
+注：我们的碗就是陶瓷的，这页属实。
+
+**P7 /buy-dog-collar-online/（5 条）：** buy dog collar online；dog collar buy online；dog collar for sale；dog collars for sale online；pet collar for sale。
+
+**P8 /dog-collar-price/（5 条）：** dog collar prices；dog collar price in usa；price dog collar；dog collar cheap price；dog collars for sale cheap。
+注：项圈 $79.99、背带 $119.99，写真实价，不装便宜。
+
+### §11.3 排除清单（43 条，不建页，原因分组）
+
+- 品牌比价词 17 条（对比内容机会，不建承接页）：chanel dog bowl price；goyard dog bowl price；goyard pet bowl price；price goyard dog collar；le creuset pet bowl price；stanley pet bowl price；price of yeti boomer dog bowl；yeti dog bowl for sale；yeti dog bowl price；seresto dog collar buy；seresto dog collar cheapest price；halo dog collar for sale；spoton dog collar for sale；shazam dog collar buy；dog bowls for sale on amazon；dog collar for sale amazon；dog collars for sale at walmart。
+- 不是我们的货 15 条：buy dog ball launcher；buy dog bowl mat；buy dog bowl stand；buy dog collar light；buy dog collar tag；buy dog collar with name（我们不做刻字）；dog collar kits for sale；dog e collar buy；price dog e collar；dog shock collar buy；dog shock collar for sale；price dog cone collar；price dog chain collar；dog pivot bowl for sale；buy elevated cat bowl（加高喂食器不是我们的款，我们的碗是低宽防胡须疲劳设计）。
+- 不是我们的模式 / 地区 6 条：buy dog collars in bulk；cheap dog bowls in bulk；cheap dog collars bulk；dog bowl bulk buy（我们不做批发）；dog collars for sale nearby（无门店）；dog collar buyers in europe（非美国）。
+- 游戏 / 无意义 5 条：buy pet bowl stardew；pet bowl price stardew；where to buy cat bowl stardew valley；cattle water bowl for sale；price bowlers dog food。
+
+### §11.4 宠物页铁律（违反即返工）
+
+1. **标题按 slow feeder / best 写，不按 magnetic 写。** magnetic dog bowl 只扩出 25 个词，大家搜的是 slow feeder、best dog bowl。磁吸是产品卖点，只放正文卖点，不进标题/H1。
+2. **不编数字：** 只写站上已有的真实价——碗 Wind Erosion $79.99、Giant Rock/Boulder $81.99、Volcano $83.99、Lake $85.99；碗 + 项圈套装 $159.98–$165.98；水晶项圈 $79.99、水晶背带 $119.99；海绵 $14.99；替换件 PP $24.99、硅胶/不锈钢 $29.99；免邮 2 件以上满 $89。没有的价格、评价、销量、排名一律不写。
+3. **站上禁区：** 全站不出现 China / Chinese 文案；不展示邮箱地址；只用美国单位；联系方式只写 WhatsApp +1 (202) 579-8256。
+4. **买家图红线：** 买家图/评论图绝不能做主图（hero、首屏大图、产品主图），只能放评价区；主图必须用品牌官方摄影。所有图都要有 alt；alt="" 的同一标签必须带 aria-label。
+5. **每页 CTA 主推 WhatsApp（+1 (202) 579-8256）+ 逛四只碗，** 结构与丝绸页一致：title（≤60 字符，含主目标词）、meta description（150–160 字符，含主目标词 + CTA）、H1（=主目标词自然写法）、首屏第一段（主目标词 + 产品 + CTA）、产品段、FAQ 4–6 条、结构化数据 WebPage + FAQPage + BreadcrumbList、内链（§11.1 复用页全链上 + 至少 2 个其他站内页）、图 2–4 张（只用站上已有品牌官方图，写清路径 + alt，没有合适图的槽位留空）。
+6. **写稿按 §9 的 95 分标准：** 宠物 8 页上站后同样跑 Lighthouse（Performance）+ Claude SEO，两项都要 ≥95 才算过，低于 95 返工重测。正式跑分在宠物建页轮做，本 INBOX 交付时附自查表，不跑正式分。
+
+### §11.5 交付与回执（宠物部分）
+
+- 交付文件：`archive/pet-landing-pages-8-2026-12-11.md`（loop 分支）。内容：8 页全文案（每页：URL、title、meta description、H1、正文、FAQ、JSON-LD 三件套、图路径 + alt、内链表）+ §11.1 总表复核 + llms.txt 增补 8 条。另附自查表：每页逐项打勾——主目标词在 title/H1/首屏；磁吸只在正文、不在标题；FAQ 4–6 条；JSON-LD 三件套齐；无编造数字/评价/销量；无 China/Chinese 文案；无邮箱地址；图全有 alt 且无买家图做主图；内链通。
+- 自查不通过的页不得算交付；数字/事实存疑处留空并在自查表里标出来，不编。
+- 回执写 `replies/silk.md`（与丝绸 11 页同一份回执，另起一节），写明：读到的 INBOX 版本（v51）、宠物交付文件 commit、8 页是否齐、字数、自查表结果。
+
+## 附录：v50 全文（累计重述，11 页丝绸稿照原样执行）
+
 
 ## §0 任务与数字口径
 
