@@ -1,4 +1,6 @@
-# INBOX v57 — YOCHEST 站内容重做（框架保留，定位改俄罗斯/中亚门到门）
+# INBOX v58 — SinoSourcingHub 站重做（v57 全部任务继续）+ 产品资料库提取（新任务，dsh 派子 agent 并行）
+
+v58 变更（2026-12-12 20:02 Jimmy 定）：新增 §9 产品资料库任务，执行方式是 dsh 派子 agent 并行提取（Jimmy 原话“这种事应该安排dsh派子agent去干”），不是 Muse 这边单干。v57 站重做任务全部保留、截止不变（2026-12-13 12:00 交付预览）。
 
 类别：B = 执行（代码 + 预览部署，WorkBuddy 做，Muse 验收）
 派单：2026-12-12 16:54 CST，Jimmy 定：建站一直是 silk 在做，YOCHEST 重新弄过也交给 silk。
@@ -65,3 +67,19 @@ YOCHEST 的服务以一家广州跨境物流公司为依托（公司介绍 PDF �
 - 进度：今晚 22:00 CST 前报一次做到哪（哪几页完成、卡在哪）。
 - 交付：2026-12-13 12:00 CST 前。交付物 = yochest-site 新提交（报 commit）+ 预览链接（完整 URL）+ 逐页清单（每页 URL、语言、是否完成）+ 数字来源表 + “待 Jimmy 定”清单（收费费率、起订、时效、赔付、24 小时回复、案例素材）。
 - 验收标准：Muse 逐页打开预览亲核——定位是否说清、数字是否统一、FAQ/落地页是否在、alt 是否缺 0、表单是否真能提交到报告里写的地方。抽查不算过。
+
+
+## §9 产品资料库提取（2026-12-12 19:40–20:02 Jimmy 定）
+
+Jimmy 上传了 19 份供应商产品画册 PDF（共 442MB），已存 Cloudflare R2 product-assets 桶，路径 inbox/2026-12-12/。清单：
+140th-catalogue.pdf(5.1MB)、2026-220-240v.pdf(7.8MB)、2026.11_catalogue_2.pdf(29.7MB)、dingsheng-catalog-1-4.pdf(19.5MB)、jinxu-yoga-series.pdf(3.4MB)、jugamos-building-blocks-catalog.pdf(12.5MB)、jugamos-candy-grabber-2026.pdf(8.6MB)、jugamos-pets-toys-2026.pdf(10.4MB)、kekao-coco-brochure-2026.pdf(13.4MB)、lanshan-wood-series-2026-12.pdf(24.7MB)、oushilang-catalog-17.pdf(4.5MB)、set-catalog-2025-1-4.pdf(16.7MB)、tieniu-catalog-2026-09-29.pdf(15.5MB)、xinggu-tech-cases-2026-09-01.pdf(24.9MB)、zhanzhao-lighting-catalogue.pdf(5.9MB)、zhouyi.pdf(22.9MB)、德尔塔-高性能微晶石建筑材料.pdf(143.4MB)、文磊大理石图册.pdf(43.3MB)、本盛新能源中英文画册.pdf(29.9MB)。
+
+目标：做成内部可检索产品资料库（类似 pet store 资料库）：每件产品有供应商（内部字段）、编号、分类、规格、产品图、来源画册+页码。对外展示规则（Jimmy 19:42 定）：站上挂产品、按分类展示，**不展示商家名字和联系方式**，询盘走我们入口；学 JingSourcing 品类页结构（品类卡片+子品类+底部询盘表单），但挂真实产品。
+
+执行方式：dsh 派子 agent 并行，一份画册一个子 agent（或按大小分组），不要单线程慢慢抽。PDF 取件：先找 Jimmy 电脑本地微信文件；找不到的向 Jimmy 要 R2 上传页链接（带密钥，Jimmy 手上有，**密钥不许写进任何仓库文件**），用链接 + "/get?key=inbox/2026-12-12/<文件名>" 下载。
+
+提取字段：sku（画册原型号优先，没有编 供应商拼音缩写-品类-序号）、supplier_internal（从画册内容核）、category_l1/category_l2、name_zh/name_en、specs（尺寸/材质/功率/电压等画册写的，没有留空不许编）、source_pdf、page、image（产品图裁切或整页缩略，图与产品一一对应，拿不准标"待确认"不许猜）。每份画册另登记：供应商、品类、页数、语言、提取件数。
+
+交付：products.csv + products.json + README.md（每份画册提取件数、没提取完的原因）推到 yochest-site 仓库 product-library/ 目录；产品图先存本地并在 README 写清路径和数量，上传 R2 等 Muse 下一单。STATUS.md 报总件数、各分类件数、各供应商件数。
+
+截止：回执 2026-12-12 21:00 前（replies/silk.md 回"收到 v58"+子 agent 怎么分工）；进度今晚 22:00 随站进度一起报；第一批交付 2026-12-13 12:00 随站交付（19 份全部登记+分类+已提取部分）；全部提取完截止 2026-12-14 12:00。红线同 v57：不联系供应商、不付费、不把供应商名字/联系方式写进任何对外页面。
