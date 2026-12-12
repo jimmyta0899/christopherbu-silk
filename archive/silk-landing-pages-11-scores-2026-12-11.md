@@ -91,3 +91,66 @@ SEO / Accessibility / Best-Practices 11 页均为 100，无扣分。Performance 
 2. 门槛（Perf ≥95 且 SEO ≥95）**全部满足**。
 3. 旧样本 P1=0.93 经同 URL 重测为 97/100，判定为 13.7.0 评分曲线 + 单次噪声所致，非稳定性能缺陷；当前工具下不可复现。
 4. 后续如需把 97–99 推到 100，只能做站点级静态产物优化（压缩 raw-silk-cocoon.webp、拆分未用 JS、字体子集化），需重新 build + 部署，**不在本轮授权范围**。
+
+---
+
+## Claude SEO 逐页打分（2026-12-11，INBOX v55）
+
+> 对象：同 11 个线上生产 URL。方法沿用宠物博客轮（INBOX v47）同一套 9 项 on-page rubric，100 分制，逐页实测、非估算。
+> 抓取：2026-12-11 19:34（America/New_York）/ 2026-12-12 08:34（CST），curl 直取线上 HTML，11 页 HTTP 200、落地 URL 均为请求 URL 本身；解析结果本地留存。
+> 结论：**11/11 页 Claude SEO = 100/100，全部 ≥95，0 页未达标。** 本轮只补本节；上方 Lighthouse 部分一字未改。
+
+### Rubric（100 分，9 项 on-page）
+
+| 项 | 分值 | 判定 |
+|---|---|---|
+| Title | 18 | 存在 5 + 长度 30–65 字符 7（否则 3）+ 标题主题在 H1 中体现 6 |
+| Meta description | 18 | 存在 5 + 长度 120–165 字符 7（否则 3）+ 标题关键词出现在描述中 6（弱 2） |
+| Canonical | 10 | 存在且自引用 |
+| Headings | 14 | 恰好 1 个 H1（7）+ 至少 1 个 H2（7） |
+| Structured data | 14 | BlogPosting/FAQPage JSON-LD（8）+ Organization JSON-LD（6） |
+| Social tags | 10 | og:title + og:description + og:image（6）+ twitter:card（4） |
+| Image alt | 5 | 每个 img 均有非空 alt |
+| Internal links | 6 | ≥10（6）、5–9（4）、<5（0） |
+| Technical | 5 | lang（2）+ viewport（2）+ 可索引 robots（1） |
+
+> 说明：11 页均为落地页，结构化数据取页面对应的 **FAQPage**（BlogPosting/FAQPage 一项按 FAQPage 计 8 分），另含 Organization（6 分）。
+
+### 逐页分数表（每页总分 + 9 项逐项分）
+
+| # | 页面 slug | Title/18 | Desc/18 | Canon/10 | Head/14 | Schema/14 | Social/10 | Alt/5 | Links/6 | Tech/5 | **总分** | 判定（≥95） |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | wholesale-mulberry-silk-fabric | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 2 | wholesale-raw-silk-fabric | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 3 | wholesale-silk-fabric-by-type | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 4 | wholesale-silk-yarn | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 5 | raw-silk-yarn-price | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 6 | mulberry-silk-fabric-price | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 7 | raw-silk-fabric-price | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 8 | mulberry-silk-yarn | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 9 | buy-mulberry-silk-fabric | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 10 | buy-raw-silk-fabric | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+| 11 | silk-fabric-manufacturers | 18 | 18 | 10 | 14 | 14 | 10 | 5 | 6 | 5 | **100** | 达标 |
+
+### 每页扣分原因
+
+**11 页均为 100/100，无扣分项。** 各页 canonical 均存在且自引用；逐页实测证据如下（标题/描述长度为字符数，内链为去重后站内链接数）：
+
+| # | 页面 slug | Title 长度 | Desc 长度 | H1 / H2 | JSON-LD | OG×3 / twitter:card | img（缺 alt） | 内链 | Technical |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | wholesale-mulberry-silk-fabric | 59 | 156 | 1 / 11 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 56 | lang=en · viewport · index,follow |
+| 2 | wholesale-raw-silk-fabric | 54 | 151 | 1 / 11 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 59 | lang=en · viewport · index,follow |
+| 3 | wholesale-silk-fabric-by-type | 52 | 160 | 1 / 12 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 59 | lang=en · viewport · index,follow |
+| 4 | wholesale-silk-yarn | 48 | 156 | 1 / 12 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 5（0） | 60 | lang=en · viewport · index,follow |
+| 5 | raw-silk-yarn-price | 58 | 153 | 1 / 11 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 5（0） | 60 | lang=en · viewport · index,follow |
+| 6 | mulberry-silk-fabric-price | 53 | 152 | 1 / 11 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 5（0） | 59 | lang=en · viewport · index,follow |
+| 7 | raw-silk-fabric-price | 48 | 156 | 1 / 12 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 59 | lang=en · viewport · index,follow |
+| 8 | mulberry-silk-yarn | 51 | 150 | 1 / 12 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 60 | lang=en · viewport · index,follow |
+| 9 | buy-mulberry-silk-fabric | 48 | 151 | 1 / 13 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 60 | lang=en · viewport · index,follow |
+| 10 | buy-raw-silk-fabric | 43 | 150 | 1 / 11 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 6（0） | 60 | lang=en · viewport · index,follow |
+| 11 | silk-fabric-manufacturers | 51 | 159 | 1 / 13 | FAQPage + Organization + WebPage + WebSite + BreadcrumbList | 3/3 · summary_large_image | 5（0） | 61 | lang=en · viewport · index,follow |
+
+### 门槛判定
+
+- 每页 Claude SEO ≥95：**11/11 通过，分数区间 100–100。**
+- 无 <95 页，无需返工；文案未动、页面未改、未 re-build / re-deploy，Lighthouse 部分未重跑、原文未改。
