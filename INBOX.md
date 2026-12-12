@@ -50,7 +50,7 @@ YOCHEST 的服务以一家广州跨境物流公司为依托（公司介绍 PDF �
 
 ## §3.1 品牌定 SinoSourcingHub（Jimmy 2026-12-12 17:14 定，取代 SinoSourcing/YOCHEST 说法）
 
-- 品牌名用 **SinoSourcingHub**，不再用 YOCHEST/SinoSourcing 做站名。主域名 **sinosourcinghub.com**（Jimmy 自己在 GoDaddy 下单，买定后 Muse 确认；确认前 canonical 走集中配置写 sinosourcinghub.com，不许写 yochest.com）。sinosourcing.ru 空闲但注册要俄方主体过 ESIA，Jimmy 未定，本轮不上站、不写 .ru 链接。本轮所有文案、title/meta、结构化数据、llms.txt、sitemap、canonical、页眉页脚 logo 位，品牌名和域名必须走一处集中配置（config/env），不许把 YOCHEST/yochest.com 硬编码散落各文件；换名时改一处配置 + 域名绑定即可，不许需要全站返工。交付报告写清配置在哪、换名要改哪几处。
+- 品牌名用 **SinoSourcingHub**，不再用 YOCHEST/SinoSourcing 做站名。主域名 **sinosourcinghub.com**（Jimmy 已在 GoDaddy 买定，Muse 2026-12-12 17:36 用 GoDaddy API 核实 ACTIVE、到期 2027-12-12；canonical 写死 sinosourcinghub.com，不许写 yochest.com）。sinosourcing.ru 空闲但注册要俄方主体过 ESIA，Jimmy 未定，本轮不上站、不写 .ru 链接。本轮所有文案、title/meta、结构化数据、llms.txt、sitemap、canonical、页眉页脚 logo 位，品牌名和域名必须走一处集中配置（config/env），不许把 YOCHEST/yochest.com 硬编码散落各文件；换名时改一处配置 + 域名绑定即可，不许需要全站返工。交付报告写清配置在哪、换名要改哪几处。
 - 本轮不注册任何新域名，不改仓库名，不动 yochest.com/yochest.com.cn 正式域名。
 
 ## §4 部署红线
