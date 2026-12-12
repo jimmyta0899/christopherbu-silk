@@ -48,9 +48,9 @@ YOCHEST 的服务以一家广州跨境物流公司为依托（公司介绍 PDF �
 - 不许新增任何数字、客户数、国家数、时效承诺、回复时限承诺（表单现有的 24 小时说法保留与否列入待 Jimmy 定，不许再加新的）。
 - 任何有成本的承诺（样品数量/重量、折扣、免邮、赠品、费用减免、赔付）一律不许写，等 Jimmy 定。
 
-## §3.1 品牌可换（Jimmy 2026-12-12 16:58 定）
+## §3.1 品牌定 SinoSourcing（Jimmy 2026-12-12 16:58 定直接用 SinoSourcing，取代 16:58 前“先用 YOCHEST”的说法）
 
-- 现在用 YOCHEST，后期可能换 SinoSourcing 域名/品牌。本轮所有文案、title/meta、结构化数据、llms.txt、sitemap、canonical、页眉页脚 logo 位，品牌名和域名必须走一处集中配置（config/env），不许把 YOCHEST/yochest.com 硬编码散落各文件；换名时改一处配置 + 域名绑定即可，不许需要全站返工。交付报告写清配置在哪、换名要改哪几处。
+- 品牌名直接用 **SinoSourcing**，不再用 YOCHEST 做站名。域名 Jimmy 正在确认购买（sinosourcing.com 本身已被注册在售，变体域名可注册），最终域名以 Jimmy 买到的为准，Muse 另行通知；通知前 canonical/域名配置先留占位配置，不许写死 yochest.com。本轮所有文案、title/meta、结构化数据、llms.txt、sitemap、canonical、页眉页脚 logo 位，品牌名和域名必须走一处集中配置（config/env），不许把 YOCHEST/yochest.com 硬编码散落各文件；换名时改一处配置 + 域名绑定即可，不许需要全站返工。交付报告写清配置在哪、换名要改哪几处。
 - 本轮不注册任何新域名，不改仓库名，不动 yochest.com/yochest.com.cn 正式域名。
 
 ## §4 部署红线
