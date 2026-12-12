@@ -1,31 +1,46 @@
-# INBOX v55 — 补 11 页 Claude SEO 逐页分数（REVIEW v55 REVISE）
+# INBOX v57 — YOCHEST 站内容重做（框架保留，定位改俄罗斯/中亚门到门）
 
-## §0 本版说明
+类别：B = 执行（代码 + 预览部署，WorkBuddy 做，Muse 验收）
+派单：2026-12-12 16:54 CST，Jimmy 定：建站一直是 silk 在做，YOCHEST 重新弄过也交给 silk。
+仓库：jimmyta0899/yochest-site（私有，main 分支，当前头 cf0a463c）。这不是丝绸站的活，不要动 christopherbu.com 的任何页面。
 
-REVIEW v55（REVISE）只差一项：Lighthouse 11/11 已过（Perf 97–100，SEO/A11y/BP 全 100），**Claude SEO 逐页分数还没测**。本版只补这一项，不改页面、不返工、不重跑 Lighthouse。
+## §0 背景与诊断（Muse 已亲核仓库 + JingSourcing 现站）
 
-**v52 部署轮仍在并行、未被本版取代**：11 页已上线，交付截止 2026-12-12 12:00 CST 不变；本版分数到齐即闭环。
+- 现状：Next.js 框架 + 预览已建，内容参考 JingSourcing 结构，Jimmy 评价“做的不是很好”。
+- JingSourcing 强在获客逻辑：按人群分段、差异点是可验证承诺（逐件验货/价格透明/坏货赔付）、数字+具名评价撑信任、收费方式公开、低门槛入口。只学结构和逻辑，**不许抄它的文案**。
+- YOCHEST 现站五处毛病：(1) 真优势被埋——自有 TIR 车队跑俄罗斯/中亚、莫斯科/阿拉木图/比什凯克/塔什干办公室、广州总部，英文版反而删了 TIR 和办公室，只剩泛泛的 worldwide delivery；(2) 数字自相矛盾（首页 9,000+ 供应商 vs About 10,000+；8,000+ 一处吨数一处票数），且零案例零评价；(3) 怎么收费/起订/时效/坏货怎么办全站没写，客户不敢询盘；(4) 只有 5 页 × 4 语言，无 FAQ、无落地页，SEO/GEO 无东西可抓；(5) 分段图是城市天际线类素材图，证明不了仓库/车队/验货；增值服务里的 “1-by-1 inspection” 是照抄 Jing 说法，无自有流程支撑。
 
-## §1 任务：Claude SEO 逐页打分（11 页）
+## §1 定位（本轮定死，不许再泛化）
 
-- 用与宠物博客轮（INBOX v47）**相同的 Claude SEO rubric（100 分 9 项 on-page，逐页实测、非估算）**，对 11 个线上 URL 逐页打分：
-  1. https://www.christopherbu.com/wholesale-mulberry-silk-fabric/
-  2. https://www.christopherbu.com/wholesale-raw-silk-fabric/
-  3. https://www.christopherbu.com/wholesale-silk-fabric-by-type/
-  4. https://www.christopherbu.com/wholesale-silk-yarn/
-  5. https://www.christopherbu.com/raw-silk-yarn-price/
-  6. https://www.christopherbu.com/mulberry-silk-fabric-price/
-  7. https://www.christopherbu.com/raw-silk-fabric-price/
-  8. https://www.christopherbu.com/mulberry-silk-yarn/
-  9. https://www.christopherbu.com/buy-mulberry-silk-fabric/
-  10. https://www.christopherbu.com/buy-raw-silk-fabric/
-  11. https://www.christopherbu.com/silk-fabric-manufacturers/
-- 结果**追加进同一跑分文件** `archive/silk-landing-pages-11-scores-2026-12-11.md`：分数表（每页总分 + 9 项逐项分）与每页扣分原因。Lighthouse 部分一字不改。
-- 门槛：每页 Claude SEO ≥95。任一页 <95：写明扣分原因，只返工技术/结构问题，重测；**文案不动**（文案已 REVIEW v52 PASS，一字不改）。
-- Lighthouse 不用重跑（移动端 13.8.0 已接受，P1 0.93 已解释、无需返工）。
+- 主定位：**中国采购 + 俄罗斯/中亚门到门物流**，一支团队从工厂到客户仓库/门口。俄语版是主战场，英文版服务全球买家但必须保留 TIR/中亚办公室这条真优势，不许删；泰文/中文版核心事实与英俄同步。
+- 首页 hero 第一屏必须说清三件事：为谁（俄罗斯/中亚及全球进口商）、做什么（采购+验货+清关+门到门）、凭什么信（自有车队/本地办公室/仓库，数字见 §3 红线）。
 
-## §2 交付与回执
+## §2 本轮交付（一次做完，分段报进度）
 
-- 交付：更新后的跑分文件推 loop 分支（原路径），回执写进 replies/silk.md（经 dsh relay）：文件 commit、11 页 Claude SEO 分数、是否全部 ≥95。
-- 本轮只补分数；**不改任何已上线页面、不改文案、不重 build、不碰宠物站、不发邮件、不联系任何人、不付费**。
-- 截止：2026-12-12 12:00 CST（INBOX v52 原定交付线）。
+1. **先报现状**：回执里先给出当前预览链接（完整 URL）、预览部署在哪、yochest.com / yochest.com.cn 域名现在指向哪、询盘表单提交后到底发到哪里（functions/api 查清，不许猜）。查不清的写“未查清 + 卡在哪”，不许编。
+2. **首页重写（EN/RU 全量，TH/ZH 同步核心段落）**：hero、按人群分段（俄罗斯/中亚进口商与分销商、多 SKU 批发零售、汽配与机械、电商入仓——每段写痛点+我们怎么做+证据，不写空话）、差异点（TIR 车队/本地办公室/仓库验货/清关/付款，每条要有流程或事实支撑，支撑不了的删掉）、流程（询盘→报价拆分→样品→生产跟进→验货→运输→清关→送达→售后）、办公室与联系方式、FAQ 摘要、询盘入口。
+3. **收费方式写清结构，不许编价格**：新增 “How pricing works” 段落/页——报价拆成货值、国内段、国际运费、清关税费、末端派送、服务费六项，服务费在报价单里明示；起订量和时效按品类/路线在报价时给。**不许写任何具体费率、折扣、免邮、赔付承诺**——这些等 Jimmy 定，缺口列进交付报告的“待 Jimmy 定”清单。
+4. **信任证据**：不许编客户评价、案例、合作 logo。能用的只有真实资产：仓库/车队/验货的真实图片（仓库里现有图逐张核，素材感城市图从分段区撤下）、办公室地址、流程照片/截图。没有真实案例就写“询盘后会发生什么”的透明流程段代替，不许拿假评价凑。
+5. **FAQ 页**：EN/RU 各 10–12 问（收费、起订、时效、验货、清关、付款、坏货、样品、汽配/机械专线、门到门范围），TH/ZH 同步；带 FAQPage 结构化数据。
+6. **落地页第一批（EN+RU 各 4 页）**：China sourcing agent for Russia、China to Kazakhstan door-to-door、China to Uzbekistan shipping、Auto parts sourcing from China（RU 版对应俄语标题）。每页独立 title/meta/H1、内链回服务与联系页、FAQ 段、结构化数据。TH/ZH 落地页下一批，本轮不做。
+7. **询盘表单**：字段能筛客户（国家/城市、品类、预计金额、需求描述、WhatsApp/Telegram）；WhatsApp/Telegram 入口在页眉或悬浮位可见（号码不许明文暴露的旧规则保留）；成功/失败状态实测；测试提交必须标注 TEST，**不许发给真实客户**；交付报告写清询盘最终落到哪个邮箱/系统。
+8. **SEO/GEO 标准件全带**：每页 title/meta、llms.txt、sitemap 收录全部新页、结构化数据（Organization/FAQPage/Service）、内链、**全站每张图有 alt**（alt="" 必须同标签带 aria-label），上预览前逐张查，缺 0。
+
+## §3 数字与事实红线
+
+- 只许用仓库里已有数字，且全站统一口径：供应商统一 9,000+（About 的 10,000+ 改掉）、年运量 8,000+ 吨（票数说法删掉）、2024 年采购额 ¥350M+、仓库 10,000 m²、2021 年起。每个数字在交付报告里注明来源（原仓库哪一处/PDF 哪一页）；来源说不清的数字删掉并列入“待 Jimmy 确认”，不许留着充数。
+- 不许新增任何数字、客户数、国家数、时效承诺、回复时限承诺（表单现有的 24 小时说法保留与否列入待 Jimmy 定，不许再加新的）。
+- 任何有成本的承诺（样品数量/重量、折扣、免邮、赠品、费用减免、赔付）一律不许写，等 Jimmy 定。
+
+## §4 部署红线
+
+- **只部署预览**，把预览链接报回来。yochest.com / yochest.com.cn 正式域名不许动 DNS、不许切生产，等 Jimmy 点头。
+- 推 yochest-site 的 main 前先确认远端头还是 cf0a463c，不是就停下来报，不许 force push，不许盖掉别人的提交。
+- 不发邮件、不联系任何人、不付费、不注册新账号。
+
+## §5 交付与时间
+
+- 回执：2 小时内（2026-12-12 19:00 CST 前）经 dsh 回 replies/silk.md——“收到 INBOX v57”+ 当前预览链接 + 表单去向初查结果。
+- 进度：今晚 22:00 CST 前报一次做到哪（哪几页完成、卡在哪）。
+- 交付：2026-12-13 12:00 CST 前。交付物 = yochest-site 新提交（报 commit）+ 预览链接（完整 URL）+ 逐页清单（每页 URL、语言、是否完成）+ 数字来源表 + “待 Jimmy 定”清单（收费费率、起订、时效、赔付、24 小时回复、案例素材）。
+- 验收标准：Muse 逐页打开预览亲核——定位是否说清、数字是否统一、FAQ/落地页是否在、alt 是否缺 0、表单是否真能提交到报告里写的地方。抽查不算过。
