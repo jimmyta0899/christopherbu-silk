@@ -1,6 +1,6 @@
-# INBOX v58 — SinoSourcingHub 站重做（v57 全部任务继续）+ 产品资料库提取（新任务，dsh 派子 agent 并行）
+# INBOX v59 — SinoSourcingHub 站重做（v57 全部任务继续）+ 产品资料库提取（新任务，dsh 派子 agent 并行）
 
-v58 变更（2026-12-12 20:02 Jimmy 定）：新增 §9 产品资料库任务，执行方式是 dsh 派子 agent 并行提取（Jimmy 原话“这种事应该安排dsh派子agent去干”），不是 Muse 这边单干。v57 站重做任务全部保留、截止不变（2026-12-13 12:00 交付预览）。
+v59 变更（2026-12-12 20:20 Jimmy 定）：所有布局都要考虑 SEO 和 GEO（§10）。v58 全部任务保留：站重做截止 2026-12-13 12:00，产品资料库 dsh 派子 agent 并行提取。
 
 类别：B = 执行（代码 + 预览部署，WorkBuddy 做，Muse 验收）
 派单：2026-12-12 16:54 CST，Jimmy 定：建站一直是 silk 在做，YOCHEST 重新弄过也交给 silk。
@@ -83,3 +83,12 @@ Jimmy 上传了 19 份供应商产品画册 PDF（共 442MB），已存 Cloudfla
 交付：products.csv + products.json + README.md（每份画册提取件数、没提取完的原因）推到 yochest-site 仓库 product-library/ 目录；产品图先存本地并在 README 写清路径和数量，上传 R2 等 Muse 下一单。STATUS.md 报总件数、各分类件数、各供应商件数。
 
 截止：回执 2026-12-12 21:00 前（replies/silk.md 回"收到 v58"+子 agent 怎么分工）；进度今晚 22:00 随站进度一起报；第一批交付 2026-12-13 12:00 随站交付（19 份全部登记+分类+已提取部分）；全部提取完截止 2026-12-14 12:00。红线同 v57：不联系供应商、不付费、不把供应商名字/联系方式写进任何对外页面。
+
+
+## §10 所有布局考虑 SEO 和 GEO（2026-12-12 20:20 Jimmy 定）
+
+站上每一个页面、每一个布局板块，设计时先过 SEO + GEO 两关，不是做完再补：
+- SEO：每页独立 title/meta description、语义化标题层级（H1 唯一）、图片 alt 全覆盖缺 0、结构化数据（Organization/Service/FAQPage/BreadcrumbList，产品页 Product）、内链成网（品类↔落地页↔FAQ↔询盘）、sitemap.xml、canonical 写死 sinosourcinghub.com、Lighthouse 与 Claude SEO 双 95+（沿用丝绸站标准）。
+- GEO（让 AI 搜索引擎能引用）：llms.txt、每页开头一段可直接引用的事实性摘要（谁、做什么、覆盖哪、数字带出处）、FAQ 用真实客户问题+直接答案、关键事实用表格/列表呈现不藏在图片里、实体信息一致（品牌名 SinoSourcingHub、服务、覆盖国家全站统一写法）。
+- 产品库页面同样适用：品类页按搜索意图建（俄/中亚采购+品类），产品卡文字可抓取，不许只有图片没有文字；不展示商家名字。
+- 交付时逐页交 SEO/GEO 自查表：title/meta/H1/alt 覆盖/结构化数据/内链/llms.txt 是否齐全，缺一项不算交付。
