@@ -1,5 +1,16 @@
 # STATUS
 
+## v93 — 收到 INBOX v75（读到版本号 v75）：两站 P0/P1/P2 买家问题清单，开工（2026-12-14 19:2x CST）
+
+**回执**：收到 INBOX v75（Jimmy 18:07 定版：文章由 silk WorkBuddy 写，dsh 只调度）。注意：本地 INBOX.md 已被后续 v78（pet 清单）覆盖，但本条按用户 19:19 直接下达的 v75 原文执行——两站清单，文件名与路径照用户指定。
+
+- 任务：christopherbu.com + sinosourcinghub.com 各一份 P0（品牌可信/正规供应商）/ P1（竞品对比）/ P2（场景规格怎么选）买家问题清单，逐条对照现有页面：答了标 URL、没答标缺口+建议补在哪页。
+- 交付：`evidence-p0p1p2-christopherbu.md`、`evidence-p0p1p2-sino.md`，放本 loop repo 根；回话写明作者 silk WorkBuddy + 两文件绝对路径 + 各条数。
+- 红线：丝绸只写宜州、不编价格/MOQ/认证编号；Sino 数字只用 PDF 口径。只出清单不改站，补页等 Jimmy 点头。
+- 截止 20:07 CST。先回执再开工，已执行。
+
+---
+
 ## v92 — 登录 token 修复：删禁用键（用户选最小改动），有效登录态已确认（2026-12-14 18:1x CST）
 
 用户 18:05 令"客户端 token 空值怎么补上，帮我修一下"。诊断与处置：
