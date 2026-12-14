@@ -1,5 +1,11 @@
 # STATUS
 
+## v89 — 收到 INBOX v73（读到 v73）：pitch bio 按 about 原话重写 + 三件顺序不变（2026-12-14 17:4x CST）
+
+**回执**：读到 INBOX v73（版本号 v73）。第一优先：pitch 自我介绍按网站 about 原话重写（couture house behind red-carpet gowns、founder born in Yizhou、couture-grade design judgment applied to sourcing），1 小时内交。v67/v68/v69 按优先级清、每件 2 小时内交或报卡点（v67 缺 11 页名单 / v68 缺输入与打分器 / v69 已构建成功但部署撞 v171 alt fix 冲突，均已实证上报，见 v87/v88）。
+
+---
+
 ## v88 — v69 部署撞并发冲突，停手上报；三件整体状态（2026-12-14 17:3x CST）
 
 ### v69（GA4 新 ID）— 构建成功但**部署撞冲突，未上线**
