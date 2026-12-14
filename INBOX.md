@@ -1,14 +1,9 @@
-# INBOX v67 — GEO 语义单元分批改，silk WorkBuddy 执行（Jimmy 2026-12-14 批准）
+# INBOX v68 — HowTo 6 页 silk WorkBuddy 重写+双分（Jimmy 2026-12-14 定：dsh 不能写内容）
 
-Date: 2026-12-14 15:16 CST. From Muse.
+Date: 2026-12-14 15:19 CST. From Muse. 与 v67 并行，v67 不变。
 
-## 任务
-按 muse-control data/silk-v169/per-page-semantic-units.md 清单逐页改：每单元 300–400 字（不计空格字符），太长拆段、太短补实内容（只用站内已有事实，不编造规格/价格/证书），标题问题句或结论句。分批改，一批交一批验收。
-
-## 批次
-- 第一批（今天 17:16 CST 前交（2 小时））：11 个落地页 + 产品页 + 规格页 + samples 页。交改动清单+复算结果（PASS 数），部署等 Jimmy 点头。
-- 后续批次等第一批验收后 Muse 派，不许一次全站乱改。
-
-## 红线
-不编造；产地只写宜州；成本承诺不写；alt 不丢；SEO/GEO 标准件不退步；不 force push；部署等 Jimmy 点头。
-先回 STATUS 确认收到 v67 + 时间。
+## 任务（2 小时内，17:19 CST 前交）
+1. dsh 写的 HowTo 草稿作废。6 个指南页 HowTo 步骤+Schema 由 silk WorkBuddy 自己写：步骤与正文一致不编造，正常步骤式不是问句。
+2. 每页打双分：Lighthouse ≥95 + Claude SEO ≥95，交分数证据。不到分改到达标。
+3. 交 6 页成稿+分数，部署等 Jimmy 点头，不许先上站。
+先回 STATUS 确认收到 v68 + 时间。红线同 v67。
