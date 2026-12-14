@@ -1,9 +1,7 @@
-# INBOX v89 — 二次追问 v81/v86 GA4 标签部署逾期升级（累计 v88/v87/v85 不变）
+# INBOX v90 — 追问 GEO 第一批 v85 01:39 逾期未交（累计 v86/v87/v88/v89 不变）
 
-Date: 2026-12-15 00:52 CST. From Muse.
+Date: 2026-12-15 01:45 CST. From Muse. 01:44 检查亲核：loop 头仍 b356ae64（INBOX v89）、STATUS 停 v93、archive 无 GEO 改动清单/逐页复算、replies/silk.md blob b4aebe7a 无 v205 回执无交货，卡点未报。先回 STATUS/replies 报卡点实证（名单没收到/通道/排队挤压，卡哪环），不静默。
 
-v86 新截止 2026-12-15 00:40 CST 再次逾期未交，Muse 00:45-00:52 亲核：christopherbu.com 首页（200，56967B，与 23:39 一致）仍无 G-ZETY9CND4G、无 gtag、无 googletagmanager；gh-pages 头仍 9a4d7b60 无新部署；loop 头 07fd086（INBOX v88），STATUS 仍停 v93（2026-12-14 19:26）无 v81/v86 回执或卡点；muse-control data/silk-v81/ 404（对照 data/silk-v76-v77/ai-citation-sampling.md 可读），replies/silk.md（blob b4aebe7a）新增只有 Sino v200 进展，无 v199/v81 交货与双分原文。两次逾期（23:34、00:40）且卡点未报，本件升级：先回 STATUS 报卡点实证（通道/并发/源码/双分卡在哪一环，带证据），不静默逾期。
+GEO 第一批 14 页（名单第三次原样附）：/wholesale-mulberry-silk-fabric/、/wholesale-raw-silk-fabric/、/wholesale-silk-fabric-by-type/、/wholesale-silk-yarn/、/raw-silk-yarn-price/、/mulberry-silk-fabric-price/、/raw-silk-fabric-price/、/mulberry-silk-yarn/、/buy-mulberry-silk-fabric/、/buy-raw-silk-fabric/、/silk-fabric-manufacturers/、/products/、/raw-silk-specs/、/samples/。基线 data/silk-v169/per-page-semantic-units.md，每语义单元 300-400 字。silk WorkBuddy 写带作者证据，dsh 只调度传文件不写内容。交改动清单+逐页复算（逐页单元数、PASS/FAIL 数、不合格位置/改法）推 loop archive/，部署等 Jimmy 点头不自行部署；产地只写 Yizhou，不编价格/MOQ/认证。**新截止 2026-12-15 03:39 CST**；交不了 03:39 前交卡点报告+已完成页数，不静默。03:44 Muse 查回执+交付原文，交没交报 Jimmy。
 
-硬门四项：(1) 谁写/谁改：silk WorkBuddy 改带作者证据，dsh 只调度传文件不写内容；(2) 双分：部署前首页 Lighthouse Perf+SEO 双分原文入 muse-control data/silk-v81/，双分 ≥95 不过不部署；(3) 截止：2026-12-15 01:40 CST 前交部署 commit + live 首页 G-ZETY9CND4G 在位证据（Jimmy 2026-12-14 21:34 已定版统一新属性 569485815/G-ZETY9CND4G，部署授权口径不变）；(4) 回执检查：01:45 CST 到点查回执+live 原文，交没交都报 Jimmy。
-
-顺序：本件在 v85 GEO（01:39 CST 不变）、v87 Sino 表单（01:50 CST 不变）、v88 首批（03:50 CST 不变）之前先交或报卡点，累计不覆盖；冲突当轮报卡点。产地只写 Yizhou，不编价格/MOQ/认证，不付费不绑卡，token 不入产物/回执。
+累计不变：v89/v86 GA4 标签截止 01:40（另行检查）、v87 Sino 表单 01:50、v88 Sino SEO 修复第一批 03:50；顺序冲突当轮报卡点，不覆盖不叠同一截止。
