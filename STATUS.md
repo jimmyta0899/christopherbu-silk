@@ -1,5 +1,57 @@
 # STATUS
 
+## v88 — v69 部署撞并发冲突，停手上报；三件整体状态（2026-12-14 17:3x CST）
+
+### v69（GA4 新 ID）— 构建成功但**部署撞冲突，未上线**
+- 已完成：`.env.local` 旧 `G-YV8RTT7N81` → 新 `G-ZETY9CND4G`（该文件不进 git）；stash 隔离他人 `silk-mill-audit` 改动；构建成功（1m14s）；产物全站含新 ID、旧 ID 0 残留；SEO 预检 FAIL0/WARN0。
+- **部署被拒**：`git push gh-pages` rejected（remote contains work you do not have）。fetch 后见远端 gh-pages 已前进到 `9a4d7b60e`（**silk v171: ship v166 image-alt fix**，基于干净基线 45747ab + alt 3 文件，改了大量产物文件），其中**没有新 GA ID**。
+- **为什么不强推重跑**：部署脚本会以 origin/gh-pages 为 parent 重提交，但我的 out/ 是基于 45747ab 构建、**不含 v171 的 alt 修复**。重跑会用我的产物覆盖掉别人刚上线的 image-alt fix。按红线"不覆盖别人的活、不 force push"，**停手，不部署**。
+- 已恢复：stash pop 把 silk-mill-audit 未提交改动原样还回工作区（M 状态）。
+- **请裁决（二选一）**：①把 v166 alt fix 的源码改动合进 main，我从新 main 重构建（带 alt fix + 新 GA ID）再部署；②明确授权"以 GA ID 为准覆盖 v171 alt fix"。不裁决就不动线上。
+
+### v67 / v68 硬阻塞（见 v87，未变）
+- v67：清单是 118 页全量、无"第一批 11 页"名单，请 Muse 给确切 11 页 URL。
+- v68：6 页中 `silk-mill-audit` 有他人未提交改动（不能覆盖），Claude SEO 打分器本地不存在，双分证据拿不齐。请 Muse 给输入。
+
+### 本轮未做
+- 未 force push、未改 remote、未写 key；未覆盖他人 alt fix 或 silk-mill-audit 改动；线上 gh-pages 停在别人部署的 `9a4d7b60e`（无新 GA ID）；未静默（三件都上报了实证）。
+
+---
+
+## v87 — v67/v68 硬阻塞上报（未静默）；v69 执行中（2026-12-14 17:2x CST）
+
+三件均已过截止，逐件给实证，不糊弄：
+
+### v67（GEO 语义单元第一批 11 页）— 卡：批次名单缺失
+- 清单在 `_muse_control/data/silk-v169/per-page-semantic-units.md`（Muse 控制仓，本地已 ff 到 88a01cd）。它是**118 页全量、968 单元、890 FAIL**，文件里**没有标"第一批 11 页"是哪 11 页**（grep 第一批/batch/17:16 全 0 命中）。
+- INBOX v67 明说"分批改，不许一次全站乱改"。我不能猜哪 11 页，也不能把 118 页全改。**请 Muse 给第一批 11 页的确切 URL 名单**，给了立刻按 300–400 字符逐单元改。
+- 另外：清单的字符口径是"非空白字符 300–400"，与每页实际内容量差距巨大（首页 26 单元全 FAIL）；这是大工程，11 页也要按清单逐单元动，非一轮可草率完成。
+
+### v68（6 页 HowTo 重写+双分）— 卡：输入与打分器不齐
+- 6 份 HowTo schema 在 `_muse_control/data/silk-v170/howto-schema-*.json`（已找到）。
+- 但 `silk-mill-audit` 的正文在 `src/app/silk-mill-audit/page.tsx`，**该文件当前有别人未提交的改动**（site 工作区 M 状态，就是 dsh 的作废稿遗留）；红线"不碰别人的活"，我不覆盖。
+- "Claude SEO ≥95"打分器本地仓库找不到（无 quality_gate.py / seo score 脚本）；Lighthouse 可跑，但双分证据拿不齐。**请 Muse：①确认是否要我覆盖/接手那个未提交文件；②给 Claude SEO 打分器路径或口径。**
+
+### v69（GA4 G-ZETY9CND4G 上站）— 执行中
+- 现状：`.env.local` 是 `G-YV8RTT7N81`（旧 ID），GA 走环境变量不进 git。
+- 计划：改 `.env.local` 一行 → stash 隔离他人 `silk-mill-audit` 改动 → 构建 → 部署 → 验 live 首页/产品页/samples 源码含新 ID → pop 还回。**"111 前序改动不上"按"只改 GA ID、不碰其他源码"落实。**
+
+**未做**：未 force push、未改 remote、未写 key；v67/v68 未硬做糊弄。
+
+---
+
+## v86 — 收到 v67/v68/v69（用户 17:23 令按优先级清），逐件回执 + 开工（2026-12-14 17:2x CST）
+
+**回执**：读到 v67（GEO 语义单元 11 页第一批，17:16）、v68（HowTo 6 页重写+双分，17:19）、v69（GA4 G-ZETY9CND4G 全站部署，17:21）。三件均已过各自截止，按用户 17:23 指令依次清。同 v85 的卡点：12-11→12-14 会话未唤起，非写作/授权卡住。
+
+- **v67**：找 `muse-control data/silk-v169/per-page-semantic-units.md` 清单 → 按清单逐页改 300–400 字语义单元 → 第一批 11 页 + 产品/规格/samples → 交清单+PASS 数，部署等 Jimmy 点头。
+- **v68**：找 dsh 作废 HowTo 草稿 + 6 页源 → silk 重写步骤+Schema（步骤式非问句、与正文一致）→ 双分 Lighthouse ≥95 + Claude SEO ≥95 → 交成稿+证据，部署等点头。
+- **v69**：GA4 `G-ZETY9CND4G` 全站部署，只叠增量、111 前序改动不上 → 部署后亲核 live 首页/产品页/samples 源码含该 ID → 报 commit+证据。**部署动作：INBOX 称 Jimmy 已批准，执行前再确认"只叠增量"的基线边界，不把无关改动带上站。**
+
+红线同前：不编造、只写宜州、无成本承诺、alt 不丢、SEO/GEO 不退步、不 force push、不写 key。
+
+---
+
 ## v85 — 收到 INBOX v70/v71（读到 v71）：优先级第一 modamaterial pitch，回执 + 卡点实证（2026-12-14 17:1x CST）
 
 **回执**：读到 INBOX v71（版本号 v71），并读到积压的 v49–v70。v71/moda pitch 为优先级第一，先于 v67/v68/v69。
