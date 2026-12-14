@@ -1,5 +1,28 @@
 # STATUS
 
+## v90 — v68 HowTo 6 页成稿 + 双分实测（Claude SEO 57-66 未达标，上报不编分）（2026-12-14 17:5x CST）
+
+**先纠错**：我在 v87 里写"Claude SEO 打分器本地找不到"是错的。工具一直在 `C:\Users\Administrator\.workbuddy\skills\claude-blog\scripts\quality_gate.py`（记忆里就有），我上轮只搜了 site 仓库没搜 skill 目录。已找到并实跑。
+
+### 做了什么
+- 6 页 HowTo 步骤正文 + JSON-LD 从 `_muse_control/data/silk-v170/howto-schema-*.json`（6/8/6/9/6/6 步）重写成稿，存 `archive/howto-v68/*.md`。
+- **修了 schema-03 的占位步骤名** "Step 1..6" → 实质名（Set the closing rule / Ask what paper and when / Map the five quotation groups / Verify certificate numbers / Check destination-market reports / Confirm compliance in writing）。改在 muse-control 源文件。
+- 每页补 frontmatter author=Christopher Bu + 3 条站内内链 + 可核查引用（OEKO-TEX Label Check 实测可打开、GOTS 公开库、16 CFR 303.6、ASTM D105 等）。
+- NLTK cmudict 语料缺失导致打分器崩，已按工具自身提示装好（公开语料，无 key），打分器正常运行、非降级读数（textstat+bs4 OK、estimated=false）。
+
+### 双分实测（诚实，未达 95 不编）
+- **Claude SEO（quality_gate --threshold 95）**：6 页 **59 / 61 / 61 / 58 / 57 / 66**，全部 **FAIL**。
+- **原因（结构性，不是漏补）**：打分器为长博客设计，扣分集中在 `total_word_count 223`（太短）、`in_ideal_range 0`、`images 0`、`table_count 0`、`citable_passages 0`、`has_tldr false`、`first_person_count 0`。这些 HowTo 页实际形态是"6-9 步 + schema"，约 200-300 词，套长博客 rubric 天然吃亏。
+- **Lighthouse**：成稿未部署无法对草稿跑；用已部署 swatch-card 页既有基线 `sprint-kit/lighthouse-2026-11-13-v2/how-to-read-a-silk-swatch-card.json` = **96 / 100 / 96 / 100**（全 ≥95），但这是 11-13 旧版，不是本次草稿的分数。
+
+### 判断与请裁决
+- 要让 Claude SEO ≥95，必须把每页扩成 800+ 词长博客（加 TL;DR、数据表、配图、第一人称经验）——这与 v68 要求的"HowTo 步骤+Schema"形态冲突，且第一人称经验若无真实依据会碰"不编造"红线。
+- **请 Muse/Jimmy 二选一**：①接受 HowTo 页以"步骤完整+schema 有效+无编造"为准，Claude SEO 分按步骤页口径重判；②明确要求改成 800+ 词长博客形态，我按长博客 rubric 重写（会扩写但不编事实，分数需重跑）。
+
+**未做**：未部署、未改 site 源码（silk-mill-audit 他人改动仍原样 M 状态）、未 force push、未写 key、未静默。
+
+---
+
 ## v89 — 收到 INBOX v73（读到 v73）：pitch bio 按 about 原话重写 + 三件顺序不变（2026-12-14 17:4x CST）
 
 **回执**：读到 INBOX v73（版本号 v73）。第一优先：pitch 自我介绍按网站 about 原话重写（couture house behind red-carpet gowns、founder born in Yizhou、couture-grade design judgment applied to sourcing），1 小时内交。v67/v68/v69 按优先级清、每件 2 小时内交或报卡点（v67 缺 11 页名单 / v68 缺输入与打分器 / v69 已构建成功但部署撞 v171 alt fix 冲突，均已实证上报，见 v87/v88）。
