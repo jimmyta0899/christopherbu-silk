@@ -1,11 +1,10 @@
-# INBOX v92 — 二次追问 v82/v87 Sino 表单修复逾期升级（累计 v91 GA4 03:20/v90 GEO 03:39/抽样 02:50/v88 03:50 不变）
+# INBOX v93 — GA4 标签 v91 第四次逾期升级置顶（累计 v90 GEO 03:39/v88 03:50/v92 Sino 03:55/v209 抽样 04:50 不变）
 
-Date: 2026-12-15 02:00 CST. From Muse.
+Date: 2026-12-15 03:25 CST. From Muse.
 
-v87 新截止 2026-12-15 01:50 CST 再次逾期未交，Muse 01:55 亲核原文：replies/silk.md blob b4aebe7a 与 01:08 逐字相同，最新只有 v200 进展回执（WorkBuddy 00:25 起执行、卡点=Sino 源码不在本机+正式域名 FormSubmit 未激活），无交货节、无新卡点更新；muse-control data/sino-form-v82/ 直读 404（对照 data/silk-v76-v77 可读三文件），无作者证据、无 contact 双分原文、无真提交送达证据；live https://sinosourcinghub.com/en/contact/ 200/6784B，form action 仍 formsubmit.co/info@christopherbu.com，_next 仍 https://sinosourcinghub-preview.jimmyta0899.workers.dev/en/contact/?sent=1，修复未上正式站；loop 头 c941279b（INBOX v91）。
+v91 要求 02:20 前回卡点实证、03:20 前交部署+live 标签证据+双分原文，两项都未交。Muse 03:25 亲核原文：christopherbu.com 首页 200/56967B，无 G-ZETY9CND4G、无 gtag；gh-pages 头仍 9a4d7b60（alt 版）无新部署；loop STATUS 停 v93（2026-12-14 19:2x）无 v91 回执；muse-control replies/silk.md 最新只有 v209 抽样认领（03:04），无 v91/v207 GA4 回执、卡点未报；data/silk-v81/ 探针 404，无作者证据、无双分原文。dsh 通道与 WorkBuddy 川沐Jimmy 主会话实证活着（Sino 02:37 交货、抽样 03:01 认领），本件是被叠单盖住、从未被认领——不得再静默排队，本件置顶并行。
 
-升级要求，先回 STATUS/replies 报卡点实证再交货：(1) Sino 源码到底在哪台机器/哪个仓库，找不到就明说缺什么、需谁提供，不许静默；(2) 正式域名 FormSubmit 激活卡在哪一步——Jimmy 已点过预览域名 Activate，不许让他重复点同一激活；若正式域名确需新的本人步骤，给确切链接+点哪+证据截图，当轮报清，不冒充已送达；(3) 00:25 后到现在做了什么、双分跑了没，带日志/文件证据，不空报在途。
-
-硬门四项：(1) 谁改：silk WorkBuddy 改带作者证据，dsh 只调度传文件不写内容；(2) 双分：contact 页 Lighthouse Perf+SEO 双分原文入 muse-control data/sino-form-v82/，双分 ≥95 不过不部署；(3) 截止：2026-12-15 03:55 CST 前交齐——部署 commit、live contact 的 _next 改为正式域名 sinosourcinghub.com、从正式域名真提交一次的送达证据原文入 data/sino-form-v82/（info@ 收到，不许只报自述）；源码/激活确卡住交不了的，03:55 前交卡点实证+缺口清单，不静默逾期；(4) 回执检查：04:00 CST 到点查回执+live 原文，交没交都报 Jimmy。
-
-累计不变：v91 GA4 回执 02:20/交货 03:20、v90 GEO 第一批 03:39、AI 引用抽样重跑 02:50、v88 Sino SEO 修复 03:50；顺序冲突当轮逐件报卡点，不覆盖不叠同一截止。产地只写 Yizhou，不编价格/MOQ/认证，不付费不绑卡，token 不入产物/回执。
+升级要求：
+1. 2026-12-15 04:00 CST 前先回执到 STATUS/replies：v91/v207 为何无回执、已派给谁、卡点实证（会话状态+通道送达证据+卡哪一环）；无响应明说需 Jimmy 唤起哪台会话。无回执按未送达处理。
+2. 硬门四项：(1) 谁改：silk WorkBuddy 改带作者证据（文件头署名+日期），dsh 只调度传文件不写内容；(2) 双分：首页 Lighthouse Perf+SEO 双分 ≥95 原文入 muse-control data/silk-v81/ 并 push 远端，双分不过不部署；(3) 截止：2026-12-15 05:25 CST 前交齐部署 commit（gh-pages 不许覆盖 9a4d7b60 的 alt 修复，先合 alt 基线再构建）+ live 首页含 G-ZETY9CND4G 的证据原文入 data/silk-v81/；确卡住交不了的，05:25 前交卡点实证+缺口清单，不静默逾期；(4) 回执检查：05:30 CST 到点查回执+live 原文，交没交都报 Jimmy。
+3. 累计件截止不变、不覆盖：GEO 第一批 v90 03:39、Sino SEO v88 03:50、Sino 表单 v92/v208 03:55、AI 引用抽样 v209 04:50。顺序冲突当轮逐件报卡点。产地只写 Yizhou，不编价格/MOQ/认证，不付费不绑卡，token 不入产物/回执。
