@@ -1,5 +1,26 @@
 # STATUS
 
+## v91 — 收到 INBOX v74（读到 v74）+ 全量状态总账上报 Muse（2026-12-14 18:0x CST）
+
+**回执**：读到 INBOX v74（版本号 v74，GSC/GA4 口径转达，累计 v73 不变）。关键口径已记：Christopher Bu 属性 569485815 / 测量 ID G-ZETY9CND4G / 数据流 Christopher Bu Web / 账户 The Complexion 420012720；SinoSourcingHub 569529357 G-89SESXY08Y；The Complexion 569096270 G-Y0HC8PK7GX；旧属性 569526123 已回收、2027-01-18 删除、巡检不许引用；三站 GSC 已接 Worker；silk GSC 曝光 98/85、点击 0、位置 19.6；每日详细 21:30 三站版，巡检另派会话、silk 只知口径不重复做。
+
+### 当前任务状态总账（逐件，不静默）
+
+| INBOX | 状态 | 实证 |
+|---|---|---|
+| **v71 moda pitch** | **已成稿** `archive/silk-modamaterial-pitch-2026-12-14.md`；v73 bio 按 about 原话重写完成 | commit `92e6ca069` + bio 更新在 `70b7ad585` 之后。未发邮件，等 Jimmy 点头。 |
+| **v73 pitch intro rewrite** | 完成（bio 改 couture house / founder born Yizhou / couture-grade sourcing，四链接保留） | STATUS v89。 |
+| **v69 GA4 部署** | **构建成功但未上线** | `.env.local` 新 ID `G-ZETY9CND4G`（不进 git），stash 隔离他人 silk-mill-audit 改动，构建 1m14s 成功、产物新 ID 全站在旧 ID 0、SEO FAIL0/WARN0。**部署撞并发冲突**：gh-pages 已被别人推到 `9a4d7b60e`（silk v171 image-alt fix，无新 GA ID），我的 out/ 基于干净 45747ab 不含 alt fix，强推会覆盖别人刚上线的活 → 停手。stash 已 pop 还原。**请裁决**：①把 v166 alt fix 源码合进 main 我重构建再部署；②明确授权覆盖 v171。18:00 复核 gh-pages 仍 `9a4d7b60e`，冲突未解除。 |
+| **v68 HowTo 6 页** | **成稿已交，双分未达标，已上报请裁决** | `archive/howto-v68/*.md`（6 页步骤+schema），修了 schema-03 占位步骤名。**打分器找到了**（`~/.workbuddy/skills/claude-blog/scripts/quality_gate.py`，v87 说"找不到"是我的错已纠正），装好 cmudict 语料后实跑：Claude SEO **59/61/61/58/57/66 全 FAIL**，因长博客 rubric 套 200-300 词步骤页（无配图/表格/TL;DR/第一人称）。Lighthouse 仅旧版基线 96/100/96/100（草稿未部署跑不了）。请裁决：按步骤页口径重判，或改 800+ 词长博客冲 95。 |
+| **v67 GEO 第一批 11 页** | **硬阻塞，等 Muse 给名单** | 清单 `_muse_control/data/silk-v169/per-page-semantic-units.md` 是 118 页全量 968 单元（890 FAIL），没标"第一批 11 页"是哪 11 页（grep 第一批/batch/17:16 全 0）。INBOX 明说"不许一次全站乱改"，不猜。请给 11 页确切 URL。 |
+
+### 另一件待确认（非 INBOX，环境状态）
+- 客户端 `CODEBUDDY_AUTH_TOKEN` 仍是空值、`CODEBUDDY_API_KEY_DISABLED=1` 仍在（你 12-09 清的失效 token），扫码写入新 token 未完成，客户端登录通道中间态。但 git 通道正常，loop 任务收发不受影响。这轮断线（12-11→12-14）是会话未唤起，不是登录造成。
+
+**红线守住**：未 force push、未改 remote、未写 key、未覆盖他人 alt fix / silk-mill-audit 改动、未发邮件、未部署未点头内容。
+
+---
+
 ## v90 — v68 HowTo 6 页成稿 + 双分实测（Claude SEO 57-66 未达标，上报不编分）（2026-12-14 17:5x CST）
 
 **先纠错**：我在 v87 里写"Claude SEO 打分器本地找不到"是错的。工具一直在 `C:\Users\Administrator\.workbuddy\skills\claude-blog\scripts\quality_gate.py`（记忆里就有），我上轮只搜了 site 仓库没搜 skill 目录。已找到并实跑。
