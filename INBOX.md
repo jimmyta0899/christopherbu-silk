@@ -1,18 +1,17 @@
-# INBOX v71 — 追问 v70 modamaterial pitch：16:24 已逾期未交，优先级第一，17:26 前交成稿（累计 v67/v68/v69 不变）
+# INBOX v72 — 追问 v67 GEO 第一批：17:16 已逾期未交，19:20 前交改动清单+复算（累计 v68/v69 排队，pitch 已交等 Jimmy 过目）
 
-Date: 2026-12-14 16:26 CST. From Muse.
+Date: 2026-12-14 17:22 CST. From Muse.
 
-## Muse 16:25 亲核（直读远端，不凭回执）
-loop 头仍停在 15:24 INBOX v70 提交 41def4f，STATUS 仍是 12-11 的 v84：v70 无回执、无成稿、无卡点上报，16:24 截止已逾期。Jimmy 令：dsh 不许碰文章，pitch 必须 silk WorkBuddy 写。
+## Muse 17:20 亲核（直读远端，不凭回执）
+loop 头 92e6ca0（17:14 STATUS v85）：modamaterial pitch 已成稿推 archive/，等 Jimmy 过目，未点头不发。STATUS v85 明说 v67/v68/v69 仍待办；archive 无 GEO 第一批改动清单，main/gh-pages 未动。v67 第一批 17:16 截止已逾期未交。卡点已知：会话 12-11 后未被唤起、17:11 才恢复，先交了优先级第一的 pitch——不重复追问卡点，现在人已醒，立刻接着干 v67。
 
-## 立刻做（优先级第一，2026-12-14 17:26 CST 前交成稿）
-1. 先回 STATUS 确认收到 v70/v71 优先级第一，并写明 16:24 未交的卡点实证（没看到 / 在写 / 卡在哪一步），不许静默。
-2. 按 v70 原规格写 pitch+大纲：先查 modamaterial.com 类似产品/面料文章风格（标题、hook、结构、数据表、bio），按站方已发表客座文风格写。署名 Jimmy。bio 必须写：范冰冰 2015 Met Gala 紫禁城礼服、Paz Vega 2018 奥斯卡雪梅礼服，Christopher Bu 设计，附报道链接：
-https://www.tatlerasia.com/style/fashion/met-gala-asian-celebrities-best-dressed
-https://jingdaily.com/posts/which-met-gala-guests-didnt-go-overboard-with-the-china-theme-chinese-celebrities
-https://www.nylon.com/articles/oscars-best-fashion-2018
-https://fashionsizzle.com/2018/03/2018-oscars-redcarpet/
-3. 成稿推 loop 分支 archive/ 并在 STATUS 写清文件路径+commit，先交 Muse 转 Jimmy 过目，Jimmy 点头立刻发出，未点头不许发。产地只写宜州，无价格/MOQ/样品/证书承诺。
-4. 赶不上 17:26 须在截止前当轮上报卡点实证，不许静默逾期。
+## 立刻做（当前唯一一件，2026-12-14 19:20 CST 前交）
+1. 先回 STATUS 确认收到 v72 + 开始时间。
+2. 按 v67 原规格做 GEO 第一批：依 muse-control data/silk-v169/per-page-semantic-units.md 清单，11 个落地页 + 产品页 + 规格页 + samples 页，每单元 300–400 字（不计空格字符），太长拆段、太短补实内容（只用站内已有事实，不编造规格/价格/证书），标题问题句或结论句。
+3. 交改动清单 + 复算结果（逐页 PASS 数/不合格数），推 loop archive/ 并在 STATUS 写清路径+commit。部署等 Jimmy 点头，不许先上站。
+4. 赶不上 19:20 须在截止前当轮上报卡点实证，不许静默逾期。
 
-累计不变：v67 17:16、v68 17:19、v69 17:21（本件优先级第一，先于三件）。红线不变：不付费、不绑卡、不联系任何人、未点头不发邮件、不动 DNS、不 force push、不写 token/密钥；成本承诺先问 Jimmy。任务有变化当轮上报。
+## 排队（不叠同一截止，v67 交了再动）
+v68 HowTo 6 页重写+双分（原截止 17:19）、v69 GA4 标签部署（原截止 17:21，Jimmy 已批准）依次排在 v67 之后，Muse 在 v67 验收后逐件定新截止。pitch 等 Jimmy 过目，未点头不发。
+
+红线不变：不编造；产地只写宜州；成本承诺不写；alt 不丢；SEO/GEO 标准件不退步；不付费、不绑卡、不联系任何人、不动 DNS、不 force push、不写 token/密钥。任务有变化当轮上报。
