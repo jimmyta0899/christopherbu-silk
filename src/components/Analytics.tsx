@@ -10,7 +10,7 @@ import Script from "next/script";
  *  2. 内部标记：?cbteam=<token> 种下 cb_internal cookie，内部浏览器完全不加载 GA4。
  */
 export default function Analytics() {
-  const gaId = process.env.NEXT_PUBLIC_GA_ID;
+  const gaId = process.env.NEXT_PUBLIC_GA_ID || "G-ZETY9CND4G";
 
   if (!gaId) {
     return null;

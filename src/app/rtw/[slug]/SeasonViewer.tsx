@@ -6,6 +6,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import type { RtwSeason } from "@/lib/rtw";
 import { siteConfig } from "@/lib/site-config";
+import { rtwLookAlt } from "@/lib/image-alt";
 
 const toWebp = (p: string) => p.replace(/\.(jpe?g)$/i, ".webp");
 
@@ -123,7 +124,7 @@ export function SeasonViewer({ season, dims, bigMap, prev, next }: SeasonViewerP
                 >
                   <img
                     src={key}
-                    alt={`${season.name} look ${i + 1}: Christopher Bu ready-to-wear`}
+                    alt={rtwLookAlt(season, i, total)}
                     width={dims[key]?.[0]}
                     height={dims[key]?.[1]}
                     loading={i < 2 ? "eager" : "lazy"}
@@ -174,7 +175,7 @@ export function SeasonViewer({ season, dims, bigMap, prev, next }: SeasonViewerP
                 >
                   <img
                     src={key}
-                    alt=""
+                    alt={rtwLookAlt(season, i, total)}
                     width={dims[key]?.[0]}
                     height={dims[key]?.[1]}
                     loading="lazy"
@@ -267,7 +268,7 @@ export function SeasonViewer({ season, dims, bigMap, prev, next }: SeasonViewerP
               return (
                 <img
                   src={big}
-                  alt={`${season.name} look ${lightbox + 1}: Christopher Bu ready-to-wear`}
+                  alt={rtwLookAlt(season, lightbox, total)}
                   width={dims[big]?.[0]}
                   height={dims[big]?.[1]}
                   decoding="async"
