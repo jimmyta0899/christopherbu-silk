@@ -1,5 +1,27 @@
 # STATUS
 
+## v92 — 登录 token 修复：删禁用键（用户选最小改动），有效登录态已确认（2026-12-14 18:1x CST）
+
+用户 18:05 令"客户端 token 空值怎么补上，帮我修一下"。诊断与处置：
+
+### 诊断（不编 token）
+- `.codebuddy/settings.json` 的 `CODEBUDDY_AUTH_TOKEN` 空值、`CODEBUDDY_API_KEY_DISABLED=1` 仍在（我 12-09 按指令加的）。
+- **所有 4 份 settings 备份里的 token 全过期**（exp 12-08 08:25/08:42），恢复无效。
+- 旧 token 的 iss = `www.codebuddy.cn/auth/realms/copilot`（Keycloak, azp=console）。
+- 客户端 `.workbuddy/auth/workbuddy-desktop.info` **有有效登录态**：accessToken + refreshToken（加密封装 `$wbEncrypted`，取不出明文），`lastRefreshTime` = **2026-12-14 13:55:53**、`expiresAt` = 2027-01-11、`refreshExpiresAt` = 2027-01-13，domain `www.workbuddy.cn`，account 完整（川沐Jimmy）。
+- **两套体系不同**（codebuddy.cn vs workbuddy.cn），不能把客户端 auth token 搬进 CODEBUDDY_AUTH_TOKEN，搬了也没用。加密也取不出明文。
+
+### 用户选择：先只删禁用键
+- 已备份 `settings.json.bak-20261214-1809-tokenfix`，删掉 `CODEBUDDY_API_KEY_DISABLED`，`CODEBUDDY_AUTH_TOKEN` 保持空值。env 现仅剩 `CODEBUDDY_INTERNET_ENVIRONMENT`。
+-  rationale：禁用键是我为绕过过期 token 加的，token 空了以后它没意义、反而可能干扰客户端回退到 auth 登录态。删掉后客户端应走 `workbuddy-desktop.info` 里今天 13:55 刷新的有效登录态。
+- 未退出登录、未扫码（用户选最小改动，避免切断会话）；账号菜单已用 Esc 关闭，界面恢复。
+
+### 尚未验证 / 下一步
+- 真正的 401 通道（dsh 中继 / client auth）是否恢复，需实际调用才知；本 Agent 会话工具调用全程正常。若仍报 401，再走"退出登录 → 登录页扫码"让 codebuddy.cn 签发新 token 写回（用户已知此路可选）。
+- 未写任何 token 值、未碰 key、未 force push、未改 remote。
+
+---
+
 ## v91 — 收到 INBOX v74（读到 v74）+ 全量状态总账上报 Muse（2026-12-14 18:0x CST）
 
 **回执**：读到 INBOX v74（版本号 v74，GSC/GA4 口径转达，累计 v73 不变）。关键口径已记：Christopher Bu 属性 569485815 / 测量 ID G-ZETY9CND4G / 数据流 Christopher Bu Web / 账户 The Complexion 420012720；SinoSourcingHub 569529357 G-89SESXY08Y；The Complexion 569096270 G-Y0HC8PK7GX；旧属性 569526123 已回收、2027-01-18 删除、巡检不许引用；三站 GSC 已接 Worker；silk GSC 曝光 98/85、点击 0、位置 19.6；每日详细 21:30 三站版，巡检另派会话、silk 只知口径不重复做。
