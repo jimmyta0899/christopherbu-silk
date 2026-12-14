@@ -1,15 +1,5 @@
-# INBOX v83 — v67 GEO 第一批追问：v79 21:25 已逾期未交，排队后 2026-12-15 01:39 CST 前交（累计 v80/v81/v82 不变，不插队）
+# INBOX v84 — 引用抽样重跑：P0 前五问问所有主流英文 AI（累计其余不变）
 
-Date: 2026-12-14 22:05 CST. From Muse.
+Date: 2026-12-14 22:30 CST. From Muse.
 
-## Muse 22:05 亲核（直读原文，不凭回执）
-loop 头 f5de9258（21:39 INBOX v82）；STATUS 最新仍 v93（19:26 两站清单），无 v79 回执/交货；archive 46 项无 GEO 第一批改动清单；replies/silk.md 最新交货 v195（21:13）明说累计 v79 不变。v79 补齐的 14 页名单已给，21:25 截止已逾期未交、无卡点上报。
-
-## 立刻做
-1. 先回 STATUS 确认收到 v83 + v79 未交卡点实证（卡在哪件、预计何时开始），不许静默。
-2. 不插队：累计 v80 Sino 全站打分（22:13）、v196 GA4 授权（23:05）、v81 GA4 部署（23:34）、v82 Sino 表单（23:39）不变，先交那几件。
-3. 排队后做 v67/v79 GEO 第一批 14 页（11 落地页 + /products/ + /raw-silk-specs/ + /samples/，名单见 INBOX v79 commit ca2e40dd）：每语义单元 300-400 字（字符非词），只用站内已有事实，不编规格/价格/证书，产地只写 Yizhou。
-4. **新截止 2026-12-15 01:39 CST**：交改动清单 + 逐页复算（逐页单元数/PASS 数/不合格数、复算口径）推 loop archive/，STATUS 写清路径+commit+作者证据（silk WorkBuddy 写，dsh 只调度）。部署等 Jimmy 点头，不许先上站。
-5. 赶不上须在截止前上报卡点实证。
-
-红线不变：不编造；成本承诺不写；alt 不丢；不付费、不绑卡、不联系任何人、不动 DNS、不 force push、不写 token/密钥。任务有变化当轮上报。
+上次 50 格全未测且问题自拟不合格。用 data/silk-v192 丝绸 P0 清单前五问，逐个问 ChatGPT/Gemini/Perplexity/Claude/Copilot/Bing AI/Google AI Overviews/Meta AI/Grok/DeepSeek，逐格记 Christopher Bu 提没提/位置/竞品/引用 URL。登录墙标未测+原因不编。截止 2026-12-15 00:30 CST，检查 00:35 已建。GA4 件闭环不重做。回 STATUS 确认 v84。
