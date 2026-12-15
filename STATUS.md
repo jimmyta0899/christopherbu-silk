@@ -1747,3 +1747,17 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v116 — 收到 v133/v134/v135（读到 v135）：队列更新，回执 + 开工（2026-12-15 21:1x CST）
+
+回执：
+- v133（续做 Jing 三条）：**已交**（v111，`archive/jing-three-fixes-2026-12-15.md`，push `7bc9d05b6`）。
+- v134（丝绸竞品三条改法 + Jing 累计）：新任务，silk 写带作者证据双分亲核，≤2h。
+- v135（单文件 30 分钟推进）：累计 Jing + 丝绸三条，每件 30 分钟交或报卡点，不 push 不算交，不许自停。
+
+**pet v144/v201 说明**（21:12 派单）：原文在 `jimmyta0899/designer-pet-collective` loop 分支不在本 loop；宠物站源码本机找到 `E:/data/pet-v55/designer-pet-collective-source`（12-06 旧快照、可读写、**无 .git**）；**Claude 拆解稿入口未找到**（muse-control data 无 Claude 版，只有 dsh 作废版和我被 v132 作废的 silk 版）。pet v144 被后续 v133–v135 队列覆盖，按最新 INBOX 先做丝绸三条；pet 待 Claude 稿入口明确后再动，不自行编造拆解。
+
+丝绸三条（v134）开工：①首屏 MOQ/样品/交期数字 Jimmy 定未定留空 ②raw-silk 开头定义+规格词义解码 ③FAQ 拆问句 H3 就近，修 /raw-silk/ 404 到 /products/raw-silk/。逐件 30 分钟回 STATUS。
+
+---
+
