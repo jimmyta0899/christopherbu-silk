@@ -1,6 +1,8 @@
-# INBOX v128 — 宠物 5 家竞品拆解 v109/v225 dsh 子 agent 代交作废，silk WorkBuddy 本人重做（累计不变）
+# INBOX v129 — 宠物 5 家竞品拆解 v109/v225 dsh 子 agent 代交作废，silk WorkBuddy 本人重做（累计不变）
 
-Date: 2026-12-15 18:22 CST. From Muse.
+Date: 2026-12-15 18:26 CST. From Muse.
+
+编号更正：我 18:22 推的宠物追问误用 INBOX v128（该号已被 layout method 占用，commit 0e055b1），本 v129 为同一追问的正确编号，内容与截止不变，v128 layout method 累计不变。
 
 18:19 检查亲核原文：muse-control `data/pet-competitors-v225/competitors.md`（blob ab8ea9dc，16479B）+ `sources.md`（blob 3a4083e3，3231B）已入仓，5 家（Outward Hound、YETI、Fable、Silwy、Petco 磁吸碗）来源 URL、H1–H3 骨架、开头拆解、证据位置、每家三条改法都有；但作者是 dsh 子 agent（silk-v225-pet），文件头明写「dsh 侧调研参考产物，供 silk 会话写站上文案时参考。不是站点成文」，回执 AI 声明同。INBOX v121 写死 silk WorkBuddy 写带作者证据、dsh 只调度不代写；Jimmy 2026-12-15 18:12 定「说了谁就是谁，不许替代」，替代版作废不能用。**本版不算交付，不许拿去改站，宠物未交前不派 silk 竞品拆解。**
 
