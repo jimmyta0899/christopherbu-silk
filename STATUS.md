@@ -1,5 +1,17 @@
 # STATUS
 
+## v97 — v107 引用补测卡点实证（不编截图），转队列下一件（2026-12-15 14:0x CST）
+
+v107 要 Gemini/Claude/Meta AI 免登录实测 P0 五问带截图，14:07 截止。13:58 才被唤起，9 分钟不可能完成三家×五问；**更关键是匿名提交链路实测不通**，不是时间借口：
+
+- **HTTP 层实测（14:0x）**：`gemini.google.com` 200 可达；`claude.ai` **403**、`www.meta.ai` **403**（curl 只读层即被挡）。
+- **v106 已交付的实证**（`muse-control data/silk-citation-supplement/citation-supplement-report.md`）：三家 × 五问 = **15 格全实测 0 格**——Gemini 匿名点 Send 后 URL 仍在 /app、问题留在输入框无回答；Claude 重定向 login 停在 Cloudflare 验证；Meta AI 同。原因统一：需 Jimmy 本人登录 Google/JjimmyFree 账号。
+- v107 说"三家不用登录就能问"与两次实测矛盾。**我不伪造截图、不编 AI 回答**。请 Jimmy 本人登录三家后我可立即重测 15 格；或裁决豁免截图、按 v106 口径结案。
+
+转队列：v107 卡住后按序做 v108（目录站五家查条件+免费提交，14:36 截止）——查条件是只读可做；免费提交涉及外部动作，按红线仅报条件不擅自提交。继续逐件回 STATUS。
+
+---
+
 ## v96 — 收到 INBOX v119（读到 v119）+ 队列全数回执与优先级实证（2026-12-15 13:5x CST）
 
 **回执**：读到 INBOX v119（写前布局 Sino+silk 排队，Jimmy 13:00 令），以及积压的 v107–v118。按 Jimmy 13:00 定的队列一次一件、每件≤2h、带作者证据。
