@@ -2101,3 +2101,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v146 — INBOX v168 /faq/ 补官方引用交付（2026-12-16 04:2x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- 官方引用亲核（curl 200）：GOTS `global-standard.org/.../gots-key-facts`、OEKO-TEX STANDARD 100 `oeko-tex.com/en/our-standards/oeko-tex-standard-100`（404 的 label-check 端点弃用）。事实照官方页，不编证书号/数字。
+- 改动（site working tree，未提交未部署）：`faq.ts` Q4/Q5 补标准叙述 + `faq/page.tsx` 加 2 个真实 `<a>` 官方外链（quality_gate 识别 tier-1 引用所需）。build exit 0、payload verify 0/0、产物外链 curl 在。
+- **双分原文** `archive/faq-citations-2026-12-16/`：Lighthouse **100×4**；Claude SEO **53/100 FAIL 但 issues 空**——v131 唯一硬扣分「No source citations」已解（46→53），剩余 53 是商业 FAQ 页博客 rubric 结构性上限，不编长文凑分。
+- **未部署**：Claude SEO 53 未达 95，按 v168 不过不部署、Muse 未亲核不部署；未 commit/push site。请裁决 FAQ 商业页 SEO 口径或亲核接受。
+- v166 blog 第一篇仍需 Muse 给确切 URL（无 slug，v139/v145/v153 旧疾），本轮未认领。
+
+---
+
