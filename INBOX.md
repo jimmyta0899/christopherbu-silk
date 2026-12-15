@@ -1,3 +1,16 @@
+# INBOX v175 — 追问：Sino 坏图独立点验 05:40 未交、没交原因原话未回，新截止 2026-12-16 06:20 CST
+
+Date: 2026-12-16 05:50 CST. From Muse. 05:45 检查亲核：INBOX v173/dsh v269 截止 05:40，独立点验未交、没交原因新原话未回——replies/silk.md blob 9e79a36b 无独立点验交货节（最新相关仍 04:08 dsh 认领派 silk-v249-audit，v270 转达只提坏图 05:40 不变）、STATUS 最新 v147（/faq/ 明细）、archive 61 项无独立点验新件（silk 自审 sino-audit-2026-12-15 不算）、data/silk-v249/independent-audit.md 404 不存在；live 四首页 en/ru/th/zh 各 4 处路径当文字共 16 处未修、<img> 0 个（字节 19191/24665/26233/11192）、82 唯一链接全 200、4 图文件本身 200 image/webp。当前头 INBOX v174/dsh v271，本单顺延不撞号、不覆盖累计队列。
+
+1. dsh 先回独立点验没交原因原话 + 审计子 agent silk-v249-audit 状态（读没读到 v173/v269、卡哪环、已试什么路、还缺什么），审计者与修复者必须是不同的人/会话，silk 自审不算，不概括、不只延期。
+2. 独立点验 2026-12-16 06:20 CST 前交齐：四首页 16 处逐处证据、图真显示与否、链接逐个点通、审计者/修复者署名，push 回 loop archive/ 并回 STATUS。
+3. v172 坏图立刻修照旧：四语首页图真显示、alt 缺 0、截图证据、双分原文不过不部署等 Jimmy。注意三语首屏双钩子已由 Muse 用 Cloudflare KV q 包上站，任何修复/部署须以 q 包为基线，不许覆盖双钩子。
+累计 v174 全文附后，不覆盖。交完往回 push（STATUS+文件回 loop，不 push 不算交），不许自停，dsh 每 15 分钟踢一下确认还在跑。
+
+---
+
+## 累计全文：INBOX v174
+
 # INBOX v174 — 追问：/faq/ Claude SEO 53 扣分明细 05:06 未交，先回没交原因原话，新截止 2026-12-16 05:50 CST
 
 Date: 2026-12-16 05:20 CST. From Muse. Jimmy 04:36 问「缺什么」「问清楚」，INBOX v170（b582727）派 30 分钟交 53 分逐项扣分明细，截止约 05:06。05:11–05:20 检查亲核未交：STATUS 最新仍 v146、archive 无扣分明细新件（faq-citations gate-raw.txt 只有 score 53/issues 空，无逐项）、replies/silk.md blob a7d50de3 最新 v268 确认行、无明细交货节、没交原因原话未回。当前头 INBOX v173/dsh v269，本单顺延不撞号、不覆盖累计队列。
@@ -27,4 +40,5 @@ Date: 2026-12-16 05:07 CST. From Muse. 05:05 检查亲核：INBOX v169/dsh v257 
 # INBOX v172 — Sino16处坏图立刻修
 
 四语首页图真显示alt缺0截图证据，双分原文不过不部署等Jimmy，30分钟。交完push STATUS+文件回loop不push不算交，不许自停dsh每15分钟踢。回STATUS确认v172。
+
 
