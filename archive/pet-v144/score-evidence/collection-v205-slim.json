@@ -1,0 +1,43 @@
+{
+ "source": "Lighthouse (local next start -p 3998, headless=new Chrome), full JSON originally in _pet_v144_baseline/audit-lh/",
+ "lighthouseVersion": "13.8.0",
+ "fetchTime": "2026-12-15T15:11:23.839Z",
+ "url": "http://127.0.0.1:3998/collections/designer-dog-bowls/",
+ "categories": {
+  "performance": {
+   "score": 1,
+   "title": "Performance"
+  },
+  "seo": {
+   "score": 1,
+   "title": "SEO"
+  }
+ },
+ "keyAudits": {
+  "first-contentful-paint": {
+   "displayValue": "0.9 s",
+   "numericValue": 924.8231000000001,
+   "score": 1
+  },
+  "largest-contentful-paint": {
+   "displayValue": "0.9 s",
+   "numericValue": 924.8231000000001,
+   "score": 1
+  },
+  "total-blocking-time": {
+   "displayValue": "80 ms",
+   "numericValue": 80.5,
+   "score": 0.99
+  },
+  "cumulative-layout-shift": {
+   "displayValue": "0",
+   "numericValue": 0,
+   "score": 1
+  },
+  "speed-index": {
+   "displayValue": "0.9 s",
+   "numericValue": 924.8231000000001,
+   "score": 1
+  }
+ }
+}

@@ -1854,3 +1854,15 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v125 — INBOX v206 补证据交付（2026-12-15 23:3x CST，截止 23:51 前）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头，不签真人。基线 2f85b4d，在 v204/v205 之上，只补证据不改内容、不重跑凑分。
+
+- **①三份分数原文入仓** `archive/pet-v144/score-evidence/`：product-v205-slim.json、collection-v205-slim.json（保留 categories 分数 + FCP/LCP/TBT/CLS/SI 的 displayValue/numericValue/score 原值）、commercial-rubric-raw.json（全文）。产品 Perf 96/SEO 100（TBT 230ms）、分类 Perf 100/SEO 100。
+- **②Claude SEO 商业页 rubric 逐项数值分**：`claude-seo-commercial-rubric.md`——权重先声明合计 100（title8/meta8/H1 8/语义12/canonical8/OG8/schema20/内链16/alt12），未为凑 94 调整。逐项事实对 raw.json：产品页 **100/100**、分类页 **100/100**。博客 rubric 42/41 已如实留档为错配。
+- 边界如实：rubric 只覆盖页面级技术 SEO，不含正文质量/EEAT；title 含 em dash 未在此 rubric 扣分（品牌红线针对新正文，未改 title），若 Muse 要求扣请明示。
+- 未部署、未推 source、未 force push、未写 token、未编分、未改内容口径。
+
+---
+

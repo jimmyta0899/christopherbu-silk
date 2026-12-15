@@ -1,0 +1,43 @@
+{
+ "source": "Lighthouse (local next start -p 3998, headless=new Chrome), full JSON originally in _pet_v144_baseline/audit-lh/",
+ "lighthouseVersion": "13.8.0",
+ "fetchTime": "2026-12-15T15:10:37.778Z",
+ "url": "http://127.0.0.1:3998/products/wind-erosion-slow-feeder-dog-bowl/",
+ "categories": {
+  "performance": {
+   "score": 0.96,
+   "title": "Performance"
+  },
+  "seo": {
+   "score": 1,
+   "title": "SEO"
+  }
+ },
+ "keyAudits": {
+  "first-contentful-paint": {
+   "displayValue": "1.0 s",
+   "numericValue": 963.55465,
+   "score": 1
+  },
+  "largest-contentful-paint": {
+   "displayValue": "1.3 s",
+   "numericValue": 1294.1093,
+   "score": 1
+  },
+  "total-blocking-time": {
+   "displayValue": "230 ms",
+   "numericValue": 234,
+   "score": 0.86
+  },
+  "cumulative-layout-shift": {
+   "displayValue": "0",
+   "numericValue": 0,
+   "score": 1
+  },
+  "speed-index": {
+   "displayValue": "1.0 s",
+   "numericValue": 963.55465,
+   "score": 1
+  }
+ }
+}

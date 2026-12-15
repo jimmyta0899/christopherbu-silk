@@ -1,0 +1,50 @@
+{
+ "product": {
+  "title": "Magnetic Wind Erosion Bowl — Slow Feeder | RowRowland",
+  "title_len": 53,
+  "desc_len": 142,
+  "canonical": "https://thecomplexion.com/products/wind-erosion-slow-feeder-dog-bowl/",
+  "h1": 1,
+  "h2": 4,
+  "h3": 9,
+  "og_tags": 6,
+  "schemas": [
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "PostalAddress",
+   "Product",
+   "PropertyValue"
+  ],
+  "internal_links": 27,
+  "imgs": 21,
+  "img_with_alt": 21
+ },
+ "collection": {
+  "title": "Designer Dog Bowls — Magnetic, Sculptural | THE COMPLEXION",
+  "title_len": 58,
+  "desc_len": 122,
+  "canonical": "https://thecomplexion.com/collections/designer-dog-bowls/",
+  "h1": 1,
+  "h2": 2,
+  "h3": 9,
+  "og_tags": 6,
+  "schemas": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "Question"
+  ],
+  "internal_links": 36,
+  "imgs": 10,
+  "img_with_alt": 10
+ }
+}
