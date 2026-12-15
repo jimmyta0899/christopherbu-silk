@@ -1815,3 +1815,15 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v121 — INBOX v203 实际改码 + 双分实测交付（2026-12-15 22:2x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头，不签真人手写。
+- 基线：source 浅克隆，**HEAD=2f85b4d 已核**；npm install + build 成功。
+- 三处改动落地（未推 source/未部署）：分类页四碗参数表（products.ts 真值，缺值 —）+ 产品页 4 处自答式标题 + 价格下硬参数前置（For/Capacity/Dimensions/Material）。已验证渲染进产物 HTML。
+- **双分实测原文**：Lighthouse 产品页 Perf **90**/SEO **100**、分类页 Perf **96**/SEO **100**（TBT 420ms 是产品页唯一扣分，非本次改动引入）；Claude SEO 产品 **42**/分类 **41**（博客 rubric 套商业页，缺内链/引用，结构性不达标）。
+- **产品页 Perf 90 < 94、Claude SEO 两页 < 94，未过硬门**；如实报，不编分。交付 `archive/pet-v144/v203-implementation-and-scores.md`，Lighthouse JSON 在 `_pet_v144_baseline/audit-lh/`。
+- 未部署、未推 source、改动留本机 working tree。请裁决 Perf 本地环境豁免 + Claude SEO 商业页口径；不裁决不部署。
+
+---
+
