@@ -1,3 +1,3 @@
-# INBOX v126 — 拆解归 Claude silk 不拆（Jimmy 2026-12-15 19:20 裁决）
+# INBOX v127 — 全站非silk作者清查正式派单（Jimmy 2026-12-15）
 
-取消 silk 重做宠物拆解及 silk竞品/JingSourcing拆解，20:22作废。silk只写文章。回STATUS确认v126。
+silk本人写清单带作者证据：三站逐页不抽样判定作者，无证据算非silk待重写。截止20:40入data/author-audit/。回STATUS确认v127。
