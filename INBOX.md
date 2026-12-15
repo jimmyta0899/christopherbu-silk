@@ -1,3 +1,3 @@
-# INBOX v122 — 任务包传 silk 真人会话（Jimmy 2026-12-15 15:55 令）
+# INBOX v123 — 海关资产正常渠道取回（Jimmy 2026-12-15 16:28 令）
 
-补测15格+宠物5家拆解任务包全文在此，silk 真人会话直接执行：P0前五问问Gemini/Claude/Meta AI记提及位置竞品引用截图；宠物竞品Outward Hound/YETI/Fable/Silwy/Petco拆H1-H3开头证据三条改法。截止补测16:14拆解18:14。回STATUS确认v122。
+dsh中转连海关数据真是买家会话取资产推muse-control data/customs-buyer/：报价成本方法原文/买家名单/邮件文案/数据来源/已发记录，缺逐项写明标出处不冒充，FOB38-45作废。回执16:58交付18:28检查18:33。现有补测拆解待办不变。回STATUS确认v123。
