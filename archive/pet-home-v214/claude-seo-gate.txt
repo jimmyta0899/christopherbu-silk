@@ -1,0 +1,19 @@
+{
+  "checked": [
+    {
+      "file": "archive\\pet-home-v214\\home.md",
+      "issues": [],
+      "passed": false,
+      "score": 51
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\pet-home-v214\\home.md",
+      "issues": [],
+      "passed": false,
+      "score": 51
+    }
+  ],
+  "threshold": 94
+}

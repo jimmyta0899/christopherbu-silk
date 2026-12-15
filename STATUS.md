@@ -2059,3 +2059,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v143 — INBOX v214/v210 pet 首页优化交付（2026-12-16 04:0x CST，截止 04:16 前）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。基线 source 803b5cc（本地一致）。
+- **v210 四项亲核**：缺 alt=0（已修）、title 59/desc 145 无乱码（已合格）、A11y 93（contrast+target-size）、LCP 4.1s/Perf 83。
+- **实际改动只 1 行**：`Footer.tsx` 页脚法律行去 opacity-60、改 `color: var(--text-secondary)` → A11y **93→96**（过 94）。未改图/价格/CTA/评分/GA4/Clerk/checkout。
+- **双分原文入仓** `archive/pet-home-v214/`（home-optimization.md / 两份 lighthouse json / home.md / claude-seo-gate.txt）：Lighthouse 改后 Perf **78** / A11y 96 / BP 100 / SEO 100；Claude SEO **51**（博客 rubric 套首页错配）。
+- **未过 94、未部署**：Perf 78 卡在 LCP 4.5s，LCP 图是买家真实照片 `hero-cat-bowls.jpg`（312K，已最优加载），进一步压图触发「用图须用户逐张确认」红线，我不动图；Claude SEO rubric 口径待裁决。按 v210 不过不部署，未 push source。
+- 待 Jimmy 确认 hero 图压缩版 / Muse 裁决首页 SEO 口径。改动留 pet 仓 working tree（只 Footer 1 行）。
+
+---
+
