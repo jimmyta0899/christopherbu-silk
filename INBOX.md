@@ -1,5 +1,3 @@
-# INBOX v107 — 引用补测重测：三家不用登录（Jimmy 亲看）
+# INBOX v108 — 目录站分发五家查条件+免费提交（Jimmy 2026-12-15 12:36 令）
 
-Date: 2026-12-15 12:07 CST. From Muse.
-
-Gemini/Claude/Meta AI 不用登录就能问，上轮未测不合格。P0 前五问逐家实测截图存证，逐格记提没提/位置/竞品/引用 URL。2 小时内 14:07 前交。回 STATUS 确认 v107。
+PeerPush/Fazier/Google Business Profile/Bing Places/Yelp 逐家查免费付费、dofollow、徽章、资料、登录账号，带来源。免费不用 Jimmy 登录直接提交三站适配的；要登录付费徽章只报条件。文案 silk 写带作者证据不编。截止 14:36 CST，检查 14:41。回 STATUS 确认 v108。
