@@ -1629,3 +1629,15 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v107 — INBOX v127 作者清查交付（20:40 前，作者证据如实）（2026-12-15 20:3x CST）
+
+- 交付：`muse-control data/author-audit/silk-author-audit-2026-12-15.md` + `silk-raw-evidence-2026-12-15.json`，push 远端 commit `cf2009b`。清单由本会话（silk WorkBuddy，GUI 内 AI agent，账号 川沐Jimmy/Head Office）逐页检索写就，作者证据写明执行实体/时间/落盘路径，**不签"真人手写"**。
+- 口径（v127）：逐页不抽样；有会话/memory 痕迹=有证据，0 命中=无证据算非 silk 待重写。局限明示：slug 0 命中不等于没生成过（dsh 已证 dupioni），故"无证据"=待复核+重写候选，非断言作者身份。
+- 汇总：christopherbu.com **117 页**（49 有证据 / 68 无证据）；thecomplexion.com、sinosourcinghub.com **本机无站点资产，无法逐页判定，留空不编**。三站汇总与逐页行数对得上。
+- 点名两处：Sino 34 条死引用那批标"无法判定"（无本地资产）；pricing 页已入逐页表按证据口径判。
+- 未改站、未部署、未 force push、未写 token、未登录、未照抄 dsh 判定。
+- v128（Jing 三条改法 silk 写，≤2h）接着做；两项冲突时以最新 INBOX 为准，逐件不静默。
+
+---
+
