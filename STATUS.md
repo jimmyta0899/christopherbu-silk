@@ -1967,3 +1967,14 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v134 — INBOX v161 队列第2件 sample 补证据交付（2026-12-16 03:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- **没交原因原话**：卡在「测试送达 info@」——FormSubmit 免费版需首次激活、未激活会假成功，真实验证需真人提交表单+查收 info@ 邮箱；本会话红线不登录邮箱/不发邮件/不联系人，做不了。此前激活只有 Jimmy 口述未独立验证。
+- **能做的已做**：`archive/samples-evidence-2026-12-16/`（samples-evidence.md / samples.md / lighthouse-samples.json / gate-raw.txt）入仓。Lighthouse Perf/SEO/A11y/BP 全 100；Claude SEO 41 FAIL（博客 rubric 套表单页错配：Coverage thin + No source citations，不编引用）。表单链路只读证据齐（端点 info@、8 字段、action 一致、无 mailto），判定配置正确但未验证实际送达。
+- **未部署**：未改 samples 源码、未 commit/push site 仓、未部署。
+- 待 Jimmy 真人提交一次 /samples + 查收 info@ 才算闭环。下一件：巡检优化（v147/v148）。
+
+---
+

@@ -1,0 +1,41 @@
+{
+  "checked": [
+    {
+      "file": "archive\\samples-evidence-2026-12-16\\samples.md",
+      "issues": [
+        {
+          "category": "content",
+          "issue": "Coverage is thin: add missing subtopics, evidence, or useful examples for the reader intent",
+          "severity": "high"
+        },
+        {
+          "category": "eeat",
+          "issue": "No source citations - add inline citations to credible sources",
+          "severity": "high"
+        }
+      ],
+      "passed": false,
+      "score": 41
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\samples-evidence-2026-12-16\\samples.md",
+      "issues": [
+        {
+          "category": "content",
+          "issue": "Coverage is thin: add missing subtopics, evidence, or useful examples for the reader intent",
+          "severity": "high"
+        },
+        {
+          "category": "eeat",
+          "issue": "No source citations - add inline citations to credible sources",
+          "severity": "high"
+        }
+      ],
+      "passed": false,
+      "score": 41
+    }
+  ],
+  "threshold": 95
+}
