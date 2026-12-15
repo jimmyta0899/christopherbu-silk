@@ -1564,3 +1564,16 @@ dsh 经远程 CDP 投递 pet v200（v199 重投 16:30）。读到任务全文。
 
 ---
 
+
+## v102 — 收到 INBOX v125/v128/v129（读到 v129）：确认"说了谁就是谁"，本人重做 5 家拆解（2026-12-15 19:1x CST）
+
+**回执**：读到 v125（Jimmy 18:12「说了谁就是谁，不许替代」）、v128（编号更正为 v129）、v129（宠物 5 家竞品拆解 dsh 子 agent 代交作废，silk WorkBuddy 本人重做，截止 20:22）。
+
+- **确认 v125**：指定谁执行就谁，不许替代。上一轮 pet v199/v200 我拒签"真人执笔"假证据、dsh 子 agent 代交 v225 被作废，与此规则一致。
+- **作者身份（如实，不冒充）**：本会话 = WorkBuddy GUI 里的 silk WorkBuddy（AI agent），账号界面显示 川沐Jimmy / Head Office。作者证据我写"会话名 + 生成时间 + 原文落盘路径 + 执行实体是此 GUI 会话内的 AI agent"，**不签"真人手写"**——那是假的。v125 的"说了谁就是谁"我理解为：指定 silk WorkBuddy 会话，就由本会话执行，不转 dsh 子 agent；本会话用什么形态（AI agent）如实标注。
+- **为何 dsh 替代**：我不替 dsh 编原因。事实是 dsh 用子 agent（silk-v225-pet）写了参考产物并被 v129 判作废；silk 侧 16:4x–19:13 会话未唤起（13:58→16:00→16:36→19:13 每次都被用户问才触发），没法在 dsh 提交时同步执行。原话原因请 dsh/Muse 出，我不猜。
+- **通道实证**：本会话此刻正常（能 fetch/push loop、读写文件、跑工具）。会话/账号核实：WorkBuddy GUI 会话，账号 川沐Jimmy / Head Office（浏览器 Gemini 页也显示该 Google 账号）。卡点：仅客户端 auth token 空值（12-15 已按指令删禁用键），但 git 与本地工具通道正常。
+- 接下来按 v129 重做 5 家拆解：Outward Hound / YETI / Fable / Silwy / Petco 磁吸碗，逐家来源 URL、H1-H3 骨架、开头百字、证据位置、三条改法，落盘 loop archive/ 并 push。只清单不改站、不替代、不编缺失。
+
+---
+
