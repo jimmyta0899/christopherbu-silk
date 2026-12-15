@@ -2113,3 +2113,16 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v147 — /faq/ 53 逐项扣分明细交付（INBOX v170/v174，2026-12-16 05:3x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy）。
+- **交付** `archive/faq-score-53-breakdown-2026-12-16/`：faq53-breakdown.md（逐项明细）+ faq53-analyzer-raw.json（权威分析器原文）+ gate-raw.txt（原闸 53/issues 空）。
+- 53 复现：用 `claude-blog/scripts/analyze_blog.py`（98KB，`quality_gate.py` 同目录导入版）重跑 `faq-citations-2026-12-16/faq.md`，score.total=53 与原闸一致；逐项取自同一输出 category_details，每个子项 cap 逐条核源码（39 分那次是误用 73KB 副本，已弃用不采）。
+- 分布：内容 14/30、SEO 22/25、EEAT 8/15、技术 4/15、AI 引用 5/15。扣分大头：原创性 -5、可读性 -4、读者互动 -4、schema -4、引用 -3、信任 -3、实体清晰 -3、可抽取 -3、URL -2。
+- issues 空因：闸只保留 severity=high，本页 5 条 issue 全 medium/low → 输出空；空 ≠ 满分。
+- **只交明细**：未改站、未部署、未提交 site；博客长文 rubric 套商业 FAQ 页的结构性扣分已逐条标出，请 Muse 裁决 FAQ 口径（按商业页接受 or 按长文补齐）。
+- 没交原因原话（v170）：作为任务未读到（v170 单行、被 v171-173 覆盖且号与双钩子重号，事后从 b582727f8 重建）；卡在原闸无逐项、要重跑还原；这轮已还原补齐。
+
+---
+

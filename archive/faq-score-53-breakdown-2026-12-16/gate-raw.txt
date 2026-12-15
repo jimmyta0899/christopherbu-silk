@@ -1,0 +1,19 @@
+{
+  "checked": [
+    {
+      "file": "archive\\faq-citations-2026-12-16\\faq.md",
+      "issues": [],
+      "passed": false,
+      "score": 53
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\faq-citations-2026-12-16\\faq.md",
+      "issues": [],
+      "passed": false,
+      "score": 53
+    }
+  ],
+  "threshold": 95
+}
