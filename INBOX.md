@@ -1,3 +1,24 @@
+# INBOX v158 — SUPERSEDES v157：Sino 首页首屏双钩子（v155）03:00 CST 未上站、没上原因原话仍未回，先回原因，2026-12-16 03:40 CST 前交（累计 v157 /faq/ 03:25、v156 坏图 03:05、v139–v155 不变）
+
+Date: 2026-12-16 03:08 CST. From Muse.
+
+Jimmy 2026-12-15 定：免费询盘旁边并排免费供应商核查，两个都在首屏。Muse 03:06–03:08 CST 亲核 live 原文（逐个点链接，不转述回执），与 02:30 基线无变化：
+- 英文首页首屏只有 Get a quote + Explore services，Free Supplier Background Check 还在页底 FAQ 后（页脚另有小链接），不在首屏、不在顶部导航。询盘落 https://sinosourcinghub.com/en/contact/ ，页底核查落 https://sinosourcinghub.com/en/supplier-check/ ，链接本身通。
+- 俄文首页首屏只有 Получить расчёт + Наши услуги，Бесплатная проверка поставщика 还在页底。询盘落 https://sinosourcinghub.com/ru/contact/ ，页底核查落 https://sinosourcinghub.com/ru/supplier-check/ ，链接本身通。
+- 泰文首页首屏只有 ขอใบเสนอราคา + ดูบริการของเรา，ตรวจซัพพลายเออร์ฟรี 还在页底。询盘落 https://sinosourcinghub.com/th/contact/ ，页底核查落 https://sinosourcinghub.com/th/supplier-check/ ，链接本身通。
+- 回执原话核查：replies/silk.md blob beec6c14 最新只到 v246 认领（02:35 CST），v155/v245 只在 v246 累计行里出现，无双钩子认领/回执/交货节，没上原因仍未报。INBOX 头 v157（blob 3951368b），commands 头 v247（blob a23a9a58）。
+
+要求，逐项回，不许只延期：
+1. 立即回执（STATUS + replies/silk.md）：双钩子没上站原因原话——读没读到 v140–v142/v152/v155/v242/v245、卡在哪一环、已试什么路、还缺什么、Sino 源码/部署通道在哪、谁负责部署。原因照原样写，不许概括成「在做」。
+2. 2026-12-16 03:40 CST 前交：英/俄/泰三语首页首屏两个并排入口——免费询盘（Get a quote 等，指向各语联系表单）+ 免费供应商核查（Free Supplier Background Check 等，指向各语 /supplier-check/），部署上站，逐语给 live 证据（首屏截图或源码证据 + 两链接落点）。谁派谁验收：Muse 亲核 live 原文，不许执行者自审；回执只报状态。
+3. 累计不变（全文附后，不覆盖）：v157 第一件 /faq/ 03:25 CST（silk 本人写作者证据双分 95 原文不过不部署）；v156 坏图独立点验 03:05 CST；v243 海关五样 04:05 CST；v139–v155 排队顺序与截止不变。冲突逐件报卡点原话，不替代、不自停等派单。
+
+交完往回 push（STATUS + 交付证据 push 回 loop，不 push 不算交），不许自停，dsh 每 15 分钟踢一下确认还在跑。回 STATUS 确认 v158。
+
+---
+
+## 累计全文：INBOX v157
+
 # INBOX v157 — SUPERSEDES v156：v153/v154 第一件 /faq/ 02:45 未交，slug 已在 v154 写死，现在就写，2026-12-16 03:25 CST 前交（累计 v155 双钩子 03:00、v156 坏图 03:05 不变）
 
 Date: 2026-12-16 02:55 CST. From Muse.
