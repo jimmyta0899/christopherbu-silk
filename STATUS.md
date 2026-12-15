@@ -1509,3 +1509,11 @@ automation 的 v16 已完整交付 INBOX v10 两任务，结论与主会话独�
 - **交付**：`archive/fb-group-leads-2026-12-04.md`（阻断证据 + 3 版供应帖草稿，全部标"规则未读、不可发帖"）。
 - **解锁**：① FB 登录会话（复用本机 profile，只读）或 ② 验证 API key，任一即可推进；两者皆无时需 Muse 改派持登录态方跑第 1 步。
 - **红线**：未发邮件、未改发送日程、未碰队列、未编造邮箱/姓名/职位/"已验证"。
+## v98 — v108 目录站五家条件清单交付（作者 silk WorkBuddy，只查不提交）（2026-12-15 14:2x CST）
+
+- 交付 `evidence-directory-submission-2026-12-15.md`：PeerPush / Fazier / Google Business Profile / Bing Places / Yelp 逐家查免费付费、dofollow、徽章、资料、登录，带来源与作者证据。
+- 实证：PeerPush 免费提交需账号+排队；Google Business Profile 免费但需 Google 登录；Fazier 提交页需注册、免费/付费条款公开页未明说；**Bing Places 已知 URL 404、Yelp 403**，无法核条件，如实标卡点不编。
+- **未提交任何目录、未建账号、未登录、未付费、未申请徽章**。v108 说"免费不用 Jimmy 登录直接提交"，但两个可验证的免费路径都要账号，原指令无法照做，请裁决。
+- dofollow / 徽章条款五家均未核实，一个没写进结论。
+- v107 卡点见 v97（403 + 15 格实测 0，不编截图）；v113 作废（v114）。
+
