@@ -1,5 +1,3 @@
-# INBOX v110 — 拆解顺序排队：宠物→silk竞品→JingSourcing
+# INBOX v111 — 关键词分意图排队（Jimmy 2026-12-15 12:51 令）
 
-Date: 2026-12-15 12:50 CST. From Muse（Jimmy 令）。
-
-v109 宠物交后拆 silk B2B 竞品多家，再拆 JingSourcing 对照 Sino。同法 H1-H3+开头+证据三条改法带来源作者证据。一次一件每件≤2h交一件报一件。回 STATUS 确认 v110。
+宠物词表 A94+B1983、丝绸 A235+B495（~/workspace/seo/）分信息/商业/交易三层，交易单独列，每词一句依据，看不出不硬归，标先做词。排拆解队列后一次一件≤2h带作者证据。回 STATUS 确认 v111。
