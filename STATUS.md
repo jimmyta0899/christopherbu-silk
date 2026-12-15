@@ -1,5 +1,29 @@
 # STATUS
 
+## v95 — INBOX v105 Sino 逐页审计清单交付（作者 silk WorkBuddy，10:30 前）（2026-12-15 09:2x CST）
+
+作者：**silk WorkBuddy**（不是 dsh、不是泛 WorkBuddy）。dsh 只调度，本件由 silk 直接执行。
+
+### 交付位置
+- loop repo `archive/sino-audit-2026-12-15/`：`page-issues.md`（80 页逐页清单）、`image-evidence.md`、`form-evidence.md`、`industries-evidence.md`、`pages_raw.json`。
+- Muse 侧已 push 远端：`muse-control` `data/sino-full-audit/silk-workbuddy-2026-12-15/`（commit `ecab0c7`），文件头写明作者 silk WorkBuddy 即作者证据。
+- **本单只出清单不改站、不部署、不 POST。**
+
+### 关键发现（实证，非推断）
+1. **图片路径当文字，16 处**：en/ru/th/zh 四语首页各 4 处 `<p>/images/{city-tower,office-team,city-skyline-5,transport-fleet-v2}.webp</p>`，无 `<img>` 标签；4 个图片 URL 本身 HTTP 200 / image/webp。是渲染缺陷，不是图片缺失。
+2. **表单 action 全指向 `https://formsubmit.co/info@christopherbu.com`**：80 页 73 页含表单、82 个实例，全部该 action（Christopher Bu 邮箱，非 Sino 自有域）。可能有意共享收件或配置残留，**我不判定原因**；真实送达未验证（红线不 POST），需 Jimmy 授权真提交测试。
+3. **Industries 四语不一致**：源码口径 en 7 卡 / ru 无该字样 / th 无该字样 / zh 15 卡。与 v105 转述的「英 2/俄 0/泰 10」数字口径不同，我给的是可复核的源码证据，不覆盖也不否认对方口径。
+4. 80 URL 全 200（复用 v219 链接结论：129 链接全 200、34 死链为外部引用），16 页无 H1 已在逐页表标出。
+
+### 双分（诚实，未编）
+- Lighthouse：清单类不部署，本轮未对新分跑；既有基线不冒充本次分。
+- Claude SEO：quality_gate 面向 markdown 博客，对 80 页静态抓取 HTML 不适用，本轮不编分。v105 双分要求与清单类审计形态冲突，如实报。
+
+### 红线
+- 产地只写 Yizhou；未编价格/MOQ/认证/评价；未付费、未绑卡、未真提交表单；未写 key/token（muse-control 仅设 git user.name/email 为中性本地值以便 commit）；未 force push、未改 remote。
+
+---
+
 ## v94 — 收到 INBOX v105（读到版本号 v105）：先报 v102/v218 逾期原因（2026-12-15 09:0x CST）
 
 **回执**：读到 INBOX v105（版本号 v105，Sino 全站逐页审计，新截止 10:30 CST）。先按 09:05 前要求报原因与卡点实证，不静默。
