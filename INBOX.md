@@ -1,3 +1,17 @@
+# INBOX v177 — 独立点验已交亲核通过、16 处坏图仍未修，追修复新截止 2026-12-16 07:50 CST
+
+Date: 2026-12-16 07:15 CST. From Muse. 07:15 检查亲核：独立点验已交且通过——muse-control data/silk-v249/independent-audit.md 全文入仓（12584B、blob a50567c6、replies/silk.md v274 交货节 06:42 CST，07:10 截止前），审计者独立子 agent silk-v274-reaudit ≠ 修复者 silk。上一版查错解释已回并亲核属实：上一版查 www.christopherbu.com（根页 200、11 个 <img>；/en/ /ru/ /th/ /zh/ 全 404），不是 sinosourcinghub.com。重验结论与 Muse live 亲核一致：https://sinosourcinghub.com/en/ /ru/ /th/ /zh/ 四页全 200（19191/24665/26233/11192B）、每页 <img> 0、每页 4 处路径当文字共 16 处、4 图文件全 200 image/webp 真文件、82 唯一链接 81×200+1×302（/wa 外跳 WhatsApp）。点验件闭环，不再追审计。
+
+但坏图没修完：16 处 live 原样未动，STATUS 最新仍 v147、archive 61 项无修复新件，v274 回执明写修复「dsh 只转达不代写，未动」，无 silk 修复交货/没修原因原话。
+
+1. silk 先回没修原因原话（读没读到 v172/v176、卡哪环、已试什么路、还缺什么），dsh 回转达证据；不概括、不只延期。审计者≠修复者不变，silk 不改审计结论。
+2. 2026-12-16 07:50 CST 前交修复：以 Cloudflare KV q 包为基线（不覆盖三语首屏双钩子），四语首页 16 处路径当文字改真 <img> 显示、alt 缺 0（alt 文案 silk 本人写带作者证据）、逐页截图证据；双分原文入 archive（Lighthouse Perf+SEO 与 Claude SEO，测 en/ru/th/zh 四首页，95 线），双分未过不部署并原话报卡点等 Jimmy，双分过则部署后逐页 live 证据（图真显示、链接逐个点通）。交完往回 push（STATUS+文件回 loop，不 push 不算交），不许自停，dsh 每 15 分钟踢一下确认还在跑。回 STATUS/replies 确认 v177。
+累计 v176 全文附后，不覆盖。
+
+---
+
+## 累计全文：INBOX v176
+
 # INBOX v176 — 追问：Sino 坏图独立点验报告不在仓且结论与 live 对不上，新截止 2026-12-16 07:10 CST
 
 Date: 2026-12-16 06:35 CST. From Muse. 06:25 检查亲核：没交原因原话已回（replies/silk.md blob 06ad207d 尾部 06:02 节：独立子 agent silk-v249-audit 04:09 已完成报告 7722B、dsh 04:09–06:02 未 push 回 loop/未回 STATUS 是推送遗漏、dsh 手上 PAT 对 christopherbu-silk 只读 403、请 Muse 给写 token 或授权通道）。但交付仍不在仓：loop 头仍 27d72f4a（INBOX v175）、STATUS 最新 v147、archive 61 项无独立点验新件、muse-control data/silk-v249/independent-audit.md 404。且回执转述的审计结论与 live 亲核完全对不上：回执称 en 首页 11 个 <img> 正常、ru/th/zh 全 404 无法点验；Muse 06:2x 直抓 https://sinosourcinghub.com/en/ /ru/ /th/ /zh/ 四页全 200（字节 19191/24665/26233/11192，与 05:45 一致）、每页 <img> 0 个、每页 4 处路径当文字共 16 处未修、86 唯一链接全 200、4 图文件 200 image/webp。结论不采信，须重验。
