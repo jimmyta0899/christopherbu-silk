@@ -1,0 +1,78 @@
+{
+ "en": {
+  "bytes_before": 18824,
+  "bytes_after": 19349,
+  "img_replaced": 4,
+  "img_tags_after": 4,
+  "hook_markers": 6,
+  "alts": [
+   "City skyline with office towers representing importers and distributors",
+   "Team working in an office representing e-commerce sellers",
+   "City skyline representing wholesale and retail buyers",
+   "Transport fleet representing auto parts and machinery buyers"
+  ],
+  "keys": [
+   "city-tower",
+   "office-team",
+   "city-skyline-5",
+   "transport-fleet-v2"
+  ]
+ },
+ "ru": {
+  "bytes_before": 24298,
+  "bytes_after": 24902,
+  "img_replaced": 4,
+  "img_tags_after": 4,
+  "hook_markers": 5,
+  "alts": [
+   "Городской пейзаж с офисными зданиями — импортёры и дистрибьюторы",
+   "Команда в офисе — продавцы маркетплейсов",
+   "Городской пейзаж — опт и розница",
+   "Автопарк — автозапчасти и техника"
+  ],
+  "keys": [
+   "city-tower",
+   "office-team",
+   "city-skyline-5",
+   "transport-fleet-v2"
+  ]
+ },
+ "th": {
+  "bytes_before": 25866,
+  "bytes_after": 26756,
+  "img_replaced": 4,
+  "img_tags_after": 4,
+  "hook_markers": 5,
+  "alts": [
+   "ทิวทัศน์เมืองด้วยตึกสำนักงานตัวแทนผู้นำเข้าและตัวแทนจำหน่าย",
+   "ทีมงานในสำนักงานตัวแทนผู้ขายบนแพลตฟอร์มอีคอมเมิร์ซ",
+   "ทิวทัศน์เมืองตัวแทนธุรกิจค้าส่งและค้าปลีก",
+   "กองยานพาหนะตัวแทนผู้ซื้อชิ้นส่วนรถยนต์และเครื่องจักร"
+  ],
+  "keys": [
+   "city-tower",
+   "office-team",
+   "city-skyline-5",
+   "transport-fleet-v2"
+  ]
+ },
+ "zh": {
+  "bytes_before": 10825,
+  "bytes_after": 11295,
+  "img_replaced": 4,
+  "img_tags_after": 4,
+  "hook_markers": 1,
+  "alts": [
+   "城市办公楼天际线，代表进口商与分销商",
+   "办公团队协作场景，代表电商卖家",
+   "城市天际线，代表批发与零售买家",
+   "运输车队，代表汽配与机械买家"
+  ],
+  "keys": [
+   "city-tower",
+   "office-team",
+   "city-skyline-5",
+   "transport-fleet-v2"
+  ]
+ }
+}

@@ -1,0 +1,552 @@
+{
+  "file": "fixed-en.html",
+  "format": ".html",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "language": "en",
+    "title": "Your China Sourcing & Logistics Partner | SinoSourcingHub",
+    "description": "Buying agents and a logistics network delivering from China to businesses worldwide. From supplier sourcing to customs, consolidation and delivery \u2014 one team handles it all.",
+    "slug": "/en"
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "Sourcing from China, delivered to your door",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Built for the way you buy",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Importers & distributors",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "E-commerce sellers",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Wholesale & retail",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Auto parts & machinery",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "One partner, the whole chain",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Sourcing & procurement",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Warehousing & quality",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Customs & clearance",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "International transport",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Local delivery",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Flexible payments",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Own TIR fleet, door-to-door",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Russia",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Kazakhstan",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Uzbekistan",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Kyrgyzstan",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Moscow",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Almaty",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Bishkek",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Tashkent",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Trusted across borders",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Extra services that save you time",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Factory & supplier audit",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "1-by-1 inspection",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Warehousing & consolidation",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Labeling & packaging",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Industries we serve",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Electronics",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Beauty & Health",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Home Supplies",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Industrial Supplies",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Apparel & Fashion Accessories",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Office Supplies & Appliance",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Outdoors",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Sports & Entertainment",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Furniture",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Toys & Games",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Packaging",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Mother & Kids",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Garden & Flowers",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Automotive Parts & Accessories",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Adult Products",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Want to import from China?",
+        "is_question": true
+      },
+      {
+        "level": 2,
+        "text": "Ready to import from China?",
+        "is_question": true
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Free supplier check in 24 hours",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Monthly product report + free ebook",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 11,
+    "h3_count": 37,
+    "h2_question_count": 2,
+    "h2_question_ratio": 0.18,
+    "hierarchy_clean": true,
+    "total": 49
+  },
+  "paragraphs": {
+    "total_paragraphs": 69,
+    "avg_word_count": 11.3,
+    "over_150_words": 0,
+    "over_200_words": 0,
+    "over_100_words": 0,
+    "in_ideal_range": 0,
+    "in_40_55_range": 0,
+    "in_range_ratio": 0.0,
+    "max_word_count": 39,
+    "total_word_count": 779
+  },
+  "images": {
+    "count": 4,
+    "with_alt_text": 4,
+    "without_alt_text": 0,
+    "modern_format_count": 4,
+    "formats": [
+      ".webp"
+    ],
+    "sources": {
+      "other": 4
+    }
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 0,
+    "chart_count": 0
+  },
+  "citations": {
+    "total_statistics": 0,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 0,
+    "inline_citations": 0,
+    "paren_citations": 1,
+    "unique_sources": 0,
+    "tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "faq": {
+    "has_faq_section": true,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": false,
+    "has_last_updated": false,
+    "date": "",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 0,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 39.5,
+    "flesch_reading_ease": 39.5,
+    "flesch_kincaid_grade": 11.4,
+    "gunning_fog": 13.4,
+    "reading_time_minutes": 1.4,
+    "avg_sentence_length": 14.2,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 64,
+    "avg_length": 15.3,
+    "max_length": 80,
+    "burstiness": 0.72,
+    "std_dev": 11.0,
+    "very_long_count": 1,
+    "over_20_count": 14,
+    "over_20_pct": 21.9,
+    "over_25_count": 6
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.479,
+    "burstiness": 0.72,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 1,
+    "total_sentences": 64,
+    "passive_pct": 1.6
+  },
+  "transition_words": {
+    "transition_count": 0,
+    "total_sentences": 64,
+    "transition_pct": 0.0
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [
+      "Organization",
+      "WebSite"
+    ],
+    "schema_count": 2,
+    "has_blogposting": false,
+    "has_faqpage": false,
+    "has_person": false,
+    "has_organization": true,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 48,
+    "external_count": 0,
+    "total_links": 48,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "originality": {
+    "markers": [],
+    "marker_count": 0,
+    "first_person_count": 0,
+    "evidence_marker_count": 0,
+    "methodology_count": 0,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 6,
+    "example_count": 0
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 0,
+    "self_contained_sections": 0,
+    "evidence_backed_sections": 0,
+    "section_count": 11,
+    "qa_pairs": 2,
+    "entity_definitions": 0,
+    "has_tldr": false,
+    "table_count": 0,
+    "list_count": 0,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 0
+  },
+  "social_meta": {
+    "og_tags_found": 3,
+    "has_social_image": false,
+    "social_fields_in_frontmatter": []
+  },
+  "structured_data": {
+    "table_count": 0,
+    "table_rows": 0,
+    "unordered_list_items": 0,
+    "ordered_list_items": 0,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 48,
+    "rating": "Rewrite",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 12,
+      "seo_optimization": 20,
+      "eeat_signals": 3,
+      "technical_elements": 9,
+      "ai_citation_readiness": 4
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 12,
+        "max": 30,
+        "breakdown": {
+          "depth": 5,
+          "readability": 1,
+          "originality": 0,
+          "structure": 4,
+          "engagement": 0,
+          "grammar_antipattern": 2
+        }
+      },
+      "seo_optimization": {
+        "score": 20,
+        "max": 25,
+        "breakdown": {
+          "title": 4,
+          "headings": 5,
+          "keyword_placement": 4,
+          "internal_linking": 2,
+          "meta_description": 3,
+          "external_linking": 0,
+          "url_structure": 2
+        }
+      },
+      "eeat_signals": {
+        "score": 3,
+        "max": 15,
+        "breakdown": {
+          "author": 0,
+          "citations": 0,
+          "trust": 3,
+          "experience": 0
+        }
+      },
+      "technical_elements": {
+        "score": 9,
+        "max": 15,
+        "breakdown": {
+          "schema": 1,
+          "images": 3,
+          "structured_data": 0,
+          "page_speed": 2,
+          "mobile": 2,
+          "social_meta": 1
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 4,
+        "max": 15,
+        "breakdown": {
+          "citability": 0,
+          "purpose_fit": 2,
+          "entity_clarity": 0,
+          "extraction": 0,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No author attribution in frontmatter"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Flesch reading ease (39.5) outside acceptable range (55-75)"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "No differentiated evidence or analysis found - add original data, a sourced synthesis, a case example, or a clearly labeled unique insight"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Evidence basis is unclear - add verifiable sources, transparent methodology, or clearly supported original material"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "medium",
+        "issue": "No evidence-backed sections found - support reusable claims with clear sources or transparent original evidence"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Reader utility is limited - add a relevant example, summary, table, or decision aid when useful"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "1 sentences over 40 words - consider splitting"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "low",
+        "issue": "No entity definitions found - use **term** is/are patterns"
+      }
+    ],
+    "content_type": "default"
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "file": "fixed-ru.html",
+  "format": ".html",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "language": "ru",
+    "title": "\u0412\u0430\u0448 \u043f\u0430\u0440\u0442\u043d\u0451\u0440 \u043f\u043e \u0437\u0430\u043a\u0443\u043f\u043a\u0430\u043c \u0438 \u043b\u043e\u0433\u0438\u0441\u0442\u0438\u043a\u0435 \u0438\u0437 \u041a\u0438\u0442\u0430\u044f | SinoSourcingHub",
+    "description": "\u041f\u043e\u043a\u0443\u043f\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u0430\u0433\u0435\u043d\u0442 \u0438 \u0441\u0435\u0442\u044c \u043b\u043e\u0433\u0438\u0441\u0442\u0438\u043a\u0438 \u00ab\u043f\u043e\u0434 \u043a\u043b\u044e\u0447\u00bb \u0434\u043b\u044f \u0440\u044b\u043d\u043a\u043e\u0432 \u0420\u043e\u0441\u0441\u0438\u0438 \u0438 \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u0439 \u0410\u0437\u0438\u0438. \u041e\u0442 \u043f\u043e\u0438\u0441\u043a\u0430 \u043f\u043e\u0441\u0442\u0430\u0432\u0449\u0438\u043a\u0430 \u0434\u043e \u0442\u0430\u043c\u043e\u0436\u043d\u0438 \u0438 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0438 \u2014 \u0432\u0441\u0451 \u0431\u0435\u0440\u0451\u043c \u043d\u0430 \u0441\u0435\u0431\u044f.",
+    "slug": "/ru"
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "\u0417\u0430\u043a\u0443\u043f\u043a\u0438 \u0432 \u041a\u0438\u0442\u0430\u0435 \u0441 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u043e\u0439 \u0434\u043e \u0434\u0432\u0435\u0440\u0438",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u0414\u043b\u044f \u0440\u0430\u0437\u043d\u044b\u0445 \u0437\u0430\u0434\u0430\u0447 \u043f\u043e \u0437\u0430\u043a\u0443\u043f\u043a\u0430\u043c",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0418\u043c\u043f\u043e\u0440\u0442\u0451\u0440\u044b \u0438 \u0434\u0438\u0441\u0442\u0440\u0438\u0431\u044c\u044e\u0442\u043e\u0440\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041f\u0440\u043e\u0434\u0430\u0432\u0446\u044b \u043c\u0430\u0440\u043a\u0435\u0442\u043f\u043b\u0435\u0439\u0441\u043e\u0432",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041e\u043f\u0442 \u0438 \u0440\u043e\u0437\u043d\u0438\u0446\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0410\u0432\u0442\u043e\u0437\u0430\u043f\u0447\u0430\u0441\u0442\u0438 \u0438 \u0442\u0435\u0445\u043d\u0438\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u041e\u0434\u0438\u043d \u043f\u0430\u0440\u0442\u043d\u0451\u0440 \u043d\u0430 \u0432\u0435\u0441\u044c \u0446\u0438\u043a\u043b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041f\u043e\u0438\u0441\u043a \u0438 \u0437\u0430\u043a\u0443\u043f\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0421\u043a\u043b\u0430\u0434 \u0438 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0422\u0430\u043c\u043e\u0436\u043d\u044f \u0438 \u0440\u0430\u0441\u0442\u0430\u043c\u043e\u0436\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041c\u0435\u0436\u0434\u0443\u043d\u0430\u0440\u043e\u0434\u043d\u0430\u044f \u043f\u0435\u0440\u0435\u0432\u043e\u0437\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0414\u043e\u0441\u0442\u0430\u0432\u043a\u0430 \u0438 \u0437\u0430\u0440\u0443\u0431\u0435\u0436\u043d\u044b\u0439 \u0441\u043a\u043b\u0430\u0434",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0413\u0438\u0431\u043a\u0438\u0435 \u043f\u043b\u0430\u0442\u0435\u0436\u0438",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u0421\u0432\u043e\u0439 \u0430\u0432\u0442\u043e\u043f\u0430\u0440\u043a TIR, \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0430 \u0434\u043e \u0434\u0432\u0435\u0440\u0438",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0420\u043e\u0441\u0441\u0438\u044f",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041a\u0430\u0437\u0430\u0445\u0441\u0442\u0430\u043d",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0423\u0437\u0431\u0435\u043a\u0438\u0441\u0442\u0430\u043d",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041a\u044b\u0440\u0433\u044b\u0437\u0441\u0442\u0430\u043d",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041c\u043e\u0441\u043a\u0432\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0410\u043b\u043c\u0430\u0442\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0411\u0438\u0448\u043a\u0435\u043a",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0422\u0430\u0448\u043a\u0435\u043d\u0442",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u041d\u0430\u043c \u0434\u043e\u0432\u0435\u0440\u044f\u044e\u0442 \u0437\u0430 \u0440\u0443\u0431\u0435\u0436\u043e\u043c",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u0414\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0435 \u0443\u0441\u043b\u0443\u0433\u0438, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u044d\u043a\u043e\u043d\u043e\u043c\u044f\u0442 \u0432\u0440\u0435\u043c\u044f",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0410\u0443\u0434\u0438\u0442 \u0444\u0430\u0431\u0440\u0438\u043a \u0438 \u043f\u043e\u0441\u0442\u0430\u0432\u0449\u0438\u043a\u043e\u0432",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043a\u0430\u0436\u0434\u043e\u0439 \u0435\u0434\u0438\u043d\u0438\u0446\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0421\u043a\u043b\u0430\u0434 \u0438 \u043a\u043e\u043d\u0441\u043e\u043b\u0438\u0434\u0430\u0446\u0438\u044f",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041c\u0430\u0440\u043a\u0438\u0440\u043e\u0432\u043a\u0430 \u0438 \u0443\u043f\u0430\u043a\u043e\u0432\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u041e\u0442\u0440\u0430\u0441\u043b\u0438, \u0441 \u043a\u043e\u0442\u043e\u0440\u044b\u043c\u0438 \u0440\u0430\u0431\u043e\u0442\u0430\u0435\u043c",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u042d\u043b\u0435\u043a\u0442\u0440\u043e\u043d\u0438\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041a\u0440\u0430\u0441\u043e\u0442\u0430 \u0438 \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u0435",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0422\u043e\u0432\u0430\u0440\u044b \u0434\u043b\u044f \u0434\u043e\u043c\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u044b\u0435 \u0442\u043e\u0432\u0430\u0440\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041e\u0434\u0435\u0436\u0434\u0430 \u0438 \u043c\u043e\u0434\u043d\u044b\u0435 \u0430\u043a\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041a\u0430\u043d\u0446\u0435\u043b\u044f\u0440\u0438\u044f \u0438 \u043e\u0444\u0438\u0441\u043d\u0430\u044f \u0442\u0435\u0445\u043d\u0438\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0422\u043e\u0432\u0430\u0440\u044b \u0434\u043b\u044f \u043e\u0442\u0434\u044b\u0445\u0430 \u043d\u0430 \u043f\u0440\u0438\u0440\u043e\u0434\u0435",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0421\u043f\u043e\u0440\u0442 \u0438 \u0440\u0430\u0437\u0432\u043b\u0435\u0447\u0435\u043d\u0438\u044f",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041c\u0435\u0431\u0435\u043b\u044c",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0418\u0433\u0440\u0443\u0448\u043a\u0438 \u0438 \u0438\u0433\u0440\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0423\u043f\u0430\u043a\u043e\u0432\u043a\u0430",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u041c\u0430\u043c\u0430 \u0438 \u0434\u0435\u0442\u0438",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0421\u0430\u0434 \u0438 \u0446\u0432\u0435\u0442\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0410\u0432\u0442\u043e\u0437\u0430\u043f\u0447\u0430\u0441\u0442\u0438 \u0438 \u0430\u043a\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u0422\u043e\u0432\u0430\u0440\u044b \u0434\u043b\u044f \u0432\u0437\u0440\u043e\u0441\u043b\u044b\u0445",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u0425\u043e\u0442\u0438\u0442\u0435 \u0438\u043c\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0438\u0437 \u041a\u0438\u0442\u0430\u044f?",
+        "is_question": true
+      },
+      {
+        "level": 2,
+        "text": "\u0413\u043e\u0442\u043e\u0432\u044b \u0438\u043c\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0438\u0437 \u041a\u0438\u0442\u0430\u044f?",
+        "is_question": true
+      },
+      {
+        "level": 2,
+        "text": "\u0427\u0430\u0441\u0442\u044b\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043f\u043e\u0441\u0442\u0430\u0432\u0449\u0438\u043a\u0430 \u0437\u0430 24 \u0447\u0430\u0441\u0430",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u0415\u0436\u0435\u043c\u0435\u0441\u044f\u0447\u043d\u044b\u0439 \u043e\u0442\u0447\u0451\u0442 \u043f\u043e \u0442\u043e\u0432\u0430\u0440\u0430\u043c + \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f \u043a\u043d\u0438\u0433\u0430",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 11,
+    "h3_count": 37,
+    "h2_question_count": 2,
+    "h2_question_ratio": 0.18,
+    "hierarchy_clean": true,
+    "total": 49
+  },
+  "paragraphs": {
+    "total_paragraphs": 70,
+    "avg_word_count": 10.2,
+    "over_150_words": 0,
+    "over_200_words": 0,
+    "over_100_words": 0,
+    "in_ideal_range": 0,
+    "in_40_55_range": 0,
+    "in_range_ratio": 0.0,
+    "max_word_count": 28,
+    "total_word_count": 714
+  },
+  "images": {
+    "count": 4,
+    "with_alt_text": 4,
+    "without_alt_text": 0,
+    "modern_format_count": 4,
+    "formats": [
+      ".webp"
+    ],
+    "sources": {
+      "other": 4
+    }
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 0,
+    "chart_count": 0
+  },
+  "citations": {
+    "total_statistics": 0,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 0,
+    "inline_citations": 0,
+    "paren_citations": 1,
+    "unique_sources": 0,
+    "tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "faq": {
+    "has_faq_section": false,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": false,
+    "has_last_updated": false,
+    "date": "",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 0,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 107.2,
+    "flesch_reading_ease": 107.2,
+    "flesch_kincaid_grade": 1.9,
+    "gunning_fog": 5.8,
+    "reading_time_minutes": 1.4,
+    "avg_sentence_length": 13.4,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 62,
+    "avg_length": 14.8,
+    "max_length": 88,
+    "burstiness": 0.79,
+    "std_dev": 11.7,
+    "very_long_count": 1,
+    "over_20_count": 13,
+    "over_20_pct": 21.0,
+    "over_25_count": 4
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.536,
+    "burstiness": 0.79,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 0,
+    "total_sentences": 62,
+    "passive_pct": 0.0
+  },
+  "transition_words": {
+    "transition_count": 0,
+    "total_sentences": 62,
+    "transition_pct": 0.0
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [
+      "Organization",
+      "WebSite"
+    ],
+    "schema_count": 2,
+    "has_blogposting": false,
+    "has_faqpage": false,
+    "has_person": false,
+    "has_organization": true,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 48,
+    "external_count": 0,
+    "total_links": 48,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "originality": {
+    "markers": [],
+    "marker_count": 0,
+    "first_person_count": 0,
+    "evidence_marker_count": 0,
+    "methodology_count": 0,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 6,
+    "example_count": 0
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 0,
+    "self_contained_sections": 0,
+    "evidence_backed_sections": 0,
+    "section_count": 11,
+    "qa_pairs": 2,
+    "entity_definitions": 0,
+    "has_tldr": false,
+    "table_count": 0,
+    "list_count": 0,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 0
+  },
+  "social_meta": {
+    "og_tags_found": 3,
+    "has_social_image": false,
+    "social_fields_in_frontmatter": []
+  },
+  "structured_data": {
+    "table_count": 0,
+    "table_rows": 0,
+    "unordered_list_items": 0,
+    "ordered_list_items": 0,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 44,
+    "rating": "Rewrite",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 12,
+      "seo_optimization": 16,
+      "eeat_signals": 3,
+      "technical_elements": 9,
+      "ai_citation_readiness": 4
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 12,
+        "max": 30,
+        "breakdown": {
+          "depth": 5,
+          "readability": 1,
+          "originality": 0,
+          "structure": 4,
+          "engagement": 0,
+          "grammar_antipattern": 2
+        }
+      },
+      "seo_optimization": {
+        "score": 16,
+        "max": 25,
+        "breakdown": {
+          "title": 3,
+          "headings": 5,
+          "keyword_placement": 3,
+          "internal_linking": 2,
+          "meta_description": 1,
+          "external_linking": 0,
+          "url_structure": 2
+        }
+      },
+      "eeat_signals": {
+        "score": 3,
+        "max": 15,
+        "breakdown": {
+          "author": 0,
+          "citations": 0,
+          "trust": 3,
+          "experience": 0
+        }
+      },
+      "technical_elements": {
+        "score": 9,
+        "max": 15,
+        "breakdown": {
+          "schema": 1,
+          "images": 3,
+          "structured_data": 0,
+          "page_speed": 2,
+          "mobile": 2,
+          "social_meta": 1
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 4,
+        "max": 15,
+        "breakdown": {
+          "citability": 0,
+          "purpose_fit": 2,
+          "entity_clarity": 0,
+          "extraction": 0,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No author attribution in frontmatter"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Flesch reading ease (107.2) outside acceptable range (55-75)"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "No differentiated evidence or analysis found - add original data, a sourced synthesis, a case example, or a clearly labeled unique insight"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Evidence basis is unclear - add verifiable sources, transparent methodology, or clearly supported original material"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "medium",
+        "issue": "No evidence-backed sections found - support reusable claims with clear sources or transparent original evidence"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Reader utility is limited - add a relevant example, summary, table, or decision aid when useful"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "1 sentences over 40 words - consider splitting"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "low",
+        "issue": "No entity definitions found - use **term** is/are patterns"
+      }
+    ],
+    "content_type": "default"
+  }
+}

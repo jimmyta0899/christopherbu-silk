@@ -2126,3 +2126,16 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v148 — Sino 16 处坏图修复候选交付（INBOX v172/v177，2026-12-16 07:3x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），署名 Christopher Bu，AI 参与声明见交付文件头。
+- **交付** `archive/sino-broken-images-fix-2026-12-16/`：四语修复候选 HTML + 四张截图 + Lighthouse 四份 + Claude SEO 四份 + fix-report.json + delivery.md。
+- 做法：以 live 四语 HTML 为基线（q 包实体文件本机不存在，见下），16 处 `<p>/images/x.webp</p>` → 真 `<img src alt>`，alt 四语分写、alt 缺 0；三语首屏双钩子原样保留未覆盖。Chrome dump-dom 复核四页各 4 img。
+- 双分：Lighthouse Perf 99/98/97/94、SEO 100、A11y 100、BP 92；Claude SEO 48/44/45/47。
+- **未部署**：Claude SEO 四语全未过 95，按 v177 不部署、报卡点等 Jimmy。
+- 卡点：KV q 包实体 / Sino 可写源码 / 部署通道本机都查不到；谁负责部署本机无证据（历史记在 Jimmy 侧）。
+- 没修原因原话见 replies/silk.md 与 delivery.md 第四节。审计者≠修复者，未改独立点验结论。
+
+---
+

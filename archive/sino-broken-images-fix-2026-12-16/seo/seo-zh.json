@@ -1,0 +1,487 @@
+{
+  "file": "fixed-zh.html",
+  "format": ".html",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "language": "zh",
+    "title": "\u52a9\u529b\u4e2d\u56fd\u5de5\u5382\u8d70\u5411\u4fc4\u8bed\u4e0e\u4e2d\u4e9a\u5e02\u573a | SinoSourcingHub",
+    "description": "\u6211\u4eec\u4e3a\u56fd\u5185\u5de5\u5382\u63d0\u4f9b\u6d77\u5916\u4e70\u5bb6\u5bf9\u63a5\u3001\u8ba2\u5355\u7ba1\u7406\u3001\u6e05\u5173\u7269\u6d41\u4e0e\u672c\u5730\u4ea4\u4ed8\u7684\u4e00\u7ad9\u5f0f\u51fa\u6d77\u670d\u52a1\u3002\u81ea\u6709 TIR \u8f66\u961f\u4e0e\u6d77\u5916\u56e2\u961f\uff0c\u8ba9\u6bcf\u4e00\u7968\u8d27\u90fd\u8d70\u5f97\u66f4\u7a33\u3002",
+    "slug": "/zh"
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "\u8ba9\u4e2d\u56fd\u5de5\u5382\uff0c\u628a\u8d27\u5356\u5230\u4fc4\u8bed\u5e02\u573a",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u7528\u6570\u636e\u8bf4\u8bdd",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u4e3a\u4e0d\u540c\u7c7b\u578b\u7684\u5de5\u5382\u800c\u6765",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5916\u8d38\u5de5\u5382",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u4ea7\u4e1a\u5e26\u5546\u5bb6",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u6279\u53d1\u4e0e\u6e20\u9053\u5546",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u6c7d\u914d\u4e0e\u673a\u68b0\u4f01\u4e1a",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u4ece\u56fd\u5185\u5230\u6d77\u5916\uff0c\u4e00\u4e2a\u56e2\u961f\u5168\u7a0b\u8d1f\u8d23",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u6d77\u5916\u4e70\u5bb6\u5bf9\u63a5",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u8ba2\u5355\u4e0e\u54c1\u8d28\u7ba1\u7406",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u62a5\u5173\u4e0e\u6e05\u5173",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u8de8\u5883\u7269\u6d41",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u6d77\u5916\u4ed3\u4e0e\u672c\u5730\u6d3e\u9001",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u7075\u6d3b\u6536\u4ed8\u6b3e",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u81ea\u6709 TIR \u8f66\u961f\uff0c\u95e8\u5230\u95e8\u76f4\u8fbe",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u4fc4\u7f57\u65af",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u54c8\u8428\u514b\u65af\u5766",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u4e4c\u5179\u522b\u514b\u65af\u5766",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5409\u5c14\u5409\u65af\u65af\u5766",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u83ab\u65af\u79d1",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u963f\u62c9\u6728\u56fe",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u6bd4\u4ec0\u51ef\u514b",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5854\u4ec0\u5e72",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u7701\u5fc3\u589e\u503c\u7684\u914d\u5957\u670d\u52a1",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5de5\u5382\u9a8c\u5382\u4e0e\u8d44\u8d28\u5ba1\u6838",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u9010\u4ef6\u8d28\u68c0",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u4ed3\u50a8\u4e0e\u62fc\u67dc",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u8d34\u6807\u4e0e\u5305\u88c5",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "\u6211\u4eec\u670d\u52a1\u7684\u884c\u4e1a",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u7eba\u7ec7\u670d\u88c5",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5bb6\u7528\u7eba\u7ec7\u54c1",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u6c7d\u8f66\u914d\u4ef6",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u673a\u68b0\u8bbe\u5907",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u7535\u5b50\u7535\u5668",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5efa\u7b51\u6750\u6599",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u65e5\u7528\u767e\u8d27",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "\u5de5\u4e1a\u7528\u54c1",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 6,
+    "h3_count": 30,
+    "h2_question_count": 0,
+    "h2_question_ratio": 0.0,
+    "hierarchy_clean": true,
+    "total": 37
+  },
+  "paragraphs": {
+    "total_paragraphs": 3,
+    "avg_word_count": 7.7,
+    "over_150_words": 0,
+    "over_200_words": 0,
+    "over_100_words": 0,
+    "in_ideal_range": 0,
+    "in_40_55_range": 0,
+    "in_range_ratio": 0.0,
+    "max_word_count": 10,
+    "total_word_count": 23
+  },
+  "images": {
+    "count": 4,
+    "with_alt_text": 4,
+    "without_alt_text": 0,
+    "modern_format_count": 4,
+    "formats": [
+      ".webp"
+    ],
+    "sources": {
+      "other": 4
+    }
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 0,
+    "chart_count": 0
+  },
+  "citations": {
+    "total_statistics": 0,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 0,
+    "inline_citations": 0,
+    "paren_citations": 1,
+    "unique_sources": 0,
+    "tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "faq": {
+    "has_faq_section": false,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": false,
+    "has_last_updated": false,
+    "date": "",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 0,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 54.1,
+    "flesch_reading_ease": 54.1,
+    "flesch_kincaid_grade": 21.7,
+    "gunning_fog": 25.8,
+    "reading_time_minutes": 0.3,
+    "avg_sentence_length": 158.0,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 1,
+    "avg_length": 132.0,
+    "max_length": 132,
+    "burstiness": 0.0,
+    "std_dev": 0.0,
+    "very_long_count": 1,
+    "over_20_count": 1,
+    "over_20_pct": 100.0,
+    "over_25_count": 1
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.924,
+    "burstiness": 0.0,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 0,
+    "total_sentences": 1,
+    "passive_pct": 0.0
+  },
+  "transition_words": {
+    "transition_count": 0,
+    "total_sentences": 1,
+    "transition_pct": 0.0
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [
+      "Organization",
+      "WebSite"
+    ],
+    "schema_count": 2,
+    "has_blogposting": false,
+    "has_faqpage": false,
+    "has_person": false,
+    "has_organization": true,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 12,
+    "external_count": 0,
+    "total_links": 12,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "originality": {
+    "markers": [],
+    "marker_count": 0,
+    "first_person_count": 0,
+    "evidence_marker_count": 0,
+    "methodology_count": 0,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 0,
+    "example_count": 0
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 0,
+    "self_contained_sections": 0,
+    "evidence_backed_sections": 0,
+    "section_count": 6,
+    "qa_pairs": 0,
+    "entity_definitions": 0,
+    "has_tldr": false,
+    "table_count": 0,
+    "list_count": 0,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 0
+  },
+  "social_meta": {
+    "og_tags_found": 3,
+    "has_social_image": false,
+    "social_fields_in_frontmatter": []
+  },
+  "structured_data": {
+    "table_count": 0,
+    "table_rows": 0,
+    "unordered_list_items": 0,
+    "ordered_list_items": 0,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 47,
+    "rating": "Rewrite",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 13,
+      "seo_optimization": 18,
+      "eeat_signals": 3,
+      "technical_elements": 9,
+      "ai_citation_readiness": 4
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 13,
+        "max": 30,
+        "breakdown": {
+          "depth": 5,
+          "readability": 3,
+          "originality": 0,
+          "structure": 4,
+          "engagement": 0,
+          "grammar_antipattern": 1
+        }
+      },
+      "seo_optimization": {
+        "score": 18,
+        "max": 25,
+        "breakdown": {
+          "title": 3,
+          "headings": 5,
+          "keyword_placement": 3,
+          "internal_linking": 2,
+          "meta_description": 3,
+          "external_linking": 0,
+          "url_structure": 2
+        }
+      },
+      "eeat_signals": {
+        "score": 3,
+        "max": 15,
+        "breakdown": {
+          "author": 0,
+          "citations": 0,
+          "trust": 3,
+          "experience": 0
+        }
+      },
+      "technical_elements": {
+        "score": 9,
+        "max": 15,
+        "breakdown": {
+          "schema": 1,
+          "images": 3,
+          "structured_data": 0,
+          "page_speed": 2,
+          "mobile": 2,
+          "social_meta": 1
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 4,
+        "max": 15,
+        "breakdown": {
+          "citability": 0,
+          "purpose_fit": 2,
+          "entity_clarity": 0,
+          "extraction": 0,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No author attribution in frontmatter"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "No differentiated evidence or analysis found - add original data, a sourced synthesis, a case example, or a clearly labeled unique insight"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Evidence basis is unclear - add verifiable sources, transparent methodology, or clearly supported original material"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "medium",
+        "issue": "No evidence-backed sections found - support reusable claims with clear sources or transparent original evidence"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Reader utility is limited - add a relevant example, summary, table, or decision aid when useful"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "1 sentences over 40 words - consider splitting"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "low",
+        "issue": "No entity definitions found - use **term** is/are patterns"
+      }
+    ],
+    "content_type": "default"
+  }
+}
