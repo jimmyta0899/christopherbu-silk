@@ -2023,3 +2023,14 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v140 — INBOX v164 交付：通道核查 + 三语可部署件（2026-12-16 03:5x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- **第1条 通道核查** `archive/sino-hero-deployable-2026-12-16/channel-audit.md`：逐条证据——yochest-site 仓存在可读写但非 Sino（0 命中/CNAME 空）；本机无任何 sinosourcinghub 源码仓；GitHub 三个候选仓匿名 ls-remote 全无；唯一 wrangler.jsonc 是 yochest-site（name=yochest-site）；wrangler 不在 PATH、无 ~/.wrangler、无 CLOUDFLARE_*、whoami 超时 → **本机无 Sino 源码/部署凭证**。凭证/PAT 未写入产物。
+- **第2条 三语可部署件** `deployable-snippet.md`：EN/RU/TH 首屏双按钮（询盘主 + 免费供应商核查次）可直接粘贴 HTML，落点 /{lang}/contact/ 与 /{lang}/supplier-check/（链接 Muse 已亲核通）。词取站上现有，未编。
+- **未部署**：通道不通，无 live 证据；要上站需给 Sino 源码仓 + Cloudflare 项目名 + 部署权/凭证。
+- 未 force push、未写 token、未登录、未编上站证据/双分。
+
+---
+
