@@ -1,0 +1,31 @@
+{
+  "checked": [
+    {
+      "file": "archive\\faq-rewrite-2026-12-16\\faq.md",
+      "issues": [
+        {
+          "category": "eeat",
+          "issue": "No source citations - add inline citations to credible sources",
+          "severity": "high"
+        }
+      ],
+      "passed": false,
+      "score": 46
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\faq-rewrite-2026-12-16\\faq.md",
+      "issues": [
+        {
+          "category": "eeat",
+          "issue": "No source citations - add inline citations to credible sources",
+          "severity": "high"
+        }
+      ],
+      "passed": false,
+      "score": 46
+    }
+  ],
+  "threshold": 95
+}

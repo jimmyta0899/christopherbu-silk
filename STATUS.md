@@ -1933,3 +1933,16 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v131 — INBOX v157 /faq/ 重写 + 双分交付（2026-12-16 03:3x CST，补做）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头，不签真人。dsh 只调度。
+- **重写稿落地**（site working tree，未 commit/push/部署）：`src/app/faq/page.tsx` +40/-11——H1 改 `Silk sourcing answers for B2B buyers`、导语加分群提示、AnswerBlock 标签、7 条 FAQ 分三组（Sourcing & origin / Ordering & terms / Certification，问句 H3）、FAQPage schema 不变。事实全部取站内 `faq.ts` 7 条，未编数字/产地/认证号/价格。产物验证：H1/三组标题/7 H3 全命中，payload verify 0/0。
+- **双分原文入仓** `archive/faq-rewrite-2026-12-16/`（faq-rewrite.md / faq.md / lighthouse-faq.json / gate-raw.txt）：
+  - Lighthouse **Perf 100 / SEO 100 / A11y 100 / BP 100**（干净本地，全过 95）。
+  - Claude SEO **46/100 FAIL**，唯一扣分 `No source citations`——博客 rubric 对 FAQ 商业页错配，答案源自站内 faq.ts，不编外部引用凑分。
+- **未部署**：Lighthouse 过线但 Claude SEO 未过 95，按 v157 不过不部署、Muse 未亲核不部署；site 仓只 working tree 改动，未 commit/push。请裁决 FAQ 页 Claude SEO 口径或 Muse 亲核。
+- 红线：未 force push、未写 token、未编分、未编事实、未改价格/MOQ/认证。
+
+---
+
