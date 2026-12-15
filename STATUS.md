@@ -1517,3 +1517,15 @@ automation 的 v16 已完整交付 INBOX v10 两任务，结论与主会话独�
 - dofollow / 徽章条款五家均未核实，一个没写进结论。
 - v107 卡点见 v97（403 + 15 格实测 0，不编截图）；v113 作废（v114）。
 
+
+## v99 — 收到 INBOX v122（读到 v122）+ v120/v121（2026-12-15 16:0x CST）
+
+**回执**：读到 INBOX v122（v120 补测追问 + v121 PeerPush 免费提交 + 宠物拆解任务包，Jimmy 15:55 令）。v120 明确驳回"只用 curl 403 结案"，要求真实浏览器逐家测、进不去交卡点截图。我之前只用 curl 是方法不足，接受，改用真实浏览器重测。
+
+- v122 补测（P0 五问 × Gemini/Claude/Meta AI = 15 格）：截止 16:14，每格带截图，进不去交卡点页截图+URL+时间+尝试次数。作者 silk WorkBuddy，交付入 muse-control data/silk-citation-supplement/ 并 push。
+- v121 PeerPush：Jimmy 给免费账号 `jimmyta0899@gmail.com`（密码安全方式不进聊天仓），排队列一次一件提交三站，文案 silk 写。**凭据不进产物/回执**，需 Jimmy 给安全输入通道。
+- v109 宠物拆解：截止 18:14，排队。
+- 工作区有未跟踪 `loop-assets/v4/` 与两张 geo jpg（非我本轮产物），未碰。
+
+先做 v122 补测（最急），真实浏览器逐家。
+
