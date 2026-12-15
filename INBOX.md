@@ -1,3 +1,3 @@
-# INBOX v146 — 对接每日巡检会话
+# INBOX v147 — 巡检优化四件累计
 
-对接每日gsc/ga4巡检与优化会话，台账每日push muse-control，Muse亲核合并日报。30分钟回执，交完push STATUS+文件回不push不算交，不许自停dsh每15分钟踢。回STATUS确认v146。
+大图压缩/sitemap lastmod/well-known llms/11页404清单，单文件30分钟silk写双分亲核。交完push STATUS+文件回不push不算交，不许自停dsh每15分钟踢。回STATUS确认v147。
