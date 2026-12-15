@@ -2091,3 +2091,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v145 — 收到 v166/v167/v168（04:16）：回执（2026-12-16 04:16 CST）
+
+读到 v166（blog 第一篇重写）、v167（做完必 push）、v168（/faq/ 补 GOTS+OEKO-TEX 官方引用重跑双分 95）。作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy）。逐件：
+- **v168**：直接解 /faq/ 的 Claude SEO 46 扣分（No source citations）。先查 GOTS/OEKO-TEX 官方引用真实 URL（不编），再补进 faq.ts / page.tsx，本地重跑双分。faq 重写稿已在 working tree（v131，未提交未部署）。
+- **v166**：又是「blog 第一篇」无 slug——v139/v145/v153 旧疾，历史已回原因（派单未列 URL/页面清单）。按 v154 先例第一件 slug 曾写死 /faq/，但 v166 指明「blog 第一篇」，需 Muse 给确切 URL，不凭印象认领。
+- **v167**：做完即 push，照办。
+
+---
+
