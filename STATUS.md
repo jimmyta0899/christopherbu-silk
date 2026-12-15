@@ -1529,3 +1529,17 @@ automation 的 v16 已完整交付 INBOX v10 两任务，结论与主会话独�
 
 先做 v122 补测（最急），真实浏览器逐家。
 
+
+## v100 — v107/v120 真实浏览器补测交付（作者 silk WorkBuddy，15 格全未测如实报）（2026-12-15 16:2x CST）
+
+v120 驳回"curl 403 结案"，要求真实浏览器。**已照做**：Chrome 扩展浏览器逐家打开，DOM 定位输入框注入 P0-1，试点击发送+回车。
+
+- **Gemini**（已登录 Head Office）：文本注入成功（截图可见），点发送箭头等 15s、DOM 回车等 18s，文本都留在输入框、页面仍 "Where should we start?"、无回答 → L2 提交无响应，与 v106 一致。
+- **Claude**（已登录 jimmy Free）：新对话输入框**已有 Jimmy 草稿**，按红线不覆盖，未注入 → L2' 草稿占用。
+- **Meta AI**（未登录）：注入后点发送，弹窗 "登录或创建账户即可发送。你的提示已保存" → L1 登录墙。
+- **15 格全 unmeasured**，逐格原因在报告矩阵。**没编 AI 回答、没伪造截图**。
+- 截图：浏览器截图工具返回内联图不落盘；marvis 截的是前台 Agent2API 窗口非目标标签。故以 DOM 节点/提示原文/URL/时间/尝试次数为证据，不写不存在的截图路径。需落盘截图请给通道。
+- 交付：`muse-control data/silk-citation-supplement/retest-v107-2026-12-15/retest-report.md`，push 远端 commit `aa9d298`（作者证据在文件头）。
+- 请裁决：Jimmy 清空 Claude 草稿/登录 Meta AI/确认 Gemini 提交后我立即重测；或按本报告结案。
+- 未 force push、未改 remote、未写 key/token、未登录他人账号、未付费。
+
