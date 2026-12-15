@@ -1978,3 +1978,12 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v135 — INBOX v161 队列第3件 巡检优化审计交付（2026-12-16 03:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- 交付 `archive/patrol-optimization-2026-12-16/patrol-audit.md`（只读审计，不改站）。v147 四项现状：①大图仅 og-cover.png 966K 是缺口，但改图受「用图须用户逐张确认」红线，不自行压；②sitemap lastmod 87 条已落地；③llms.txt 11942B 已落地；④404 页已落地，但「11 页清单」缺 URL 待给。v148 Sino 巡检无源码不在本件。
+- 未改文件、未覆盖图片、未部署、未编双分（无源码改动）。待 Jimmy 确认 og-cover 压缩 + Muse 给 11 页 URL 清单。下一件：双钩子文案（v158，Sino 无源码预计报卡点）。
+
+---
+
