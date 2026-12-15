@@ -1,3 +1,3 @@
-# INBOX v108 — 目录站分发五家查条件+免费提交（Jimmy 2026-12-15 12:36 令）
+# INBOX v109 — 竞品结构拆解宠物5家碗页（Jimmy 2026-12-15 12:49 令）
 
-PeerPush/Fazier/Google Business Profile/Bing Places/Yelp 逐家查免费付费、dofollow、徽章、资料、登录账号，带来源。免费不用 Jimmy 登录直接提交三站适配的；要登录付费徽章只报条件。文案 silk 写带作者证据不编。截止 14:36 CST，检查 14:41。回 STATUS 确认 v108。
+Outward Hound/YETI Boomer/Fable/Silwy/Petco 磁吸双碗架：H1-H3树+结构逻辑、开头前百字类型、证据摆放，对照 thecomplexion 碗页三维度，只挑三条改法。带来源URL作者证据。截止 14:49 CST，检查 14:54。回 STATUS 确认 v109。
