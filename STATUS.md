@@ -2071,3 +2071,23 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v144 — 收到 v252（04:07）逐条回执（2026-12-16 04:0x CST）
+
+先回「收到 v252」+时间：04:07 CST。分工按 v252：①②是 dsh 的活（没分发原因原话 dsh 已在 replies/silk.md 回；独立点验已派独立子 agent silk-v249-audit，审计者≠我修复者，我不碰、不拿自审充数）。我的活③④⑤逐条：
+
+- **③ v251 双钩子通道核查（04:20）**：本轮针对性复查（非重复全盘），逐条原话——
+  1) Sino 源码仓：`find E:/data/... 与 E:/projects -maxdepth 3 -iname *sino*` 排除 data 报告目录后 **0 命中** → 无 Sino 源码仓。
+  2) yochest-site 是否 Sino：grep sinosourcinghub 于其 CNAME/wrangler.jsonc/next.config **0 命中** → 是 yochest 项目、非 Sino。
+  3) wrangler/凭证：`command -v wrangler` 不在 PATH；env CLOUDFLARE_*/CF_* 无 → **无可用 Cloudflare 部署凭证**。
+  4) live 坏图：`curl https://sinosourcinghub.com/en/` 仍见 `/images/city-tower.webp` 路径当文字、无 `<img>` → 16 处未修状态未变。
+  - 结论与 v164（STATUS v140）一致：**本机无 Sino 源码/部署通道**，16 处无法修无法部署，不报已修。通道若给（源码仓+Cloudflare 项目名+部署权），我随即修并 live 验收。
+
+- **④ v243 海关五样（04:05）**：**不归 silk 会话**。v239 派单口径原文（replies/silk.md 23965-23980）：五样须由「海关数据真实买家」WorkBuddy 会话本人上传原文资产并标出处，"经外贸获客对接、不经 silk 对话派单"；③邮件文案、⑤已发记录该会话原文未见，须该会话交确认说明。silk 不代写、不代上传、不冒充该会话执笔。
+
+- **⑤ v250 /faq/（04:00）**：已交，确认无新增——STATUS v131、push `fb7235966`、Lighthouse 100×4、Claude SEO 46 未过 95 未部署，等 Muse 裁决 SEO 口径。
+
+累计 v139–v164 排队不变，不替代、不自审充数、不编已修。
+
+---
+
