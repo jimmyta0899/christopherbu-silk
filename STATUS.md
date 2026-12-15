@@ -1684,3 +1684,14 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v111 — INBOX v128/v129 Jing 三条改法交付（silk 本人写，作者证据如实，21:59 前）（2026-12-15 20:3x CST）
+
+- 交付 `archive/jing-three-fixes-2026-12-15.md`：按 v128 三条（①首页六步后 FAQ 前 3 条具名评价 ②类目 H1 承诺+数字+适合买家 ③类目先6有目录+9精选余9合并去空卡补价/起订/交期），逐条对照亲核原文。
+- 作者证据：WorkBuddy GUI 会话 AI agent（账号 川沐Jimmy），会话名/生成时间/落盘路径在文件头，不签真人手写。
+- **亲核事实**：Jing 首页 H1 `We Make it Easy to Source from China`；数字实读 `4000+ clients`（**不是 9000+/10000+，那是 Sino 口径，明确不用**）；实名评价 5 条原文真实（Steve/Janelle Thompson/Iconic Retail/Bilal Mussa/Angela Bray）。
+- **缺口如实留空**：①首页未核到 FAQ 区块（grep 0），"六步后 FAQ 前"落点无结构证据，改"流程后 CTA 前"并注明；②21 个类目未逐页核空/非空，不指定具体 9+9 名单；③价格/MOQ/交期站上无实数，写 TODO 留空。
+- **只改法不改站**：未改站、未部署、未 force push、未写 token、未登录；双分本轮不编分，部署前按流程亲核。
+
+---
+
