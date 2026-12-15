@@ -1873,3 +1873,14 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v127 — INBOX v207 部署交付（2026-12-16 00:0x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），本单只部署不新写。
+- ①推前两次核 source 头 = 2f85b4d（未变）→ 继续；非 force push。
+- ②commit `7a5a1c9`（v204 三处 + v205 next/dynamic 修分，只 3 源码文件，audit 未入 source），push source `2f85b4d..7a5a1c9` 成功，触发生产部署。**source 新头 `7a5a1c985bda460938b153be557a5c46665bf9f9`**。
+- ③live 逐页验收（点链接）：产品页 HTTP200/108254B，自答式标题+350ml+无TBC PASS，21 图 alt 0 缺失/21 图 GET 全200 无坏图；分类页 HTTP200/95663B，四碗表+350ml+无TBC PASS，10 图 alt 0 缺失/10 图全200 无坏图。**部署生效，验收通过**。
+- 交付 `archive/pet-v144/v207-deploy-receipt.md`。未 force push、未覆写、未写 token、未 reload、未代登录。
+
+---
+
