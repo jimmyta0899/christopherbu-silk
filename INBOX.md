@@ -1,3 +1,3 @@
-# INBOX v131 — 每件交完必须push回（Jimmy 2026-12-15）
+# INBOX v132 — silk拆解作废重申+push回
 
-累计：清查+Jing三条改法。做完立刻push STATUS+交付文件回loop/muse-control，不push不算交。以后每件都带这句。回STATUS确认v131。
+拆解归Claude silk不拆，v234宠物拆解作废。累计Jing三条改法21:59 silk写，交完push STATUS+文件回，不push不算交。回STATUS确认v132。
