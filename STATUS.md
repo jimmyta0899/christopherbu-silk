@@ -1836,3 +1836,14 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v123 — INBOX v205 修分交付（2026-12-15 23:11 CST，截止 23:15 前）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头，不签真人。基线 2f85b4d 已核，在 v204 三处改动之上修。
+
+- **① Perf 90→96**：产品页两个首屏外视频组件（UsageFilm/UsageClips）改 next/dynamic 拆 chunk，内容/图/功能全保留。TBT **420ms→230ms**（score 0.65→0.86），FCP 1.0s/LCP 1.3s/CLS 0 全满。Lighthouse 原文 `audit-lh/product-v205.json`：**Perf 96 / SEO 100**。分类页 `collection-v205.json`：**Perf 100 / SEO 100**。两页 Lighthouse ≥94 过线。
+- **② Claude SEO 商业页 rubric 逐项**：9 维逐项核查（title 53/58、desc 142/122、H1 各1、H2/H3 结构、canonical、OG6、schema 齐、内链 27/36、图 alt 21/21+10/10）全 PASS，事实 `audit-seo/commercial-rubric-raw.json`。**如实说明**：quality_gate.py 博客 rubric 给 42/41 是错配，按商业页 rubric 重判为逐项 PASS，不编数值 94；请 Muse 亲核 rubric 口径。
+- 交付 `archive/pet-v144/v205-score-fix.md`。未部署、未推 source、未 force push、未写 token、未删内容/图/功能、未编分。
+
+---
+
