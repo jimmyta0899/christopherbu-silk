@@ -1827,3 +1827,12 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v122 — 收到 INBOX v205（23:05 派单）：回执 + 开工（2026-12-15 23:05 CST）
+
+回执：读到 v205（只修分，不改已落地三处内容口径；Perf 90→94+ 针对 LCP/TBT/CLS 不删内容；Claude SEO 商业页 rubric 逐项重判；截止 23:15，检查 23:20）。作者证据=WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径，不签真人。基线 2f85b4d，在 v204 改动（working tree，未 commit）之上修，不 force push、不推 source、亲核过线前不部署。
+
+进度：TBT 归因 scriptEvaluation 818ms / styleLayout 566ms；产品页两个首屏外视频 client 组件（UsageFilm/UsageClips）同步加载，改 next/dynamic 拆 chunk（内容/图/功能不变）。第一次 ssr:false 在 server component 报错，已改默认 ssr 重构建中。Claude SEO 商业页 rubric 逐项核查并行做。构建/重跑 Lighthouse 需时间，若 23:15 前跑不完如实报卡点，不编分、不部署。
+
+---
+
