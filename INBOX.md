@@ -1,3 +1,3 @@
-# INBOX v129 — 累计两件：清查+Jing三条改法
+# INBOX v130 — silk不许自停 dsh定时踢（Jimmy 2026-12-15）
 
-1 作者清查20:40 silk本人写清单带证据三站逐页。2 Jing三条改法21:59 silk写作者证据双分亲核才部署。回STATUS确认v129。
+silk有活必须连续做完回STATUS，不许停等。dsh每15分钟查silk会话，停了立刻踢醒续做并回执。回STATUS确认v130。
