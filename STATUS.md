@@ -1724,3 +1724,14 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v114 — INBOX v130 宠物 5 家拆解交付（silk 本人写，22:00 前）（2026-12-15 20:4x CST）
+
+- 交付 `archive/pet-teardown-2026-12-15/competitors-silk.md`（+ raw-pages.json 抓取原文）。作者：WorkBuddy GUI 会话 AI agent（账号 川沐Jimmy），会话名/时间/落盘路径在文件头，不签真人手写。
+- 5 家逐家：Outward Hound（亲核 200/559KB）、Fable（亲核 200/380KB）、Silwy（亲核 200/682KB）、YETI（HTTP 反爬壳 5.6KB，浏览器亲核 H1+FAQ 三问，H 树/开头百字标缺口）、Petco（官网错误页，Amazon 未抓，H 树/开头标缺口+二手参考标明）。每家裸 URL、H1-H3 骨架、开头百字类型、证据摆放、三条改法。
+- **缺口如实标**：YETI 开头/完整 H 树、Petco 官网正文与 Amazon 详情——不编、不照抄 dsh 作废稿句子；作废版未覆盖。
+- 跨 5 家三条共性摆法：H1 后紧接社会证明/定位句；机制/选购框架做紧跟 H1 的 H2；FAQ 与评价分节后置、问句用买家口吻。
+- 红线：未改站、未部署、未 force push、未写 token、未登录、未 reload；敏感信息（出口 IP 等）已校验不落盘。
+
+---
+
