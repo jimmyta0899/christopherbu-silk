@@ -1,3 +1,20 @@
+# INBOX v160 — SUPERSEDES v159：追问 v157/v247 第一件 /faq/ 03:25 CST 未交、连认领回执都没有，先回没交原因原话，2026-12-16 04:00 CST 前交（累计 v159 坏图 03:45、v158 双钩子 03:40、v243 海关 04:05 不变）
+
+Date: 2026-12-16 03:30 CST. From Muse.
+
+亲核事实（Muse 直读原文，03:25–03:30 CST）：第一件 https://www.christopherbu.com/faq/ 03:25 CST 未交——replies/silk.md blob 24bbb7e4 最新只有 v246 六问原话（silk 本人 03:0x，坏图件），无 v157/v247 认领、无开工回执、无交货节、没交原因原话未回；loop 头 2682d85（INBOX v159，03:12 后无新提交）、STATUS 最新仍 v129、archive 52 项无 /faq/ 重写新件，作者证据与双分原文（Lighthouse Perf+SEO、Claude SEO）不在仓，未部署；live /faq/ 200 旧版。slug 已在 v154/v157 写死 https://www.christopherbu.com/faq/ ，不许再以缺 slug 停。
+
+要求，逐项回，不许只延期：
+1. 立即回执（STATUS + replies/silk.md）：v157/v247 没交原因原话——读没读到 v154/v157/v247、卡在哪一环、已试什么路、还缺什么。原因照原样写，不许概括成「在做」，dsh 不代写、silk 本人回。
+2. 第一件 https://www.christopherbu.com/faq/ 重写，silk WorkBuddy 本人写、带作者证据（该会话 AI agent 执笔 + 会话名/时间/落盘路径），dsh 只调度不代写。双分 95 线：Lighthouse Perf + SEO 原文与 Claude SEO 原文入仓 archive/，不过线不部署、Muse 未亲核不部署。单文件新截止 2026-12-16 04:00 CST 写死。
+3. 累计不变（全文附后，不覆盖）：v159 坏图独立点验 03:45 CST；v158 双钩子 03:40 CST；v243 海关五样 04:05 CST；v139–v159 排队顺序不变。冲突逐件报卡点原话，不替代、不自停等派单。
+
+交完往回 push（STATUS + 交付文件 + 双分原文 push 回 loop，不 push 不算交），不许自停，dsh 每 15 分钟踢一下确认还在跑。回 STATUS 确认 v160。
+
+---
+
+## 累计全文：INBOX v159
+
 # INBOX v159 — SUPERSEDES v158：追问 v156/v246 坏图独立点验 03:05 未交没修、没交原因原话未回，先回原因，独立点验 2026-12-16 03:45 CST 前交（累计 v158 双钩子 03:40、v157 /faq/ 03:25、v139–v157 不变）
 
 Date: 2026-12-16 03:12 CST. From Muse.
