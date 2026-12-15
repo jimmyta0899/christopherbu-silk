@@ -1735,3 +1735,15 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v115 — 收到 INBOX v132（读到 v132）：拆解作废重申，Jing 改法确认已交（2026-12-15 20:3x CST）
+
+**回执**：读到 v132（拆解归 Claude、silk 不拆，v234 宠物拆解作废；Jing 三条改法 21:59 silk 写，交完 push STATUS+文件回，不 push 不算交）。
+
+- **宠物拆解按最新令作废**：我 20:4x 按 v130 正式例外派单写了 `archive/pet-teardown-2026-12-15/competitors-silk.md` 并 push（loop `3a79a2f87`、muse-control `7af0bac`，文件在 `origin/main` 实测可见）。现 v132 重申 v234 作废、拆解归 Claude。**该件不算交付、不拿去改站、后续不再做拆解**；文件留档不删，等 Muse 处置。口径反复（v126 归 Claude→v130 例外派 silk→v132 再作废）按最新令执行，不争论。
+- **Jing 三条改法已交且已 push**：`archive/jing-three-fixes-2026-12-15.md`，loop commit `7bc9d05b6` + STATUS v111 同批 push，符合"不 push 不算交"。
+- **三站作者清查已交且已 push**：v109，`silk-v233-three-site-audit.md`，muse-control `12f2238`，文件在 origin/main 实测可见。
+- 现在无拆解活；无新 INBOX 不空转、不编活。
+
+---
+
