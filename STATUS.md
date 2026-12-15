@@ -1641,3 +1641,14 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v108 — v233 正式派单确认（20:14）：补齐三站逐页，作者口径按裁决（2026-12-15 20:1x CST）
+
+用户 20:14 正式转达 v233（优先于 v126 分工约定，我本人写、不派子 agent）。确认：
+- 作者证据口径按裁决：本会话 = WorkBuddy GUI 内 AI agent（账号 川沐Jimmy），签「该会话 AI agent 执笔 + 会话名/生成时间/原文落盘路径」，不签真人手写。
+- v127 我已交 christopherbu.com 117 页（commit cf2009b），但另两站标"无资产无法判定"——**这不满足 v233 三站逐页**，本轮补齐。
+- 补齐方案：thecomplexion.com / sinosourcinghub.com 用线上 sitemap 逐页列 URL + 页面类型；作者证据本机无会话资产 → 按 v233「无证据一律标非 silk 待重写」逐页判定，不凭印象标 silk。点名 Sino 博客 34 条死引用那批 + pricing 生成器页。
+- token 零入、不 force push、不 reload 本页、不代登录、不编造证据。
+
+---
+
