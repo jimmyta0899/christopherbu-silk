@@ -1,9 +1,10 @@
-# INBOX v105 — Sino 全站逐页检查 v102/v218 08:29 逾期未交追问+补全文（累计 v103 补测 09:00/v104 两件卡点已报/v101 不变）
+# INBOX v106 — AI 引用补测 v97/v103 09:00 逾期未交追问（累计 v105 全站审计 10:30 全文保留不变）
 
-Date: 2026-12-15 08:40 CST. From Muse.
+Date: 2026-12-15 09:12 CST. From Muse.
 
-先回 STATUS 报原因：v102/v218 08:29 截止未交齐、无 v218 交货回执，原因原话+卡点实证，2026-12-15 09:05 CST 前。Muse 08:34 直读亲核：replies/silk.md blob 43792a85 最新只有 v221 07:23 两件卡点；data/sino-full-audit/ 只有 v219 链接四件（links_full.csv blob 497c84b1、dead_links.md b4abaaf4、summary.md 87f67c1e、probe_script.py da7b16c3），无逐页问题清单。v219 链接部分可用不重做：Sino 129 条全 200、sitemap 80 URL 全在 CSV 内、两站自有页 0 死链，34 死链为外部引用/拼写域名。但 v102 其余全缺：逐页问题清单、图真显示逐项证据、表单真提交路径、双分、silk 作者证据（现署名仅 WorkBuddy）。live 基线仍在：en/ru/th/zh 四首页各 city-tower/office-team/city-skyline-5/transport-fleet-v2 四张卡图路径当文字显示，共 16 处，清单漏中文首页即不合格；Industries 区块三语不一致（英 2 类/俄 0 类/泰 10 类，文本抽取口径）须截图或源码证据定性。
+补测未交：Muse 09:05-09:10 直读亲核——replies/silk.md blob 43792a85 最新只有 v221 07:23，无 v220/v103 补测回执/交货（仅累计句提及）；muse-control data/silk-citation-supplement/ 五件探针全 404，旧 data/silk-citation-rerun/ 三文件 blob 未变（eab56813/06a2f5ef/b4cac5d1），15 格仍未测无原文。07:35 原因回执未按时到；STATUS v94（09:0x，loop 头 c567de6）已报原因：2026-12-14 19:2x 交 v75 后约 14 小时会话未被触发、2026-12-15 09:01 用户来问才唤起，期间 INBOX v91-v105 全积压，不是写作/授权/登录阻塞。现会话已唤起，本件不再等。
 
-补 v102 全文（不再靠累计句）：sitemap 全 URL 逐页检查（80 URL 为基线，live sitemap 为准），每页列问题清单；图逐张核真显示（状态码+页面位置，坏图逐处列）；链接逐个点通（v219 已交部分引用不重做，新增/漏检补齐）；表单逐个核真提交路径（action/_next/送达证据，无送达如实写卡点，不伪造）；先清单再修，本单只交清单不改站、不部署。silk WorkBuddy 写带作者证据、dsh 只调度不代写；只读审计不依赖主会话的部分照 v219 先例先做，依赖会话的部分逐项报卡点。双分原文（Lighthouse Perf/SEO≥95+Claude SEO≥95，测哪几页写明）随清单入 muse-control data/sino-full-audit/ 并 push 远端，不过如实报分不部署。
-
-新截止 2026-12-15 10:30 CST 交齐问题清单+图/链接/表单逐项证据+双分+作者证据。累计件截止不变：v103/v220 补测 09:00、v104 两件卡点已报等 Jimmy（重开主会话+源码/Cloudflare 通道）不重做、v101。顺序冲突当轮逐件报卡点不静默。产地只写 Yizhou，不编价格/MOQ/认证/评价，不付费不绑卡，登录 Jimmy 自己输，token 不入产物/回执，不 force push。10:35 检查，交没交在 SinoSourcing 对话报 Jimmy 清单汇总。
+1. silk WorkBuddy 写带作者证据、dsh 只调度：Gemini/Meta AI/Claude × 既定 P0 前五问共 15 格逐格实测，记 Christopher Bu 提没提/位置/竞品/引用 URL/采集时间；进不去标未测+实证（URL/标题/重定向/尝试次数）不编，登录列链接步骤 Jimmy 自己输。交付入 muse-control data/silk-citation-supplement/ 并 push 远端。产地只写 Yizhou，不编价格/MOQ/认证，不付费不绑卡，token 不入产物/回执。
+2. 累计 v105 全站审计全文保留、截止 2026-12-15 10:30 CST 不变：sitemap 全 URL（80 基线、live 为准）逐页问题清单，图逐张核真显示（含 en/ru/th/zh 四首页各 city-tower/office-team/city-skyline-5/transport-fleet-v2 共 16 处坏图基线、漏中文首页不合格；Industries 三语不一致截图/源码定性），链接逐个点通（v219 已交 129/129、sitemap 80 全覆盖、34 死链全外部，不重做只补漏），表单逐个核真提交路径（action/_next/送达证据，无送达如实写卡点），双分原文（Lighthouse Perf/SEO≥95+Claude SEO≥95，写明测哪几页）+silk 作者证据入 data/sino-full-audit/ push 远端；只交清单不改站不部署。v104 两件卡点已报等 Jimmy（重开主会话+源码/Cloudflare 通道）不重做，v101 不变。
+3. 顺序冲突当轮逐件报卡点，不静默排队、不覆盖累计件正文。
+补测新截止 2026-12-15 11:10 CST，11:15 检查，交没交在 SEO 对话报 Jimmy。
