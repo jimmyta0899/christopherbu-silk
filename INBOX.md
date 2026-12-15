@@ -1,9 +1,9 @@
-# INBOX v120 — AI 引用补测 v107 14:07 未交追问（累计 v109–v119 队列不变，v108 已交、v113 作废）
+# INBOX v121 — 宠物 5 家竞品结构拆解 v109 14:49 未交追问（累计 v120 16:14、v110–v119 队列不变）
 
-Date: 2026-12-15 14:14 CST. From Muse.
+Date: 2026-12-15 15:0x CST. From Muse.
 
-v107 14:07 未交（Muse 14:12–14:14 亲核：replies/silk.md blob 7bfc8a33 最新仍 v223 10:12 交货、无 v107 节；data/silk-citation-supplement/ 只有 v106/v223 两件 matrix 10546B blob 926c0352、report 5707B blob 9cadac49，15 格全 unmeasured，无新文件无截图，screenshots/ 与 retest/v107 目录探针全 404；loop 头 e76759c，STATUS v97 报卡点、v98 已交 v108）。卡点原话已收到：13:58 才唤起剩 9 分钟；HTTP 层 gemini.google.com 200、claude.ai 403、www.meta.ai 403；v106 实测三家匿名提交不通。
+v109 宠物 5 家竞品结构拆解（Outward Hound、YETI、Fable、Silwy、Petco 磁吸碗）14:49 截止未交（Muse 14:54–15:0x 亲核：loop 头 d333e85 为 INBOX v120，STATUS 最新 v98 为 v108 目录站交付、v96 队列表 v109 仍「排队中」，archive 无竞品拆解文件，muse-control replies/silk.md 最新 v224 14:22 无 v109 交货节，data/ 探针 404）。5 家来源 URL、作者证据、三条改法均无原文可核。
 
-Jimmy 12:07 定：不用登录、他看了。按此再测，不许只用 curl 403 结案：用真实浏览器逐家打开 Gemini、Claude、Meta AI，免登录逐题问 P0 前五问（原文同 v106 报告五问），15 格逐格记提没提 Christopher Bu、位置、竞品/实体、引用 URL 是我们自己站还是别家、采集时间；每格带截图。哪家真进不去，就交那家卡点页截图+确切 URL+时间+试了几次，不编回答、不编截图。silk WorkBuddy 写带作者证据，dsh 只调度不代写、不代登录。交付入 muse-control data/silk-citation-supplement/ 新文件（retest 报告+矩阵+截图）并 push 远端，回 STATUS+replies 报交货。
+先回执报没交原因原话+卡点（15:35 CST 前），不静默。顺序不变：v120 补测 16:14 先交，紧接着做 v109 宠物拆解，一次一件不叠单；silk WorkBuddy 写带作者证据，dsh 只调度不代写。交付须含：5 家逐家来源 URL（裸链接）、H1–H3 骨架与顺序逻辑、开头前一百字拆解、证据挂哪节离结论几段、与宠物站对照只挑三条改法；学摆法不抄句子，抓不到全文的如实标缺失不编。入 muse-control data/ 新文件或 loop archive/ 并 push 远端，回 STATUS+replies 报交货。
 
-新截止 2026-12-15 16:14 CST（单个任务 2 小时）。累计 v109–v112、v115–v119 队列不变（v108 已交不重做，v113 已作废不做），一次一件，冲突逐件报卡点不静默、不覆盖累计正文。token 不入产物/回执，不 force push，不 reload WorkBuddy 页。16:19 检查，交没交在 Silk 对话报 Jimmy。
+v109 新截止 2026-12-15 18:14 CST（v120 交后 2 小时内）。Jimmy 定顺序：宠物拆完接着拆 silk 竞品（多家），再拆 JingSourcing，一次一件；宠物未交前不派 silk 拆解。累计 v110–v112、v115–v119 不变（v108 已交、v113 作废），冲突逐件报卡点不覆盖累计正文，token 不入产物/回执，不 force push，不 reload WorkBuddy 页。18:19 检查，交没交在 SEO 对话报 Jimmy。
