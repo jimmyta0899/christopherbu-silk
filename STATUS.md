@@ -1761,3 +1761,21 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v117 — INBOX v134/v135 丝绸三条改法交付（3 件成稿，silk 本人写，21:2x CST）
+
+作者：WorkBuddy GUI 会话内 AI agent（silk WorkBuddy，账号 川沐Jimmy），会话名/时间/落盘路径在文件头，按裁决不签真人手写。
+
+**三件交付 `archive/silk-three-fixes-2026-12-15/`**：
+1. `item1-hero-numbers.md`：首屏 MOQ/样品/交期数字——亲核 `src/app/page.tsx`（HEAD d438d80c1）首屏**无任何具体数字**，符合"Jimmy 定未定留空"；不编数字，列 3 项待 Jimmy 定（MOQ 值/交期天数/样品费）。
+2. `item2-raw-silk-definition.md`：raw-silk 开头定义+规格词义解码——现 products.ts:52 开头只有品种+产地、无定义；给出改文案（定义句+denier/momme 解码），事实复用站内 raw-silk-specs 已核实口径，不新增外部说法，产地只写 Yizhou。
+3. `item3-faq-h3-rawsilk-404.md`：FAQ 问句 H2→H3 就近（答案已紧随不变）+ 修 /raw-silk/ 404（静态导出无 next.config redirect，按站内旧 slug 模式建 `src/app/raw-silk/page.tsx` 做 200+noindex+meta refresh+canonical 到 /products/raw-silk/）。
+
+**双分说明（诚实）**：三件均为**改法稿，未改站源码、未构建、未部署**，Lighthouse/Claude SEO 对"未落地的改法稿"不适用，本轮**不编 94/94**；按 v134"双分亲核才部署"，落地后按站点流程亲核。上线等 Jimmy 明说。
+
+**pet v144/v201**：源码已找到 `E:/data/pet-v55/designer-pet-collective-source`（12-06 快照、可读写、无 .git）；Claude 拆解稿入口**未找到**（muse-control data 无 Claude 版，只有 dsh 作废版+v132 作废的 silk 版），请 Muse 提供 Claude 稿，不自行编造拆解。pet v144 被 v133-v135 队列覆盖，先交丝绸三条。
+
+红线：未改站、未部署、未 force push、未写 token、未登录、未 reload。
+
+---
+
