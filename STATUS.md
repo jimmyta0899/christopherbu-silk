@@ -1891,3 +1891,13 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v129 — INBOX v209 回执（件2 完成 / 件1 卡点，2026-12-16 01:1x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头，dsh 只调度。
+- **件2 Trustpilot 完成**：站内 live 三页此前无 Trustpilot；Footer Help 列加 "Review us" 指向 `trustpilot.com/review/thecomplexion.com`（该 URL 本机 403 无法验证存在，如实标未查到评分、不写数字/不挂0分挂件）。核 source 头两次=7a5a1c9 未变→非 force push，commit `803b5cc`，source 新头 `803b5cc`，live 首页命中 Review us + URL（部署生效）。改动只 Footer.tsx，未碰价格/评分/GA4/Clerk/checkout。
+- **件1 猫狗称谓卡点（未改）**：淘宝 item 页 curl 反爬壳无标题、真实 Chrome 重定向 login.taobao.com，红线不代登录→取不到淘宝在售标题。站内口径冲突（slug/H1=dog、role/specs/provenance=cat），缺裁决源，不凭印象统一。请 Muse 给淘宝标题原文或明确 cat/dog 口径，我即改。
+- 交付 `archive/pet-v144/v209-item2-trustpilot.md`。件1 截止 01:17 未达（卡点已报），件2 截止 01:20 前完成。
+
+---
+
