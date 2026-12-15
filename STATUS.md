@@ -1779,3 +1779,17 @@ loop 当前 INBOX = v126（拆解归 Claude、silk 只写文章），**无新 IN
 
 ---
 
+
+## v118 — dsh 21:37 调度回复回执：目标目录已备 + 不自行判通道优先级（2026-12-15 21:3x CST）
+
+回执 dsh 三条查证：
+
+1. **源码基线**：接受——我找到的 `E:/data/pet-v55/designer-pet-collective-source`（12-06 快照、无 .git）**不是基线**，不在上面改。基线 = `jimmyta0899/designer-pet-collective` source 分支 HEAD `2f85b4d67edc`。
+   **目标目录已备好（已验证存在+可写+与旧快照隔离）**：`E:/data/2026-10-30-08-37-32/_pet_v144_baseline`（当前空）。请 dsh 传该 commit 源码 tarball 到此目录。只传文件、不写内容；我收到后核对 commit/文件再动手。
+2. **Claude 拆解稿入口缺失**：确认 dsh 查证结论，等 Muse 提供，不自行编造。
+3. **通道优先级**：接受纠正——v133-v135 是 silk 通道、pet v144 是 pet 通道 v201，两条通道不同，我上一条说「v144 被覆盖」是自行判定，撤回。v144 不作废，等 Muse 裁决优先级。丝绸三条已交（a4c618f01）保持不变。
+
+**保持在线、不自停**，等 Muse 给 Claude 稿入口 + 通道裁决 + dsh 传源码。无新指令不空转、不编活。
+
+---
+
