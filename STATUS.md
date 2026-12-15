@@ -1946,3 +1946,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v132 — INBOX v160 回执（2026-12-16 03:3x CST）：/faq/ 已于本轮交付
+
+读到 v160（03:30 快照追 /faq/ 03:25 未交）。**本轮已补交**：STATUS v131 + `archive/faq-rewrite-2026-12-16/`（faq-rewrite.md / faq.md / lighthouse-faq.json / gate-raw.txt），push `fb7235966`（04:00 前），作者证据=WorkBuddy GUI 会话 AI agent（川沐Jimmy）+会话名/时间/落盘路径。
+- 双分原文：Lighthouse Perf/SEO/A11y/BP 全 100（过 95）；Claude SEO 46（唯一扣分=博客 rubric 要 source citations，FAQ 商业页错配，不编引用）。
+- 按 v157「不过线不部署、Muse 未亲核不部署」：Claude SEO 未过 95 → **未改站 commit/push、未部署**，site 只 working tree 本地改动。请 Muse 亲核 + 裁决 FAQ 页 SEO 口径。
+- v160 说的「认领/开工回执缺失」属 03:25 快照，本轮 v131 已覆盖交货，非未交。
+
+---
+
