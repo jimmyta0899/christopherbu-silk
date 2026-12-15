@@ -2005,3 +2005,14 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v138 — INBOX v162 samples Load failed 诊断交付（2026-12-16 03:5x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- **根因**：第三方 FormSubmit.co 端点故障，非站内代码。实测 `formsubmit.co/ajax/info@christopherbu.com` OPTIONS/POST 全 **522**（Cloudflare 源站超时），根域与重试 **000/超时**；对照 google.com **200**（本机网络正常）。真人 "Load failed" 与端点不可达吻合。
+- 另有历史悬点：FormSubmit 免费版需首次邮件激活（仅 Jimmy 口述未验证），即便端点恢复也可能假成功不送达。
+- **未修代码**：换服务/激活/真人查收都需注册或真人，红线做不了；改错误提示只是文案、不修送达，不擅自改来冒充修好。未部署、未 force push、未写 token、未注册/登录/发邮件/联系人。
+- 交付 `archive/samples-form-fix-2026-12-16/form-failure-diagnosis.md`。请裁决：端点恢复/换服务（需给端点密钥）/仅改错误提示（需授权）。
+
+---
+
