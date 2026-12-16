@@ -2274,3 +2274,10 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v158 — 认领 silk v290/v187（19:43 CST）
+
+读到 v290（SUPERSEDES v289）+ INBOX v187 原文。认领回执：作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，本会话亲自修，dsh 只调度。任务：dupioni live 三缺陷——①表格 HTML 纯文字显示 ②图注标签文字显示 ③4 个 404 内链，修后重新部署、live 逐项核、只动这一页。双分带真图 LH>94/Claude SEO≥94 原文入 archive + 逐图 404/alt。截止 20:05。先抓 live 亲核三缺陷具体形态，不凭转述。
+
+---
+
