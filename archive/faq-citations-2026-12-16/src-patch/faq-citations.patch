@@ -1,0 +1,105 @@
+diff --git a/src/app/faq/page.tsx b/src/app/faq/page.tsx
+index faaae3493..b1186ee75 100644
+--- a/src/app/faq/page.tsx
++++ b/src/app/faq/page.tsx
+@@ -42,15 +42,16 @@ export default function FaqPage() {
+           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+         />
+         <h1 className="font-display text-4xl font-medium text-jade-deep md:text-5xl">
+-          Sourcing silk from Yizhou, answered.
++          Silk sourcing answers for B2B buyers.
+         </h1>
+         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
+-          The questions our B2B buyers ask most, with direct answers. For
+-          anything else, contact our team.
++          Direct answers to the questions mills, brands and ateliers ask most —
++          grouped by sourcing, ordering and certification. Silk is sourced from
++          Yizhou. For anything else, contact our team.
+         </p>
+ 
+         <AnswerBlock
+-          label="The short version"
++          label="In short"
+           answer="MOQ is not fixed: small trial rolls, custom widths and samples may be possible subject to material, mill and schedule review. Export runs FOB or FCA against T/T, and OEKO-TEX or GOTS certification is available within the document scope stated in the quotation."
+         />
+ 
+@@ -86,14 +87,54 @@ export default function FaqPage() {
+           .
+         </p>
+ 
+-        <div className="mt-12 space-y-4">
+-          {faqs.map((f) => (
+-            <div key={f.q} className="border border-line bg-ivory-deep p-6">
+-              <h2 className="text-base font-semibold text-jade-deep">{f.q}</h2>
+-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{f.a}</p>
++        <p className="mt-4 text-sm leading-relaxed text-ink-soft">
++          For the standards themselves, see the{" "}
++          <a href="https://global-standard.org/the-standard/gots-key-facts" target="_blank" rel="noopener noreferrer" className="underline">
++            Global Organic Textile Standard (GOTS) system overview
++          </a>{" "}
++          and{" "}
++          <a href="https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100" target="_blank" rel="noopener noreferrer" className="underline">
++            OEKO-TEX STANDARD 100
++          </a>
++          . Both are the issuing bodies; certificate scope and numbers for our supply come with the quotation.
++        </p>
++
++        {[
++          {
++            group: "Sourcing & origin",
++            qs: [
++              "Where is the fabric sourced?",
++              "What products do you supply?",
++              "Who do you supply?",
++            ],
++          },
++          {
++            group: "Ordering & terms",
++            qs: [
++              "What is the minimum order quantity (MOQ)?",
++              "What are the export terms?",
++            ],
++          },
++          {
++            group: "Certification",
++            qs: [
++              "Are OEKO-TEX or GOTS certifications available?",
++              "Do you supply GOTS-certified organic silk?",
++            ],
++          },
++        ].map((section) => (
++          <section key={section.group} className="mt-10">
++            <h2 className="font-display text-2xl text-jade-deep">{section.group}</h2>
++            <div className="mt-4 space-y-4">
++              {faqs.filter((f) => section.qs.includes(f.q)).map((f) => (
++                <div key={f.q} className="border border-line bg-ivory-deep p-6">
++                  <h3 className="text-base font-semibold text-jade-deep">{f.q}</h3>
++                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">{f.a}</p>
++                </div>
++              ))}
+             </div>
+-          ))}
+-        </div>
++          </section>
++        ))}
+       </main>
+       <Footer />
+     </>
+diff --git a/src/lib/faq.ts b/src/lib/faq.ts
+index 2d404af62..0c1d4e288 100644
+--- a/src/lib/faq.ts
++++ b/src/lib/faq.ts
+@@ -18,11 +18,11 @@ export const faqs: FaqItem[] = [
+   },
+   {
+     q: "Are OEKO-TEX or GOTS certifications available?",
+-    a: "Yes. GOTS, OEKO-TEX Standard 100 Class II, China Organic and quality-system files are held by our local manufacturer in Yizhou and available for qualified buyer review within each document's listed scope. Certificate numbers are provided with your quotation and shipping documents.",
++    a: "Yes. GOTS, OEKO-TEX Standard 100 Class II, China Organic and quality-system files are held by our local manufacturer in Yizhou and available for qualified buyer review within each document's listed scope. Certificate numbers are provided with your quotation and shipping documents. The GOTS system covers the entire textile production chain (see the Global Organic Textile Standard at global-standard.org), and OEKO-TEX STANDARD 100 tests textiles for harmful substances (oeko-tex.com). We cite the standards by name and scope; certificate details are supplied in the quotation.",
+   },
+   {
+     q: "Do you supply GOTS-certified organic silk?",
+-    a: "Yes. Our organic mulberry silk is certified 100% organic across the full process, covering organic raw silk, greige yarns and greige fabrics. The license number and validity are provided with your quotation.",
++    a: "Yes. Our organic mulberry silk is certified 100% organic across the full process, covering organic raw silk, greige yarns and greige fabrics. GOTS applies one system across the whole textile chain, from raw material to finished product (global-standard.org). The license number and validity are provided with your quotation.",
+   },
+   {
+     q: "What products do you supply?",

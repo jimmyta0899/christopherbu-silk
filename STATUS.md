@@ -2219,3 +2219,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v152 — INBOX v183 samples 换后端交付（2026-12-16 16:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- 改动只 1 行：`SampleRequestForm.tsx` 端点→`silk-form.jimmyta0899.workers.dev/submit`。faq 未过线改动先存 patch 隔离（archive/faq-citations-2026-12-16/src-patch/，5587B）再还原，未混入部署。
+- 本地验证：build 0、payload 0/0、SEO preflight FAIL0/WARN0、产物 formsubmit 0、新 chunk 在。双分 `archive/samples-backend-2026-12-16/`：Lighthouse **100×4**；Claude SEO **41**（博客 rubric 套表单页错配，v183 只要求原文入档、已入档如实报）。
+- **部署**（v183 授权）：main `32e95c568` 已 push；发现远端 gh-pages 16:16 有残缺提交 `fba250359`（只改单 chunk、HTML 仍 formsubmit、live 仍旧）；用完整产物重跑 deploy-ghpages（fast-forward 非 force）→ gh-pages **`610d2ccff`**（3721 files）、IndexNow 200/200。**live 验收**：带 cb try2 formsubmit=0/silk-form=1、form action=新端点，部署生效。
+- 未 force push、未写 token、未登录/发邮件/提交测试表单、未改其他文案、未编分、未混未过线内容。
+- v182 dupioni 重写：16:40 截止已过，本轮时间被 v183 部署占满，报时间卡点、逐件不替代。
+
+---
+
