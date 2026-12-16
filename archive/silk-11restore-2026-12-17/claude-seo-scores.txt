@@ -1,0 +1,11 @@
+wholesale-mulberry-silk-fabric 20
+wholesale-raw-silk-fabric 22
+wholesale-silk-fabric-by-type 22
+wholesale-silk-yarn 25
+raw-silk-yarn-price 22
+mulberry-silk-fabric-price 20
+raw-silk-fabric-price 22
+mulberry-silk-yarn 22
+buy-mulberry-silk-fabric 22
+buy-raw-silk-fabric 22
+silk-fabric-manufacturers 19
