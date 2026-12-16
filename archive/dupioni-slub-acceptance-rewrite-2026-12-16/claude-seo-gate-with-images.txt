@@ -1,0 +1,19 @@
+{
+  "checked": [
+    {
+      "file": "archive\\dupioni-slub-acceptance-rewrite-2026-12-16\\contact-body.md",
+      "issues": [],
+      "passed": false,
+      "score": 77
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\dupioni-slub-acceptance-rewrite-2026-12-16\\contact-body.md",
+      "issues": [],
+      "passed": false,
+      "score": 77
+    }
+  ],
+  "threshold": 94
+}

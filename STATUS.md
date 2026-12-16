@@ -2241,3 +2241,14 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v155 — INBOX v185 dupioni 带真图复测交付（2026-12-16 17:2x CST，截止 17:45 前）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。补上轮图 404 缺口。
+- 稿落 ts（未跑 convert）：只替换 dupioni 一条，保留冻结标题+冻结 metaDescription（132 字符，弃 convert 的 355 超长版）；正文改美式拼写（colour/fibre/metre→color/fiber/meter）。ISO 官方标准名 `Colour fastness` 按原文保留（出处红线），preflight 1 个 BRITISH FAIL 是标准名误报、如实记。
+- 逐图核（`image-check.json`）：5 img 全有 alt、文件全在（dupioni-033/045 真图 169K/156K），GET 200、Lighthouse failed requests 0、**缺图 0 alt 缺 0**。
+- 双分原文 `archive/dupioni-slub-acceptance-rewrite-2026-12-16/`：Lighthouse 带真图（站点构建产物）**100×4**、LCP 1.4s（`lighthouse-final.json`）；Claude SEO md 源 **95 PASS**、构建回读 **77**（sections 格式失真，两口径原文都留，不挑高报）。
+- **未部署**（v185 不许）、未 force push、未写 token、未编分/引用、未篡改标准名。改动留 site working tree（只 blog-d1 ts），未 commit/push。
+
+---
+
