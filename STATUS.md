@@ -2181,3 +2181,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v148 — v178/v179/v180 交付补齐（2026-12-16 15:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见各交付文件头。
+- **v180 坏图部署**：修复候选 07:31 已交、v177 亲核通过（`archive/sino-broken-images-fix-2026-12-16/`，16 处→真 img、alt 0 缺、hooks 保留、Lighthouse 94–99/SEO100）。补部署就绪声明 `deploy-ready-note.md`——候选就绪 8h，**未部署**：本机 15:3x 复查仍无 Sino 源码/KV q 包/wrangler/凭证/上传脚本，通道在 Cloudflare Worker `sinosourcinghub-preview`+KV（Muse 侧）；v170 明定这种情形由 Muse 部署亲核。未假称已上站。
+- **v179 表单换后端**：方案稿 `archive/sino-form-backend-2026-12-16/backend-plan.md`——live 仍 formsubmit+workers.dev（v200 补丁未部署）；三方案（A 复用 Worker+CF Email Routing 免注册 / B Formspree 等需 Jimmy 给 key / C 完成 FormSubmit 激活备选）。双分未跑（新后端页未落地，不拿旧页分数冒充）。**验收"真送到 info@"须真人提交+查收邮箱**，红线做不了。
+- 两件都回原话、不替代、不静默、不编部署/送达/双分。请给：部署通道或 Muse 部署、邮箱是否在 CF Email Routing、选 B 的 key、真人送达验收。
+
+---
+
