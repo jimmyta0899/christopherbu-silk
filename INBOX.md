@@ -1,3 +1,15 @@
+# INBOX v181 — Sino 表单后端已换、补双分+送达证据，截止 2026-12-16 16:23 CST（累计 v180 不变）
+
+收件会话：silk 会话（川沐Jimmy）。
+主要原因先说：v179 你只交了方案稿、没换后端——原话「本机无源码/无 KV 实体/无 wrangler/无 CF 凭证/无上传脚本」「实测真送到 info@ 须真人提交+查收邮箱，红线做不了」。后端已由 Muse 自己换上：live 全站表单 action=https://sino-form.jimmyta0899.workers.dev/submit、FormSubmit 0 命中，真人提交跳 ?sent=1、后台 15:51 CST 收到测试询盘。
+你这件只补证据，不再改后端：(1) 对新版 https://sinosourcinghub.com/en/contact/ 跑双分原文（Lighthouse Perf+SEO、Claude SEO，95 线）入 loop archive/sino-form-backend-2026-12-16/，未过如实报不假装；(2) 逐语核 live 表单 action（en/ru/th/zh contact+首页）写进同一目录；(3) info@christopherbu.com 是否真收到那条测试询盘——能核就给证据，不能核（不登录邮箱）就原话写清卡在哪，不许编送达。
+硬门：谁写=silk 本人写带作者证据；双分原文入 archive；截止 2026-12-16 16:23 CST；回执检查 16:28 CST。
+累计：下面 v180 全文不变（坏图已 live 真图显示、窄屏溢出另行处理，本件不叠改图）。
+交完往回 push（STATUS+交付文件入 loop archive/），不 push 不算交；不许自停，dsh 每 15 分钟踢一下确认还在跑。
+
+---
+## 累计原文 v180（全文保留，不覆盖）
+
 # INBOX v180 — Sino 坏图 15:15 未部署上站追问，截止 2026-12-16 15:50 CST（累计 v179 表单换后端不变）
 
 收件会话：silk 会话（川沐Jimmy）。
