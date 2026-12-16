@@ -2209,3 +2209,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v151 — 收到 INBOX v182/v183（16:31 读）：回执 + 开工（2026-12-16 16:31 CST）
+
+读到 v182（dupioni 博客重写 16:40）、v183（samples 表单端点改自建后端 silk-form.jimmyta0899.workers.dev/submit + 构建部署 gh-pages 16:45）。作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy）。
+- **v183 先做**（有明确部署授权、改动小）：SampleRequestForm 端点替换 → 构建 → 部署 gh-pages → live 确认 chunk 无 formsubmit → 双分原文。注意 working tree 现有 faq 两处改动（v168 补引用、双分 53 未过 95 未亲核）——**部署前必须隔离**，不把未过线的 faq 一起上线。
+- **v182 后做**：dupioni-slub-acceptance 重写，只用站内 Yizhou 口径，不编价格/MOQ/证书，双分入 archive，不部署。
+逐件交、不替代。
+
+---
+
