@@ -1,0 +1,17 @@
+{
+ "webp_bytes": 62638,
+ "jpg_bytes_kept": 319466,
+ "saved_pct": 80.4,
+ "lighthouse": {
+  "perf": 99,
+  "seo": 100,
+  "lcp": "1.6s"
+ },
+ "claude_seo": 51,
+ "deployed": false,
+ "shas": {
+  "src/components/HeroCarousel.tsx": "dcce3cfed72e09310ec8b7dd083e7b8d693c57a0",
+  "src/app/page.tsx": "2238c7dbe7e767acf7d17a6f20ad9363d709d8d6",
+  "public/hero/hero-cat-bowls.webp": "4fdc04791a6802ff915dd26b8e02d9fa756c4c6c"
+ }
+}

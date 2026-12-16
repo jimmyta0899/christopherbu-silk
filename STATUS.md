@@ -2139,3 +2139,16 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v149 — pet v217 hero 压 webp 交付（2026-12-16 13:5x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy，silk 会话）。
+- 交付 `archive/pet-v217-hero-webp-2026-12-16/`：delivery.md + meta.json + lh-v217.json + claude-seo-v217.json。
+- 改动（pet source 工作树，未 commit source / 未部署）：新增 `public/hero/hero-cat-bowls.webp`（Pillow q82，1283×1711，**62638 B**，原 jpg 319466 B 保留回退，-80.4% 省 251 KiB）；`HeroCarousel.tsx:13` 与 `page.tsx:69` preload 的 jpg→webp 同时改，构建产物实测 preload href 与 img src 均 webp、jpg 引用 0。狗图/正文/SEO alt 未动。
+- blob sha：`HeroCarousel.tsx` dcce3cfed72e09310ec8b7dd083e7b8d693c57a0；`page.tsx` 2238c7dbe7e767acf7d17a6f20ad9363d709d8d6；`hero-cat-bowls.webp` 4fdc04791a6802ff915dd26b8e02d9fa756c4c6c。
+- 双分：Lighthouse Perf **99** / SEO 100（LCP 4.5s→**1.6s**，v214 Perf 78→99）；Claude SEO **51**（与 v214 基线一致，webp 不动文本/结构）。
+- **未部署**：Perf 过 94、Claude SEO 51 <94，按 v217 不部署、未 push source/main。Claude SEO 低分=博客 rubric 套商业首页结构性错配（v214 已记），v217 禁改 SEO/结构，需 Muse 裁决 rubric 才能过 94。
+- 与原 plan 差异：plan 写 webp 59728 B，本机 Pillow q82 实产 62638 B，按实测报，不用计划数冒充。
+
+---
+
