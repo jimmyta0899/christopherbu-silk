@@ -2281,3 +2281,16 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v159 — INBOX v187/v290 修复交付（2026-12-16 20:0x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘见交付文件头。19:43 认领（STATUS v158）。
+- ①表格纯文字：根因 body 里原始 HTML table 被 renderBody 转义；改成结构化 `table` 字段（4 headers/7 rows/caption），产物+live `&lt;table` 0、真 table 2/thead 2/td 44，已修。
+- ②图注标签文字：表格 caption 移入 table.caption，live `&lt;caption` 0、caption 跟在 table 后正常显示，已修（页内无 figure/figcaption）。
+- ③4 个 404 内链：**未复现**——55 唯一内链本地逐个 GET 54/54 全 200（link-check-final.txt）、外网抽测 4 条全 200、产物对应页全在；中途 000 是 curl 限流/CRLF 非 404。请 Muse 给 4 条具体 URL，不凭空改不存在的链接。
+- 双分：Lighthouse 100×4（failed requests 0）、Claude SEO md 源 95 PASS，原文入 archive。
+- 提交部署：main `ed0726bbe`、gh-pages `75570a08e`（fast-forward 非 force）、IndexNow 200/200。preflight 唯一 FAIL=ISO 标准名 Colour（保留）。
+- 未 force push、未写 token、未编 404 证据、未篡改标准名。
+
+---
+
