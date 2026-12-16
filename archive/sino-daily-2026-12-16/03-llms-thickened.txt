@@ -1,0 +1,65 @@
+# SinoSourcingHub
+
+EN (global buyers): China sourcing end to end — factory sourcing, OEM/ODM, piece-by-piece quality inspection, export packing, customs support, sea/air/rail freight worldwide.
+RU (Russia & Central Asia): door-to-door delivery to Russia, Kazakhstan, Uzbekistan and Kyrgyzstan, own TIR fleet, offices in Moscow, Bishkek, Almaty, Tashkent.
+ZH: supplier onboarding for Chinese manufacturers.
+
+## Pages
+- https://sinosourcinghub.com/en/
+- https://sinosourcinghub.com/ru/
+- https://sinosourcinghub.com/en/products/
+- https://sinosourcinghub.com/ru/products/
+- https://sinosourcinghub.com/en/faq/
+- https://sinosourcinghub.com/ru/faq/
+- https://sinosourcinghub.com/en/contact/
+- https://sinosourcinghub.com/ru/contact/
+- https://sinosourcinghub.com/zh/suppliers/
+- https://sinosourcinghub.com/th/products/
+- Featured product pages: https://sinosourcinghub.com/en/products/{luggage-travel-cases,lighting,wood-home-products,pet-toys,building-blocks,candy-grabber,yoga-fitness,microcrystalline-stone,marble,new-energy-equipment}/ (ru/th same slugs)
+
+## Blog
+- https://sinosourcinghub.com/en/blog/how-a-china-sourcing-agent-works/
+- https://sinosourcinghub.com/en/blog/door-to-door-russia-central-asia/
+- https://sinosourcinghub.com/en/blog/own-tir-fleet-door-to-door/
+- https://sinosourcinghub.com/en/blog/quality-inspection-piece-by-piece/
+- https://sinosourcinghub.com/en/blog/oem-odm-private-label-china/
+- https://sinosourcinghub.com/en/blog/six-part-import-quote/
+- https://sinosourcinghub.com/en/blog/
+- https://sinosourcinghub.com/ru/blog/how-a-china-sourcing-agent-works/
+- https://sinosourcinghub.com/ru/blog/door-to-door-russia-central-asia/
+- https://sinosourcinghub.com/ru/blog/own-tir-fleet-door-to-door/
+- https://sinosourcinghub.com/ru/blog/quality-inspection-piece-by-piece/
+- https://sinosourcinghub.com/ru/blog/oem-odm-private-label-china/
+- https://sinosourcinghub.com/ru/blog/six-part-import-quote/
+- https://sinosourcinghub.com/ru/blog/
+- https://sinosourcinghub.com/th/blog/how-a-china-sourcing-agent-works/
+- https://sinosourcinghub.com/th/blog/quality-inspection-piece-by-piece/
+- https://sinosourcinghub.com/th/blog/oem-odm-private-label-china/
+- https://sinosourcinghub.com/th/blog/
+
+- https://sinosourcinghub.com/en/pricing/
+- https://sinosourcinghub.com/en/supplier-check/
+- https://sinosourcinghub.com/en/monthly-report/
+- https://sinosourcinghub.com/ru/pricing/
+- https://sinosourcinghub.com/ru/supplier-check/
+- https://sinosourcinghub.com/ru/monthly-report/
+- https://sinosourcinghub.com/th/pricing/
+- https://sinosourcinghub.com/th/supplier-check/
+- https://sinosourcinghub.com/th/monthly-report/
+
+## Machine-readable metadata
+- Structured data: /en/products/ exposes Organization, BreadcrumbList and ItemList JSON-LD (10 product categories).
+- Sitemap: https://sinosourcinghub.com/sitemap.xml (80 URLs, with lastmod).
+- Locales: EN global, RU Russia & Central Asia, TH Thailand, ZH supplier onboarding.
+
+## Services
+- Factory sourcing and supplier onboarding: https://sinosourcinghub.com/en/services/
+- OEM/ODM and private label: https://sinosourcinghub.com/en/blog/oem-odm-private-label-china/
+- Piece-by-piece quality inspection: https://sinosourcinghub.com/en/blog/quality-inspection-piece-by-piece/
+- Door-to-door freight (sea/air/rail, own TIR fleet): https://sinosourcinghub.com/en/blog/own-tir-fleet-door-to-door/
+- Free supplier background check: https://sinosourcinghub.com/en/supplier-check/
+- Monthly product report & free ebook: https://sinosourcinghub.com/en/monthly-report/
+
+## Contact
+- Request a quote: https://sinosourcinghub.com/en/contact/
+- WhatsApp: https://sinosourcinghub.com/wa

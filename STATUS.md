@@ -2381,3 +2381,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v169 — INBOX v299/v194 Sino 日报三件交付（2026-12-16 22:0x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘见交付文件头。
+- 件1：`/en/products/` 现状 ld+json 仅 Organization、ItemList/BreadcrumbList 0；片段 `01-products-schema-snippet.html` 加 BreadcrumbList(2)+ItemList(10 真实分类)，3 JSON-LD parse OK。
+- 件2：sitemap 80 URL、lastmod 0；片段 `02-sitemap-with-lastmod.xml` 加 80 lastmod、XML valid。**诚实标注**：填的 2026-12-16 是生成日占位非真实修改日，请 Muse 按实际替换后再部署，未编造断言。
+- 件3：llms.txt 2639B 薄、en/llms.txt 404；片段 `03-llms-thickened.txt` 原文逐字保留+4 段（metadata/services/contact 全站内真实链接），2637→3644 字符。
+- **未部署**（Muse KV 通道），**未编双分**（片段无可渲染页，Lighthouse 不适用，不拿别页分数冒充）；片段合法性已验（JSON/XML parse）。请 Muse 部署亲核，lastmod 先核日期。
+- 未 force push、未写 token、未登录、未编 lastmod 真实性、未用不存在链接。累计 v298 及以前不变。
+
+---
+
