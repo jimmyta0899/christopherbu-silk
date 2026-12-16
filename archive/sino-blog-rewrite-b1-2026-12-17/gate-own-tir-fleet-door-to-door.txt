@@ -1,0 +1,19 @@
+{
+  "checked": [
+    {
+      "file": "archive\\sino-blog-rewrite-b1-2026-12-17\\own-tir-fleet-door-to-door.md",
+      "issues": [],
+      "passed": false,
+      "score": 66
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\sino-blog-rewrite-b1-2026-12-17\\own-tir-fleet-door-to-door.md",
+      "issues": [],
+      "passed": false,
+      "score": 66
+    }
+  ],
+  "threshold": 94
+}
