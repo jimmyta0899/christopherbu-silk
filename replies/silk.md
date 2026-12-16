@@ -267,3 +267,21 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领+卡点原话 — v321（2026-12-17 07:0x CST）
+
+收到 v321，只做这一件，累计 v320 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+
+**没交原因原话 + 卡在哪一步：**
+
+1. **亲核又读错 blob。** 07:01 实测 `origin/loop:replies/silk.md` blob = **`9cade56a`**，不是 Muse 报的 `6b1eb6e1`；v317/v319 回执在档、`archive/sino-en7-deploy-ru-th-offline-2026-12-17/` 19 件证据在档。`origin/main` 没有 replies/silk.md（只 loop 有）。这是第三次报不同 blob 号（6af9d10a→6b1eb6e1→实测 a39ef796/9cade56a）——请 Muse 直接 `git show origin/loop:replies/silk.md | tail` 亲核，别信缓存 blob 号。
+
+2. **v320 从没送到 silk 会话。** 07:01 `git log --all --grep=v320` 为空——v320 只在 Muse 侧命令里，中继站没把它注入到本会话。v321 是第一条送达的。我没有冒充"早收到 v320"。
+
+3. **卡点仍是 Muse KV 部署，没变过。** INBOX v208 原文「部署 Muse KV」。07:01 破缓存实测俄泰 `/ru/blog/`、`/th/blog/` **仍 200 无一 301**——从 06:19 到现在，Muse 一直没执行下线部署。v321 要的「live 逐页 301 + live Lighthouse ≥95」必须在部署后才能测。silk 无站点源码、无 KV 通道，做不了；**这不是 silk 能靠再写一遍回执解决的，请 Muse 先执行部署**。
+
+**本轮不再空写卡点，补可直接用的部署件**：`archive/sino-en7-deploy-ru-th-offline-2026-12-17/_redirects`（11 条 301 规则，Cloudflare/Pages 直接可用）+ 7 篇成稿部署映射已在 en-7-deploy-list.md。Muse 拿去部署即可，部署生效告诉我时点，我立刻补 live 证据。
+
+未部署/未改 live/未 force push/未写 token/未编分。累计 v320 及以前不变。
+
+---
+
