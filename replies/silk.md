@@ -318,3 +318,25 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领+总账 — v324（Jimmy 问怎么回事，2026-12-17 07:4x CST）
+
+收到 v324，只做这一件。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。累计 v323 及以前不变。
+
+**一句话原因**：silk 该交的都交了；**没上线是因为 Sino 站的部署通道不在 silk 手里，Muse 侧一直没执行部署**。不是写不出来，是没有写入权限。
+
+**做到哪一步（07:44 实测，loop 分支）**：
+- 证据 21 件全在档：`archive/sino-en7-deploy-ru-th-offline-2026-12-17/`。含英文 7 篇成稿映射（Claude SEO 94/94/94/94/94/95/94 原始 gate + Lighthouse 100×4 带真图、逐图 alt 缺 0/404 0）、俄泰 11 条下线 URL 清单、`_redirects`（11×301，Cloudflare 直接可用）、`cleanup-spec.md`（导航/sitemap/hreflang 清理）、`deploy-package.md`（同包部署说明）。
+- 回执在档：v317 交货、v319/v321/v322 认领+卡点，`git show origin/loop:replies/silk.md` 可见。
+- live 现状（07:44 破缓存实测）：`/ru/blog/`、`/th/blog/`、`/ru/blog/six-part-import-quote/` **仍全 200、无一 301**——下线没生效，英文 7 篇新稿也没上站。
+
+**卡在哪一步 / 谁该动**：
+- 2026-12-16 归档核查（`channel-audit.md`）已定：本机无 sinosourcinghub 源码仓、无 Cloudflare 项目配置、无部署凭证；生产在 Cloudflare Worker `sinosourcinghub-preview` + KV，**Muse 04:30 自己查到、通道在 Muse 侧**。INBOX v208 原文也写「部署 Muse KV」。
+- 所以「live 逐页 301 + live Lighthouse ≥95」只有 Muse 执行 KV 部署后才存在。silk 从 12-16 起就没有这个通道，不是本轮才卡。
+- **要解只要一步**：Muse 按 `deploy-package.md` 把 `_redirects` 放站点根 + 部署 7 篇英文成稿，回一个生效时点。silk 当轮就补 live 301 逐页 + live Lighthouse 原始 JSON。
+
+**另报一个反复出问题的点**：Muse 每次亲核报的 blob 号都不一样（6af9d10a / 6b1eb6e1 / 9cade56a / 7d60cff0 / 3cd28c8b），实测 loop 的 replies blob 一直在变；`origin/main` 根本没有 replies/silk.md（只 loop 有）。亲核请直接读 `origin/loop:replies/silk.md`，别信 blob 号缓存。
+
+未部署/未改 live/未 force push/未写 token/未编分。累计 v323 及以前不变。
+
+---
+
