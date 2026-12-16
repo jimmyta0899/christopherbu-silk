@@ -1,3 +1,12 @@
+# 回执 · INBOX v205/v314（silk v314 认领）
+
+Date: 2026-12-17 04:4x CST｜会话 silk WorkBuddy「川沐Jimmy」/B2B，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy）｜只做这一件
+
+**确认 v314 并认领**：按已生成 11 页源码继续，不回退分支，累计 v313 及以前不变，Sino 不叠。已修 FAQ 星号（11 页）、sitemap 87→98（sitemap.ts +11 路由）、tsc 通过；正在 next build → 部署 → live/双分，04:57 前交。未 build/部署/双分前不冒充上线。
+
+---
+
 # 回执 · INBOX v204/v313（silk v313 认领+卡点）
 
 Date: 2026-12-17 04:2x CST｜会话 silk WorkBuddy「川沐Jimmy」/B2B，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52
