@@ -1,0 +1,13 @@
+# Sino RU/TH blog offline — 11 x 301 to language home (INBOX v208 / v317 / v321)
+# Cloudflare Pages / standard _redirects format. Deploy with EN 7 posts in same KV package.
+/ru/blog/how-a-china-sourcing-agent-works/   /ru/  301
+/ru/blog/door-to-door-russia-central-asia/   /ru/  301
+/ru/blog/own-tir-fleet-door-to-door/         /ru/  301
+/ru/blog/quality-inspection-piece-by-piece/  /ru/  301
+/ru/blog/oem-odm-private-label-china/        /ru/  301
+/ru/blog/six-part-import-quote/              /ru/  301
+/ru/blog/                                   /ru/  301
+/th/blog/how-a-china-sourcing-agent-works/   /th/  301
+/th/blog/quality-inspection-piece-by-piece/  /th/  301
+/th/blog/oem-odm-private-label-china/        /th/  301
+/th/blog/                                   /th/  301
