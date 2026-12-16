@@ -2231,3 +2231,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v153 — INBOX v182 dupioni 重写时间卡点原话（2026-12-16 16:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- 交付 `archive/dupioni-slub-acceptance-rewrite-2026-12-16/blocker.md`（时间卡点原话，非「在做」）：16:31 读到 v182，同窗 v183 有明确部署授权且 gh-pages 残缺提交需即时修，先做 v183（已交 STATUS v152）做完已过 16:40。
+- 亲核源文：`blog-d1-2026-11-15.ts` 标题 `Slubs Are Not Defects: Agreeing a Standard`、body 1006 字符；archive 无 silk 作者证据页（v182 属实）。红线：该 ts 禁止跑 convert 脚本，直接改 ts。
+- 未重写/未编引用/未编双分/未部署。请给顺延 30min 干净窗口只做 v182，或 Muse 裁决闸0必要性。逐件报卡点、不替代。
+
+---
+
