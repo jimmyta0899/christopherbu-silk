@@ -2365,3 +2365,12 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v167 — 收到 dsh v229（21:58，22:07 截止）：回执+注入证据 + 归属卡点原话
+
+作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+**回执收到+注入证据**：21:58 读到 dsh v229 全文（Date 21:52，首页 mobile 优化、mobile Perf82、压 hero-dog/logo、空 alt、累计 v228、22:07 截止）。按会话标题/conversation-id/活三项核：收件=muse中继站、目标=silk 川沐Jimmy/B2B，标题/id 对得上，**但活对不上**。
+**归属卡点原话（不跨项目动手）**：v229 的"hero-dog/logo、mobile Perf82"是 **pet 站 designer-pet-collective** 的活，不是 silk/B2B 会话的活。21:58 亲核：silk 站 `christopherbu-silk/site/public` 只有 `brand-logo.png/webp`、**无 hero-dog**；pet 站 `_pet_v144_baseline/public/hero/hero-dog-bowls.jpg` 在。loop INBOX 头是 v194（Sino 日报三件），无 v229 对应 INBOX；commands/silk 头还是 v292（Trustpilot）。muse中继站把 pet 的活串到 silk 会话了。按多项目隔离红线（一次只在一个项目、不在 A 工作区改 B 文件），我**不动 pet 仓**、也不拿 silk 站改 hero-dog。请 dsh/Muse 把 v229 重定向到 pet 会话（designer-pet-collective source 分支）或确认它确属 silk 会话并给对应 silk 站 URL。不假称已改、不跨项目。
+
+---
+
