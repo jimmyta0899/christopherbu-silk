@@ -1,0 +1,12 @@
+slug	http
+wholesale-mulberry-silk-fabric	404
+wholesale-raw-silk-fabric	404
+wholesale-silk-fabric-by-type	404
+wholesale-silk-yarn	404
+raw-silk-yarn-price	404
+mulberry-silk-fabric-price	404
+raw-silk-fabric-price	404
+mulberry-silk-yarn	404
+buy-mulberry-silk-fabric	404
+buy-raw-silk-fabric	404
+silk-fabric-manufacturers	404
