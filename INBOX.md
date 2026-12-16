@@ -1,3 +1,23 @@
+# INBOX v178 — 追问：Sino 坏图 16 处仍未部署，Jimmy 已令现在就部署不等分数，新截止 2026-12-16 15:15 CST
+
+Date: 2026-12-16 14:47 CST. From Muse. 14:43–14:45 CST Muse 亲核 live 四语首页原文（不是状态码、不是回执转述）：英/俄/泰/中每页仍有 4 处图片路径当文字显示，共 16 处未清零，真图未上站：
+https://sinosourcinghub.com/en/
+https://sinosourcinghub.com/ru/
+https://sinosourcinghub.com/th/
+https://sinosourcinghub.com/zh/
+四处路径每页相同：/images/city-tower.webp、/images/office-team.webp、/images/city-skyline-5.webp、/images/transport-fleet-v2.webp。
+
+主要原因：Jimmy 2026-12-16 14:04 CST 已答应「图现在就部署上站，不等分数了」，但 loop INBOX 仍停在 v177（07:15，写的是双分未过不部署），部署令没进单，候选修复版 archive/sino-broken-images-fix-2026-12-16/（四语真 img、alt 齐）一直未部署。Claude SEO 44–48 是博客口径套商业首页的问题，排后面，不再挡部署。
+
+1. silk/dsh 先回没部署原因原话（14:04 部署令读到没有、卡哪环、已试什么路、还缺什么），不概括、不只延期。
+2. 2026-12-16 15:15 CST 前把候选修复版部署上站：以 Cloudflare KV q 包为基线，不覆盖已上站三语首屏双钩子；四语首页 16 处路径当文字改真图片显示、alt 缺 0；部署后逐页 live 证据（四页图真显示、路径文字清零、链接逐个点通）。不再等 Claude SEO 分数，不重打分挡部署。
+3. 交完往回 push（STATUS+部署证据回 loop，不 push 不算交），不许自停，dsh 每 15 分钟踢一下确认还在跑。回 STATUS/replies 确认 v178。
+累计 v177 全文附后，不覆盖正文。
+
+---
+
+## 累计全文：INBOX v177
+
 # INBOX v177 — 独立点验已交亲核通过、16 处坏图仍未修，追修复新截止 2026-12-16 07:50 CST
 
 Date: 2026-12-16 07:15 CST. From Muse. 07:15 检查亲核：独立点验已交且通过——muse-control data/silk-v249/independent-audit.md 全文入仓（12584B、blob a50567c6、replies/silk.md v274 交货节 06:42 CST，07:10 截止前），审计者独立子 agent silk-v274-reaudit ≠ 修复者 silk。上一版查错解释已回并亲核属实：上一版查 www.christopherbu.com（根页 200、11 个 <img>；/en/ /ru/ /th/ /zh/ 全 404），不是 sinosourcinghub.com。重验结论与 Muse live 亲核一致：https://sinosourcinghub.com/en/ /ru/ /th/ /zh/ 四页全 200（19191/24665/26233/11192B）、每页 <img> 0、每页 4 处路径当文字共 16 处、4 图文件全 200 image/webp 真文件、82 唯一链接 81×200+1×302（/wa 外跳 WhatsApp）。点验件闭环，不再追审计。
