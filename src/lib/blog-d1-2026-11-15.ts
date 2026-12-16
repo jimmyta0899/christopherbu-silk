@@ -111,11 +111,11 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "heading": "Where an accepted slub becomes a claim",
-        "body": "A slub accepted on the flat can still fail in the seam. Threads Magazine reports that double-cocoon silk is weaker than regular silk because of the irregularity of the yarn[11], and seam slippage is one place a workroom meets that weakness. Approve a sewn seam sample with the flat sample, and decide who carries the cost of a resewn panel. The range the cloth is judged against is written down in [where the slub sets the tolerance](/blog/dupioni-silk-fabric-wholesale/).",
+        "body": "A slub accepted on the flat can still fail in the seam. Threads Magazine reports that double-cocoon silk is weaker than regular silk because of the irregularity of the yarn[11], and seam slippage is one place a workroom meets that weakness. Approve a sewn seam sample with the flat sample, and decide who carries the cost of a resewn panel.",
         "image": {
           "src": "/fabric-library/dupioni/dupioni-045.jpg",
-          "alt": "Folded length of silver gray dupioni silk showing slubs along the folds",
-          "caption": "<b>Subject:</b> Dupioni Silk, a folded length showing body and fold retention. <b>Source:</b> mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-045.jpg. <b>Attributes:</b> woven silk, silver gray tone, slubs along the folds, firm fold line; momme and width not stated. <b>Date:</b> undated stock photograph, mill archive collection, no specific year recorded."
+          "alt": "Folded length of silver grey dupioni silk showing slubs along the folds",
+          "caption": "<b>Subject:</b> Dupioni Silk, a folded length showing body and fold retention. <b>Source:</b> mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-045.jpg. <b>Attributes:</b> woven silk, silver grey tone, slubs along the folds, firm fold line; momme and width not stated. <b>Date:</b> undated stock photograph, mill archive collection, no specific year recorded."
         }
       },
       {
@@ -203,7 +203,7 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "publisher": "ISO",
-        "title": "ISO 3801:1977, Woven fabrics, mass per",
+        "title": "ISO 3801:1977, Woven fabrics, mass per unit length and mass per unit area",
         "year": "1977",
         "url": "https://www.iso.org/standard/9335.html"
       },
@@ -221,7 +221,7 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "publisher": "ASTM International",
-        "title": "D3776/D3776M-20, Standard Test Methods",
+        "title": "D3776/D3776M-20, Standard Test Methods for Mass Per Unit Area (Weight) of Fabric",
         "year": "2020",
         "url": "https://www.astm.org/d3776_d3776m-20.html"
       },
@@ -233,13 +233,13 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "publisher": "ISO",
-        "title": "ISO 5077:2007, Determination of",
+        "title": "ISO 5077:2007, Determination of dimensional change in washing and drying",
         "year": "2007",
         "url": "https://www.iso.org/standard/41877.html"
       },
       {
         "publisher": "ISO",
-        "title": "ISO 105-C06:2010, Color fastness to",
+        "title": "ISO 105-C06:2010, Colour fastness to domestic and commercial laundering",
         "year": "2010",
         "url": "https://www.iso.org/standard/51276.html"
       },
