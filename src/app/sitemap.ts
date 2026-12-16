@@ -41,6 +41,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/yizhou-raw-silk", priority: 0.8, freq: "monthly" },
     { path: "/silk-momme-guide", priority: 0.8, freq: "monthly" },
     { path: "/silk-fabric-price-guide", priority: 0.7, freq: "monthly" },
+    // 承接页 11 页恢复（v313/v314）：按 archive 原文恢复，sitemap 87 -> 98
+    { path: "/wholesale-mulberry-silk-fabric", priority: 0.7, freq: "monthly" },
+    { path: "/wholesale-raw-silk-fabric", priority: 0.7, freq: "monthly" },
+    { path: "/wholesale-silk-fabric-by-type", priority: 0.7, freq: "monthly" },
+    { path: "/wholesale-silk-yarn", priority: 0.7, freq: "monthly" },
+    { path: "/raw-silk-yarn-price", priority: 0.7, freq: "monthly" },
+    { path: "/mulberry-silk-fabric-price", priority: 0.7, freq: "monthly" },
+    { path: "/raw-silk-fabric-price", priority: 0.7, freq: "monthly" },
+    { path: "/mulberry-silk-yarn", priority: 0.7, freq: "monthly" },
+    { path: "/buy-mulberry-silk-fabric", priority: 0.7, freq: "monthly" },
+    { path: "/buy-raw-silk-fabric", priority: 0.7, freq: "monthly" },
+    { path: "/silk-fabric-manufacturers", priority: 0.7, freq: "monthly" },
     { path: "/raw-silk-specs", priority: 0.9, freq: "monthly" },
     // 专题 hub：audit 意图的落地入口，聚合合规与规格页并回指清单长文。
     { path: "/silk-mill-audit", priority: 0.8, freq: "monthly" },

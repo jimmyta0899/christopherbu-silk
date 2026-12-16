@@ -293,7 +293,7 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "publisher": "ISO",
-        "title": "ISO 105-C06:2010, Colour fastness to domestic and commercial laundering",
+        "title": "ISO 105-C06:2010, color fastness to domestic and commercial laundering",
         "year": "2010",
         "url": "https://www.iso.org/standard/51276.html"
       },
