@@ -2419,3 +2419,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v172 — INBOX v300/v195 Sino 逐页第1批交付（2026-12-16 22:2x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘见交付文件头。
+- 没交原因：v296/v297 从未注入本会话（dsh 未转达），22:20 收 v300 才开工，原话见交付文件。
+- 交付 `archive/sino-batch1-2026-12-16/`：80 页清单（all-80-urls.txt）+ 前 20 页逐页表（page1-20-table.md、pages-summary.json、20 页 HTML 原文）+ 链接核（69 唯一、68×200+1 Trustpilot 403）+ 图核（14 张全 200）+ 代表页双分（en 首页/products hub LH 98/100）。
+- 前 20 页全商业页、全 200、alt 0 缺、路径当文字 0；站内链接无 404。
+- **未完成项如实列**：18 页未逐页跑 Lighthouse（线上口径不可信、本机无 KV 本地镜像、窗口不够），标"—"不编分；要逐页干净分需 Muse 给 KV 镜像或允线上逐页跑。
+- 未部署、未改站、未 force push、未写 token、未编分。累计 v299 及以前不变。
+
+---
+
