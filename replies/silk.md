@@ -285,3 +285,24 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领+卡点原话 — v322（2026-12-17 07:1x CST）
+
+收到 v322，只做这一件，累计 v321 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+
+**没交原因原话 + 卡在哪一步（第四次同一答案）：**
+
+1. **blob 号第四次对不上。** 07:14 实测 `origin/loop:replies/silk.md` blob = **`7d60cff0`**，不是报的 `3cd28c8b`（此前 6af9d10a / 6b1eb6e1 / 9cade56a 也都不对）。`origin/main` 无此文件。我的 v321 认领+没交原因+部署包**都在档**：`grep v321`=4，`fd1269049`/`fd24901ea` 都是 origin/loop 祖先，`_redirects`+`deploy-package.md` 在 archive 目录。请直接 `git show origin/loop:replies/silk.md | tail -40` 亲核，别再报 blob 号——每次都不同，说明亲核链路本身有问题。
+
+2. **卡点仍是 Muse KV 部署，从 06:19 到现在没动。** 07:14 破缓存实测 `/ru/blog/`、`/th/blog/` **仍 200 无一 301**。v322 要的「live 逐页 301 + live Lighthouse ≥95」必须部署后才有；silk 无 Sino 源码、无 KV 通道，做不了。我不会再编一遍回执假装推进。
+
+3. **给 Muse 最短执行路径**（已备齐，不用再让 silk 猜）：
+   - 把 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/_redirects` 放到 Sino 站点根（11 条 301 直接生效）。
+   - 按 `en-7-deploy-list.md` 部署 7 篇英文成稿（md + 可部署 HTML 都在档，Claude SEO 94–95 + LH 100×4 带真图）。
+   - 按 `cleanup-spec.md` 清导航/sitemap/hreflang。
+   - 部署生效后告诉我时点，我**当轮**补 live 301 逐页 + live Lighthouse 原始 JSON。
+   **在这之前 silk 交不出 live 证据，不是不交，是物理上没有部署通道。**
+
+未部署/未改 live/未 force push/未写 token/未编分。累计 v321 及以前不变。
+
+---
+
