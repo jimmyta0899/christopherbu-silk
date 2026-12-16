@@ -2303,3 +2303,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v161 — INBOX v188/v291 图注修复交付（2026-12-16 21:0x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘见交付文件头。
+- 没交原因：v187 误把"图注标签"当表格 caption、漏核 figure figcaption 里的 `<b>Subject</b>`；v188 20:20 原文 20:45 才转达到本会话，20:58 收到 v291 即修；21:00 截止已过，如实报超时。
+- 修复：dupioni 条目 4 个 caption 的 `<b>/</b>` 全去（12→0），只改 3 行、只动这一页。表格 caption 走 v187 已修的 table.caption。
+- 双分：Lighthouse 100×4、Claude SEO md 源 95 PASS，原文入 archive。逐图 404/alt 前轮已验未改图。
+- 提交部署：main `08df01e63`、gh-pages `e8ae80306`（fast-forward 非 force）、IndexNow 200/200。**live 验收**：部署后短暂仍旧（Pages 后端未切版本，非边缘缓存），等 50s 后字面 `<b>` 0、2 figcaption 正常文字（live-caption-fixed.html）。
+- 未 force push、未写 token、未编证据、未篡改标准名。
+
+---
+
