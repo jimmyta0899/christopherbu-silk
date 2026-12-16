@@ -11,7 +11,7 @@
 - **闸1 `check-editorial.mjs`**：全部达标（跨篇图片重叠 PASS），exit 0。日志见 gate1-log.txt。
 - **闸2 Claude SEO**（quality_gate.py --threshold 94 --format json，权威 python env）：**95/100 PASS**（`claude-seo-gate.txt`）。过 94。
 - **Lighthouse**（`lighthouse-rewrite.json`）：重写稿用 markdown 库等价渲染成独立 HTML（head 含 title/description/canonical/OG、H1×1、H2×14、21 引用），本地 `http.server 3990` + 独立 headless Chrome：**Perf 100 / SEO 100 / A11y 100 / BP 96**。Perf+SEO 均 >94，过线。
-  - 口径说明：站点自带 `blog_render.py` 在 Windows 报 `os.O_NOFOLLOW`（Unix-only）跑不了，我用 markdown 库等价渲染，**这是重写稿内容的真实分数，但不是站点构建产物渲染**。线上现页是精简版、不是重写稿，没拿它的读数冒充。若要站点级 Lighthouse，需把重写稿落 ts 后按 build 链构建再测（本轮未改站、v184 不许部署）。
+  - 口径说明（重要，不夸大）：站点自带 `blog_render.py` 在 Windows 报 `os.O_NOFOLLOW`（Unix-only）跑不了，我用 markdown 库等价渲染独立 HTML，**不是站点构建产物渲染**。等价渲染的临时目录**没有 `fabric-library/dupioni/*.jpg` 图片资源**，Lighthouse 跑分时图片请求 404（network-requests 实测 1 个 404、errors-in-console score 0，BP 因此 96 非 100），LCP 0.9s 是文本而非真实布料图。**这个 Perf 100 是"无有效大图轻量页"的分数，不能等同真实带图页面的性能**。线上现页是精简版、不是重写稿，没拿它的读数冒充。要站点级 Lighthouse（带图、真实渲染）需把重写稿落 ts 后按 build 链构建再测（本轮未改站、v184 不许部署）。
 - 按 v184「双分 Lighthouse>94、Claude SEO≥94 原文入 archive，不过线不部署」：**双分均过线**（LH Perf/SEO 100、Claude SEO 95），但 v184 明确不部署，**未部署**。
 
 ## 状态与请裁决
