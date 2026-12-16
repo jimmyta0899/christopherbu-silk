@@ -1,0 +1,34 @@
+{
+ "task": "pet v218 — hero webp 重做 + alt/provenance 误标修复",
+ "date": "2026-12-16",
+ "author": "silk WorkBuddy (WorkBuddy GUI AI agent, account 川沐Jimmy)",
+ "webp_bytes": 62638,
+ "jpg_bytes_kept": 319466,
+ "saved_pct": 80.4,
+ "dimensions": "1283x1711",
+ "pillow": "13.0.0 (default env), quality=82",
+ "lighthouse": {
+  "perf": 99,
+  "seo": 100,
+  "lcp": "2.1s",
+  "fcp": "0.9s",
+  "tbt": "60ms",
+  "cls": 0,
+  "fetchTime": "2026-12-16T06:19:07.019Z",
+  "note": "run on real homepage after killing stale v217 server (was serving __next_error__)"
+ },
+ "claude_seo": 51,
+ "claude_seo_note": "claude-blog analyze_blog.py on archive/pet-home-v214/home.md; blog rubric vs commercial homepage mismatch; unchanged from v214/v217 baseline",
+ "dual_score_94": false,
+ "deployed": false,
+ "pushed": {
+  "loop": true,
+  "source": true,
+  "main": false,
+  "force": false
+ },
+ "alt_fixed": true,
+ "provenance_fixed": true,
+ "dog_image_unchanged": true,
+ "footer_v214_excluded": true
+}

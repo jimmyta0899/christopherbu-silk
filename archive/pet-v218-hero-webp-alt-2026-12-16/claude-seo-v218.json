@@ -1,0 +1,385 @@
+{
+  "file": "archive\\pet-home-v214\\home.md",
+  "format": ".md",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "title": "Feed Well, Dress Well \u2014 Designer Pet Goods | THE COMPLEXION",
+    "description": "Designer pet goods: magnetic slow-feeder bowls and fashion from RowRowland and MMCHOKK.",
+    "date": "2026-12-16",
+    "author": "silk WorkBuddy (WorkBuddy GUI AI agent, \u5ddd\u6c90Jimmy)"
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "Feed well. Dress well. Look like you.",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Four bowls. One base.",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Magnetic Wind Erosion Bowl",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Magnetic Boulder Bowl",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Magnetic Volcano Bowl",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Magnetic Lake Bowl",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Magnetic Squares",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "European Crystal Collar",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Cinque Terre Harness",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Magnetic Lake Bowl",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Matching Dog Tee",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "One pet. A whole lifestyle, finally in one place.",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Crystal & Coast",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Perfectly Paired",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Better together.",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Notes from the editors",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "How to Slow Down a Dog That Eats Too Fast",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "How to Measure Your Dog for Clothes",
+        "is_question": false
+      },
+      {
+        "level": 3,
+        "text": "Matching Dog and Owner Outfits, Without Looking Silly",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Loved in real homes.",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "First to know. Never loud.",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 9,
+    "h3_count": 11,
+    "h2_question_count": 0,
+    "h2_question_ratio": 0.0,
+    "hierarchy_clean": true,
+    "total": 21
+  },
+  "paragraphs": {
+    "total_paragraphs": 29,
+    "avg_word_count": 13.5,
+    "over_150_words": 0,
+    "over_200_words": 0,
+    "over_100_words": 0,
+    "in_ideal_range": 0,
+    "in_40_55_range": 0,
+    "in_range_ratio": 0.0,
+    "max_word_count": 34,
+    "total_word_count": 391
+  },
+  "images": {
+    "count": 0,
+    "with_alt_text": 0,
+    "without_alt_text": 0,
+    "modern_format_count": 0,
+    "formats": [],
+    "sources": {}
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 0,
+    "chart_count": 0
+  },
+  "citations": {
+    "total_statistics": 0,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 0,
+    "inline_citations": 2,
+    "paren_citations": 0,
+    "unique_sources": 2,
+    "tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 2
+    }
+  },
+  "faq": {
+    "has_faq_section": false,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": true,
+    "has_last_updated": false,
+    "date": "2026-12-16",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 0,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 77.1,
+    "flesch_reading_ease": 77.1,
+    "flesch_kincaid_grade": 5.2,
+    "gunning_fog": 7.1,
+    "reading_time_minutes": 0.6,
+    "avg_sentence_length": 7.7,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 43,
+    "avg_length": 11.3,
+    "max_length": 33,
+    "burstiness": 0.61,
+    "std_dev": 7.0,
+    "very_long_count": 0,
+    "over_20_count": 5,
+    "over_20_pct": 11.6,
+    "over_25_count": 3
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.55,
+    "burstiness": 0.61,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 0,
+    "total_sentences": 43,
+    "passive_pct": 0.0
+  },
+  "transition_words": {
+    "transition_count": 0,
+    "total_sentences": 43,
+    "transition_pct": 0.0
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [],
+    "schema_count": 0,
+    "has_blogposting": false,
+    "has_faqpage": false,
+    "has_person": false,
+    "has_organization": false,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 1,
+    "external_count": 2,
+    "total_links": 3,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 2
+    }
+  },
+  "originality": {
+    "markers": [],
+    "marker_count": 0,
+    "first_person_count": 0,
+    "evidence_marker_count": 0,
+    "methodology_count": 0,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 0,
+    "example_count": 0
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 1,
+    "self_contained_sections": 1,
+    "evidence_backed_sections": 1,
+    "section_count": 9,
+    "qa_pairs": 0,
+    "entity_definitions": 0,
+    "has_tldr": false,
+    "table_count": 0,
+    "list_count": 0,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 0
+  },
+  "social_meta": {
+    "og_tags_found": 0,
+    "has_social_image": false,
+    "social_fields_in_frontmatter": []
+  },
+  "structured_data": {
+    "table_count": 0,
+    "table_rows": 0,
+    "unordered_list_items": 0,
+    "ordered_list_items": 0,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 51,
+    "rating": "Rewrite",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 15,
+      "seo_optimization": 19,
+      "eeat_signals": 7,
+      "technical_elements": 4,
+      "ai_citation_readiness": 6
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 15,
+        "max": 30,
+        "breakdown": {
+          "depth": 5,
+          "readability": 3,
+          "originality": 0,
+          "structure": 4,
+          "engagement": 0,
+          "grammar_antipattern": 3
+        }
+      },
+      "seo_optimization": {
+        "score": 19,
+        "max": 25,
+        "breakdown": {
+          "title": 4,
+          "headings": 4,
+          "keyword_placement": 4,
+          "internal_linking": 2,
+          "meta_description": 3,
+          "external_linking": 1,
+          "url_structure": 1
+        }
+      },
+      "eeat_signals": {
+        "score": 7,
+        "max": 15,
+        "breakdown": {
+          "author": 4,
+          "citations": 1,
+          "trust": 0,
+          "experience": 2
+        }
+      },
+      "technical_elements": {
+        "score": 4,
+        "max": 15,
+        "breakdown": {
+          "schema": 0,
+          "images": 1,
+          "structured_data": 0,
+          "page_speed": 1,
+          "mobile": 2,
+          "social_meta": 0
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 6,
+        "max": 15,
+        "breakdown": {
+          "citability": 2,
+          "purpose_fit": 2,
+          "entity_clarity": 0,
+          "extraction": 0,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "No differentiated evidence or analysis found - add original data, a sourced synthesis, a case example, or a clearly labeled unique insight"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "No JSON-LD schema markup detected - add BlogPosting schema"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "Reader utility is limited - add a relevant example, summary, table, or decision aid when useful"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "low",
+        "issue": "No entity definitions found - use **term** is/are patterns"
+      }
+    ],
+    "content_type": "default"
+  }
+}

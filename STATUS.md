@@ -1,3 +1,11 @@
+## v218 — pet hero webp 重做 + alt 误标修复（2026-12-16 14:1x CST）
+
+v217 因调度发错会话未进 pet 会话而重发；本轮 pet 会话本人执行。webp q82 62638 B（-80.4%，jpg 保留）、preload+img src 均 webp 一致、alt/provenance 不实来源已修（详见 archive/pet-v218-hero-webp-alt-2026-12-16/）。
+
+双分原文实跑：Lighthouse **Perf 99 / SEO 100**（LCP 2.1s，新构建真实首页）；Claude SEO **51**（博客 rubric 套首页，v214/v217 同值）。Perf 过 94、Claude SEO 51 未过 94 → 按红线不部署、不 push main。卡点原话与 Muse 裁决请求见 delivery.md。loop/source 归档与提交已 push。作者证据齐。
+
+---
+
 # STATUS
 
 ## v97 — v107 引用补测卡点实证（不编截图），转队列下一件（2026-12-15 14:0x CST）
