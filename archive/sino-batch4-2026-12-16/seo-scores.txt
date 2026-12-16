@@ -1,0 +1,11 @@
+61 40 False
+62 41 False
+63 41 False
+64 40 False
+65 41 False
+66 41 False
+67 40 False
+68 38 False
+69 44 False
+70 39 False
+71 42 False
