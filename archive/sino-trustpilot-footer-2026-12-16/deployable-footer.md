@@ -14,10 +14,9 @@
 
 - EN: `<br><a href="https://www.trustpilot.com/review/sinosourcinghub.com" target="_blank" rel="noopener noreferrer">Review us on Trustpilot</a>`
 - RU: `<br><a href="https://www.trustpilot.com/review/sinosourcinghub.com" target="_blank" rel="noopener noreferrer">Оцените нас на Trustpilot</a>`
-- TH: `<br><a href="https://www.trustpilot.com/review/sinosourcinghub.com" target="_blank" rel="noopener noreferrer">レビューを書く / รีวิวเราบน Trustpilot</a>`  ← 泰语应为 `รีวิวเราบน Trustpilot`（见下修正）
+- TH: `<br><a href="https://www.trustpilot.com/review/sinosourcinghub.com" target="_blank" rel="noopener noreferrer">รีวิวเราบน Trustpilot</a>`
 
-**泰语修正（美式/准确用词）**：TH 行用 `รีวิวเราบน Trustpilot`。
-**EN/RU/TH 三语统一 URL**：`https://www.trustpilot.com/review/sinosourcinghub.com`。
+**EN/RU/TH 三语统一 URL**：`https://www.trustpilot.com/review/sinosourcinghub.com`（403 未独立验证，见下）。
 
 ## URL 未独立验证（出处诚实）
 - `curl https://www.trustpilot.com/review/sinosourcinghub.com` 从本机返回 **403**（反爬），对照 christopherbu.com 也 403——**无法独立确认该 review 页真实存在**。请 Muse/Jimmy 确认 sinosourcinghub.com 的 Trustpilot review 页 URL 确实是这个；若不是，给正确 URL 我替换。不编造对他人页面的存在断言。
