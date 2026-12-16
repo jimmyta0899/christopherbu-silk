@@ -2355,3 +2355,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v166 — dsh v228 鼠尾草绿预览交付（2026-12-16 21:52 CST，21:53 前）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘见交付文件头。回执收到+注入证据见 STATUS v165。
+- 首页 page.tsx hero 后加 sage green 细线（3px #9CAF88，纯色非图片），只加 2 行；build exit 0、产物确认 #9CAF88。
+- 截图 `archive/sage-hairline-preview-2026-12-16/homepage-sage-hairline.png`（936KB，21:52:48，21:53 前），本地 3984 + headless Chrome 1280×1600 全页，视觉确认细线在 hero 与白色区过渡处。
+- **未部署**（v228 要求）：未 commit main、未部署 gh-pages，改动留 site working tree（只 page.tsx 2 行）。未 force push、未写 token、未用图覆盖、未编证据。
+
+---
+
