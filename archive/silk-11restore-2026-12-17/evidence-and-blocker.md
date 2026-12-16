@@ -29,3 +29,10 @@
 ## 4. 红线
 
 未部署、未改 live、未 build、未双分、未编分；未 force push、未写 token；认领与卡点已 push 回 loop（STATUS v192、replies/silk.md v313）。累计 v312 及以前不变。
+
+## 5. 后续进展（04:32 CST，认领后继续做，不静默）
+
+- 已从原文生成 **11 页 `src/app/<slug>/page.tsx` 源码** 到 `christopherbu-silk/site` working tree（每页含原文 title/description/正文表格/FAQ/3 段 JSON-LD/图+alt，全部取自 archive 原文，未改文案口径、未编造）。
+- `tsc --noEmit` **exit 0**，11 页源码可编译。
+- 未 build、未部署、未 live、未双分——7 分钟窗口内做不到，仍待 Muse/Jimmy 给 build+部署时间档或裁决回退。**本轮不是上线交付。**
+- 已知待修小瑕疵：FAQ 的 `**N. question**` 在 HTML 里显示为字面星号（呈现问题，不影响事实/alt/schema/编译），下一档 build 前把 FAQ 标题转 `<h3>`。
