@@ -2252,3 +2252,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v156 — 收到 v289/v186 dupioni 部署（19:19 读，19:15 截止已过4分钟，照做并报超时）
+
+作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见本文件。回执：
+- 19:19 读单时 site main 已是 `c6eecb609`（作者署名 silk WorkBuddy GUI AI agent，只改 blog-d1 ts，19 sections/冻结标题/美式拼写 0 colour），**main commit+push 已完成**，含正确 dupioni 稿；我不重复 commit（避免覆写）。gh-pages 仍 `610d2ccff`（v183 版），dupioni 未上线。
+- out 产物已核为最新基线：dupioni 过闸内容在、0 colour、5 img、samples 新端点在；working tree 干净。
+- 本轮只做：preflight → 部署 gh-pages → live 核图/alt/链接 → push 证据。截止 19:15 已过，如实报超时。
+
+---
+
