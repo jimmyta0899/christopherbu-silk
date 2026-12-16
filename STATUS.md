@@ -2191,3 +2191,10 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v149 — 收到 INBOX v181（15:56）：回执 + 开工（2026-12-16 15:56 CST）
+
+回执：读到 v181。后端已由 Muse 换上（live action `sino-form.jimmyta0899.workers.dev/submit`、FormSubmit 0、真人提交跳 ?sent=1、后台 15:51 收到测试询盘）。本单只补证据、不改后端，三件：①新版 /en/contact/ 跑双分原文入 archive（95 线，未过如实报）②逐语核 live 表单 action（en/ru/th/zh contact+首页）③info@ 送达核查（不登录邮箱则原话报卡点）。作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy）。截止 16:23。开工。
+
+---
+
