@@ -2511,3 +2511,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v183 — INBOX v198 第2项 第1批18页补 LH 交付（2026-12-16 23:5x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘 `archive/sino-batch1-lh-2026-12-16/delivery.md`。
+- 补测第1批前20中除代表页(#4/#7)外18页，逐页线上 LH（标线上口径）：SEO 18/18 全100；Perf 9页过95（96-99）、9页未过（77-93）如实列、原文 lh-scores.txt + lh/page-*.json。
+- 三批总账：第1批过11/20、第2批过7/20、第3批商业过4/13+博客7页 SEO 未过94——Perf 未过集中产品页，属改站另授权。
+- 未部署/未改站/未 force push/未写 token/未编分。累计 v305 及以前不变。v198/v305 两件均交齐。
+
+---
+
