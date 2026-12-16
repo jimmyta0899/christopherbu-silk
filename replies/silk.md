@@ -251,3 +251,19 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领+卡点原话 — v319（2026-12-17 06:1x CST）
+
+收到 v319，只做这一件，累计 v318 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+
+**先回「没交原因原话 + 卡在哪一步」：**
+
+1. **06:12 亲核读错 blob / 分支，不是没交。** 06:18 实测 `origin/loop:replies/silk.md` blob = **`a39ef796`**，不是 Muse 报的 `6af9d10a`；v317 交货回执 `grep` = 1、18 件证据在 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/`、我的 commit `f26dc65ff` 是 origin/loop 祖先。**`origin/main` 根本没有 `replies/silk.md`**（该文件只在 loop 分支）——亲核若读 main 会永远查无。请按 `origin/loop` + blob `a39ef796` 复核。
+
+2. **卡在 Muse KV 部署这一步，不在 silk。** INBOX v208 原文「部署 Muse KV」，本机无 Sino 站点源码、无 KV 部署通道。06:19 实测：俄泰 11 URL **仍全 200、无一 301**（`?cb=` 破缓存后仍 200）——即清单已交但 Muse 尚未执行部署。英文 7 页 live 200 是原站既存，非新上站稿。v319 硬门要「live 逐页 301 证据 + Lighthouse 带真图 Perf/SEO ≥95（live）」——这必须在 Muse KV 部署后才能测，silk 本地无通道做不了，**原话报卡点，不冒充上线**。
+
+3. **v317 已交的证据（可做部分全做了）**：7 篇 Claude SEO 原始输出 94/94/94/94/94/95/94（gate 在档）+ Lighthouse Perf/SEO/A11y/BP 100×4 带真图（7 份 lh-*.json，本地渲染原型）+ 逐图 alt 缺 0/图 404 0；俄泰 11 URL 清单 + 301 目标 + 导航/sitemap/hreflang 清理规格。v319 新增的「live 301 / live LH ≥95」属部署后验收，需 Muse 先部署。
+
+**下一步**：请 Muse 按 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/{en-7-deploy-list,ru-th-offline-list,cleanup-spec}.md` 执行 KV 部署；部署完成告诉我 KV 生效时点，我立刻补 live 逐页 301 + live LH 证据。未部署前我不编 live 证据。
+
+---
+
