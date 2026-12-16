@@ -1,0 +1,82 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/35ubvk2ivdjgs.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:"$Sreact.suspense"
+15:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+a:T1e7f,<p>Silk yarn wholesale here means one specific thing: mulberry raw silk filament yarn, reeled in Yizhou, graded, and packed for export. It does not mean sewing thread, and it does not mean spun or waste silk. That distinction is the first thing to settle, because a buyer who orders "silk thread" expecting a yarn and receives a yarn will think the order went wrong. If your use is weaving, knitting or throwing, send the denier and the grade on WhatsApp at +1-202-579-8256.</p>
+<h2>The four varieties we supply</h2>
+<p>**20/22 denier white raw silk** is the standard line. It is the base for crepes, satins and fine weaving, and it is what most mills mean when they ask for raw silk without naming a spec.</p>
+<p>**13/19 denier** is the finer option, quoted on request. It suits work where a lighter filament matters and where the buyer is prepared to plan around availability rather than assume it.</p>
+<p>**Natural dupion silk yarn** is the slub yarn. The irregularity is the product, and a buyer choosing it is choosing a surface rather than a defect.</p>
+<p>**Luxury silk yarn** is put up in 5 kg bundles rather than export bales. It is the small-quantity route for a studio that needs the same fiber without taking a bale.</p>
+<p>GOTS-certified organic silk is available for a specific line. The scope and the certificate number come with the quotation. We do not describe the whole supply as organic.</p>
+<h2>Yarn is not sewing thread</h2>
+<p>This is the confusion that costs the most time on this page, so it gets its own section.</p>
+<p>Raw silk yarn is a continuous filament. It is reeled from the cocoon, graded, and sold by weight in denier. It goes to a throwster, a weaver or a knitter. It is not twisted for a needle and it is not sold on a spool for hand sewing.</p>
+<p>Sewing thread is a finished consumer or industrial product, twisted and finished for a machine. Silk sewing thread exists, and it is a different article with a different supply chain.</p>
+<p>Buyers use "silk thread" for both, which is why silk thread wholesale enquiries arrive here. We answer them by describing the product rather than by correcting the wording: if you need filament yarn for weaving or knitting, this is the line. If you need twisted thread on a spool for sewing, this is not it, and we will say so rather than ship the wrong thing.</p>
+<h2>Denier, grade and the numbers on the quotation</h2>
+<p>Denier measures the weight of the filament: 20/22D means the filament runs 20 to 22 denier. It says nothing about quality. Grade does.</p>
+<p>Grades run 4A, 5A and 6A, and the difference shows up in evenness, cleanness and neatness. Those three are what a weaver feels as the yarn runs: a lower grade breaks more, knots more and shows more in the finished cloth. The grade is the line on the quotation that a buyer should read first, because a price quoted for 6A and a delivery of 4A is the most common way a good-looking deal goes wrong.</p>
+<p>Moisture is the other number that changes the invoice. Our standard is under 11%, and the commercial weight of a shipment is the conditioned weight, not the weight on a wet day. A quotation that does not state the moisture basis is not comparable with one that does.</p>
+<h2>Packing, bales and what actually ships</h2>
+<p>Export packing is 60 kg to a bale. Luxury yarn ships in 5 kg bundles. If your plant can only handle one of those, say so at the enquiry stage, because repacking after the fact adds cost and time to a shipment that was otherwise ready.</p>
+<p>Single filament length runs 600–900 m. That figure matters to a throwster planning a run and to a knitter calculating joins, and it belongs in the specification rather than in a brochure.</p>
+<h2>Buying silk yarn bulk: where the price actually comes from</h2>
+<p>Buyers searching where can I buy yarn at wholesale prices usually want to know whether they are talking to a mill, a trader or a marketplace listing. The honest answer here is an export desk: the yarn is reeled and graded by the mills we work with in Yizhou, and we handle specification, inspection, documents and shipping.</p>
+<p>That has one practical consequence for silk yarn bulk orders. The quantity that gets the best price is not a secret number; it is the quantity that matches a lot. A bale is a lot. Half a bale is a negotiation. Two bales from the same lot is a repeat order that can be matched later, which is usually worth more than a small discount.</p>
+<h2>Silk thread wholesale: the market, the price, the materials</h2>
+<p>Silk thread wholesale market and silk thread wholesale price are phrases that come from buyers who are comparing quotes across platforms, often without a specification. The way to make those two questions answerable is to convert them into a spec: denier, grade, moisture basis, packing, quantity and destination port.</p>
+<p>Silk thread materials wholesale is the same question one step earlier, from a buyer sourcing material to make something else. In that case the useful distinction is filament versus spun. We supply filament. Spun silk, made from shorter fibers, is a different product and is not on this line.</p>
+<h2>Documents and standard</h2>
+<p>Raw silk yarn is classified under HS heading 5002. The product standard behind the specification is GB/T 1797-2008. Both belong on the quotation and on the shipping documents, and a buyer who needs a particular declaration should raise it before the order rather than at the port.</p>
+<p>We hold no standing batch grading certificate or test report for any lot. If a certificate is a condition of your purchase, raise it at the enquiry stage and we will confirm in writing what can be supplied with that specific order.</p>
+<h2>Samples, minimums and terms</h2>
+<p>A mini sample is free of material cost once stock is confirmed, with courier and clearance paid by the buyer. Full-size samples are charged.</p>
+<p>There is no single fixed minimum order. The minimum for your yarn is confirmed in the written quotation, because a 5 kg bundle and a bale are different commitments.</p>
+<p>Lead time is 15–25 working days for a qualifying regular bulk order after sample, specification, deposit and raw material are confirmed. Terms are FOB Nansha, Yantian or Qinzhou with FCA Yizhou preferred, T/T 30% deposit and 70% against the bill of lading copy, no L/C.</p>
+<h2>Next step</h2>
+<p>Send the denier, the grade, the quantity and the destination port on WhatsApp at +1-202-579-8256. If you are not sure which denier fits your end use, say what you are making and we will quote the standard line and the alternative side by side.</p><h3>1. Is silk yarn the same as silk thread?</h3>
+<p>No. Silk yarn here is continuous filament, sold by denier and weight for weaving, knitting or throwing. Sewing thread is a twisted, finished product for a needle. Buyers use "thread" for both, so the enquiry should say what the yarn is for.</p>
+<h3>2. What grades can you supply?</h3>
+<p>4A, 5A and 6A. The grade is stated on the quotation, and it is the first line to check when comparing two prices.</p>
+<h3>3. How is the yarn packed?</h3>
+<p>60 kg to an export bale, with luxury yarn in 5 kg bundles.</p>
+<h3>4. What moisture basis applies?</h3>
+<p>Under 11%. Commercial weight is conditioned weight, and a quotation should state the basis so two offers can be compared.</p>
+<h3>5. What is the minimum order?</h3>
+<p>No single fixed minimum. The figure for your yarn is confirmed in the written quotation.</p><figure><img src="/products/raw-silk-20-22d.webp" alt="20/22 denier mulberry raw silk yarn cones" loading="lazy" style="max-width:100%;height:auto" /></figure>
+<figure><img src="/blog/yizhou-riverside-dawn.webp" alt="Yizhou silk district at dawn, where the raw silk is reeled" loading="lazy" style="max-width:100%;height:auto" /></figure>9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main-content","className":"mx-auto max-w-3xl px-6 py-16 md:py-20","children":[["$","h1",null,{"className":"font-display text-4xl font-medium text-jade-deep md:text-5xl","children":"Silk Yarn Wholesale from Yizhou"}],["$","div",null,{"className":"mt-8 space-y-6 text-ink-soft","dangerouslySetInnerHTML":{"__html":"$a"}}],"$Lb","$Lc","$Ld"]}],null,"$Le"]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"wholesale-silk-yarn","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2c5a45"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Silk Yarn Wholesale from Yizhou | Christopher Bu"}],["$","meta","1",{"name":"description","content":"Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation."}],["$","meta","2",{"name":"keywords","content":"mulberry silk yarn,greige silk fabric,dupioni silk,douppioni silk,satin silk fabric,jacquard silk fabric,organic silk,GOTS certified silk,georgette silk,habotai silk,habutai silk,pongee silk,china silk fabric,silk charmeuse,satin charmeuse,crepe-back satin,douppioni silk,doupion silk,stretch silk fabric,silk spandex satin,silk cotton blend,silk linen blend,Yizhou silk,filature silk,silk fabric B2B,China silk export,20/22 denier silk,Christopher Bu silk fabric supplier,Yizhou silk fabric export,Yizhou mulberry silk supplier,silk fabric export China,silk fabric wholesale China,Yizhou silk production B2B,traceable mulberry silk supplier"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","5",{"rel":"canonical","href":"https://www.christopherbu.com/wholesale-silk-yarn/"}],["$","meta","6",{"property":"og:title","content":"Silk Yarn Wholesale from Yizhou"}],["$","meta","7",{"property":"og:description","content":"Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation."}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Silk Yarn Wholesale from Yizhou"}],["$","meta","11",{"name":"twitter:description","content":"Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation."}],["$","meta","12",{"name":"twitter:image","content":"https://www.christopherbu.com/og-cover.png"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L15","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"a":"$@17","u":"$@18","b":"VSpV05fnLEHdDMelMq6Kv"}
+1a:I[97367,["$3"],"OutletBoundary"]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://www.christopherbu.com/wholesale-silk-yarn/#webpage\",\n  \"url\": \"https://www.christopherbu.com/wholesale-silk-yarn/\",\n  \"name\": \"Silk Yarn Wholesale from Yizhou\",\n  \"description\": \"Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk filament yarn, grades 4A to 6A, 60 kg bales and 5 kg luxury bundles.\",\n  \"inLanguage\": \"en\",\n  \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://www.christopherbu.com/#website\", \"url\": \"https://www.christopherbu.com/\", \"name\": \"Christopher Bu\"},\n  \"publisher\": {\"@type\": \"Organization\", \"name\": \"Christopher Bu by Qingshanyimu Trading Co., Ltd.\", \"url\": \"https://www.christopherbu.com/\", \"telephone\": \"+86-778-3180018\"},\n  \"datePublished\": \"2026-12-11\",\n  \"dateModified\": \"2026-12-11\"\n}"}}]
+19:T50b,{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Is silk yarn the same as silk thread?", "acceptedAnswer": {"@type": "Answer", "text": "No. Silk yarn here is continuous filament, sold by denier and weight for weaving, knitting or throwing. Sewing thread is a twisted, finished product for a needle. Buyers use thread for both, so the enquiry should say what the yarn is for."}},
+    {"@type": "Question", "name": "What grades can you supply?", "acceptedAnswer": {"@type": "Answer", "text": "4A, 5A and 6A. The grade is stated on the quotation, and it is the first line to check when comparing two prices."}},
+    {"@type": "Question", "name": "How is the yarn packed?", "acceptedAnswer": {"@type": "Answer", "text": "60 kg to an export bale, with luxury yarn in 5 kg bundles."}},
+    {"@type": "Question", "name": "What moisture basis applies?", "acceptedAnswer": {"@type": "Answer", "text": "Under 11%. Commercial weight is conditioned weight, and a quotation should state the basis so two offers can be compared."}},
+    {"@type": "Question", "name": "What is the minimum order?", "acceptedAnswer": {"@type": "Answer", "text": "No single fixed minimum. The figure for your yarn is confirmed in the written quotation."}}
+  ]
+}c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}]
+d:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"itemListElement\": [\n    {\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://www.christopherbu.com/\"},\n    {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Wholesale silk fabric\", \"item\": \"https://www.christopherbu.com/wholesale-silk-fabric/\"},\n    {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Silk yarn wholesale\", \"item\": \"https://www.christopherbu.com/wholesale-silk-yarn/\"}\n  ]\n}"}}]
+e:["$","$L1a",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+18:true
+8:300
+1b:null
+8:C
+17:0
+6:"$undefined"
+16:"$undefined"
+f:"$undefined"

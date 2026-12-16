@@ -1,0 +1,80 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/35ubvk2ivdjgs.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:"$Sreact.suspense"
+15:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+a:T1e60,<p>A mulberry silk fabric price per meter is not a single number that belongs to a fiber. It belongs to a specification: a weave, a weight, a width and a finish, ordered at a quantity, on a term. Buyers type price mulberry silk fabric, price of mulberry silk fabric and mulberry silk fabric cost, and all three are the same question. Change any one of those and the price per meter changes. This page sets out the parts in the order they move the figure, so a quotation can be read instead of guessed at. For your own number, send the specification on WhatsApp at +1-202-579-8256.</p>
+<h2>The four parts of the specification</h2>
+<p>**Momme.** Weight is the first driver. A 5 momme habotai and a 30 momme satin are not the same product at different prices; they are different amounts of silk per square meter. At 1 momme = 4.34 g/m², a 19 momme cloth carries roughly 82.5 g/m² and a 5 momme cloth about 21.7 g/m². The fiber content per meter is the base cost, and it explains most of the spread between the light and heavy ends of a catalog.</p>
+<p>**Width.** We weave 114 cm and 140 cm. The wider cloth carries more silk per running meter, so it usually costs more per meter and less per garment. A buyer comparing a 114 cm price with a 140 cm price is comparing two different products, and the cheaper one may be the more expensive choice once cutting yield is counted.</p>
+<p>**Weave and finish.** Satin takes more silk in the float and more care in finishing than a plain habotai. Dupioni tolerates the slub and needs a different finishing route. A dyed or softened finish adds a process step; greige does not have it. Two cloths at the same momme and width can sit apart on price for this reason alone.</p>
+<p>**Quantity.** Silk is a lot-based material. A run that uses one lot, or several bales from one lot, prices differently from a small order that has to be cut from stock. The quantity that gets the best price is the quantity that matches a lot, not a round number chosen for the warehouse.</p>
+<h2>Per meter and per yard are not the same number</h2>
+<p>US buyers often think in yards, European and Asian mills usually quote in meters. A price per meter and a price per yard are different figures for the same cloth, so a quotation that does not name the unit is not comparable with anything.</p>
+<p>We quote either unit with the unit written on the quotation. That sounds like a small thing until two offers are a few percent apart and nobody can say whether the gap is real.</p>
+<h2>What mulberry silk fabric price usually leaves out</h2>
+<p>The headline per-meter figure is the cloth. It is not the whole landed cost.</p>
+<p>Freight, insurance, inspection if you commission a third party, duty at destination and the cost of the money between deposit and delivery all sit outside the per-meter number. A quote that includes them and a quote that does not can look far apart and land in the same place.</p>
+<p>We quote FOB Nansha, Yantian or Qinzhou, with FCA Yizhou as the preferred arrangement. The term tells you where our cost stops and yours begins, and it belongs on the same line as the price.</p>
+<h2>Mulberry silk cloth price against &quot;silk cloth price&quot;</h2>
+<p>Silk cloth price is a broader query, and it often means polyester satin in a shop window. Mulberry silk is a specific fiber from a specific species, and its price sits above the generic silk category because the raw material does.</p>
+<p>That is why a very low silk cloth price is usually a signal rather than a bargain. Either the cloth is not mulberry silk, or the weight is lighter than assumed, or the width is narrower, or the finish is greige sold as finished. All four are legitimate products. None of them is the cloth the buyer thought they were pricing.</p>
+<h2>Plain silk, pure silk, and the words that narrow the price</h2>
+<p>Plain silk fabric price refers to a plain weave, which in our line means habotai rather than satin or dupioni. It is the simplest construction, and it is usually the least expensive per meter at a given weight.</p>
+<p>Pure mulberry silk fabric price per meter adds the purity condition: 100% mulberry silk, no blended fiber. That is what our standard lines are. A blend is quoted as a blend with the ratio stated and priced on its own basis, and it is never invoiced as pure.</p>
+<p>Price raw silk material is a phrase that can mean yarn or fabric, and the two are priced on different units. Yarn is priced per kg with a denier and a grade; fabric is priced per meter with a width and a momme. Send the right one and the answer arrives in one step.</p>
+<h2>Mulberry silk price, and why the fiber sets the floor</h2>
+<p>Mulberry silk price at the fiber level is the floor under every fabric price. The grade of the raw silk, the season, and the availability of the denier all feed into it before a meter of cloth exists.</p>
+<p>That is also why fabric prices move when nothing about the fabric changed. A quote from last season is a record of last season's fiber, not a benchmark for this one. Every quotation we issue carries a validity date for that reason.</p>
+<h2>What the quotation will contain</h2>
+<p>Momme, width, weave, finish, unit (meter or yard), quantity, price basis, Incoterm, payment terms, inspection basis, lead time and a validity date.</p>
+<p>There is no single fixed minimum order. For bulk fabric the working reference is from 50 m, with the exact minimum confirmed in the written quotation, because setup cost differs by weave. Lead time is 15–25 working days for a qualifying regular bulk order after sample, specification, deposit and raw material are confirmed. Payment is T/T 30% deposit and 70% against the bill of lading copy. No L/C.</p>
+<p>A mini sample is free of material cost once stock is confirmed, with courier and clearance paid by the buyer. Full-size samples are charged. A sample is the cheapest way to test whether a per-meter figure describes the cloth you actually want.</p>
+<h2>Next step</h2>
+<p>Send the weave, the momme, the width, the quantity and the destination port on WhatsApp at +1-202-579-8256. You will get a per-meter figure with the unit, the term and the validity date attached, which is the only form in which the number means anything.</p><h3>1. Why does the price per meter vary so much between silk fabrics?</h3>
+<p>Weight, width, weave, finish and quantity all move it. A 5 momme habotai and a 30 momme satin carry very different amounts of silk per square meter, and that is the largest single difference.</p>
+<h3>2. Do you quote per meter or per yard?</h3>
+<p>Either, with the unit named on the quotation. The two are different figures for the same cloth, so the unit has to be stated for two offers to be comparable.</p>
+<h3>3. Is the per-meter price the landed cost?</h3>
+<p>No. It is the cloth on the stated Incoterm. Freight, insurance, duty and third-party inspection sit outside it.</p>
+<h3>4. Why is mulberry silk more expensive than "silk cloth"?</h3>
+<p>Because the fiber is specific. A very low silk cloth price usually means another fiber, a lighter weight, a narrower width or a greige sold as finished.</p>
+<h3>5. What is the minimum order?</h3>
+<p>No single fixed minimum. For bulk fabric the reference is from 50 m, confirmed in the written quotation.</p>
+<h3>6. How long is a quotation valid?</h3>
+<p>Each quotation carries its own validity date. Silk is seasonal, so an open-ended price is not one we can honour.</p><figure><img src="/products/satin.webp" alt="Mulberry silk satin fabric folded to show its weight and lustre" loading="lazy" style="max-width:100%;height:auto" /></figure>
+<figure><img src="/products/pongee.webp" alt="Plain habotai silk, the lightest line in the wholesale range" loading="lazy" style="max-width:100%;height:auto" /></figure>9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main-content","className":"mx-auto max-w-3xl px-6 py-16 md:py-20","children":[["$","h1",null,{"className":"font-display text-4xl font-medium text-jade-deep md:text-5xl","children":"Mulberry Silk Fabric Price per Meter: What the Figure Depends On"}],["$","div",null,{"className":"mt-8 space-y-6 text-ink-soft","dangerouslySetInnerHTML":{"__html":"$a"}}],"$Lb","$Lc","$Ld"]}],null,"$Le"]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"mulberry-silk-fabric-price","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2c5a45"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mulberry Silk Fabric Price per Meter | Christopher Bu"}],["$","meta","1",{"name":"description","content":"Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask."}],["$","meta","2",{"name":"keywords","content":"mulberry silk yarn,greige silk fabric,dupioni silk,douppioni silk,satin silk fabric,jacquard silk fabric,organic silk,GOTS certified silk,georgette silk,habotai silk,habutai silk,pongee silk,china silk fabric,silk charmeuse,satin charmeuse,crepe-back satin,douppioni silk,doupion silk,stretch silk fabric,silk spandex satin,silk cotton blend,silk linen blend,Yizhou silk,filature silk,silk fabric B2B,China silk export,20/22 denier silk,Christopher Bu silk fabric supplier,Yizhou silk fabric export,Yizhou mulberry silk supplier,silk fabric export China,silk fabric wholesale China,Yizhou silk production B2B,traceable mulberry silk supplier"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","5",{"rel":"canonical","href":"https://www.christopherbu.com/mulberry-silk-fabric-price/"}],["$","meta","6",{"property":"og:title","content":"Mulberry Silk Fabric Price per Meter"}],["$","meta","7",{"property":"og:description","content":"Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask."}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Mulberry Silk Fabric Price per Meter"}],["$","meta","11",{"name":"twitter:description","content":"Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask."}],["$","meta","12",{"name":"twitter:image","content":"https://www.christopherbu.com/og-cover.png"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L15","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"a":"$@17","u":"$@18","b":"VSpV05fnLEHdDMelMq6Kv"}
+1a:I[97367,["$3"],"OutletBoundary"]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://www.christopherbu.com/mulberry-silk-fabric-price/#webpage\",\n  \"url\": \"https://www.christopherbu.com/mulberry-silk-fabric-price/\",\n  \"name\": \"Mulberry Silk Fabric Price per Meter: What the Figure Depends On\",\n  \"description\": \"How a mulberry silk fabric price per meter is built from momme, width, weave, finish and quantity, and why per meter and per yard are different numbers.\",\n  \"inLanguage\": \"en\",\n  \"isPartOf\": {\"@type\": \"WebSite\", \"@id\": \"https://www.christopherbu.com/#website\", \"url\": \"https://www.christopherbu.com/\", \"name\": \"Christopher Bu\"},\n  \"publisher\": {\"@type\": \"Organization\", \"name\": \"Christopher Bu by Qingshanyimu Trading Co., Ltd.\", \"url\": \"https://www.christopherbu.com/\", \"telephone\": \"+86-778-3180018\"},\n  \"datePublished\": \"2026-12-11\",\n  \"dateModified\": \"2026-12-11\"\n}"}}]
+19:T69e,{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Why does the price per meter vary so much between silk fabrics?", "acceptedAnswer": {"@type": "Answer", "text": "Weight, width, weave, finish and quantity all move it. A 5 momme habotai and a 30 momme satin carry very different amounts of silk per square meter, and that is the largest single difference."}},
+    {"@type": "Question", "name": "Do you quote per meter or per yard?", "acceptedAnswer": {"@type": "Answer", "text": "Either, with the unit named on the quotation. The two are different figures for the same cloth, so the unit has to be stated for two offers to be comparable."}},
+    {"@type": "Question", "name": "Is the per-meter price the landed cost?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is the cloth on the stated Incoterm. Freight, insurance, duty and third-party inspection sit outside it."}},
+    {"@type": "Question", "name": "Why is mulberry silk more expensive than silk cloth?", "acceptedAnswer": {"@type": "Answer", "text": "Because the fiber is specific. A very low silk cloth price usually means another fiber, a lighter weight, a narrower width or a greige sold as finished."}},
+    {"@type": "Question", "name": "What is the minimum order?", "acceptedAnswer": {"@type": "Answer", "text": "No single fixed minimum. For bulk fabric the reference is from 50 m, confirmed in the written quotation."}},
+    {"@type": "Question", "name": "How long is a quotation valid?", "acceptedAnswer": {"@type": "Answer", "text": "Each quotation carries its own validity date. Silk is seasonal, so an open-ended price is not one we can honour."}}
+  ]
+}c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}]
+d:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"itemListElement\": [\n    {\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://www.christopherbu.com/\"},\n    {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Silk fabric price guide\", \"item\": \"https://www.christopherbu.com/silk-fabric-price-guide/\"},\n    {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Mulberry silk fabric price per meter\", \"item\": \"https://www.christopherbu.com/mulberry-silk-fabric-price/\"}\n  ]\n}"}}]
+e:["$","$L1a",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+18:true
+8:300
+1b:null
+8:C
+17:0
+6:"$undefined"
+16:"$undefined"
+f:"$undefined"
