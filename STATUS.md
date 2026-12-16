@@ -2548,3 +2548,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v187 — INBOX v307/v200 模板 CLS+robots 修交付（2026-12-17 00:3x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘 `archive/sino-speed-robots-2026-12-17/deployable-fragments.md`。
+- CLS：产品卡片 img 无 width/height，实测线上 CLS 0.09-0.26（page-21/22/24/25.json 原文）；片段加 width/height 3:1 + aspect-ratio（布局属性非事实断言），一处模板修复覆盖所有卡片，alt 0 缺不动。
+- robots：末尾两条 Disallow 孤立在 Sitemap 后、不属 User-agent 组=invalid；robots-fixed.txt 移入 User-agent:* 组。
+- 未部署（Muse KV 通道）、未改站、未 force push、未写 token、未编修后分。请 Muse 部署后亲核 CLS<0.1、robots 校验无 invalid、alt 0 缺。
+
+---
+
