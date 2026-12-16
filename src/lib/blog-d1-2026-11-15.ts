@@ -124,7 +124,60 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "heading": "The acceptance table",
-        "body": "The clause set below is this page's own synthesis: each row pairs a contract term with the evidence that can settle it, and none of the sources publishes a numeric slub count for dupioni. For example, a buyer taking 114 cm cloth in 19 momme can make the sealed sample the appearance standard and the roll weight the lot standard.\n\n<table>\n\n<caption>Caption: a clause set for accepting Dupioni Silk against slub irregularity, with the evidence behind each clause. Rows one and two cover the surface, three to five the measurement, six and seven the documents and claims. No dated collection applies to this table.</caption>\n\n<thead>\n\n<tr><th>What to agree</th><th>Wording that works</th><th>Why it matters</th><th>Basis</th></tr>\n\n</thead>\n\n<tbody>\n\n<tr><td>Surface character</td><td>Slubs from the doupion weft are accepted; the sealed sample defines the appearance.</td><td>The yarn is coarse and non-uniform.</td><td>FAO, CAMEO[1][2]</td></tr>\n\n<tr><td>Reference sample</td><td>Two pieces from one length, sealed and dated, one held by each party.</td><td>A photograph carries no weight or roll identity.</td><td>ASTM D3776[10]</td></tr>\n\n<tr><td>Mass per unit area</td><td>g/m² by ASTM D3776 Option A on the received roll, state named.</td><td>Option A is the method's acceptance option.</td><td>ASTM D3776[10]</td></tr>\n\n<tr><td>Width and shade</td><td>114 or 140 cm on the state received; shade card or custom color, fastness method named.</td><td>Width is published per state; color has a standard test.</td><td>Site data, ISO 105-C06[13]</td></tr>\n\n<tr><td>Dimensional change</td><td>ISO 5077 as the method; the site allows about 5 percent in cutting.</td><td>Shrinkage is measured, not estimated.</td><td>ISO 5077[12]</td></tr>\n\n<tr><td>Certificate</td><td>Label number, product class and the shipment covered on the order.</td><td>A number identifies a scope, not a lot.</td><td>OEKO-TEX, GOTS[14][16]</td></tr>\n\n<tr><td>Nonconformity</td><td>A hole, a stain or a short length is a claim; a slub inside the range is not.</td><td>Observable faults are separable from yarn character.</td><td>Trade disclaimer practice[9]</td></tr>\n\n</tbody>\n\n</table>"
+        "body": "The clause set below is this page's own synthesis: each row pairs a contract term with the evidence that can settle it, and none of the sources publishes a numeric slub count for dupioni. For example, a buyer taking 114 cm cloth in 19 momme can make the sealed sample the appearance standard and the roll weight the lot standard.",
+      "table": {
+        "caption": "Caption: a clause set for accepting Dupioni Silk against slub irregularity, with the evidence behind each clause. Rows one and two cover the surface, three to five the measurement, six and seven the documents and claims. No dated collection applies to this table.",
+        "headers": [
+          "What to agree",
+          "Wording that works",
+          "Why it matters",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "Surface character",
+            "Slubs from the doupion weft are accepted; the sealed sample defines the appearance.",
+            "The yarn is coarse and non-uniform.",
+            "FAO, CAMEO[1][2]"
+          ],
+          [
+            "Reference sample",
+            "Two pieces from one length, sealed and dated, one held by each party.",
+            "A photograph carries no weight or roll identity.",
+            "ASTM D3776[10]"
+          ],
+          [
+            "Mass per unit area",
+            "g/m² by ASTM D3776 Option A on the received roll, state named.",
+            "Option A is the method's acceptance option.",
+            "ASTM D3776[10]"
+          ],
+          [
+            "Width and shade",
+            "114 or 140 cm on the state received; shade card or custom color, fastness method named.",
+            "Width is published per state; color has a standard test.",
+            "Site data, ISO 105-C06[13]"
+          ],
+          [
+            "Dimensional change",
+            "ISO 5077 as the method; the site allows about 5 percent in cutting.",
+            "Shrinkage is measured, not estimated.",
+            "ISO 5077[12]"
+          ],
+          [
+            "Certificate",
+            "Label number, product class and the shipment covered on the order.",
+            "A number identifies a scope, not a lot.",
+            "OEKO-TEX, GOTS[14][16]"
+          ],
+          [
+            "Nonconformity",
+            "A hole, a stain or a short length is a claim; a slub inside the range is not.",
+            "Observable faults are separable from yarn character.",
+            "Trade disclaimer practice[9]"
+          ]
+        ]
+      }
       },
       {
         "heading": "The clauses to write",
