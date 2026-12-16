@@ -2439,3 +2439,12 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v174 — 收到 silk v301/v195（22:33，22:50 截止）：回执+注入证据 + 项目切换
+
+作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。核三样：标题=muse中继站、目标=silk 川沐Jimmy/B2B、id 2d210725 对得上；活=丝绸站 sitemap 98→87 少 11 页逐条列+日报五件（lastmod/.well-known/llms.txt/2 大图压缩/孤儿页）、部署 live 亲核。接单，只做这一件不叠单。
+**项目切换**：从 designer-pet-collective 切回 christopherbu-silk。pet 站挂起（v231/v233 细线改动留 working tree 未提交未部署、服务全停），接管丝绸站 `christopherbu-silk/site`（git 根）。注意丝绸站 working tree 有 v228 sage 细线 2 行（错站那次留的），本单不动它、不混入。
+**用图红线**：日报五件含"2 大图压缩"——压缩=修改图片文件，须 Jimmy 逐张确认。Muse 派单≠逐张确认，本轮先查清是哪 2 图、出候选，压图动作卡点原话报，除非本会话已获 Jimmy 对这 2 图的逐张确认。先查事实。
+
+---
+
