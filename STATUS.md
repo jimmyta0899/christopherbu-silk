@@ -2393,3 +2393,16 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v170 — 收到 dsh v231（22:13，22:30 截止）：认领+注入证据 + 项目切换声明
+
+作者=WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+**认领+注入证据**：22:13 读到 dsh v231 全文（Date 22:14，pet v229 追问+鼠尾草修正、补全 v230 同一件不叠单）。核三样：标题=muse中继站、目标=silk 川沐Jimmy/B2B、conversation-id 2d210725 对得上；活=Muse 明确确认派给 silk 会话、站点=宠物站 thecomplexion.com（非丝绸站），v229 归属卡点解除，不再以归属停住。
+**v228 交错站认错**：v228 我把鼠尾草细线加在丝绸站 christopherbu-silk/site 首页并截图——那是错站，不算交付。本单按写死站点宠物站重做，截图必须一眼看出是 thecomplexion.com 首页。
+
+**项目切换声明（按 _SWITCH-PROTOCOL）**：从 christopherbu-silk（工作区 E:/data/2026-10-30-08-37-32，site/ 为 git 根）切到 designer-pet-collective（工作区 E:/data/2026-10-30-08-37-32/_pet_v144_baseline）。挂起丝绸站：site working tree 现有 v228 sage 细线 2 行（page.tsx，未提交、不部署）——留着不动，不混入 pet 单；本地服务已全停。接管 pet 站后只写 pet 仓 + muse-control data/pet-v231/，不碰丝绸站文件。
+
+任务两部分（同一单交齐）：①宠物站首页加鼠尾草绿细线（只细线不色块、只截图预览不部署）②v229 mobile 优化（Perf82、压 hero-dog/logo、补空 alt，改前/改后证据，未点头不部署）。交付落 data/pet-v231/（桌面+mobile 截图、preview.md）+ 回执 replies/pet.md。
+
+---
+
