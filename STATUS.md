@@ -2198,3 +2198,14 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v150 — INBOX v181 补证据交付（2026-12-16 15:5x CST，截止 16:23 前）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。本单只补证据、未改后端（后端 Muse 已换）。
+- **①双分原文** `archive/sino-form-backend-2026-12-16/`：Lighthouse（live /en/contact/）Perf **97**/SEO **100**/A11y 100/BP 96（线上读数仅供参考，非干净本地）；Claude SEO **36** FAIL（博客 rubric 套表单页错配：Coverage thin/No internal links/No source citations）。Perf+SEO 过 95，Claude SEO 未过，如实报。
+- **②逐语 action 核查**：7 页（en/ru/th × contact+首页，zh/contact）action 全为 `sino-form.jimmyta0899.workers.dev/submit`，FormSubmit 0 命中，_next 含 ?sent=1；**zh 首页无 form**（如实记）。原文存 live-evidence/contact-*.html。
+- **③送达核查卡点**：info@ 是否真收到——不登录邮箱核不了，原话报卡点；v181 自述后台 15:51 收到测试询盘是 Muse 侧观察，引用不冒充。需 Jimmy 查收截图或 Muse 给 worker 后台收件日志。
+- 未改后端、未部署、未提交表单、未登录、未 force push、未写 token、未编送达/双分。
+
+---
+

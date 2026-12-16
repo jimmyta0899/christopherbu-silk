@@ -1,0 +1,51 @@
+{
+  "checked": [
+    {
+      "file": "archive\\sino-form-backend-2026-12-16\\contact-en.md",
+      "issues": [
+        {
+          "category": "content",
+          "issue": "Coverage is thin: add missing subtopics, evidence, or useful examples for the reader intent",
+          "severity": "high"
+        },
+        {
+          "category": "seo",
+          "issue": "No internal links - add 3-10 contextual internal links",
+          "severity": "high"
+        },
+        {
+          "category": "eeat",
+          "issue": "No source citations - add inline citations to credible sources",
+          "severity": "high"
+        }
+      ],
+      "passed": false,
+      "score": 36
+    }
+  ],
+  "failures": [
+    {
+      "file": "archive\\sino-form-backend-2026-12-16\\contact-en.md",
+      "issues": [
+        {
+          "category": "content",
+          "issue": "Coverage is thin: add missing subtopics, evidence, or useful examples for the reader intent",
+          "severity": "high"
+        },
+        {
+          "category": "seo",
+          "issue": "No internal links - add 3-10 contextual internal links",
+          "severity": "high"
+        },
+        {
+          "category": "eeat",
+          "issue": "No source citations - add inline citations to credible sources",
+          "severity": "high"
+        }
+      ],
+      "passed": false,
+      "score": 36
+    }
+  ],
+  "threshold": 95
+}
