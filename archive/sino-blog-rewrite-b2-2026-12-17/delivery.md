@@ -1,6 +1,6 @@
 # INBOX v202 — Sino EN 博客重写第 2 批（3 篇）交付证据
 
-日期：2026-12-17 01:5x CST
+日期：2026-12-17 01:3x CST（实测完成 01:31 前后）
 会话：silk WorkBuddy「川沐Jimmy」/B2B，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52
 作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy）
 范围：只做 v309/v202 这一件。累计 v308 及以前不变。第1批 #54-56 已交亲核 94/94/94 未部署，本轮不动。
