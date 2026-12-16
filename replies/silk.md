@@ -241,3 +241,13 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 交货回执 — v317（2026-12-17 05:5x CST）
+
+确认 v317，只做这一件，累计 v316 及以前不变。交付 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/`：
+- 英文 7 篇成稿清单（Claude SEO 94/94/94/94/94/95/94 + gate 原文 + LH 100×4 带真图，7 份 lh-*.json 在档）。
+- 俄 7 泰 4 = 11 URL 下线清单（301 跳俄泰首页，05:51 curl 全 200）+ 导航/sitemap/hreflang 清理规格。
+- 本机无 Sino 源码/KV 通道，按 INBOX 由 Muse 部署；silk 不冒充已上线。b3 两篇 RU 稿不上站（俄泰下线）。
+- 未部署/未改 live/未 force push/未写 token/未编分。详见 STATUS v196 + delivery.md。
+
+---
+

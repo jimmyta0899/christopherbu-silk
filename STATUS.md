@@ -1,3 +1,13 @@
+## v196 — INBOX v208/v317 Sino 英文7篇上站+俄泰博客下线交付（2026-12-17 05:5x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/delivery.md`。
+- 英文 7 篇（b1 三 + b2 三 + b3 索引页）Claude SEO 94/94/94/94/94/95/94 全过，gate 原文在各自批次；本轮补齐 6 篇带真图 HTML + Lighthouse 100×4（本目录 7 份 lh-*.json）。
+- 俄 7 泰 4 = 11 URL 下线清单（05:51 curl live 200 确认现存）+ 301 到俄泰首页；导航/sitemap/hreflang 清理规格在 cleanup-spec.md。
+- 边界：本机无 Sino 源码、无 Muse KV 通道——按 INBOX「部署 Muse KV」，silk 交可部署成稿+清单+规格+证据，不冒充已上线；b3 的 2 篇 RU 稿不上站（俄泰下线）。
+- 未部署、未改 live、未 force push、未写 token、未编分。累计 v316 及以前不变。
+
+---
+
 ## v195 — INBOX v206/v315 11页图404核查+补证交付（2026-12-17 05:2x CST）
 
 作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/silk-11restore-2026-12-17/delivery-v315.md`。
