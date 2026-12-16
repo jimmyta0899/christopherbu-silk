@@ -68,9 +68,10 @@ export const d1Nov15Posts: BlogPost[] = [
       },
       {
         "heading": "Raw Silk Yarn",
-        "body": "Raw silk is untreated silk reeled directly from the cocoon, holding 20 to 30 percent sericin[6]. It names a yarn, not a cloth. An order asking for raw silk where greige cloth is meant leaves the mill guessing which product to quote.\n\nCaption: a field comparison of the four names on a Dupioni Silk order. The attribute column gives the documented property, the source column names where it is recorded. No dated collection applies to this table.",
+        "body": "Raw silk is untreated silk reeled directly from the cocoon, holding 20 to 30 percent sericin[6]. It names a yarn, not a cloth. An order asking for raw silk where greige cloth is meant leaves the mill guessing which product to quote.\n\n",
         "level": 3,
         "table": {
+          "caption": "Caption: a field comparison of the four names on a Dupioni Silk order. The attribute column gives the documented property, the source column names where it is recorded. No dated collection applies to this table.",
           "headers": [
             "Name",
             "What it names",
