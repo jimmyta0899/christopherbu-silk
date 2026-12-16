@@ -1,0 +1,12 @@
+{
+  "checked": [
+    {
+      "file": "sprint-kit\\d1-drafts-2026-11-15\\drafts\\dupioni-slub-acceptance.md",
+      "issues": [],
+      "passed": true,
+      "score": 95
+    }
+  ],
+  "failures": [],
+  "threshold": 94
+}

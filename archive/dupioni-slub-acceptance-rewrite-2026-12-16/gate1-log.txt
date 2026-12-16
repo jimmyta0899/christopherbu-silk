@@ -1,0 +1,20 @@
+
+=== dupioni-slub-acceptance.md PASS ===
+外部独立来源 18 (需 >=10) | 站内链接 1 + 自引 0 = 1 | 总引用 19 | 站内占比 5.3% (需 <=10%)
+导航内链 5（导航区，按 R1 不计入引用；识别方式 旧 H2 回退）
+外部域名: astm.org, cameo.mfa.org, dharmatrading.com, fao.org, global-standards.org, iso.org, londonmuseum.org.uk, merriam-webster.com, oeko-tex.com, openstd.samr.gov.cn, silkdesigns.co, threadsmagazine.com
+Sources 条目 18（无 URL 的书目条目 0）
+figure 2 / img 2 / 裸 img 0 / 缺 caption 0 / 四要素不全 0
+图片: /fabric-library/dupioni/dupioni-033.jpg, /fabric-library/dupioni/dupioni-045.jpg
+
+=== greige-degummed-dyed-to-order.md PASS ===
+外部独立来源 18 (需 >=10) | 站内链接 1 + 自引 0 = 1 | 总引用 19 | 站内占比 5.3% (需 <=10%)
+导航内链 4（导航区，按 R1 不计入引用；识别方式 旧 H2 回退）
+外部域名: astm.org, cameo.mfa.org, dharmatrading.com, ecfr.gov, fao.org, global-standards.org, hts.usitc.gov, iso.org, law.cornell.edu, merriam-webster.com, oeko-tex.com, openstd.samr.gov.cn, puresilks.us
+Sources 条目 18（无 URL 的书目条目 0）
+figure 2 / img 2 / 裸 img 0 / 缺 caption 0 / 四要素不全 0
+图片: /fabric-library/greige-fabric/greige-fabric-010.jpg, /fabric-library/greige-fabric/greige-fabric-007.jpg
+
+=== 跨篇图片重叠 PASS ===
+
+结论: 全部达标
