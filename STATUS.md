@@ -2336,3 +2336,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v164 — INBOX v295/v191 两表 Caption 统一交付（2026-12-16 21:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘见交付文件头。
+- 根因：table1 caption 在 body 文本段（表格上方）、table2 走 table.caption（表格下方），渲染器固定 table.caption 在 </table> 后。
+- 修法：table1 caption 从 body 移到 table.caption，两表统一在表格下方；只改这一页 1 文件，未跑 convert。
+- 双分：Lighthouse 100×4（lighthouse-v191.json），带真图逐图 alt 前轮已验未改图。preflight 唯一 FAIL=ISO 标准名 Colour（保留）。
+- 部署：main `54d71ce40`、gh-pages `f0ffbe53a`（fast-forward 非 force）、IndexNow 200/200。live 验收两表 caption=[True,True] 统一（live-unified.html），部署后短暂旧版是 Pages 后端未切版本。
+- 未 force push、未写 token、未登录、未编证据、未篡改标准名。
+
+---
+
