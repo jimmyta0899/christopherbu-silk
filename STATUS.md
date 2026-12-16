@@ -2262,3 +2262,15 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v157 — INBOX v289 dupioni 部署交付（2026-12-16 19:2x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话名/时间/落盘路径见文件头。
+- 时间：19:19 读单，19:15 截止已过 4 分钟，照做并如实报超时。
+- main 已含 dupioni 稿 `c6eecb609`（作者署名 silk WorkBuddy GUI AI agent，只 blog-d1 ts），未重复 commit；out 产物核为最新基线。preflight 唯一 FAIL=ISO 标准名 Colour（出处红线保留，非正文拼写），payload 0/0。
+- **部署** gh-pages `610d2ccff`→**`bb79f754b`**（3721 files，fast-forward 非 force），IndexNow 200/200。只叠 dupioni 一页，未混其他改动。
+- **live 验收**：过闸内容在、colour=0；5 img alt 缺 0、dupioni-033/045 真图 GET 200 image/jpeg；内链抽样 6 条+chunk/css 全 200（首轮 000 是并发限流，串行重试全通）。证据 `archive/dupioni-slub-acceptance-rewrite-2026-12-16/deploy-evidence.md` + live-deployed.html + live-links.txt。
+- 未 force push、未写 token、未登录、未编证据、未混其他页、未篡改标准名。
+
+---
+
