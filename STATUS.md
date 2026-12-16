@@ -2464,3 +2464,13 @@ v139–v159 全部积压；本轮先回执三件原因，不顺延、不静默�
 
 ---
 
+
+## v178 — INBOX v303/v197 第2批第21–40页交付（2026-12-16 23:1x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-…，落盘 `archive/sino-batch2-2026-12-16/delivery.md`。
+- v196/v302（前置 11 页恢复）：源码/历史产物全无、live 404，是新建非恢复、7min 做不完，卡点原话 STATUS v177 已报，不编页面。
+- 第2批 21–40：20 页全 200、alt 0 缺、路径文字 0；链接 62（61×200+TP 403）、图 14 全 200；**逐页线上 Lighthouse**：SEO 全 100、Perf 13/20 <95（57–93，逐页列于交付 md 与 lh-scores.txt），标"线上口径"，不编分。
+- 未部署、未改站、未 force push、未写 token、未编分。累计 v302 及以前不变。
+
+---
+
