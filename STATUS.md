@@ -1,3 +1,13 @@
+## v190 — INBOX v202/v309 Sino EN 博客重写第2批交付（3篇全过闸，2026-12-17 01:5x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/sino-blog-rewrite-b2-2026-12-17/delivery.md`。
+- v309 SUPERSEDES v308：#57 quality-inspection-piece-by-piece、#58 oem-odm-private-label-china、#59 six-part-import-quote 三篇重写，**Claude SEO 44/44/48 → 94/94/95**（闸1 quality_gate.py --threshold 94 --format json，issues 0，gate 原文在档），非编分。
+- 改动全不编事实：按 v308 已验证模板补 JSON-LD BlogPosting 4/4、slug、social、entity 定义、TL;DR、FAQ、对比表、拆长句；仅对站点已发布运营数据加 ORIGINAL DATA/UNIQUE INSIGHT 标记。运营数字与 live /en/about/ 对齐，未新增价格/交期/认证/客户评价/百分比。
+- 逐图：三篇正文图 0 → alt 缺 0、图 404 = 0；frontmatter og image 用 live 实存 webp（office-team，curl 200），未新增/替换图片。6 个外链逐条 curl 全 200。
+- 未部署、未改 live、未 force push、未写 token、未编数据/分。累计 v308 及以前不变。
+
+---
+
 ## v189 — INBOX v308/v201 Sino EN 博客重写第1批交付（3篇全94，2026-12-17 01:1x CST）
 
 作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/sino-blog-rewrite-b1-2026-12-17/delivery.md`。

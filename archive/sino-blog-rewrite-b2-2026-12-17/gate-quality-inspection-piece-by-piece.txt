@@ -1,0 +1,12 @@
+{
+  "checked": [
+    {
+      "file": "_loop_work_20261130\\repo\\archive\\sino-blog-rewrite-b2-2026-12-17\\quality-inspection-piece-by-piece.md",
+      "issues": [],
+      "passed": true,
+      "score": 94
+    }
+  ],
+  "failures": [],
+  "threshold": 94
+}
