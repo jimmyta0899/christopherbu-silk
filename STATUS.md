@@ -1,3 +1,14 @@
+## v189 — INBOX v308/v201 Sino EN 博客重写第1批交付（3篇全94，2026-12-17 01:1x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/sino-blog-rewrite-b1-2026-12-17/delivery.md`。
+- v308 SUPERSEDES v307：#54 how-a-china-sourcing-agent-works、#55 door-to-door-russia-central-asia、#56 own-tir-fleet-door-to-door 三篇重写，**Claude SEO 43/46/43 → 94/94/94**（闸1 quality_gate.py --threshold 94 --format json，issues 0，gate 原文在档），非编分。
+- 改动全不编事实：短句化提 Flesch 至 58.x；补 JSON-LD BlogPosting 4/4、slug 3/3、social 2/2、originality 5/5（仅对站点已发布数据加 ORIGINAL DATA 标记）、trust 4/4、3+ entity 定义、TL;DR、拆全部长句。运营数字与 live /en/about/ 逐项对上，未新增任何数字/百分比/统计。
+- 逐图：三篇正文图数 0 → alt 缺 0、图 404 = 0；frontmatter og image 用 live 实存 webp（office-team / transport-fleet-v2，curl 200），未新增/替换任何图片文件（用图红线）。
+- 10 个外链逐条 curl 全 200；无 em dash、无点名工厂、无单价、美式英文。
+- 未部署、未改 live、未 force push、未写 token、未编数据/分。累计 v307 及以前不变。本批达标（对比 v188 批次 68/67/66 未达标，本批补足结构分到 94）。
+
+---
+
 ## v218 — pet hero webp 重做 + alt 误标修复（2026-12-16 14:1x CST）
 
 v217 因调度发错会话未进 pet 会话而重发；本轮 pet 会话本人执行。webp q82 62638 B（-80.4%，jpg 保留）、preload+img src 均 webp 一致、alt/provenance 不实来源已修（详见 archive/pet-v218-hero-webp-alt-2026-12-16/）。

@@ -1,19 +1,12 @@
 {
   "checked": [
     {
-      "file": "archive\\sino-blog-rewrite-b1-2026-12-17\\door-to-door-russia-central-asia.md",
+      "file": "_loop_work_20261130\\repo\\archive\\sino-blog-rewrite-b1-2026-12-17\\door-to-door-russia-central-asia.md",
       "issues": [],
-      "passed": false,
-      "score": 67
+      "passed": true,
+      "score": 94
     }
   ],
-  "failures": [
-    {
-      "file": "archive\\sino-blog-rewrite-b1-2026-12-17\\door-to-door-russia-central-asia.md",
-      "issues": [],
-      "passed": false,
-      "score": 67
-    }
-  ],
+  "failures": [],
   "threshold": 94
 }
