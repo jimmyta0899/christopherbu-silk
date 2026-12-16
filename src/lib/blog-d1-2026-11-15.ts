@@ -25,7 +25,7 @@ export const d1Nov15Posts: BlogPost[] = [
     "coverImage": {
       "src": "/fabric-library/dupioni/dupioni-033.jpg",
       "alt": "Close view of rose dupioni silk with slubs running across the grain",
-      "caption": "<b>Subject:</b> Dupioni Silk, close view of the surface, slubs across the grain. <b>Source:</b> mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-033.jpg. <b>Attributes:</b> woven silk, rose tone, cross-grain slubs, lustrous surface; momme and width not stated. <b>Date:</b> undated stock photograph, mill archive collection, no specific year recorded."
+      "caption": "Subject: Dupioni Silk, close view of the surface, slubs across the grain. Source: mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-033.jpg. Attributes: woven silk, rose tone, cross-grain slubs, lustrous surface; momme and width not stated. Date: undated stock photograph, mill archive collection, no specific year recorded."
     },
     "intro": "A slub is not a defect in Dupioni Silk. It is the visible result of a yarn reeled from a double cocoon, and the cloth cannot be woven without one[1][2]. A claim begins only where the irregularity leaves a range both sides wrote down. Agree that range before the lot ships.",
     "takeaways": [
@@ -45,7 +45,7 @@ export const d1Nov15Posts: BlogPost[] = [
         "image": {
           "src": "/fabric-library/dupioni/dupioni-033.jpg",
           "alt": "Close view of rose dupioni silk with slubs running across the grain",
-          "caption": "<b>Subject:</b> Dupioni Silk, close view of the surface, slubs across the grain. <b>Source:</b> mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-033.jpg. <b>Attributes:</b> woven silk, rose tone, cross-grain slubs, lustrous surface; momme and width not stated. <b>Date:</b> undated stock photograph, mill archive collection, no specific year recorded."
+          "caption": "Subject: Dupioni Silk, close view of the surface, slubs across the grain. Source: mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-033.jpg. Attributes: woven silk, rose tone, cross-grain slubs, lustrous surface; momme and width not stated. Date: undated stock photograph, mill archive collection, no specific year recorded."
         }
       },
       {
@@ -115,7 +115,7 @@ export const d1Nov15Posts: BlogPost[] = [
         "image": {
           "src": "/fabric-library/dupioni/dupioni-045.jpg",
           "alt": "Folded length of silver grey dupioni silk showing slubs along the folds",
-          "caption": "<b>Subject:</b> Dupioni Silk, a folded length showing body and fold retention. <b>Source:</b> mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-045.jpg. <b>Attributes:</b> woven silk, silver grey tone, slubs along the folds, firm fold line; momme and width not stated. <b>Date:</b> undated stock photograph, mill archive collection, no specific year recorded."
+          "caption": "Subject: Dupioni Silk, a folded length showing body and fold retention. Source: mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-045.jpg. Attributes: woven silk, silver grey tone, slubs along the folds, firm fold line; momme and width not stated. Date: undated stock photograph, mill archive collection, no specific year recorded."
         }
       },
       {
