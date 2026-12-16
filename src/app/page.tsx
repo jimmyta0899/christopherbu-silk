@@ -466,6 +466,12 @@ export default function HomePage() {
           >
             View all FAQs →
           </Link>
+          <Link
+            href="/silk-mill-audit"
+            className="mt-6 ml-6 inline-block text-sm font-medium text-gold transition-transform hover:translate-x-1"
+          >
+            Mill audit checklist →
+          </Link>
           </div>
         </section>
 
