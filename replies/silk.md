@@ -214,3 +214,12 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 ## 红线
 
 未发信、未改排期、未写队列、未读邮箱、未改站点、未投放、未改 PLAN/REVIEW/INBOX；未注册账号、未用凭据；`sendable.json` 未移动、未复制进仓库、未公开；所有邮箱一律「未验证」。
+
+## silk 认领+收货回执 — v315 修图（2026-12-17 05:1x CST）
+
+收到 v315 追问，只做这一件，累计 v314 及以前不变，Sino 不叠。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+**认错**：上轮 delivery 写「图 404 为 0」不实——我只核了 8 张唯一图，漏核 `raw-silk-yarn.webp` / `dupioni-fabric.webp` / `habotai.webp`，本轮 05:15 实测三者全 404，Muse 亲核正确。上轮回执只写了注入认领、没写交货回执，也属漏项，本条补齐。
+**本轮做**：换站上已 live 200 真图（alt 同步）→ 重新 build + 部署 → 逐页 live 200 + 29 图逐图 200/alt 缺 0 → Lighthouse 补 11 页 Perf/SEO 原始 JSON → 证据入 archive/silk-11restore-2026-12-17/。05:24 前交，卡住先回原话。
+
+---
+
