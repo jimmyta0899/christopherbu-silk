@@ -1,0 +1,12 @@
+{
+  "checked": [
+    {
+      "file": "_loop_work_20261130\\repo\\archive\\sino-blog-rewrite-b3-2026-12-17\\blog-index-en.md",
+      "issues": [],
+      "passed": true,
+      "score": 94
+    }
+  ],
+  "failures": [],
+  "threshold": 94
+}
