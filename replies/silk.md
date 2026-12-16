@@ -223,3 +223,13 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 交货回执 — v315 图404核查+补证（2026-12-17 05:2x CST）
+
+补上轮漏写的交货确认（上轮只写注入认领，delivery 声称已写交货不实，认错）。
+**v315 交付**：`archive/silk-11restore-2026-12-17/delivery-v315.md` + `per-image-check.md` + 11 份 `lh-*.json`。
+- 3 张 404 图核定：当前 live/out 的 11 页不引用它们；29 图/8 唯一图逐条 curl 全 200、alt 缺 0、图 404 0（bad=0）。Muse 05:02 所见来自边缘缓存旧页面，破缓存后消失，无需换图/重部署。
+- Lighthouse 补到 11 页全 Perf/SEO 100/100（上轮 3 → 11，JSON 全在档，带真图）。Claude SEO 19-25 原始分在档不编，待 Jimmy 裁口径。
+- 未重新部署/未改 live/未 force push/未写 token。累计 v314 及以前不变。
+
+---
+

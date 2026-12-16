@@ -1,3 +1,13 @@
+## v195 — INBOX v206/v315 11页图404核查+补证交付（2026-12-17 05:2x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/silk-11restore-2026-12-17/delivery-v315.md`。
+- 认错：v314「图404=0」核查不严谨（只核8张唯一图未拉逐页清单）。v315 Muse 报的3张404（raw-silk-yarn/dupioni-fabric/habotai.webp）05:15 实测确实404，Muse 正确。
+- 核定：当前已部署 gh-pages `1069d6453` 与本地 out 的11页**根本不引用这3张图**；逐页拉 img 清单=29图/8张唯一图，逐条 curl live 全200、alt全非空（`per-image-check.md`，bad=0）。Muse 05:02 看到的404图来自边缘缓存旧页面，破缓存后已消失。故无需换图/重新build/部署。
+- 补齐：Lighthouse 11 页 Perf/SEO 全 100/100，`lh-*.json` ×11 在档（上轮3→本轮11）。Claude SEO 19-25 原始分在档不编分，待 Jimmy 裁口径。交货回执已补 replies/silk.md（上轮漏写属实）。
+- 未重新部署（live 已是最终版无404图）、未改 live、未 force push、未写 token。累计 v314 及以前不变。
+
+---
+
 ## v194 — INBOX v205/v314 丝绸11页恢复上线交付（2026-12-17 04:5x CST）
 
 作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/silk-11restore-2026-12-17/delivery.md`。
