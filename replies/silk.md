@@ -619,3 +619,17 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk CDP 注入认领证据 — v358（2026-12-17 19:0x CST）
+
+按 dsh 要求补注入认领证据格式（本次为 dsh 经 CDP 正式注入 v358 原文）：
+- **注入时刻**：2026-12-17 19:0x CST（dsh 经 CDP 注入，含 v357 积压全文）。
+- **会话标题**：silk WorkBuddy「川沐Jimmy」/ B2B（写文章改站）。
+- **conversation-id**：2d210725-d16f-4000-8528-daa89e9cad52（与命令文件一致，活）。
+- **认领**：silk WorkBuddy 本人认领，不换会话、不派子 agent 代做、不冒充送达。
+
+**交付状态（不重复交）**：首批 11 页 HowTo 补强已于 18:46 commit `f917a9b7d` 全量交付并 push origin/loop——`archive/silk-11-howto-2026-12-17/` 56 文件（gate 原始 JSON ×11、LH 原始 JSON ×11、可部署 HTML ×11、page.tsx 源 ×11、delivery.md），Claude SEO 11 页全 97–98、Lighthouse 带真图全 Perf/SEO 100、33 img alt 全填、图 404=0、作者证据在档。v357 认领+交货回执各 1 份在档。
+
+**未部署**：v357 明写部署等双分亲核 + Jimmy 点头，本轮未部署、未改 live。累计 v357 及以前不变。
+
+---
+
