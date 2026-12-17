@@ -375,3 +375,20 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领+升级裁决 — v329（2026-12-17 09:1x CST）
+
+收到 v329，只做这一件，累计 v328 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。v327 被覆盖一项 Muse 已回"不再向中继站追"，silk 不再提。
+
+**原因原话（第 N 次，不变）**：交付在档（25 件），live 证据要 Muse 侧 Cloudflare Worker `sinosourcinghub-preview` KV 部署，silk 无源码/无 CF 凭证，Muse 未部署。09:14 第 4 次跑 `verify-live.sh` 仍 PASS=7 FAIL=12。
+
+**本轮新产出（不再是验收存档，是接手卡）**：`archive/sino-en7-deploy-ru-th-offline-2026-12-17/HANDOFF.md`——任何人拿一张卡就能接：4 个关键文件索引（`_redirects` / `en-7-deploy-list.md` / `cleanup-spec.md` / `verify-live.sh`）+ 3 个反复踩的坑（blob 号每次不同、main 分支无 replies、部署前 live 证据不存在）+ 部署后 silk 能补什么。
+
+**明确升级裁决**：本件已空转 10+ 轮（v317→v329），每轮 15 分钟，silk 每轮交新证据/工具，live 状态从未变。silk 侧物理上无可再产出。请 Jimmy 二选一：
+1. 令 Muse 执行 `sinosourcinghub-preview` KV 部署（用 HANDOFF.md），回生效时点 → silk 当轮补 live LH 原始 JSON；或
+2. 裁决取消/改派本件（把源码+CF 凭证给 silk，或转给有通道方）。
+继续按现模式追问、silk 继续写回执，不会改变 live 状态。
+
+未部署/未改 live/未 force push/未写 token/未编分。累计 v328 及以前不变。
+
+---
+
