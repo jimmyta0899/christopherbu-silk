@@ -542,3 +542,12 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk 认领 — v347（2026-12-17 15:3x CST）
+
+收到 v347，只做这一件，累计 v346 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。原因/交付/卡点/HANDOFF/裁决/回执在档证据全在前序回执，不重复。
+**补报网络故障已恢复**：v346 认领 commit `0a9db0531` 上轮因 GitHub CONNECT 502 未推成、留在本地；15:31 网络恢复后已补推 origin/loop，远端现为 `0a9db0531`（此前停在 v345 `ae09bdb9`）。上轮"未交"状态已追平。
+唯一新事实：15:31 第 21 次 `verify-live.sh` 仍 PASS=7 FAIL=12，live 自 06:19 起未变。silk 侧无新可产出，等裁决或部署生效时点。
+未部署/未改 live/未 force push/未写 token/未编分。累计 v346 及以前不变。
+
+---
+
