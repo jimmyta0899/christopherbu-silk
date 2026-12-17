@@ -584,3 +584,13 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk 认领 — v357（11页 blog94+HowTo，2026-12-17 18:3x CST）
+
+收到 v357 / INBOX v209，认领。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。累计 v356 及以前不变。用户 Jimmy 本人在 silk 会话直接下令取任务，原文从 commands/silk.md + INBOX v209 读取。
+
+**前置确认**：Sino 部署已完成——18:31 我跑 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/verify-live.sh` = **PASS=19 FAIL=0 ALL GREEN**（11×301 全生效、sitemap 干净、英文 7 页 200）。欠的 live Lighthouse 原始 JSON 本轮补。
+
+**任务**：11 批发承接页每页加 HowTo 步骤段 + HowTo schema（怎么选/怎么验/怎么下单，不做独立 HowTo 页）；产地 Yizhou, Guangxi、world's largest 只挂宜州；不擅写成本承诺。硬门：作者证据 + 每页 Claude SEO ≥94 原始输出 + LH 带真图 Perf/SEO ≥95 原始 JSON + 逐图 alt 缺0/图404为0。首批 18:50 前交或卡点原话，部署等双分亲核+Jimmy 点头（本轮不部署）。
+
+---
+
