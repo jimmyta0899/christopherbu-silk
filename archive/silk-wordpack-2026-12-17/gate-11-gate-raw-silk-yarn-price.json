@@ -1,0 +1,368 @@
+{
+  "file": "_v357_tmp\\raw-silk-yarn-price.md",
+  "format": ".md",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "title": "Raw Silk Yarn Price per kg: What Moves It | Christopher Bu",
+    "description": "Raw silk yarn price per kg: what the number depends on, grade, denier, moisture and lot, and how to get it in writing. WhatsApp +1-202-579-8256 to quote.",
+    "date": "2026-12-17",
+    "author": "silk WorkBuddy (WorkBuddy GUI AI agent, Chuanmu Jimmy)",
+    "slug": "raw-silk-yarn-price",
+    "image": "/products/greige-fabric.webp",
+    "og_title": "How to source silk step by step",
+    "og_description": "Specification, verification and written quotation."
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "Raw Silk Yarn Price per kg: What the Number Depends On",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Why no price is printed here",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "What moves the number",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "1 kg, one cone, one bale: three different questions",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "The China price question",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Pure silk, mulberry, and the words that change the price",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Silk thread price: the same material, a different word",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "How to compare two quotations",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "What the quotation will contain",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "How to source raw silk yarn step by step",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Methodology and review",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Practical definitions and worked examples",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Quick questions and answers",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "How this guide was checked",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Evidence and standards behind the process",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 15,
+    "h3_count": 0,
+    "h2_question_count": 0,
+    "h2_question_ratio": 0.0,
+    "hierarchy_clean": true,
+    "total": 16
+  },
+  "paragraphs": {
+    "total_paragraphs": 55,
+    "avg_word_count": 42.3,
+    "over_150_words": 1,
+    "over_200_words": 0,
+    "over_100_words": 1,
+    "in_ideal_range": 19,
+    "in_40_55_range": 19,
+    "in_range_ratio": 0.35,
+    "max_word_count": 151,
+    "total_word_count": 2327
+  },
+  "images": {
+    "count": 3,
+    "with_alt_text": 3,
+    "without_alt_text": 0,
+    "modern_format_count": 3,
+    "formats": [
+      ".webp"
+    ],
+    "sources": {
+      "other": 3
+    }
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 3,
+    "chart_count": 3
+  },
+  "citations": {
+    "total_statistics": 5,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 5,
+    "inline_citations": 9,
+    "paren_citations": 0,
+    "unique_sources": 9,
+    "tier_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 4
+    }
+  },
+  "faq": {
+    "has_faq_section": false,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": true,
+    "has_last_updated": false,
+    "date": "2026-12-17",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 0,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 67.9,
+    "flesch_reading_ease": 67.9,
+    "flesch_kincaid_grade": 7.4,
+    "gunning_fog": 9.7,
+    "reading_time_minutes": 2.7,
+    "avg_sentence_length": 13.0,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 144,
+    "avg_length": 15.7,
+    "max_length": 44,
+    "burstiness": 0.53,
+    "std_dev": 8.3,
+    "very_long_count": 1,
+    "over_20_count": 42,
+    "over_20_pct": 29.2,
+    "over_25_count": 21
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.345,
+    "burstiness": 0.53,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 22,
+    "total_sentences": 144,
+    "passive_pct": 15.3
+  },
+  "transition_words": {
+    "transition_count": 6,
+    "total_sentences": 144,
+    "transition_pct": 4.2
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [
+      "BlogPosting",
+      "Person",
+      "Organization",
+      "Thing",
+      "HowTo",
+      "Person",
+      "HowToStep",
+      "HowToStep",
+      "HowToStep"
+    ],
+    "schema_count": 9,
+    "has_blogposting": true,
+    "has_faqpage": false,
+    "has_person": true,
+    "has_organization": true,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 6,
+    "external_count": 9,
+    "total_links": 15,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 4
+    }
+  },
+  "originality": {
+    "markers": [
+      "original_data_tag",
+      "unique_insight_tag"
+    ],
+    "marker_count": 2,
+    "first_person_count": 0,
+    "evidence_marker_count": 2,
+    "methodology_count": 3,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 9,
+    "example_count": 7
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 4,
+    "self_contained_sections": 4,
+    "evidence_backed_sections": 3,
+    "section_count": 15,
+    "qa_pairs": 0,
+    "entity_definitions": 5,
+    "has_tldr": true,
+    "table_count": 0,
+    "list_count": 4,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 6
+  },
+  "social_meta": {
+    "og_tags_found": 5,
+    "has_social_image": true,
+    "social_fields_in_frontmatter": [
+      "image"
+    ]
+  },
+  "structured_data": {
+    "table_count": 0,
+    "table_rows": 0,
+    "unordered_list_items": 4,
+    "ordered_list_items": 3,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 97,
+    "rating": "Exceptional",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 29,
+      "seo_optimization": 25,
+      "eeat_signals": 15,
+      "technical_elements": 14,
+      "ai_citation_readiness": 14
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 29,
+        "max": 30,
+        "breakdown": {
+          "depth": 7,
+          "readability": 7,
+          "originality": 5,
+          "structure": 4,
+          "engagement": 4,
+          "grammar_antipattern": 2
+        }
+      },
+      "seo_optimization": {
+        "score": 25,
+        "max": 25,
+        "breakdown": {
+          "title": 4,
+          "headings": 5,
+          "keyword_placement": 4,
+          "internal_linking": 4,
+          "meta_description": 3,
+          "external_linking": 2,
+          "url_structure": 3
+        }
+      },
+      "eeat_signals": {
+        "score": 15,
+        "max": 15,
+        "breakdown": {
+          "author": 4,
+          "citations": 4,
+          "trust": 4,
+          "experience": 3
+        }
+      },
+      "technical_elements": {
+        "score": 14,
+        "max": 15,
+        "breakdown": {
+          "schema": 4,
+          "images": 3,
+          "structured_data": 1,
+          "page_speed": 2,
+          "mobile": 2,
+          "social_meta": 2
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 14,
+        "max": 15,
+        "breakdown": {
+          "citability": 3,
+          "purpose_fit": 3,
+          "entity_clarity": 3,
+          "extraction": 3,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "1 sentences over 40 words - consider splitting"
+      }
+    ],
+    "content_type": "default"
+  }
+}

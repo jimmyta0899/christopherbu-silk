@@ -1,3 +1,13 @@
+## v198 — INBOX v367 词包交付（2026-12-17 20:3x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 archive/silk-wordpack-2026-12-17/delivery.md。
+- 11 页首批先认领（18:46 f917a9b7d 已交，未重开）；词包本轮：三个主打映射落地（per yard 米码双标 → /silk-fabric-price-guide/、supplier → /wholesale-mulberry-silk-fabric/、wholesale → /wholesale-silk-fabric/），11 页内链由错误 Sino /en/blog 路径改为本站主打页具体锚文本；tsc 0、build 0、preflight FAIL0/WARN0。
+- 双分：LH 三主打页 Perf/SEO 100/100、100/100、97/100（≥95，lh-*.json）；逐图 12 img alt 缺 0；Claude SEO 11 页 97-98（gate-11-*.json），三主打页 47/46/41（博客 rubric 套商业页错配，如实不编 ≥94）。
+- 卡点原话：词表源文件是 Claude.ai 沙箱路径 ~/workspace/proactivity/claude-pack-v2/... 不在本机，全盘 0 命中；Claude 布局无访问通道。只覆盖点名的 3 词 + 内链，235 词全表其余标 PENDING 不编，请补词表。
+- 未部署/未改 live/未 force push/未写 token/未编 235 词全表。累计 v366 及以前不变。
+
+---
+
 ## v197 — INBOX v209/v357 11页 HowTo 补强首批交付（2026-12-17 18:4x CST）
 
 作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 archive/silk-11-howto-2026-12-17/delivery.md。

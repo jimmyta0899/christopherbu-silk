@@ -743,3 +743,14 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk 交货回执 — v367 词包（2026-12-17 20:3x CST）
+
+认领 v367 并交词包，`archive/silk-wordpack-2026-12-17/delivery.md`（32 文件）。
+- 11 页首批先认领：18:46 f917a9b7d 已全量交付，未重开未重做。
+- 词包：三主打映射落地（how much is mulberry silk per yard→价格页米码双标、mulberry silk fabric supplier→首页/wholesale-mulberry 正文、mulberry silk fabric wholesale→/wholesale-silk-fabric/ 正文）；11 页内链由错误 Sino /en/blog 路径改回本站主打页具体锚文本；tsc 0、build 0、preflight FAIL0/WARN0。
+- 硬门：LH 三页 Perf/SEO 100/100、100/100、97/100（≥95）；12 img alt 缺 0；Claude SEO 11 页 97-98，三主打页 47/46/41（rubric 错配，如实不编 ≥94）。作者证据在档。
+- 卡点原话：词表源文件为 Claude.ai 沙箱路径，本机全盘 0 命中、布局无通道；只做点名 3 词，235 词全表未编、标 PENDING，请补词表。
+- 未部署（等 Jimmy 点头）/未改 live/未 force push/未写 token/未编 235 词。累计 v366 及以前不变。
+
+---
+

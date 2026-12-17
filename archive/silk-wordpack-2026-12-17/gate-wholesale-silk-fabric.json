@@ -1,0 +1,300 @@
+{
+  "file": "_loop_work_20261130\\repo\\archive\\silk-wordpack-2026-12-17\\wholesale-silk-fabric-seo-input.md",
+  "format": ".md",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "title": "Incoterms 2020 rules",
+    "description": "Wholesale silk from Yizhou, Guangxi. Written quotation with grade, momme, width and terms.",
+    "date": "2026-12-17",
+    "author": "silk WorkBuddy (WorkBuddy GUI AI agent, Chuanmu Jimmy)"
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "Incoterms 2020 rules",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 0,
+    "h3_count": 0,
+    "h2_question_count": 0,
+    "h2_question_ratio": 0,
+    "hierarchy_clean": true,
+    "total": 1
+  },
+  "paragraphs": {
+    "total_paragraphs": 1,
+    "avg_word_count": 476.0,
+    "over_150_words": 1,
+    "over_200_words": 1,
+    "over_100_words": 1,
+    "in_ideal_range": 0,
+    "in_40_55_range": 0,
+    "in_range_ratio": 0.0,
+    "max_word_count": 476,
+    "total_word_count": 476
+  },
+  "images": {
+    "count": 0,
+    "with_alt_text": 0,
+    "without_alt_text": 0,
+    "modern_format_count": 0,
+    "formats": [],
+    "sources": {}
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 0,
+    "chart_count": 0
+  },
+  "citations": {
+    "total_statistics": 0,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 0,
+    "inline_citations": 0,
+    "paren_citations": 1,
+    "unique_sources": 0,
+    "tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "faq": {
+    "has_faq_section": false,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": true,
+    "has_last_updated": false,
+    "date": "2026-12-17",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 0,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 60.5,
+    "flesch_reading_ease": 60.5,
+    "flesch_kincaid_grade": 9.0,
+    "gunning_fog": 11.2,
+    "reading_time_minutes": 0.6,
+    "avg_sentence_length": 16.8,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 28,
+    "avg_length": 17.1,
+    "max_length": 29,
+    "burstiness": 0.4,
+    "std_dev": 6.8,
+    "very_long_count": 0,
+    "over_20_count": 8,
+    "over_20_pct": 28.6,
+    "over_25_count": 5
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.539,
+    "burstiness": 0.4,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 5,
+    "total_sentences": 28,
+    "passive_pct": 17.9
+  },
+  "transition_words": {
+    "transition_count": 3,
+    "total_sentences": 28,
+    "transition_pct": 10.7
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [],
+    "schema_count": 0,
+    "has_blogposting": false,
+    "has_faqpage": false,
+    "has_person": false,
+    "has_organization": false,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 0,
+    "external_count": 0,
+    "total_links": 0,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  },
+  "originality": {
+    "markers": [],
+    "marker_count": 0,
+    "first_person_count": 0,
+    "evidence_marker_count": 0,
+    "methodology_count": 0,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 0,
+    "example_count": 2
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 0,
+    "self_contained_sections": 0,
+    "evidence_backed_sections": 0,
+    "section_count": 0,
+    "qa_pairs": 0,
+    "entity_definitions": 0,
+    "has_tldr": false,
+    "table_count": 0,
+    "list_count": 0,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 0
+  },
+  "social_meta": {
+    "og_tags_found": 0,
+    "has_social_image": false,
+    "social_fields_in_frontmatter": []
+  },
+  "structured_data": {
+    "table_count": 0,
+    "table_rows": 0,
+    "unordered_list_items": 0,
+    "ordered_list_items": 0,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 46,
+    "rating": "Rewrite",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 17,
+      "seo_optimization": 16,
+      "eeat_signals": 4,
+      "technical_elements": 4,
+      "ai_citation_readiness": 5
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 17,
+        "max": 30,
+        "breakdown": {
+          "depth": 3,
+          "readability": 7,
+          "originality": 0,
+          "structure": 2,
+          "engagement": 2,
+          "grammar_antipattern": 3
+        }
+      },
+      "seo_optimization": {
+        "score": 16,
+        "max": 25,
+        "breakdown": {
+          "title": 4,
+          "headings": 5,
+          "keyword_placement": 4,
+          "internal_linking": 0,
+          "meta_description": 2,
+          "external_linking": 0,
+          "url_structure": 1
+        }
+      },
+      "eeat_signals": {
+        "score": 4,
+        "max": 15,
+        "breakdown": {
+          "author": 4,
+          "citations": 0,
+          "trust": 0,
+          "experience": 0
+        }
+      },
+      "technical_elements": {
+        "score": 4,
+        "max": 15,
+        "breakdown": {
+          "schema": 0,
+          "images": 1,
+          "structured_data": 0,
+          "page_speed": 1,
+          "mobile": 2,
+          "social_meta": 0
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 5,
+        "max": 15,
+        "breakdown": {
+          "citability": 0,
+          "purpose_fit": 2,
+          "entity_clarity": 0,
+          "extraction": 1,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "No H2 headings - add section headings for structure"
+      },
+      {
+        "category": "seo",
+        "severity": "high",
+        "issue": "No internal links - add 3-10 contextual internal links"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "No differentiated evidence or analysis found - add original data, a sourced synthesis, a case example, or a clearly labeled unique insight"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Evidence basis is unclear - add verifiable sources, transparent methodology, or clearly supported original material"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "No JSON-LD schema markup detected - add BlogPosting schema"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "medium",
+        "issue": "No evidence-backed sections found - support reusable claims with clear sources or transparent original evidence"
+      },
+      {
+        "category": "ai_citation",
+        "severity": "low",
+        "issue": "No entity definitions found - use **term** is/are patterns"
+      }
+    ],
+    "content_type": "default"
+  }
+}
