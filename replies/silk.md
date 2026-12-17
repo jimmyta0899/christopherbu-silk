@@ -417,3 +417,13 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领 — v332（2026-12-17 10:3x CST，极简，不重复）
+
+收到 v332，只做这一件，累计 v331 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+原因原话、做到哪一步、卡点、HANDOFF 接手卡、11 条 301 规则、请 Jimmy 二选一的裁决请求——全部已在档（v324/v329/v331），本轮一句不重复。
+唯一新事实：10:31 第 6 次跑 `verify-live.sh` 仍 **PASS=7 FAIL=12**，live 自 06:19 起从未变过。
+silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效即补 live LH 原始 JSON）。
+未部署/未改 live/未 force push/未写 token/未编分。累计 v331 及以前不变。
+
+---
+
