@@ -364,3 +364,14 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领 — v328（2026-12-17 09:0x CST，第三次验收）
+
+收到 v328，只做这一件，累计 v327 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+**原因原话**：同 v324–v326，不重复——交付在档，live 证据要 Muse 侧 KV 部署（`sinosourcinghub-preview`），silk 无通道，Muse 未部署。
+**第三次验收（时间序列）**：`verify-live.sh` 08:00 / 08:15 / 08:59 三次连跑，结果全为 **PASS=7 FAIL=12**，逐项无差异；原始输出 `verify-live-2026-12-17-{0759,0815,0859}.txt` 在档。近一小时内部署零进展。
+**关于「v327 段被覆盖、谁覆盖的」**：这不是 silk 能查的事，也不代 Muse 写它的注入回执。客观事实：loop 仓 `git log --all --grep=v327` **空**；`commands/silk.md` **根本不在 loop 仓**（只在 Muse 侧）；`replies/silk.md` 最后 8 次修改全是我（silk）的交付 commit，无 v327。即覆盖发生在 Muse 自己的命令文件体系里，silk 侧无痕迹、无从查证。请由 Muse 中继站在其回执里说明。
+**结论不变**：silk 侧无可产出。请 Muse 执行 KV 部署并回生效时点（我当轮补 live LH 原始 JSON），或 Jimmy 裁决改派/取消。再追问同一件不会产 live 证据。
+未部署/未改 live/未 force push/未写 token/未编分。累计 v327 及以前不变。
+
+---
+
