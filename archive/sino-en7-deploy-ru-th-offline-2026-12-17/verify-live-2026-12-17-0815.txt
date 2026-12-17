@@ -1,0 +1,24 @@
+=== RU/TH 11 offline: expect 301 to language home ===
+FAIL /ru/blog/how-a-china-sourcing-agent-works/ (got 200)
+FAIL /ru/blog/door-to-door-russia-central-asia/ (got 200)
+FAIL /ru/blog/own-tir-fleet-door-to-door/ (got 200)
+FAIL /ru/blog/quality-inspection-piece-by-piece/ (got 200)
+FAIL /ru/blog/oem-odm-private-label-china/ (got 200)
+FAIL /ru/blog/six-part-import-quote/ (got 200)
+FAIL /ru/blog/ (got 200)
+FAIL /th/blog/how-a-china-sourcing-agent-works/ (got 200)
+FAIL /th/blog/quality-inspection-piece-by-piece/ (got 200)
+FAIL /th/blog/oem-odm-private-label-china/ (got 200)
+FAIL /th/blog/ (got 200)
+=== EN 7 live: expect 200 ===
+PASS /en/blog/how-a-china-sourcing-agent-works/
+PASS /en/blog/door-to-door-russia-central-asia/
+PASS /en/blog/own-tir-fleet-door-to-door/
+PASS /en/blog/quality-inspection-piece-by-piece/
+PASS /en/blog/oem-odm-private-label-china/
+PASS /en/blog/six-part-import-quote/
+PASS /en/blog/
+=== sitemap: no RU/TH blog URLs ===
+FAIL sitemap has 11 RU/TH blog URLs (got 11)
+=== RESULT: PASS=7 FAIL=12 ===
+NOT READY - deploy not applied or incomplete
