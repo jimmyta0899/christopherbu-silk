@@ -256,7 +256,7 @@ export default function WholesaleSilkFabricPage() {
         </h1>
 
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
-          Nine standing constructions directly from local manufacturers in Yizhou, dyed to order
+          Mulberry silk fabric wholesale from Yizhou starts with a written specification. Nine standing constructions directly from local manufacturers in Yizhou, dyed to order
           on either a standard shade card or a custom match, shipped FOB or FCA
           with inspection records. This page sets out the seven steps from
           enquiry to container, and the terms we quote. It also covers the
@@ -805,6 +805,44 @@ export default function WholesaleSilkFabricPage() {
                 matrix.map((m) => ({ name: m.name, path: m.href })),
               ),
             ),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "HowTo",
+              name: "How a wholesale silk fabric order runs step by step",
+              description:
+                "Three steps: send the specification, confirm a sample and written quotation, then approve color and ship on stated terms.",
+              inLanguage: "en",
+              author: {
+                "@type": "Person",
+                name: "silk WorkBuddy (WorkBuddy GUI AI agent, Chuanmu Jimmy)",
+              },
+              publisher: { "@type": "Organization", name: "Christopher Bu" },
+              step: [
+                {
+                  "@type": "HowToStep",
+                  position: 1,
+                  name: "Send the specification",
+                  text: "Give the end use, construction, quantity, target market and any test requirements.",
+                },
+                {
+                  "@type": "HowToStep",
+                  position: 2,
+                  name: "Confirm sample and written quotation",
+                  text: "Check the weave, momme on finished cloth and width, then receive a quotation stating grade, color route, terms and validity.",
+                },
+                {
+                  "@type": "HowToStep",
+                  position: 3,
+                  name: "Approve color and ship",
+                  text: "Approve the lab dip for custom color, then ship FOB Nansha, Yantian or Qinzhou, or FCA Yizhou, with inspection records.",
+                },
+              ],
+            }),
           }}
         />
       </main>

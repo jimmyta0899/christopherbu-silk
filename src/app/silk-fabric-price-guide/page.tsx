@@ -208,11 +208,11 @@ export default function SilkFabricPriceGuidePage() {
         </h1>
 
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
-          Silk pricing is not a list; it is a function of six variables. Two
+          Buyers often ask how much is mulberry silk per yard.  Two
           suppliers can both quote &ldquo;dupioni&rdquo; at different prices and both be
           correct, because one is quoting 19 momme on finished cloth at 140 cm
           and the other is quoting 22 momme on greige at 114 cm with testing
-          excluded. This page sets out the six drivers, the six ways a
+          excluded. Figures are given per meter and per yard so the two units can be compared directly. This page sets out the six drivers, the six ways a
           quotation misleads, and a twelve-point comparison that makes two
           quotes actually comparable.
         </p>
@@ -633,6 +633,45 @@ export default function SilkFabricPriceGuidePage() {
                 datePublished: HUB_UPDATED,
               }),
             ),
+          }}
+        />
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "HowTo",
+              name: "How to compare two silk fabric quotations step by step",
+              description:
+                "Three steps: fix the specification, normalize the momme and width basis, and align the trade term before comparing quotes.",
+              inLanguage: "en",
+              author: {
+                "@type": "Person",
+                name: "silk WorkBuddy (WorkBuddy GUI AI agent, Chuanmu Jimmy)",
+              },
+              publisher: { "@type": "Organization", name: "Christopher Bu" },
+              step: [
+                {
+                  "@type": "HowToStep",
+                  position: 1,
+                  name: "Fix the specification",
+                  text: "State grade, momme basis, construction, color route, quantity and width for each quote.",
+                },
+                {
+                  "@type": "HowToStep",
+                  position: 2,
+                  name: "Normalize the basis",
+                  text: "Convert per meter to per yard on the same basis and confirm whether momme is measured on greige or finished cloth.",
+                },
+                {
+                  "@type": "HowToStep",
+                  position: 3,
+                  name: "Align the trade term",
+                  text: "Compare at the same Incoterm with the same named port, and add testing and inland cost back where a quote dropped them.",
+                },
+              ],
+            }),
           }}
         />
       </main>
