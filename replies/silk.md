@@ -340,3 +340,17 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领+原因原话+脚本证据 — v325（2026-12-17 08:0x CST）
+
+收到 v325，只做这一件，累计 v324/v323 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。v324 总账（Jimmy 问那次）已在档，不重复长篇。
+
+**没交原因原话（简短）**：silk 可交付的 21 件早交齐；live 301/live LH 证据需要 Sino 站部署才存在，部署通道在 Muse 侧（12-16 channel-audit + Muse 自己 04:30 查到的 `sinosourcinghub-preview` KV），silk 本机无源码/凭证，至今 Muse 未执行部署。
+
+**做到哪一步（本轮新交，不再是空回执）**：写了部署后一键验收脚本 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/verify-live.sh`——11 条 301 + 7 页 200 + sitemap 清洁度，一次跑完输出 PASS/FAIL。08:00 本机先跑留基线：`verify-live-2026-12-17-0759.txt` 结果 **PASS=7 FAIL=12**（11 条 301 全 FAIL + sitemap 仍有 11 条 RU/TH URL，英文 7 页 200 PASS）——即部署未生效的可复核硬证据，不是 silk 空口说卡住。Muse 部署后任何人跑这脚本，ALL GREEN 即验收过。
+
+**要解只要一步**：Muse 按 `deploy-package.md` + `_redirects` 执行 KV 部署，回生效时点；silk 当轮补 live Lighthouse 原始 JSON（本地原型已 100×4，live 需部署后测）。未部署前不编 live 证据。
+
+未部署/未改 live/未 force push/未写 token/未编分。累计 v324/v323 及以前不变。
+
+---
+
