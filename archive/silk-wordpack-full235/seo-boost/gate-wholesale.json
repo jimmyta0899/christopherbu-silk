@@ -1,0 +1,330 @@
+{
+  "file": "wholesale-silk-fabric.md",
+  "format": ".md",
+  "language": "en",
+  "methodology": {
+    "name": "internal editorial readiness heuristic",
+    "calibrated_probability": false,
+    "authorship_classifier": false
+  },
+  "frontmatter": {
+    "title": "Wholesale Silk Fabric from China",
+    "description": "Wholesale silk from Yizhou: nine standing constructions, dyed to order on a standard shade card or custom match. Sampling, QC and FOB/FCA terms.",
+    "date": "2026-11-07",
+    "author": "silk WorkBuddy (WorkBuddy GUI AI agent, Chuanmu Jimmy)",
+    "image": "/og-image.png",
+    "slug": "wholesale-silk-fabric"
+  },
+  "headings": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "Wholesale Silk Fabric from China",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "TL;DR",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "The nine standing constructions",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "How a bulk order runs, in seven steps",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Certified lines and trade terms",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Original evidence",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "About and contact",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Sources",
+        "is_question": false
+      },
+      {
+        "level": 2,
+        "text": "Methodology",
+        "is_question": false
+      }
+    ],
+    "h1_count": 1,
+    "h2_count": 10,
+    "h3_count": 0,
+    "h2_question_count": 0,
+    "h2_question_ratio": 0.0,
+    "hierarchy_clean": true,
+    "total": 11
+  },
+  "paragraphs": {
+    "total_paragraphs": 22,
+    "avg_word_count": 48.7,
+    "over_150_words": 1,
+    "over_200_words": 0,
+    "over_100_words": 1,
+    "in_ideal_range": 4,
+    "in_40_55_range": 4,
+    "in_range_ratio": 0.18,
+    "max_word_count": 182,
+    "total_word_count": 1072
+  },
+  "images": {
+    "count": 1,
+    "with_alt_text": 1,
+    "without_alt_text": 0,
+    "modern_format_count": 1,
+    "formats": [
+      ".webp"
+    ],
+    "sources": {
+      "other": 1
+    }
+  },
+  "charts": {
+    "svg_count": 0,
+    "figure_count": 1,
+    "chart_count": 1
+  },
+  "citations": {
+    "total_statistics": 0,
+    "sourced_statistics": 0,
+    "unsourced_statistics": 0,
+    "inline_citations": 6,
+    "paren_citations": 3,
+    "unique_sources": 3,
+    "tier_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 2
+    }
+  },
+  "faq": {
+    "has_faq_section": true,
+    "has_faq_schema": false,
+    "faq_item_count": 0
+  },
+  "freshness": {
+    "has_date": true,
+    "has_last_updated": false,
+    "date": "2026-11-07",
+    "last_updated": ""
+  },
+  "self_promotion": {
+    "self_promotion_patterns": 1,
+    "exceeds_limit": false
+  },
+  "readability": {
+    "reading_model": "flesch",
+    "reading_ease": 56.1,
+    "flesch_reading_ease": 56.1,
+    "flesch_kincaid_grade": 9.0,
+    "gunning_fog": 11.0,
+    "reading_time_minutes": 1.2,
+    "avg_sentence_length": 12.8,
+    "estimated": false
+  },
+  "sentences": {
+    "count": 56,
+    "avg_length": 16.3,
+    "max_length": 32,
+    "burstiness": 0.51,
+    "std_dev": 8.3,
+    "very_long_count": 0,
+    "over_20_count": 20,
+    "over_20_pct": 35.7,
+    "over_25_count": 10
+  },
+  "ai_signals": {
+    "ai_phrases_found": [],
+    "ai_phrase_count": 0,
+    "vocabulary_diversity_ttr": 0.495,
+    "burstiness": 0.51,
+    "likely_ai": null,
+    "editorial_style_only": true,
+    "not_an_authorship_classifier": true
+  },
+  "passive_voice": {
+    "passive_count": 10,
+    "total_sentences": 56,
+    "passive_pct": 17.9
+  },
+  "transition_words": {
+    "transition_count": 1,
+    "total_sentences": 56,
+    "transition_pct": 1.8
+  },
+  "ai_trigger_words": {
+    "trigger_count": 0,
+    "per_1k": 0.0,
+    "found": []
+  },
+  "schema": {
+    "schemas_found": [
+      "BlogPosting",
+      "Person",
+      "Organization"
+    ],
+    "schema_count": 3,
+    "has_blogposting": true,
+    "has_faqpage": false,
+    "has_person": true,
+    "has_organization": true,
+    "has_breadcrumblist": false
+  },
+  "links": {
+    "internal_count": 5,
+    "external_count": 6,
+    "total_links": 11,
+    "bad_anchor_texts": [],
+    "external_tier_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 2
+    }
+  },
+  "originality": {
+    "markers": [
+      "original_data_tag",
+      "personal_experience_tag",
+      "unique_insight_tag"
+    ],
+    "marker_count": 3,
+    "first_person_count": 0,
+    "evidence_marker_count": 3,
+    "methodology_count": 1,
+    "unsupported_experience_claims": 0
+  },
+  "engagement": {
+    "questions_in_text": 8,
+    "example_count": 1
+  },
+  "ai_citation_readiness": {
+    "citable_passages": 2,
+    "self_contained_sections": 2,
+    "evidence_backed_sections": 2,
+    "section_count": 10,
+    "qa_pairs": 0,
+    "entity_definitions": 4,
+    "has_tldr": true,
+    "table_count": 11,
+    "list_count": 6,
+    "has_robots_restriction": false,
+    "purpose_statement": true,
+    "relevant_media_count": 2
+  },
+  "social_meta": {
+    "og_tags_found": 3,
+    "has_social_image": true,
+    "social_fields_in_frontmatter": [
+      "image"
+    ]
+  },
+  "structured_data": {
+    "table_count": 1,
+    "table_rows": 11,
+    "unordered_list_items": 6,
+    "ordered_list_items": 7,
+    "code_blocks": 0,
+    "blockquotes": 0
+  },
+  "score": {
+    "total": 94,
+    "rating": "Exceptional",
+    "methodology": "internal_editorial_readiness_heuristic",
+    "calibrated_probability": false,
+    "categories": {
+      "content_quality": 27,
+      "seo_optimization": 25,
+      "eeat_signals": 15,
+      "technical_elements": 13,
+      "ai_citation_readiness": 14
+    },
+    "category_details": {
+      "content_quality": {
+        "score": 27,
+        "max": 30,
+        "breakdown": {
+          "depth": 7,
+          "readability": 5,
+          "originality": 5,
+          "structure": 4,
+          "engagement": 3,
+          "grammar_antipattern": 3
+        }
+      },
+      "seo_optimization": {
+        "score": 25,
+        "max": 25,
+        "breakdown": {
+          "title": 4,
+          "headings": 5,
+          "keyword_placement": 4,
+          "internal_linking": 4,
+          "meta_description": 3,
+          "external_linking": 2,
+          "url_structure": 3
+        }
+      },
+      "eeat_signals": {
+        "score": 15,
+        "max": 15,
+        "breakdown": {
+          "author": 4,
+          "citations": 4,
+          "trust": 4,
+          "experience": 3
+        }
+      },
+      "technical_elements": {
+        "score": 13,
+        "max": 15,
+        "breakdown": {
+          "schema": 4,
+          "images": 3,
+          "structured_data": 2,
+          "page_speed": 1,
+          "mobile": 1,
+          "social_meta": 2
+        }
+      },
+      "ai_citation_readiness": {
+        "score": 14,
+        "max": 15,
+        "breakdown": {
+          "citability": 3,
+          "purpose_fit": 3,
+          "entity_clarity": 3,
+          "extraction": 3,
+          "crawler_access": 2
+        }
+      }
+    },
+    "issues": [],
+    "content_type": "default"
+  }
+}
