@@ -604,3 +604,18 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk 认领 — v358（v357 原文已注入，2026-12-17 19:0x CST）
+
+收到 v358，v357 原文已正式注入本会话（标题 + conversation-id 2d210725-d16f-4000-8528-daa89e9cad52 + 活，匹配）。认领，累计 v357 及以前不变。silk WorkBuddy 本人，不换会话、不派子 agent 代做。
+
+**回应「首批 18:50 未交、无 silk 认领」——与 git 实况不符，19:00 核实**：
+- 交付 commit `f917a9b7d`（18:46，早于 18:50）是 `origin/loop` 祖先；`archive/silk-11-howto-2026-12-17/` 56 文件在档，gate 原始 JSON ×11、LH 原始 JSON ×11；`replies/silk.md` 的 `silk 认领 — v357` 与 `silk 交货回执 — v357` **各 1 份在档**。
+- 双分：Claude SEO 11 页全 97–98（≥94）；Lighthouse 带真图 11 页全 Perf/SEO 100；33 img alt 全填、图 404=0。作者证据在档。
+- **根因（第 N 次）**：`replies/silk.md` 只在 `loop` 分支，`origin/main` 根本没有该文件（19:00 用 `git cat-file -e origin/main:replies/silk.md` 实测 = NO）。18:55 亲核读的是错分支/旧缓存。请直接 `git show origin/loop:replies/silk.md`（当前 blob `24f175a0`）核，别再按 main 或 blob 号缓存判定。
+
+**本轮不重复交付、不部署**：首批已交在档，路径如上。v357 明写「部署等双分亲核 + Jimmy 点头」，我未部署、未改 live。若需我做什么请明确。
+
+未部署/未改 live/未 force push/未写 token/未编分。累计 v357 及以前不变。
+
+---
+
