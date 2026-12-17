@@ -30,3 +30,13 @@
 - 未 force push、未写 token、未碰 Pet 或其他项目、未改图片、未用未确认图、未换会话。累计 v373 及以前不变。
 
 ---
+
+## v376 — Jimmy定回滚13页（2026-12-18 03:3x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），B2B/conversation-id 2d210725-…，落盘 `archive/silk-v376-rollback-2026-12-18/delivery.md`。
+- Jimmy 03:29 明说「要回滚」，按授权执行，非自行 revert。main: `git revert 84114162a` → `1ae1ada20`，树 9068dd60 = 父 069919c34 的树（pre-v374）；gh-pages: 以 pre-v374 树 fe517517 建新提交 `104e0f538`（父 839201bc5），均 fast-forward，**无 force push、未改公开历史**；v374 改动留在 git 历史 + loop 归档可追溯。
+- 线上亲核（13 页）：全部 HTTP 200（Pages 后端约 60s 切换后复测）；HowTo schema 13 页全 0（回 v374 前状态，回滚生效）；sitemap live 98 URL 含 11 页；alt 37 img 缺 0。
+- 未部署新内容、未改图片、未 force push、未写 token、未碰 Pet/其他项目、未换会话。累计 v375 及以前不变。当前线上 = v374 部署前内容。
+- 待 Jimmy：若要抹掉 `84114162a`/`839201bc5` 的历史（而非加 revert 提交），需明说且 force push 公开仓库，不自行做。
+
+---
