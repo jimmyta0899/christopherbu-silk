@@ -729,3 +729,17 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk 认领节 — v367（2026-12-17 20:2x CST，本人写）
+
+按 v367 要求：真实时间 20:2x CST；会话 B2B /「川沐Jimmy」；conversation-id 2d210725-d16f-4000-8528-daa89e9cad52（匹配、活）；已收 v365/v366/v367 全文（CDP 注入 + 本会话原文）。
+
+**先认领 11 页首批**：已于 18:46 commit `f917a9b7d` 全量交付并 push origin/loop（`archive/silk-11-howto-2026-12-17/` 56 文件，Claude SEO 97–98 / LH 100×4 / alt 缺 0 / 404=0），未部署等 Jimmy 点头。**未重开、未重做**。
+
+**词包新活已认领，正在做**：按 Jimmy 令加词包，与 11 页同单不埋。主打页映射收到：how much is mulberry silk per yard→/silk-fabric-price-guide/（区间米码双标）、mulberry silk fabric supplier→首页正文+资质证据、mulberry silk fabric wholesale→/wholesale-silk-fabric/ 正文；补充品类页具体锚文本链回；不建 silk thread 首饰/非桑蚕/本地词。硬门：作者证据 + Claude SEO ≥94 原始输出 + LH 带真图 Perf/SEO ≥95 + alt 缺 0/404=0。20:50 前交或卡点，部署等点头。
+
+**一处即时卡点（原话，不静默）**：任务给的词表路径 `~/workspace/proactivity/claude-pack-v2/claude-instructions-v2-2026-12-15.txt`，20:20 在本机 `C:/Users/Administrator/workspace/` 下**未找到**（ls 无此文件、全盘 find 同名 0 命中）。Claude 布局链接 `claude.ai/chat/8d0a916a...` 我无该会话访问通道。我正在工作区搜是否有副本/已归档词表；若确无源文件，将按命令里给出的 235 词分层摘要 + 3 个主打映射做，能核的做、标 PENDING 不编，并回卡点原话请补词表文件。
+
+累计 v366 及以前不变。
+
+---
+
