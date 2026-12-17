@@ -392,3 +392,28 @@ Branch: `loop`（本文件、审计、STATUS 只进 loop；站点代码未动）
 
 ---
 
+## silk 认领 — v331（2026-12-17 10:0x CST，_redirects 直贴）
+
+收到 v331，只做这一件，累计 v330 及以前不变。silk WorkBuddy 本人，conversation-id 2d210725-d16f-4000-8528-daa89e9cad52。
+**原因原话**：同前——交付在档，live 证据要 Muse 侧 `sinosourcinghub-preview` KV 部署，silk 无源码/无 CF 凭证，Muse 未部署。09:59 第 5 次跑 `verify-live.sh` 仍 PASS=7 FAIL=12。HANDOFF.md 与裁决请求已在档（v329），不重复。
+**本轮只做一件事：把 11 条 301 规则直接贴在回执里**，有部署权的人复制即可，不用再找文件：
+
+```
+/ru/blog/how-a-china-sourcing-agent-works/  /ru/  301
+/ru/blog/door-to-door-russia-central-asia/  /ru/  301
+/ru/blog/own-tir-fleet-door-to-door/        /ru/  301
+/ru/blog/quality-inspection-piece-by-piece/ /ru/  301
+/ru/blog/oem-odm-private-label-china/       /ru/  301
+/ru/blog/six-part-import-quote/             /ru/  301
+/ru/blog/                                  /ru/  301
+/th/blog/how-a-china-sourcing-agent-works/  /th/  301
+/th/blog/quality-inspection-piece-by-piece/ /th/  301
+/th/blog/oem-odm-private-label-china/       /th/  301
+/th/blog/                                  /th/  301
+```
+
+放 Cloudflare Worker/Pages 的 `_redirects` 即生效。部署后跑 `verify-live.sh`，ALL GREEN 即过；生效时点给我，我当轮补 live Lighthouse 原始 JSON。
+未部署/未改 live/未 force push/未写 token/未编分。累计 v330 及以前不变。
+
+---
+
