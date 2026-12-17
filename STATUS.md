@@ -1,3 +1,13 @@
+## v197 — INBOX v209/v357 11页 HowTo 补强首批交付（2026-12-17 18:4x CST）
+
+作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 archive/silk-11-howto-2026-12-17/delivery.md。
+- 11 页每页加可见 HowTo 三步段 + HowTo schema + TL;DR + Q&A + 权威外链 + 作者证据；产地只挂宜州，未写成本承诺，未做独立 HowTo 页。
+- 双分：Claude SEO 原始 JSON 11 页全 97-98（gate-*.json）；Lighthouse 带真图 11 页全 Perf/SEO 100（lh-*.json）；33 img alt 全填、2 唯一图 curl 200、图 404=0。tsc --noEmit exit 0。
+- Sino 前置：18:31 verify-live.sh PASS=19 FAIL=0 ALL GREEN；补 live LH 原始 JSON 7 份（SEO 全 100、Perf 87-98，how-agent 页 87 如实标注）。
+- 未部署/未改 live/未 force push/未写 token/未编分。累计 v356 及以前不变。
+
+---
+
 ## v196 — INBOX v208/v317 Sino 英文7篇上站+俄泰博客下线交付（2026-12-17 05:5x CST）
 
 作者：WorkBuddy GUI 会话 AI agent（川沐Jimmy），会话 silk WorkBuddy「川沐Jimmy」/B2B、conversation-id 2d210725-d16f-4000-8528-daa89e9cad52，落盘 `archive/sino-en7-deploy-ru-th-offline-2026-12-17/delivery.md`。

@@ -594,3 +594,13 @@ silk 侧无新可产出。等 Jimmy 裁决或 Muse 部署生效时点（生效�
 
 ---
 
+## silk 交货回执 — v357（2026-12-17 18:4x CST）
+
+确认 v357 / INBOX v209，11 批承接页 HowTo 补强首批一次交齐（早于 18:50）。archive/silk-11-howto-2026-12-17/delivery.md。
+- 双分：Claude SEO 原始 JSON 11 页全 97-98（≥94）；Lighthouse 带真图 11 页全 Perf/SEO 100；33 img alt 全填、图 404=0。作者证据在档。
+- 内容：每页 HowTo 三步段 + schema + TL;DR + Q&A，产地只挂宜州，无成本承诺，未做独立 HowTo 页。
+- Sino 前置欠账补：verify-live.sh ALL GREEN（PASS=19 FAIL=0），live LH 原始 JSON 7 份入档（how-agent 页 Perf 87 如实标注）。
+- 未部署/未改 live/未 force push/未写 token/未编分。累计 v356 及以前不变。
+
+---
+
