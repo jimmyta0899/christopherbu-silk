@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "yizhou silk supplier",
     "guangxi raw silk",
     "china raw silk origin",
-    "world's largest raw silk origin",
+    "China's largest raw silk producing county",
     "mulberry silk producing region",
     "yizhou silk",
   ],
@@ -195,8 +195,8 @@ const comparisons = [
 
 const faqs: HubFaq[] = [
   {
-    q: "Is Yizhou really the world's largest raw silk origin?",
-    a: "Yizhou is the largest raw silk producing county in China, and China produces the large majority of the world's mulberry silk. So the phrase is accurate as a description of the county's position. It is worth being precise about what it rests on: 5,463 tonnes of raw silk a year, 13.4% of national output, and twenty years in a row at number one among Chinese counties for sericulture scale. Those are the verifiable figures. Anyone quoting a global percentage should show the denominator.",
+    q: "Is Yizhou China's largest raw silk producing county?",
+    a: "Yes. Yizhou is the largest raw silk producing county in China, and China produces the large majority of the world's mulberry silk. The Yizhou district government publishes the figures: 5,463 tonnes of raw silk a year, 13.4% of national output, and twenty years in a row at number one among Chinese counties for sericulture scale. Those are the verifiable figures; anyone quoting a global percentage should show the denominator.",
   },
   {
     q: "What is the difference between Yizhou silk and Suzhou silk?",
