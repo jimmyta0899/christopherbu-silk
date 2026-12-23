@@ -1,7 +1,7 @@
 # Raw Silk Yarn 20/22D — B2B Buyer Specification Sheet
 
 **Christopher Bu × Yizhou Silk**
-B2B supplier of mulberry raw silk, greige fabric and dupioni, sourced from Yizhou, Guangxi, China — the world's largest raw silk origin.
+B2B supplier of mulberry raw silk, greige fabric and dupioni, sourced from Yizhou, Guangxi, China — China's largest raw silk producing county (5,463 tonnes a year, 13.4% of national output, twenty years first among Chinese counties, per the Yizhou district government; see https://www.christopherbu.com/yizhou-raw-silk/).
 
 > Every specification below is a planning value confirmed against current mill availability before quotation. The final specification, MOQ, schedule, applicable HS subheading and organic status are stated in the written quotation and shipping documents.
 
@@ -20,7 +20,7 @@ B2B supplier of mulberry raw silk, greige fabric and dupioni, sourced from Yizho
 
 | Item | Value |
 |------|-------|
-| Origin | Yizhou, Guangxi, China — the world's largest raw silk origin |
+| Origin | Yizhou, Guangxi, China — China's largest raw silk producing county (5,463 tonnes/year, 13.4% of national output, twenty years first among Chinese counties; Yizhou district government figures) |
 | Grades | Yizhou raw silk is graded from 4A to 6A, with 5A and 6A the highest tiers; 4A / 5A / 6A availability is confirmed by variety |
 | Organic option | GOTS-certified organic raw silk, 100% organic silk content across the full process |
 
