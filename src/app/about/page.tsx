@@ -8,7 +8,7 @@ import { pressItems } from "@/lib/press";
 export const metadata: Metadata = {
   title: "About Us: Yizhou Silk & Couture",
   description:
-    "Christopher Bu × Yizhou Silk links couture red-carpet heritage with Yizhou, China's largest raw silk origin, supplying raw silk, greige, dupioni. B2B.",
+    "Christopher Bu × Yizhou Silk links couture red-carpet heritage with Yizhou, China's largest raw silk producing county, supplying raw silk, greige, dupioni. B2B.",
   alternates: { canonical: "/about" },
   openGraph: pageOpenGraph("/about"),
 };
@@ -31,8 +31,8 @@ export default function AboutPage() {
             international media.
           </p>
           <p>
-            The house&apos;s founder was born in Yizhou, Guangxi — the region
-            known as the world&apos;s largest raw silk origin, where mulberry
+            The house&apos;s founder was born in Yizhou, Guangxi — China&apos;s
+            largest raw silk producing county, where mulberry
             sericulture has thrived for centuries and raw silk is graded from 4A
             to 6A, with 5A and 6A the highest tiers.
           </p>
@@ -51,8 +51,11 @@ export default function AboutPage() {
             .
           </p>
           <p>
-            The mills we work with across this district supply raw silk to
-            luxury houses including Louis Vuitton and Hermès.
+            Yizhou&apos;s district government states that the region&apos;s high-grade
+            raw silk supplies the raw material chains of luxury houses including
+            Louis Vuitton and Hermès. That is an official regional statement,
+            not a named supply relationship: being an origin is not the same as
+            being a named supplier.
           </p>
         </div>
 

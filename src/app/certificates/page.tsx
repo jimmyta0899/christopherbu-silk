@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Certifications: GOTS, OEKO-TEX, Organic",
   description:
-    "Yizhou local manufacturer certified to GOTS, OEKO-TEX 100 Class II, China Organic and quality systems. Prop 65 and EU compliance reviewed before approval.",
+    "Certificate documents reported by our Yizhou local manufacturer: GOTS, OEKO-TEX 100 Class II, China Organic and quality systems. Numbers, holders and validity provided with quotation. Prop 65 and EU compliance reviewed before approval.",
   keywords: [
     "OEKO-TEX 100 silk fabric",
     "GOTS certified silk fabric B2B",
@@ -31,8 +31,9 @@ export default function CertificatesPage() {
           Certifications & compliance
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-          Silk that meets the standards your buyers require — verified by
-          certificates held by our local manufacturer in Yizhou.
+          Silk that can be supplied against the standards your buyers require,
+          with certificate documents held by our local manufacturer in Yizhou
+          and provided with the quotation for independent verification.
         </p>
 
         <div className="mt-12 space-y-6">
@@ -41,12 +42,13 @@ export default function CertificatesPage() {
               OEKO-TEX® STANDARD 100 (Class II)
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Confirms the fabric has been tested for harmful substances and is
-              safe for direct skin contact — relevant for apparel, bridal and
-              couture applications.
+              OEKO-TEX STANDARD 100 is a testing and certification system for
+              harmful substances. The certificate scope, tested articles and
+              limits are provided with the quotation; do not read the label as
+              covering untested articles or uses.
             </p>
             <p className="mt-3 text-sm font-medium text-gold">
-              Certificate number provided on quotation and shipping documents.
+              Certificate number, holder and validity provided on quotation and shipping documents.
             </p>
           </div>
 
@@ -55,10 +57,12 @@ export default function CertificatesPage() {
               GOTS (Global Organic Textile Standard)
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Covers the organic status and processing of our mulberry silk,
-              from fiber to finished fabric, including 100% organic silk
-              processed through boiling, pre-treatment, spinning and weaving,
-              supplied as raw silk, greige yarns and greige fabrics.
+              Our local manufacturer&apos;s GOTS certificate scope covers the organic
+              status and listed processing of our mulberry silk, including the
+              organic forms supplied as raw silk, greige yarns and greige
+              fabrics. The certificate number, holder, validity and product scope
+              are provided with the quotation so buyers can verify them in the
+              GOTS public license database.
             </p>
             <p className="mt-3 text-sm font-medium text-gold">
               Certificate number and license details provided on quotation.

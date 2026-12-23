@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Sustainability & Traceability",
   description:
-    "Christopher Bu × Yizhou Silk offers traceable mulberry raw silk and greige fabric; OEKO-TEX 100 and GOTS available directly from local manufacturers on request.",
+    "Christopher Bu × Yizhou Silk offers traceable mulberry raw silk and greige fabric; OEKO-TEX 100 and GOTS certificate documents are held by local manufacturers and provided on request for verification.",
   keywords: [
     "sustainable silk fabric B2B",
     "traceable mulberry silk supplier",
@@ -28,7 +28,7 @@ export default function SustainabilityPage() {
           Traceable silk, from origin to shipment.
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-          Mulberry silk is a fully biodegradable natural fiber, and Yizhou&apos;s sericulture supports over a million farming households. We prioritize traceable sourcing and verifiable certification.
+          Mulberry silk is a natural protein fiber. Whether a finished silk product biodegrades depends on its fiber content, dyes, finishes and disposal conditions. We prioritize traceable sourcing and documents that buyers can verify.
         </p>
 
         <div className="mt-12 grid gap-8 md:grid-cols-2">
@@ -37,8 +37,9 @@ export default function SustainabilityPage() {
               {siteConfig.certifications.oekoTex.label}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Ensures textile products are free from harmful substances and safe
-              for health and the environment.
+              OEKO-TEX STANDARD 100 tests for harmful substances against the
+              limits and articles stated on the certificate; the certificate scope
+              is provided with the quotation.
             </p>
             <p className="mt-3 text-sm text-ink-muted">
               {siteConfig.certifications.oekoTex.note}
@@ -61,9 +62,12 @@ export default function SustainabilityPage() {
               {siteConfig.certifications.gotsOrganic.label}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Our mulberry silk is available GOTS-certified organic, covering
-              the full process — boiling, pre-treatment, spinning and weaving —
-              as 100% organic raw silk, greige yarns and greige fabrics.
+              Organic status is supplied under our local manufacturer&apos;s GOTS
+              certificate. The certified scope lists the covered process steps —
+              boiling, pre-treatment, spinning and weaving — for organic raw
+              silk, greige yarns and greige fabrics. The certificate number,
+              holder, validity and product scope are provided with the quotation
+              for independent verification before ordering.
             </p>
             <p className="mt-3 text-sm text-ink-muted">
               {siteConfig.certifications.gotsOrganic.note}
@@ -122,7 +126,7 @@ export default function SustainabilityPage() {
             {[
               {
                 q: "Is mulberry silk sustainable?",
-                a: "Yes — mulberry silk is fully biodegradable, produces no microplastic pollution, and mulberry cultivation supports carbon fixation and soil protection in Yizhou.",
+                a: "Mulberry silk is a natural protein fiber; biodegradation depends on fiber content, dyes, finishes and disposal conditions. As a plant-based material, mulberry cultivation also plays a role in soil and carbon cycling, the extent of which depends on local practice.",
               },
               {
                 q: "Can you provide OEKO-TEX or GOTS certification?",
@@ -130,7 +134,7 @@ export default function SustainabilityPage() {
               },
               {
                 q: "Do you supply GOTS-certified organic silk?",
-                a: "Yes. Our organic mulberry silk is certified 100% organic across the full process, covering organic raw silk, greige yarns and greige fabrics. The license number and validity are provided with your quotation.",
+                a: "Organic silk is supplied under a GOTS certificate held by our local manufacturer, covering the process and products listed on that certificate for organic raw silk, greige yarns and greige fabrics. The certificate number, holder, validity and scope are provided with your quotation so a buyer can verify them independently before ordering.",
               },
               {
                 q: "Is the silk traceable to origin?",

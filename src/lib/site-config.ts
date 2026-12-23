@@ -8,10 +8,10 @@ export const siteConfig = {
   url: "https://www.christopherbu.com",
   // 品牌定位（canonical 描述，用于 GEO 实体消歧，全渠道一致）
   tagline:
-    "Premium mulberry raw silk, greige fabric and dupioni sourced from Yizhou, China, the world's largest raw silk origin, and curated under the design eye of the Christopher Bu couture house.",
+    "Premium mulberry raw silk, greige fabric and dupioni sourced from Yizhou, China, the country's largest raw silk producing county, and curated under the design eye of the Christopher Bu couture house.",
   // 一句话定位
   oneLiner:
-    "From the world's raw silk capital of Yizhou, for the global textile, couture and fashion industry.",
+    "From Yizhou, China's largest raw silk producing county, for the global textile, couture and fashion industry.",
   // 联系方式
   email: "info@christopherbu.com",
   // 法律实体（真实公司信息，用于知识图谱实体关联与信任）
@@ -35,15 +35,15 @@ export const siteConfig = {
   certifications: {
     oekoTex: {
       label: "OEKO-TEX® STANDARD 100 (Class II)",
-      note: "held by local manufacturer; certificate number provided on quotation",
+      note: "reported by our local manufacturer; certificate number, holder, validity and scope provided on quotation for verification",
     },
     gots: {
       label: "GOTS (Global Organic Textile Standard)",
-      note: "held by local manufacturer; certificate number provided on quotation",
+      note: "reported by our local manufacturer; certificate number, holder, validity and scope provided on quotation for verification",
     },
     gotsOrganic: {
       label: "GOTS-Certified Organic Silk",
-      note: "certified 100% organic; license number and validity provided on quotation",
+      note: "reported by our local manufacturer; license number, holder, validity and scope provided on quotation for verification",
     },
     chinaOrganic: {
       label: "China Organic",

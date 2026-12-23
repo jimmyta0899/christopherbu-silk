@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "Couture Design: The Art of Silk",
   description:
-    "The Christopher Bu couture language: gowns showing how premium mulberry silk carries embroidery, drape and structure, from Yizhou's raw silk capital.",
+    "The Christopher Bu couture language: gowns showing how premium mulberry silk carries embroidery, drape and structure, from Yizhou, China's largest raw silk producing county.",
   alternates: { canonical: "/couture" },
   openGraph: pageOpenGraph("/couture"),
 };
@@ -49,7 +49,7 @@ export default function CouturePage() {
             Couture Design Inspiration
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-            The Christopher Bu house is known for gowns that blend oriental embroidery with couture structure. These studies show how the drape, lustre and hand of premium mulberry silk — sourced from Yizhou, the world&apos;s raw silk capital — carry the art of the atelier.
+            The Christopher Bu house is known for gowns that blend oriental embroidery with couture structure. These studies show how the drape, lustre and hand of premium mulberry silk — sourced from Yizhou, China&apos;s largest raw silk producing county — carry the art of the atelier.
           </p>
         </div>
 
@@ -62,7 +62,7 @@ export default function CouturePage() {
         {/* 引导语：回到产品/面料 */}
         <section className="mt-14 border-t border-line pt-10">
           <p className="text-sm leading-relaxed text-ink-muted">
-            Explore the raw material behind these silhouettes — premium mulberry raw silk, greige fabric and dupioni, sourced from mills across the Yizhou silk district and offered for the global couture and fashion industry. The mills we work with across this district supply raw silk to luxury houses including Louis Vuitton and Hermès.
+            Explore the raw material behind these silhouettes — premium mulberry raw silk, greige fabric and dupioni, sourced from mills across the Yizhou silk district and offered for the global couture and fashion industry. Yizhou&apos;s district government states that the region&apos;s high-grade raw silk supplies the raw material chains of luxury houses including Louis Vuitton and Hermès. That is an official regional statement, not a named supply relationship: being an origin is not the same as being a named supplier.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <Link

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       "Christopher Bu | Yizhou Silk & Fabrics Supplier",
     template: "%s | Christopher Bu",
   },
-  description: "Premium mulberry raw silk and greige fabric from Yizhou, China: B2B silk supplier with GOTS and OEKO-TEX certification.",
+  description: "Premium mulberry raw silk and greige fabric from Yizhou, China: B2B silk supplier; GOTS and OEKO-TEX certificate documents are held by our local manufacturer and provided with quotation.",
   keywords: [
     "mulberry silk yarn",
     "greige silk fabric",

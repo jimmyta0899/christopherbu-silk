@@ -45,7 +45,7 @@ const specGroups = [
   {
     section: "Grade & origin",
     items: [
-      { label: "Origin", value: "Yizhou, Guangxi, China — the world's largest raw silk origin" },
+      { label: "Origin", value: "Yizhou, Guangxi, China — China's largest raw silk producing county" },
       { label: "Grades", value: "Yizhou raw silk is graded from 4A to 6A, with 5A and 6A the highest tiers; 4A / 5A / 6A availability is confirmed by variety" },
       { label: "Organic option", value: "GOTS-certified organic raw silk, 100% organic silk content across the full process" },
     ],
@@ -278,7 +278,7 @@ export default function RawSilkSpecsPage() {
           </p>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-soft">
             Christopher Bu supplies 20/22 denier mulberry raw silk yarn from
-            Yizhou, China — the world&apos;s largest raw silk origin — in four
+            Yizhou, China — China&apos;s largest raw silk producing county — in four
             varieties, with 4A/5A/6A grade raw silk, HS heading 5002 classification,
             FOB/FCA export terms and T/T payment. Every specification is
             confirmed in the written quotation.

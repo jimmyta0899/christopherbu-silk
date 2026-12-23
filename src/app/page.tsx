@@ -67,18 +67,18 @@ export default function HomePage() {
             <div className="grid items-center gap-10 md:grid-cols-2">
               <div>
                 <h1 className="font-display text-4xl font-medium leading-[1.15] md:text-6xl">
-                  Raw Silk and Fabrics, sourced from the world&apos;s Silk Capital.
+                  Raw Silk and Fabrics, sourced from Yizhou, China&apos;s largest raw silk producing county.
                 </h1>
                 <AnswerBlock
                   tone="dark"
                   label="In short"
-                  answer="Christopher Bu supplies Yizhou mulberry raw silk yarn, greige fabric and nine finished silk fabrics to mills, brands and designers worldwide, with OEKO-TEX and GOTS certification available on request. The couture house behind red-carpet gowns sells the same silk it sews."
+                  answer="Christopher Bu supplies Yizhou mulberry raw silk yarn, greige fabric and nine finished silk fabrics to mills, brands and designers worldwide, with OEKO-TEX and GOTS certification available on request. The couture house behind red-carpet gowns brings its design judgment to the silk it sources."
                 />
                 <p className="mt-6 text-lg leading-relaxed text-ivory/80">
                   Christopher Bu is the couture house behind some of the world&apos;s most-watched red-carpet silk gowns. Now the brand brings that same eye for silk to its own line of Yizhou mulberry raw silk, greige fabric and dupioni — for textile mills, brands and designers worldwide.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-ivory/70">
-                  From our roots in Yizhou — the world&apos;s largest raw silk origin — we offer silk fabric for wholesale and export from China, with OEKO-TEX and GOTS certification available on request.
+                  From our roots in Yizhou — China&apos;s largest raw silk producing county — we offer silk fabric for wholesale and export from China, with OEKO-TEX and GOTS certification available on request.
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-ivory/60">
                   Need a custom width, weight or private-label program? See{" "}
@@ -121,11 +121,12 @@ export default function HomePage() {
               dupioni for structured couture.
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink-soft">
-              All of it comes from Yizhou, in Guangxi, China — the world&apos;s
-              largest raw silk origin, holding the country&apos;s top ranking
-              for mulberry field area, cocoon output and raw silk production
-              for over two decades. Its raw silk is graded from 4A to 6A, with
-              5A and 6A the highest tiers.
+              All of it comes from Yizhou, in Guangxi, China — China&apos;s
+              largest raw silk producing county, ranked first among Chinese
+              counties for mulberry field area, cocoon output and raw silk
+              production for twenty consecutive years, according to district
+              government figures cited on our Yizhou origin page. Its raw silk
+              is graded from 4A to 6A, with 5A and 6A the highest tiers.
             </p>
             <p className="mt-4 text-sm text-ink-muted">
               &ldquo;世界桑蚕看中国，中国桑蚕看宜州&rdquo; — World
@@ -234,7 +235,7 @@ export default function HomePage() {
               {/* 右：blog（press 故事），与产品同 level */}
               <aside>
                 <h3 className="font-display text-2xl font-medium text-jade-deep">
-                  From local looms to the world&apos;s red carpets.
+                  From local looms to the red carpet.
                 </h3>
                 <p className="mt-3 text-sm text-ink-soft">
                   Stories of the silk we source — from the longevity town that

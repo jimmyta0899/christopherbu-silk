@@ -49,7 +49,7 @@ export const products: Product[] = [
     metaDescription:
       "Raw silk yarn from Yizhou in four varieties: 20/22D white, natural dupion, 1-ply luxury and GOTS organic. For weaving, knitting, embroidery. B2B bulk.",
     introAnswer:
-      "We supply four varieties of raw silk yarn — 20/22 denier white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk — sourced from Yizhou, China, the world's largest raw silk region.",
+      "We supply four varieties of raw silk yarn — 20/22 denier white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk — sourced from Yizhou, China, the country's largest raw silk producing county.",
     category: "raw-silk",
     featured: true,
     keywords: [
@@ -189,20 +189,20 @@ export const products: Product[] = [
       },
       {
         key: "organic",
-        name: "GOTS-Certified Organic Silk",
+        name: "Organic Silk (GOTS certificate scope by quotation)",
         description:
-          "GOTS-certified organic mulberry silk: raw, greige yarn or fabric, undyed or dyed to order. Verifiable organic status for compliance buyers. B2B Yizhou.",
+          "Organic mulberry silk supplied under our local manufacturer's GOTS certificate: raw, greige yarn or fabric, undyed or dyed to order. Certificate number, holder, validity and scope are provided with the quotation for compliance buyers. B2B Yizhou.",
         specs: [
-          { label: "Certification", value: "GOTS (Global Organic Textile Standard)" },
+          { label: "Certification", value: "GOTS certificate held by local manufacturer; number, holder, validity and scope provided with quotation" },
           { label: "License no.", value: "Provided with quotation" },
           { label: "Validity", value: "Provided with quotation" },
-          { label: "Organic content", value: "100% organic silk" },
+          { label: "Organic content", value: "As stated on the certificate scope provided with quotation" },
           { label: "Forms", value: "Raw silk (filature silk), greige yarns, greige fabrics" },
           { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
         ],
         image: "/products/organic-silk.webp",
         imageAlt:
-          "GOTS-certified organic mulberry silk cocoons and raw silk hanks from Yizhou",
+          "Organic mulberry silk cocoons and raw silk hanks from Yizhou",
       },
     ],
   },
