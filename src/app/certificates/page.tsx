@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Certifications: GOTS, OEKO-TEX, Organic",
   description:
-    "Certificate documents reported by our Yizhou local manufacturer: GOTS, OEKO-TEX 100 Class II, China Organic and quality systems. Numbers, holders and validity provided with quotation. Prop 65 and EU compliance reviewed before approval.",
+    "Yizhou local manufacturer certificate documents: GOTS, OEKO-TEX 100 Class II, China Organic and quality systems. Numbers and validity with quotation.",
   keywords: [
     "OEKO-TEX 100 silk fabric",
     "GOTS certified silk fabric B2B",

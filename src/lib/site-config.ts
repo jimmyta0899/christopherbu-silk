@@ -8,7 +8,7 @@ export const siteConfig = {
   url: "https://www.christopherbu.com",
   // 品牌定位（canonical 描述，用于 GEO 实体消歧，全渠道一致）
   tagline:
-    "Premium mulberry raw silk, greige fabric and dupioni sourced from Yizhou, China, the country's largest raw silk producing county, and curated under the design eye of the Christopher Bu couture house.",
+    "Mulberry raw silk, greige fabric and dupioni from Yizhou, China's largest raw silk producing county, curated by the Christopher Bu couture house.",
   // 一句话定位
   oneLiner:
     "From Yizhou, China's largest raw silk producing county, for the global textile, couture and fashion industry.",

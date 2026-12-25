@@ -85,6 +85,17 @@ export default function FaqPage() {
           </Link>
           .
         </p>
+        <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+          Price drivers are separated on the{" "}
+          <Link href="/raw-silk-yarn-price/" className="underline">
+            raw silk yarn price per kg
+          </Link>{" "}
+          and{" "}
+          <Link href="/raw-silk-fabric-price/" className="underline">
+            raw silk fabric price per meter
+          </Link>{" "}
+          pages, including the per-meter versus per-yard basis.
+        </p>
 
         <div className="mt-12 space-y-4">
           {faqs.map((f) => (

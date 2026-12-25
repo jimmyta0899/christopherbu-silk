@@ -282,6 +282,17 @@ export default function ServicesPage() {
             Figures are planning references; final thresholds and schedules are
             stated in the written quotation or signed order documents.
           </p>
+          <p className="mt-6 text-sm leading-relaxed text-ink-soft">
+            For buyers specifying raw silk cloth:{" "}
+            <Link href="/wholesale-raw-silk-fabric/" className="text-jade hover:underline">
+              raw silk fabric wholesale from Yizhou
+            </Link>{" "}
+            sets out greige, white raw silk and dupioni in 114/140 cm widths, while{" "}
+            <Link href="/buy-raw-silk-fabric/" className="text-jade hover:underline">
+              buying raw silk fabric with written grade and inspection
+            </Link>{" "}
+            lists what a written quotation should carry.
+          </p>
         </section>
 
         {/* 支付 */}

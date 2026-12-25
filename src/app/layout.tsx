@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       "Christopher Bu | Yizhou Silk & Fabrics Supplier",
     template: "%s | Christopher Bu",
   },
-  description: "Premium mulberry raw silk and greige fabric from Yizhou, China: B2B silk supplier; GOTS and OEKO-TEX certificate documents are held by our local manufacturer and provided with quotation.",
+  description: "Mulberry raw silk and greige fabric from Yizhou, China; GOTS and OEKO-TEX certificate documents held by our local manufacturer, provided with quotation.",
   // Open Graph / Twitter Card 基础设置。
   // 这里刻意不写死 title / description：Next.js 会自动取各页自身的 title / description，
   // 写死会让全站分享卡片都显示首页标题。各页的 url / type 由 pageOpenGraph 输出，

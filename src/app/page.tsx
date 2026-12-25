@@ -430,6 +430,25 @@ export default function HomePage() {
                 </Link>
               ))}
             </div>
+            <p className="mt-8 text-sm leading-relaxed text-ink-soft">
+              Sourcing and pricing pages:{" "}
+              <Link href="/wholesale-mulberry-silk-fabric/" className="underline">
+                mulberry silk fabric wholesale from Yizhou
+              </Link>
+              ,{" "}
+              <Link href="/wholesale-silk-fabric-by-type/" className="underline">
+                wholesale silk fabric by type and momme
+              </Link>
+              ,{" "}
+              <Link href="/mulberry-silk-fabric-price/" className="underline">
+                mulberry silk fabric price per meter
+              </Link>
+              , and{" "}
+              <Link href="/silk-fabric-manufacturers/" className="underline">
+                four checks for a silk fabric manufacturer
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

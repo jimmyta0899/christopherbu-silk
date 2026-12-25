@@ -67,6 +67,17 @@ export default function ProductsPage() {
             </Link>
           ))}
         </div>
+        <p className="mt-10 text-sm leading-relaxed text-ink-soft">
+          Buying direct from Yizhou:{" "}
+          <Link href="/mulberry-silk-yarn/" className="text-jade hover:underline">
+            buy mulberry silk yarn in 20/22D and 13/19D, 4A to 6A grades
+          </Link>{" "}
+          or{" "}
+          <Link href="/buy-mulberry-silk-fabric/" className="text-jade hover:underline">
+            buy mulberry silk fabric by weave, momme and width
+          </Link>
+          . Both pages state the specification to confirm on a sample before a written quotation.
+        </p>
       </main>
       <Footer />
     </>

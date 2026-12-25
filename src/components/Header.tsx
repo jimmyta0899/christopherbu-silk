@@ -97,7 +97,7 @@ export function Header() {
           sizes="100vw"
           alt="Printed silk panel behind the page header, decorative"
           aria-hidden="true"
-          fetchPriority="high"
+          fetchPriority="low"
           loading="eager"
           decoding="async"
           width={1600}

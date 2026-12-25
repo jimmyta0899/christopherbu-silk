@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { execFileSync } from "node:child_process";
 import { siteConfig } from "@/lib/site-config";
 import { products } from "@/lib/products";
 import { blogPosts } from "@/lib/blog";
@@ -15,6 +16,29 @@ export const dynamic = "force-static";
  * Organization sameAs 加 LinkedIn、/sustainability/ 描述改写。
  */
 const CONTENT_UPDATED = new Date("2026-11-22");
+
+/**
+ * 真实 lastmod：取负责该路由的源文件最近一次 git commit 时间（UTC 秒），
+ * 不拿构建时间刷全站，也不伪造统一日期。git 不可用时回退到已知内容基线日。
+ */
+function realLastModified(files: string[]): Date {
+  try {
+    const out = execFileSync("git", ["log", "-1", "--format=%ct", "--", ...files], {
+      cwd: process.cwd(),
+      encoding: "utf8",
+    }).trim();
+    const sec = Number(out);
+    return Number.isFinite(sec) && sec > 0 ? new Date(sec * 1000) : CONTENT_UPDATED;
+  } catch {
+    return CONTENT_UPDATED;
+  }
+}
+
+function routeSource(path: string): string[] {
+  const clean = path.replace(/^\/+|\/+$/g, "");
+  const page = clean === "" ? "src/app/page.tsx" : "src/app/" + clean + "/page.tsx";
+  return [page, "src/lib/site-config.ts"];
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.url;
@@ -86,14 +110,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticEntries = staticRoutes.map((r) => ({
     url: abs(r.path),
-    lastModified: CONTENT_UPDATED,
+    lastModified: realLastModified(routeSource(r.path)),
     changeFrequency: r.freq,
     priority: r.priority,
   }));
 
   const productRoutes = products.map((p) => ({
     url: abs(`/products/${p.slug}`),
-    lastModified: CONTENT_UPDATED,
+    lastModified: realLastModified(["src/lib/products.ts", "src/app/products/[slug]/page.tsx"]),
     changeFrequency: "monthly" as const,
     priority: p.featured ? 0.9 : 0.6,
   }));
@@ -101,7 +125,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 每个系列页都是「高定屋」的证据链，不要漏在 sitemap 之外
   const rtwRoutes = rtwSeasons.map((s) => ({
     url: abs(`/rtw/${s.slug}`),
-    lastModified: CONTENT_UPDATED,
+    lastModified: realLastModified(["src/lib/rtw.ts", "src/app/rtw/[slug]/page.tsx"]),
     changeFrequency: "yearly" as const,
     priority: 0.4,
   }));

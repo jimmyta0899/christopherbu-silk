@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "Couture Design: The Art of Silk",
   description:
-    "The Christopher Bu couture language: gowns showing how premium mulberry silk carries embroidery, drape and structure, from Yizhou, China's largest raw silk producing county.",
+    "Christopher Bu couture: gowns showing how mulberry silk carries embroidery, drape and structure, from Yizhou, China's largest raw silk producing county.",
   alternates: { canonical: "/couture" },
   openGraph: pageOpenGraph("/couture"),
 };

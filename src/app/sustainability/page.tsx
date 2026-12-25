@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Sustainability & Traceability",
   description:
-    "Christopher Bu × Yizhou Silk offers traceable mulberry raw silk and greige fabric; OEKO-TEX 100 and GOTS certificate documents are held by local manufacturers and provided on request for verification.",
+    "Traceable mulberry raw silk and greige fabric from Yizhou; OEKO-TEX 100 and GOTS certificate documents held by local manufacturers, provided on request.",
   keywords: [
     "sustainable silk fabric B2B",
     "traceable mulberry silk supplier",
@@ -116,6 +116,13 @@ export default function SustainabilityPage() {
           </Link>{" "}
           explain how certificate numbers and validity dates are released with a
           quotation.
+        </p>
+        <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+          The same document-first approach applies to{" "}
+          <Link href="/wholesale-silk-yarn/" className="underline">
+            wholesale silk yarn from Yizhou in 20/22D and 13/19D, grades 4A to 6A
+          </Link>
+          , with availability and certificate scope confirmed in the written quotation.
         </p>
 
         <section className="mt-14 border-t border-line pt-10">
