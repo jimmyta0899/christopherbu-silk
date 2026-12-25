@@ -234,7 +234,7 @@ export default function ServicesPage() {
             Four inspection stages keep every order within specification, from
             raw material to final shipment. For the documentary checks a buyer
             closes before a visit, see the{" "}
-            <Link href="/blog/buyer-factory-audit-checklist-silk/" className="text-jade hover:underline">
+            <Link href="/blog/buyer-factory-audit-checklist-silk/" className="text-jade underline underline-offset-4 hover:text-jade-deep">
               mill audit compliance checklist
             </Link>
             .
@@ -284,11 +284,11 @@ export default function ServicesPage() {
           </p>
           <p className="mt-6 text-sm leading-relaxed text-ink-soft">
             For buyers specifying raw silk cloth:{" "}
-            <Link href="/wholesale-raw-silk-fabric/" className="text-jade hover:underline">
+            <Link href="/wholesale-raw-silk-fabric/" className="text-jade underline underline-offset-4 hover:text-jade-deep">
               raw silk fabric wholesale from Yizhou
             </Link>{" "}
             sets out greige, white raw silk and dupioni in 114/140 cm widths, while{" "}
-            <Link href="/buy-raw-silk-fabric/" className="text-jade hover:underline">
+            <Link href="/buy-raw-silk-fabric/" className="text-jade underline underline-offset-4 hover:text-jade-deep">
               buying raw silk fabric with written grade and inspection
             </Link>{" "}
             lists what a written quotation should carry.
