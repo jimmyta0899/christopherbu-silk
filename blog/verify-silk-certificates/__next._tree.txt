@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/0m46wkifus-ep.css","style"]
+:HL["/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/eaae395ceecb9f99-s.p.1_ith1h2-_262.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/brand-wordmark.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"verify-silk-certificates","s":["christopher-bu-couture-house-profile"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"blog","h":64,"c":"$Q2"}]]
+0:{"b":"bq6VEx84P5WKBNFCStoWc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
