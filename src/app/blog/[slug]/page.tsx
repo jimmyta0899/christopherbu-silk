@@ -149,7 +149,7 @@ export default async function BlogPostPage({ params }: Props) {
     datePublished: post.publishDate,
     dateModified: post.updatedDate ?? post.publishDate,
     author: {
-      "@type": "Organization",
+      "@type": "Person",
       name: siteConfig.name,
       url: siteConfig.url,
     },
