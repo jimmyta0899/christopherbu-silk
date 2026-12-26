@@ -86,6 +86,17 @@ export default function FaqPage() {
           .
         </p>
         <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+          Two technical guides go deeper:{" "}
+          <Link href="/blog/raw-silk-warp-vs-weft/" className="underline">
+            raw silk for warp vs weft
+          </Link>{" "}
+          sets out the specification fields for warp use, and{" "}
+          <Link href="/blog/verify-silk-certificates/" className="underline">
+            how to verify GOTS and OEKO-TEX certificates
+          </Link>{" "}
+          walks through the official database checks for a certificate.
+        </p>
+        <p className="mt-4 text-sm leading-relaxed text-ink-soft">
           Price drivers are separated on the{" "}
           <Link href="/raw-silk-yarn-price/" className="underline">
             raw silk yarn price per kg

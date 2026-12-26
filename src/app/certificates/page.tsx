@@ -155,7 +155,15 @@ export default function CertificatesPage() {
             >
               mill audit compliance checklist
             </Link>{" "}
-            and settle each documentary row in writing first.
+            and settle each documentary row in writing first. For the
+            step-by-step database checks on a GOTS or OEKO-TEX record, see{" "}
+            <Link
+              href="/blog/verify-silk-certificates/"
+              className="text-jade underline underline-offset-4 hover:text-jade-deep"
+            >
+              how to verify GOTS and OEKO-TEX certificates
+            </Link>
+            .
           </p>
         </div>
 

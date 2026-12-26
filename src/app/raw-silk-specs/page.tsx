@@ -428,6 +428,14 @@ export default function RawSilkSpecsPage() {
             <Link href="/blog/buyer-factory-audit-checklist-silk/" className="text-jade hover:underline">
               factory audit checklist
             </Link>
+            . For raw silk used in the warp, see{" "}
+            <Link href="/blog/raw-silk-warp-vs-weft/" className="text-jade underline underline-offset-4 hover:text-jade-deep">
+              raw silk for warp vs weft
+            </Link>
+            , and for checking GOTS and OEKO-TEX certificate records before shipment, see{" "}
+            <Link href="/blog/verify-silk-certificates/" className="text-jade underline underline-offset-4 hover:text-jade-deep">
+              how to verify silk certificates
+            </Link>
             . Full commercial terms are on the{" "}
             <Link href="/trade-terms" className="text-jade hover:underline">
               export terms page

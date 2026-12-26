@@ -7,6 +7,7 @@ import { d1Nov10Posts } from "./blog-d1-2026-11-10";
 import { d1Nov15Posts } from "./blog-d1-2026-11-15";
 import { d1Nov15bPosts } from "./blog-d1-2026-11-15-b";
 import { d1Nov16Posts } from "./blog-d1-2026-11-16";
+import { b4b5Posts } from "./blog-b4b5-2026-12-25";
 
 export type BlogImage = {
   src: string;
@@ -78,6 +79,8 @@ export const blogPosts: BlogPost[] = [
   ...d1Nov15bPosts,
   // 2026-11-16 D1 批（1 篇克重测法稿），由 sprint-kit/convert-d1-2026-11-16.mjs 从 Markdown 生成
   ...d1Nov16Posts,
+  // 2026-12-25 B4/B5 技术型长尾稿（source pack commit 327867b5）
+  ...b4b5Posts,
   {
     slug: "yizhou-mulberry-silk-longevity-to-world",
     title:
