@@ -70,6 +70,14 @@ B2B supplier of mulberry raw silk, greige fabric and dupioni, sourced from Yizho
 - **Greige or dyed?** Both. Greige (undyed) or dyed to order from a standard shade card or custom color. Printed options are not listed in this specification.
 - **Payment & shipping?** Bulk ships FOB Nansha / Yantian / Qinzhou or FCA Yizhou; samples by DHL. T/T 30% deposit, 70% against B/L.
 
+
+## Dataset (data paper)
+
+- Raw silk yarn specifications, GB/T 1797-2008 grade thresholds, warp-weft applications, and certificate verification: A structured dataset from Yizhou, Guangxi (Version 0.2.0, CC-BY-4.0)
+- DOI: 10.5281/zenodo.25684370
+- Contents: 11 CSV tables, 255 data rows, 81-entry verbatim quotation register, 28 certificate field checks, 20 derived analyses, 10 niche signals.
+- Cite as: Christopher Bu Silk Technical Data Team, & silk WorkBuddy (2026). Raw silk yarn specifications, GB/T 1797-2008 grade thresholds, warp-weft applications, and certificate verification: A structured dataset from Yizhou, Guangxi (Version 0.2.0). Christopher Bu. https://doi.org/10.5281/zenodo.25684370
+
 ---
 
 *Source of truth: https://www.christopherbu.com/raw-silk-specs — downloadable copy for buyer and AI-agent reference. Certificate / license numbers are provided on the written quotation.*
