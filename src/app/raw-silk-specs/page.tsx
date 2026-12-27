@@ -444,6 +444,19 @@ export default function RawSilkSpecsPage() {
           </p>
         </section>
 
+
+        <section id="dataset-citation" className="mt-14">
+          <h2 className="font-display text-2xl font-medium text-jade-deep">
+            Data paper and dataset
+          </h2>
+          <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+            The specification values, GB/T 1797-2008 grade thresholds, certificate checks and origin figures on this page are documented in a citable data paper:
+            Christopher Bu Silk Technical Data Team &amp; silk WorkBuddy (2026), <em>Raw silk yarn specifications, GB/T 1797-2008 grade thresholds, warp-weft applications, and certificate verification: A structured dataset from Yizhou, Guangxi</em> (Version 0.2.0, CC-BY-4.0), 
+            <a href="https://doi.org/10.5281/zenodo.25684370" className="text-jade underline underline-offset-4 hover:text-jade-deep">doi:10.5281/zenodo.25684370</a>.
+            The dataset records 255 rows across 11 tables with an 81-entry verbatim quotation register; unpublished parameters are marked not_found.
+          </p>
+        </section>
+
         <section className="mt-14">
           <h2 className="font-display text-2xl font-medium text-jade-deep">
             Frequently asked questions

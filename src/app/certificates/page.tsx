@@ -167,6 +167,11 @@ export default function CertificatesPage() {
           </p>
         </div>
 
+          <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+            The certificate-verification workflow on this page is documented in a citable dataset (Version 0.2.0, CC-BY-4.0): 
+            <a href="https://doi.org/10.5281/zenodo.25684370" className="text-jade underline underline-offset-4 hover:text-jade-deep">doi:10.5281/zenodo.25684370</a>.
+          </p>
+
         <div className="mt-12">
           <Link
             href="/contact"

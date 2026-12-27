@@ -108,6 +108,11 @@ export default function FaqPage() {
           pages, including the per-meter versus per-yard basis.
         </p>
 
+        <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+          The specifications and certificate checks behind these answers are documented in a citable dataset (Version 0.2.0, CC-BY-4.0): 
+          <a href="https://doi.org/10.5281/zenodo.25684370" className="underline">doi:10.5281/zenodo.25684370</a>.
+        </p>
+
         <div className="mt-12 space-y-4">
           {faqs.map((f) => (
             <div key={f.q} className="border border-line bg-ivory-deep p-6">
