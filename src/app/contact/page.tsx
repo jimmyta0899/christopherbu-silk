@@ -30,9 +30,8 @@ export default function ContactPage() {
         <div className="mt-12 grid gap-10 md:grid-cols-2">
           <section>
             <form
-              action={`mailto:${siteConfig.email}`}
+              action="https://forms.sinosourcinghub.com/submit/silk"
               method="post"
-              encType="text/plain"
               data-lead="contact_inquiry"
               className="space-y-5"
             >
