@@ -4,7 +4,7 @@ import { useState, type FormEvent } from "react";
 import { products } from "@/lib/products";
 import { siteConfig } from "@/lib/site-config";
 
-const FORM_ENDPOINT = "https://silk-form.jimmyta0899.workers.dev/submit";
+const FORM_ENDPOINT = "https://forms.sinosourcinghub.com/submit/silk";
 
 type SubmitState = "idle" | "sending" | "sent" | "error";
 
