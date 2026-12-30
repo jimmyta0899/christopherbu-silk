@@ -245,6 +245,7 @@ export const d1Posts: BlogPost[] = [
     "metaDescription": "No public per-yard price: how tariff classification, fiber labeling, test methods and certificate scope shape the written quotation for dupioni silk.",
     "type": "Fabric / dupioni",
     "publishDate": "2026-11-09",
+    "updatedDate": "2026-12-30",
     "keywords": [
       "dupioni silk price",
       "cost per yard",
@@ -263,7 +264,7 @@ export const d1Posts: BlogPost[] = [
       "alt": "Close-up of blue sapphire dupioni silk fabric showing irregular slubs and plain weave",
       "caption": "What: Dupioni silk fabric surface, a plain weave carrying visible irregular slubs. Source: third-party retailer Bolt & Spool product photo, original listing https://boltandspool.com/products/silk-dupioni-blue-sapphire; this is not a Christopher Bu photograph, it is used only as a surface example and its license is unverified. Key attributes: the listing names the color Blue Sapphire; width and momme are not stated. Time/series: not recorded."
     },
-    "intro": "There is no public per-yard price for dupioni silk on this site, and no price list to download. A written quotation states the cost of one order built around one specification: weight, width, finish, color route, order size and shipping term. Buyers searching for a cost per yard are asking which fields move the total. This is the cost and compliance counterpart to the specification guide, which covers the cloth and its spec sheet. No figure here is a price.",
+    "intro": "Christopher Bu publishes no public per-yard price for dupioni silk and no price list to download; a written quotation prices one specification for one order. A written quotation states the cost of one order built around one specification: weight, width, finish, color route, order size and shipping term. Buyers searching for a cost per yard are asking which fields move the total. This is the cost and compliance counterpart to the specification guide, which covers the cloth and its spec sheet. No figure here is a price.",
     "takeaways": [
       "No per-yard price list is published; a written quotation prices one spec for one order.",
       "A quotation settles cost fields (weight, width, finish, order size) and compliance fields (fiber labeling, test methods, certificate scope).",
@@ -355,6 +356,50 @@ export const d1Posts: BlogPost[] = [
         "heading": "How to request a written quotation for your spec",
         "body": "Ask for paper before asking for a number. Name the fabric, the weight in momme, the width, the finish, the color route, the order size, the packing and the shipping term. Then add the compliance fields: the fiber content line, the test methods for dimensional change and color fastness, the inspection documents and the certificate scope you expect.\n\nA sample goes out first, and a dyed-to-order enquiry carries a lab dip. Both sides confirm the inspection report and the certificate scope in writing before the order is approved. Certificate numbers come with the quotation and the shipping documents, and a buyer should verify each one through the issuer's own check tool[10].\n\nThe planning values on this site are its own published fields, checked against current availability before a quotation is issued; the binding figures for one order sit in the signed documents. A buyer who wants the current published numbers can read the site's own published product specification[13].\n\nTo request a quotation, send the full specification and ask for a written quotation that names every field above."
       },
+      {
+      "heading": "Options compared: drawbacks and limits",
+      "body": "A single per-yard figure assumes one cloth with one fixed set of fields. Fiber labeling, test methods and certificate scope move with the specification, and a certificate number has to be verified with the issuer and read for scope.\n\n**Price basis checked 2026-12-30: no public list price per yard or per meter. The binding figure is a written quotation stating momme, width, finish, color route, order size, shipping term and validity date.**\n\nReviewed by the Christopher Bu editorial team; editorial process and corrections are stated on the [about page](/about/#editorial-process). Next step: [request a written quotation](/contact/) or [request free samples](/samples/).",
+      "table": {
+            "headers": [
+                  "Option",
+                  "What it fixes",
+                  "Drawback / limit"
+            ],
+            "rows": [
+                  [
+                        "16 momme dupioni",
+                        "Lighter dupioni cloth",
+                        "Less silk per yard; weight alone still does not fix width, finish or color route."
+                  ],
+                  [
+                        "19 momme dupioni",
+                        "Heavier dupioni cloth",
+                        "More fiber cost, and shrinkage and fastness still depend on finish and test method."
+                  ],
+                  [
+                        "Width 114 cm",
+                        "Less silk per running yard",
+                        "Cheaper per yard, possibly dearer per garment after cutting yield."
+                  ],
+                  [
+                        "Width 140 cm",
+                        "More silk per running yard",
+                        "Costs more per yard; width also feeds tariff classification, so it is a compliance field, not only a cost field."
+                  ],
+                  [
+                        "Greige dupioni",
+                        "Undyed cloth state",
+                        "No color obligation inside the price, and no finished color either: finishing sits with the buyer."
+                  ],
+                  [
+                        "Dyed to order",
+                        "Color route fixed before delivery",
+                        "Adds dyeing, matching and fastness testing; one weighed swatch does not certify a whole delivery."
+                  ]
+            ],
+            "caption": "Options on this page, with the drawback of each. No option is a price; the written quotation is."
+      }
+},
       {
         "heading": "Is there a published per-yard price for dupioni silk?",
         "body": "No. There is no public per-yard price and no price list to download. A written quotation states the cost for one spec after the buyer names the fields.",

@@ -327,6 +327,7 @@ export const blogPosts: BlogPost[] = [
       "What momme and denier actually mean for silk fabric weight and hand, and how to match the spec to the gown, overlay, or embroidery base you are making.",
     type: "Material explainer",
     publishDate: "2026-11-03",
+    updatedDate: "2026-12-30",
     keywords: [
       "19 momme mulberry silk fabric",
       "22 momme silk fabric wholesale",
@@ -342,7 +343,7 @@ export const blogPosts: BlogPost[] = [
         "Satin from the Christopher Bu fabric library, file /fabric-library/satin/satin-004.jpg. Provenance, photographer and license are not recorded in the library record, so the provenance is marked unverified; momme and width are not stated on the file.",
     },
     intro:
-      "If you are specifying silk for a gown, you need two numbers. Momme tells you the weight of the cloth; denier tells you the thickness of the yarn. They measure different things, and a buyer who reads them together gets the fabric right the first time instead of ordering a weight that feels wrong in the hand.",
+      "Christopher Bu specifies silk with two numbers: momme for the weight of the cloth, denier for the thickness of the yarn; neither number substitutes for the other. If you are specifying silk for a gown, you need two numbers. Momme tells you the weight of the cloth; denier tells you the thickness of the yarn. They measure different things, and a buyer who reads them together gets the fabric right the first time instead of ordering a weight that feels wrong in the hand.",
     takeaways: [
       "Momme measures fabric weight: one momme equals about 4.34 grams per square meter.",
       "Denier measures yarn thickness: grams per 9,000 meters, with 20/22 denier the standard mulberry raw silk.",
@@ -396,6 +397,32 @@ export const blogPosts: BlogPost[] = [
           { text: "dupioni silk greige", href: "/products/dupioni" },
           { text: "raw silk yarn for weaving", href: "/products/raw-silk" },
         ],
+      },
+      {
+        heading: "Options compared: drawbacks and limits",
+        body: "Momme is cloth weight (1 momme is about 4.34 g/m²) and denier is yarn thickness (grams per 9,000 meters). Reading one as the other, or quoting either without weave and finish, does not specify a fabric.\n\n**Price basis checked 2026-12-30: no public list price by momme or denier. The binding figure is a written quotation stating momme, denier, weave, width, finish, quantity and validity date.**\n\nReviewed by the Christopher Bu editorial team; editorial process and corrections are stated on the [about page](/about/#editorial-process). Next step: [request a written quotation](/contact/) or [request free samples](/samples/).",
+        table: {
+          headers: ["Option", "What it fixes", "Drawback / limit"],
+          rows: [
+          ["Below 19 momme", "Lighter than gown entry weight", "Starts to feel like a lining; drape without silhouette."],
+          ["19 momme", "Entry weight for a gown, e.g. double crepe", "Light enough to move, heavy enough to hold a silhouette; still needs a denier and weave behind it."],
+          ["22 momme", "More presence for a structured evening gown", "Heavier hand and more silk per meter; wrong for an overlay that must float."],
+          ["30 momme and above", "Jacket or coat weight territory", "Stands away from the body; a poor choice where soft drape is the point."],
+          ["20/22 denier", "The standard mulberry raw silk yarn", "Fixes yarn thickness only; it says nothing about finished cloth weight."],
+          ["Momme alone or denier alone", "One number asked to do two jobs", "The classic specification error: the order arrives at a weight that feels wrong in the hand."],
+          ],
+          caption: "Options on this page, with the drawback of each. No option is a price; the written quotation is.",
+        },
+      },
+      {
+        heading: "Is momme or denier more important?",
+        level: 3,
+        body: "Neither. Momme states the weight of the finished cloth and denier states the thickness of the yarn, so a specification needs both, together with weave, width and finish.",
+      },
+      {
+        heading: "Can momme be converted into denier?",
+        level: 3,
+        body: "No. One momme is about 4.34 grams per square meter of cloth, while denier is grams per 9,000 meters of yarn. They measure different things, and no conversion turns one into the other.",
       },
       {
         heading: "Specifying your order",

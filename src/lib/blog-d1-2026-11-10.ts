@@ -9,6 +9,7 @@ export const d1Nov10Posts: BlogPost[] = [
     "metaDescription": "Dupioni Silk and Habotai Silk are both plain weaves, but only Dupioni Silk carries cross-grain slubs from double-cocoon weft yarn.",
     "type": "Fabric / dupioni",
     "publishDate": "2026-11-10",
+    "updatedDate": "2026-12-30",
     "keywords": [
       "dupioni silk",
       "habotai silk",
@@ -27,7 +28,7 @@ export const d1Nov10Posts: BlogPost[] = [
       "alt": "Close-up of hand-woven dupioni silk with a heavy slub weave",
       "caption": "What: Dupioni silk fabric surface, a plain weave with a heavy slub weft that reads as raised ribs. Source: third-party Etsy seller product photo, original listing https://www.etsy.com/listing/528458991/imported-hand-woven-100-fine-silk; this is not a Christopher Bu photograph, it is used only as a surface example and its license is unverified. Key attributes: the listing labels the cloth \"Heavy Slub Weave\"; width and momme are not stated. Time/series: not recorded."
     },
-    "intro": "Two silk fabrics can arrive at a workroom as bolts of plain-weave cloth, and the name on the bolt does not settle which is which. On this site the two plain weaves a buyer most often needs to tell apart are Dupioni Silk and Habotai Silk. The first carries thick, irregular slubs that cross the grain, spun into the weft from double-cocoon yarn. The second has a fine, even surface with no slubs at all and a crisp, firm hand. The slub starts in the yarn and survives weaving in Dupioni Silk, so a color name or a weight figure alone will not identify either cloth. This page traces that slub back to the cocoon, then forward into the two weaves, and sets out what to check on a swatch before a specification is written.\n\nConfusion usually arrives through words that sound like fabric names but name something else. Greige and undyed describe a state the cloth passes through, doupion names the thread, and raw silk names a yarn. On this site those facts sit behind four published product names: Dupioni Silk, Habotai Silk, Greige Silk Fabric and Raw Silk Yarn. The fields a buyer can check, the yarn, the weave and the evenness of the surface, carry more weight than the label on the bolt. A cross-grain slub belongs to Dupioni Silk alone. Habotai Silk has none.",
+    "intro": "Christopher Bu tells dupioni from habotai by the surface: dupioni carries cross-grain slubs from double-cocoon weft yarn, habotai is fine and even with no slubs at all. Two silk fabrics can arrive at a workroom as bolts of plain-weave cloth, and the name on the bolt does not settle which is which. On this site the two plain weaves a buyer most often needs to tell apart are Dupioni Silk and Habotai Silk. The first carries thick, irregular slubs that cross the grain, spun into the weft from double-cocoon yarn. The second has a fine, even surface with no slubs at all and a crisp, firm hand. The slub starts in the yarn and survives weaving in Dupioni Silk, so a color name or a weight figure alone will not identify either cloth. This page traces that slub back to the cocoon, then forward into the two weaves, and sets out what to check on a swatch before a specification is written.\n\nConfusion usually arrives through words that sound like fabric names but name something else. Greige and undyed describe a state the cloth passes through, doupion names the thread, and raw silk names a yarn. On this site those facts sit behind four published product names: Dupioni Silk, Habotai Silk, Greige Silk Fabric and Raw Silk Yarn. The fields a buyer can check, the yarn, the weave and the evenness of the surface, carry more weight than the label on the bolt. A cross-grain slub belongs to Dupioni Silk alone. Habotai Silk has none.",
     "takeaways": [
       "**Doupion yarn** is the coarse, uneven yarn reeled from a double cocoon spun by two worms[1].",
       "**Dupioni Silk** is a plain weave that pairs a fine, even warp with the thick, irregular doupion weft[5].",
@@ -121,6 +122,50 @@ export const d1Nov10Posts: BlogPost[] = [
         "heading": "What to put on a specification",
         "body": "A specification is a list of fields a supplier and a buyer can both check. Two merchant pages show the shape of that list. One lists material, weight, width, wash care, feel, usage, a disclaimer about color variation and natural irregularities, and an option to request a sample[5]. The other lists composition, available widths, available weights, texture, drape, strength, care and a minimum order quantity expressed as a roll length[7]. A buyer takes the categories and checks each value against a written quotation. For example, a written quotation for Dupioni Silk names 16 or 19 momme, a width of 114 or 140 cm, a greige or dyed to order delivery state, and about 5 percent shrinkage allowed for in cutting. The [Silk Designs page](https://silkdesigns.co/?p=1262) is one such field list[7].\n\nThe slub is a defined feature of Dupioni Silk alone. Habotai Silk is judged by its fine, even surface and its crisp, firm hand. The disclaimer covering minor irregularities belongs in the same document as the weight. Dharma Trading states that small slubs and irregularities are natural in silk[12]. They are not to be considered defects[12]. The feature that defines dupioni also sets its tolerance. A specification should say in writing what range of irregularity both sides accept.\n\nRead the surface on the swatch, then fix the wording. A swatch shows the yarn and the weave in a way a name cannot. It certifies only the piece in hand. The written quotation records the weight, the width, the finish and the surface both sides approved: a fine, even surface for Habotai Silk, or an agreed slub range for Dupioni Silk. A buyer who approves a swatch without naming that surface in writing has no basis for rejecting a bulk lot that does not match it."
       },
+      {
+      "heading": "Options compared: drawbacks and limits",
+      "body": "A color name or a weight figure alone will not identify either cloth. The checkable fields are the yarn, the weave and the evenness of the surface, read on a swatch before a specification is written.\n\n**Price basis checked 2026-12-30: no public list price for either cloth. The binding figure is a written quotation naming fabric, momme, width, finish state, quantity and validity date.**\n\nReviewed by the Christopher Bu editorial team; editorial process and corrections are stated on the [about page](/about/#editorial-process). Next step: [request a written quotation](/contact/) or [request free samples](/samples/).",
+      "table": {
+            "headers": [
+                  "Option",
+                  "What it fixes",
+                  "Drawback / limit"
+            ],
+            "rows": [
+                  [
+                        "Dupioni silk",
+                        "Plain weave, fine warp, thick irregular doupion weft",
+                        "The slub is the character and the limit: the surface is irregular by construction, never defect-free and even."
+                  ],
+                  [
+                        "Habotai silk",
+                        "Lightweight plain weave, crisp firm hand, even surface",
+                        "No slub character at all; a buyer who wants texture will read it as plain."
+                  ],
+                  [
+                        "Greige",
+                        "An undyed cloth state, not a fabric name",
+                        "Needs a finishing plan; the word alone does not tell a mill what to weave."
+                  ],
+                  [
+                        "Doupion yarn",
+                        "The coarse uneven thread from a double cocoon",
+                        "Names the thread, not the cloth; it only becomes dupioni once woven as weft."
+                  ],
+                  [
+                        "Raw silk yarn",
+                        "Yarn reeled straight from the cocoon",
+                        "Names a yarn stage, so it cannot identify a finished fabric on a bolt."
+                  ],
+                  [
+                        "Dyed to order vs greige",
+                        "Whether color is fixed before delivery",
+                        "Dyed cloth carries matching and fastness obligations; greige carries none and arrives undyed."
+                  ]
+            ],
+            "caption": "Options on this page, with the drawback of each. No option is a price; the written quotation is."
+      }
+},
       {
         "heading": "Is raw silk the same as greige?",
         "body": "No. Raw silk is untreated silk reeled straight from the cocoon, a yarn condition[10]. Greige is an unbleached, undyed fabric straight off the loom, a cloth state[9]. A lot can pass through both, but they are different things to order.",

@@ -9,6 +9,7 @@ export const b4b5Posts: BlogPost[] = [
     "metaDescription": "Raw silk is not specified the same for warp and weft. What a Smithsonian review of Edo-period fabrics found, why loom tension raises the bar, and what to ask.",
     "type": "Sourcing / specification",
     "publishDate": "2026-12-25",
+    "updatedDate": "2026-12-30",
     "keywords": [
       "raw silk warp vs weft quality requirement",
       "is raw silk suitable for warp",
@@ -22,7 +23,7 @@ export const b4b5Posts: BlogPost[] = [
       "how to verify GOTS and OEKO-TEX certificates"
     ],
     "linkTo": "/raw-silk-specs/",
-    "intro": "Raw silk is not specified the same way for warp and weft. **Warp** is the set of yarns that runs lengthwise on a loom. **Weft** is the yarn carried across it. A conservation study found that older silk fabrics showed faster warp decay when the warp used raw silk and the weft used degummed silk. That is a historical clue. It does not ban raw silk in warp. It means the quality bar and the test records may need to be tighter when the yarn carries loom tension.",
+    "intro": "Christopher Bu does not ban raw silk in warp; warp use needs a tighter quality bar and lot-linked test records because warp yarn carries loom tension. Raw silk is not specified the same way for warp and weft. **Warp** is the set of yarns that runs lengthwise on a loom. **Weft** is the yarn carried across it. A conservation study found that older silk fabrics showed faster warp decay when the warp used raw silk and the weft used degummed silk. That is a historical clue. It does not ban raw silk in warp. It means the quality bar and the test records may need to be tighter when the yarn carries loom tension.",
     "takeaways": [
       "A Smithsonian study of Edo-period fabrics found raw silk in the warp had decayed faster than degummed silk weft[1].",
       "That finding comes from old fabrics. It is not a modern loom trial[1].",
@@ -86,6 +87,45 @@ export const b4b5Posts: BlogPost[] = [
         "heading": "Certificates and yarn tests are two separate checks",
         "body": "A certificate does not measure loom performance. It is not a statement that a lot suits warp. If organic or chemical-test papers are part of your order, check the record. Confirm the issuer, the product scope, and the expiry date before shipment. The steps are in [how to verify GOTS and OEKO-TEX certificates](/blog/verify-silk-certificates/). Yarn evenness, strength, and regain are a separate question. The [Raw Silk Specs sheet](/raw-silk-specs/) lists the denier, grade, and packing fields used in our quotations. A small trial warp on your loom may help before a first bulk order. Loom settings, tension, and weft count sit outside a yarn test report."
       },
+      {
+      "heading": "Options compared: drawbacks and limits",
+      "body": "The Smithsonian finding comes from old fabrics, not a modern controlled weaving test, and it does not set a modern warp standard. Treat it as a flag for tighter specification, not as a ban and not as a warranty.\n\n**Price basis checked 2026-12-30: no public list price by warp or weft use. The binding figure is a written quotation stating denier, grade, test basis, quantity and validity date.**\n\nReviewed by the Christopher Bu editorial team; editorial process and corrections are stated on the [about page](/about/#editorial-process). Next step: [request a written quotation](/contact/) or [request free samples](/samples/).",
+      "table": {
+            "headers": [
+                  "Option",
+                  "What it fixes",
+                  "Drawback / limit"
+            ],
+            "rows": [
+                  [
+                        "Raw silk in warp",
+                        "Lengthwise yarn under tension and repeated shedding",
+                        "The sensitive option: Uster CV%, strength, elongation, moisture regain, knot rules and lot tests belong in writing."
+                  ],
+                  [
+                        "Raw silk in weft",
+                        "Yarn carried across the warp once per pick",
+                        "Lower mechanical load than warp, but grade and lot consistency still decide the surface."
+                  ],
+                  [
+                        "Degummed silk in weft",
+                        "The comparison yarn in the historic fabrics studied",
+                        "Historical evidence only: Edo-period survival is not a modern loom trial."
+                  ],
+                  [
+                        "Certificate only",
+                        "Scope and validity of a certified product",
+                        "Does not measure loom performance or the state of one lot."
+                  ],
+                  [
+                        "Lot-linked yarn tests",
+                        "Evenness, strength and regain for the actual lot",
+                        "Costs time and testing before weaving; it is the only option that measures the yarn being bought."
+                  ]
+            ],
+            "caption": "Options on this page, with the drawback of each. No option is a price; the written quotation is."
+      }
+},
       {
         "heading": "Frequently asked questions",
         "body": "**Is raw silk suitable for warp?** Yes, it can be used in warp. The Smithsonian study found faster decay in historic raw-silk warps[1]. That argues for a tighter specification and lot-linked tests. It is a historical flag, not a ban.\n\n**Which tests are worth asking for first?** Ask for Uster CV%, strength and elongation, and a moisture regain value with its test atmosphere[2][3]. Add knot and defect rules beside them.\n\n**Does a certificate replace a yarn test?** No. A certificate covers product scope and validity. It does not report the evenness or strength of one lot."

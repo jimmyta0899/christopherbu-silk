@@ -9,6 +9,7 @@ export const deepDraftPosts: BlogPost[] = [
     "metaDescription": "Denier sets yarn fineness, not quality. How 20/22D and 27/29D raw silk change cover, weight and hand once sett and weave are fixed.",
     "type": "Specification / denier",
     "publishDate": "2026-11-06",
+    "updatedDate": "2026-12-30",
     "keywords": [
       "raw silk",
       "denier",
@@ -28,7 +29,7 @@ export const deepDraftPosts: BlogPost[] = [
       "alt": "Detail of the Forbidden City-inspired mulberry silk jacquard worn by Fan Bingbing at the 2015 Met Gala",
       "caption": "The Forbidden City jacquard gown Fan Bingbing wore to the 2015 Met Gala. Archive fact: the site states its jacquard came from the same Yizhou silk base as the 2013 dupioni pieces, and the label's production records place the silk for the named gowns in Yizhou."
     },
-    "intro": "**Denier** is a measure of yarn fineness, not a quality grade. It does not describe the finished fabric either. It expresses the fineness of the filament before the loom. That single decision propagates through the whole cloth. It changes the weight per area, the cover, the drape and the hand. It also changes how the surface receives light. A buyer who selects a denier before defining the fabric has specified a yarn, not a cloth. The trial piece from the loom is where that confusion becomes visible.\n\nThis article addresses that decision. It sets out what a denier changes in the cloth, why buyers conflate it with quality grade, and one repeatable method for choosing between 20/22D, 27/29D and 13/19D. It points to the downloadable spec sheet that publishes the denier row. It also checks the argument against the label's published archive, which names the couture garments cut from the same greige dupioni. It closes with one action: state the denier, the grade and the finish in a written quotation, then confirm the selection against a loom swatch.",
+    "intro": "Christopher Bu treats 20/22D as the standard raw silk denier and 27/29D as a coarser construction choice available on request; denier is fineness, not a quality grade. **Denier** is a measure of yarn fineness, not a quality grade. It does not describe the finished fabric either. It expresses the fineness of the filament before the loom. That single decision propagates through the whole cloth. It changes the weight per area, the cover, the drape and the hand. It also changes how the surface receives light. A buyer who selects a denier before defining the fabric has specified a yarn, not a cloth. The trial piece from the loom is where that confusion becomes visible.\n\nThis article addresses that decision. It sets out what a denier changes in the cloth, why buyers conflate it with quality grade, and one repeatable method for choosing between 20/22D, 27/29D and 13/19D. It points to the downloadable spec sheet that publishes the denier row. It also checks the argument against the label's published archive, which names the couture garments cut from the same greige dupioni. It closes with one action: state the denier, the grade and the finish in a written quotation, then confirm the selection against a loom swatch.",
     "takeaways": [
       "Denier measures yarn fineness, not quality. **Grade** is the quality measure reported under GB/T 1797-2008 as 4A, 5A or 6A, so it is separate from fineness.",
       "20/22D is the standard denier, whereas 13/19D is also in regular supply and 27/29D is available on request; the denier row is a construction choice, not a ranking.",
@@ -87,6 +88,45 @@ export const deepDraftPosts: BlogPost[] = [
           "caption": "What: Raw silk at the reeling stage, the filament supply behind the denier row on the spec sheet. Source: Christopher Bu fabric library, file /fabric-library/raw-silk/raw-silk-034.jpg; provenance unverified in the library record. Key attributes: Mulberry silk filament before weaving; denier describes the filament, momme describes the woven cloth. Time/series: Undated library asset."
         }
       },
+      {
+      "heading": "Options compared: drawbacks and limits",
+      "body": "Denier does not describe the finished fabric. Weight per area, cover, drape, hand and light on the surface also move with sett, weave and finish, so a heavier denier does not always make a heavier cloth.\n\n**Price basis checked 2026-12-30: no public list price by denier. The binding figure is a written quotation stating denier, grade, finish, quantity and validity date, confirmed against a loom swatch before approval.**\n\nReviewed by the Christopher Bu editorial team; editorial process and corrections are stated on the [about page](/about/#editorial-process). Next step: [request a written quotation](/contact/) or [request free samples](/samples/).",
+      "table": {
+            "headers": [
+                  "Option",
+                  "What it fixes",
+                  "Drawback / limit"
+            ],
+            "rows": [
+                  [
+                        "13/19D",
+                        "Finer filament, also in regular supply",
+                        "Tends toward a lighter, softer fabric with less body; sett and weave must be reworked, not copied."
+                  ],
+                  [
+                        "20/22D",
+                        "The standard denier on the spec sheet",
+                        "Most available, but standard is not a specification: grade and finish still decide the cloth."
+                  ],
+                  [
+                        "27/29D",
+                        "Coarser filament, available on request",
+                        "Tends to give more body and weight; availability and grade combination must be confirmed in writing."
+                  ],
+                  [
+                        "Grade 4A / 5A / 6A",
+                        "The separate quality axis under GB/T 1797-2008",
+                        "Choosing denier without grade specifies a yarn, not a cloth."
+                  ],
+                  [
+                        "Loom trial swatch",
+                        "The check that settles the choice",
+                        "Adds a step before bulk approval; skipping it is how a denier mistake becomes a full order."
+                  ]
+            ],
+            "caption": "Options on this page, with the drawback of each. No option is a price; the written quotation is."
+      }
+},
       {
         "heading": "Is 27/29D higher quality than 20/22D?",
         "body": "No. Denier measures fineness, not quality, so a 27/29D yarn is coarser but not better or worse. Quality sits in the grade (4A, 5A, 6A) and the per-lot evidence under GB/T 1797-2008. A buyer who wants a cleaner-running yarn should look at evenness, cleanness and neatness, not the denier number.",
@@ -1696,6 +1736,7 @@ export const deepDraftPosts: BlogPost[] = [
     "metaDescription": "Volume commitments and price terms pull against each other in a raw silk contract. Which terms to lock and which to leave flexible.",
     "type": "Commercial / contracts",
     "publishDate": "2026-11-06",
+    "updatedDate": "2026-12-30",
     "keywords": [
       "raw silk",
       "contract terms",
@@ -1713,7 +1754,7 @@ export const deepDraftPosts: BlogPost[] = [
       "alt": "Satin Silk Fabric surface, one of the products a price and volume term has to cover by name",
       "caption": "What: Satin Silk Fabric, shown as a named product a price and volume term has to cover explicitly rather than by category. Source: Christopher Bu fabric library, file /fabric-library/satin/satin-002.jpg; photographer, location and license are not recorded in the library, so provenance is marked unverified. Key attributes: smooth reflective face built by the weave; a different construction from a plain weave, so it is priced as its own line. Weight in momme and width are not stated on the file. Time/series: Undated library asset."
     },
-    "intro": "A raw silk buyer offered a larger volume at a lower unit price tends to push the price down and sign for more. The price feels like the part that moves, so it gets the attention. The terms that decide whether a shipment can be accepted do not move with the price at all. They need to be fixed in writing before the order grows, rather than renegotiated after it.\n\nThis article sets out which contract terms a buyer should lock, which should stay flexible, and one test for telling them apart. The case for fixing the spec in writing is concrete: the label's own published account traces three named couture gowns to one silk origin but three different cloths. It ends at the written quotation field list that already records the split. A buyer who works through it can sign for a larger order without loosening the terms that protect the yarn.",
+    "intro": "Christopher Bu's rule for a larger raw silk order: lock the terms that define the goods in the written quotation, and keep schedule, volume band and availability flexible until written confirmation before approval. A raw silk buyer offered a larger volume at a lower unit price tends to push the price down and sign for more. The price feels like the part that moves, so it gets the attention. The terms that decide whether a shipment can be accepted do not move with the price at all. They need to be fixed in writing before the order grows, rather than renegotiated after it.\n\nThis article sets out which contract terms a buyer should lock, which should stay flexible, and one test for telling them apart. The case for fixing the spec in writing is concrete: the label's own published account traces three named couture gowns to one silk origin but three different cloths. It ends at the written quotation field list that already records the split. A buyer who works through it can sign for a larger order without loosening the terms that protect the yarn.",
     "takeaways": [
       "When volume rises and unit price softens, fix the terms that define the goods and keep the terms that describe the order open.",
       "Lock in writing: fabric category, grade and quality tier by lot, denier, evenness, cleanness, neatness, packing, HS heading, certificate scope and numbers, incoterms and payment terms.",
@@ -1863,6 +1904,50 @@ export const deepDraftPosts: BlogPost[] = [
         "heading": "A short checklist before you sign",
         "body": "Work through these lines before you approve any raw silk order at a new volume or a new unit price. The list is short enough to use at a desk and specific enough to catch the terms a price negotiation tends to loosen.\n\n- Sort each term with one question: does it describe the goods or the order?\n- Lock grade by lot, denier, evenness, cleanness, neatness, packing, incoterms and payment terms on the written quotation.\n- Lock heading 5002 and the rule that the exact subheading and certificate numbers are confirmed in writing.\n- Leave the schedule, volume bands, material availability, final MOQ and the exact subheading value open until written confirmation before approval.\n- Fact check each certificate number and scope against the public databases before approval.\n- Keep the written quotation, the spec sheet and the signed order documents together."
       },
+      {
+      "heading": "Options compared: drawbacks and limits",
+      "body": "Locking everything is its own drawback: terms that describe the order (when, how much, whether material is ready) cannot be honestly fixed before availability is known. Locking too little is worse, because acceptance terms then get renegotiated after the order grows.\n\n**Price basis checked 2026-12-30: no public list price and no volume price table. The binding figure is a written quotation with the locked terms above and a validity date; flexible terms are confirmed in writing before order approval.**\n\nReviewed by the Christopher Bu editorial team; editorial process and corrections are stated on the [about page](/about/#editorial-process). Next step: [request a written quotation](/contact/) or [request free samples](/samples/).",
+      "table": {
+            "headers": [
+                  "Option",
+                  "What it fixes",
+                  "Drawback / limit"
+            ],
+            "rows": [
+                  [
+                        "Lock fabric category, grade and tier by lot",
+                        "What the goods are",
+                        "Removes room to substitute a different cloth when volume grows; that is the point, and it costs flexibility."
+                  ],
+                  [
+                        "Lock denier, evenness, cleanness, neatness",
+                        "The measurable quality of the yarn",
+                        "Requires test records per lot instead of a verbal assurance."
+                  ],
+                  [
+                        "Lock packing, HS heading, certificate scope",
+                        "How the goods travel and are classified",
+                        "Certificate numbers and scope must be checked with the issuer, not assumed from a logo."
+                  ],
+                  [
+                        "Lock Incoterms and payment terms",
+                        "Where cost and risk change hands",
+                        "A softer unit price on worse terms can cost more landed."
+                  ],
+                  [
+                        "Keep schedule windows flexible",
+                        "When material is ready",
+                        "Flexibility protects the order, but delivery planning stays provisional until confirmation."
+                  ],
+                  [
+                        "Keep volume band and final MOQ flexible",
+                        "How much is finally taken",
+                        "The exact quantity is only fixed in writing before order approval, so budgeting carries a range."
+                  ]
+            ],
+            "caption": "Options on this page, with the drawback of each. No option is a price; the written quotation is."
+      }
+},
       {
         "heading": "Should a buyer lock the unit price when volume rises?",
         "body": "A buyer can agree a price for one order, but the price is not the term that protects the buyer. The terms that define the goods should be fixed in writing regardless of the price. A lower unit price does not change grade, denier, packing or the quality evidence, so those stay locked. The price line moves; the conformance lines do not.",

@@ -206,10 +206,10 @@ export default function SilkFabricPriceGuidePage() {
         <h1 className="font-display mt-6 text-4xl font-medium text-jade-deep md:text-5xl">
           What silk fabric costs per meter, and what actually moves the price
         </h1>
-        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-07">2026-11-07</time> · Updated <time dateTime="2026-11-07">2026-11-07</time></p>
+        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-07">2026-11-07</time> · Updated <time dateTime="2026-12-30">2026-12-30</time></p>
 
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
-          Silk pricing is not a list; it is a function of six variables. Two
+          Christopher Bu does not publish a silk fabric price per meter, because the figure only exists against a specification: grade, momme basis, construction, color route, quantity and width. Silk pricing is not a list; it is a function of six variables. Two
           suppliers can both quote &ldquo;dupioni&rdquo; at different prices and both be
           correct, because one is quoting 19 momme on finished cloth at 140 cm
           and the other is quoting 22 momme on greige at 114 cm with testing
@@ -548,6 +548,79 @@ export default function SilkFabricPriceGuidePage() {
           </div>
         </section>
 
+
+        {/* 选项/缺点/价格日期（2026-12-30 补） */}
+        <section className="mt-16">
+          <h2 className="font-display text-2xl font-medium text-jade-deep">
+            Options compared: drawbacks and limits
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            The limit of this page is deliberate: it publishes no unit price. A comparison is only valid once the six variables are fixed, and landed cost (freight, insurance, duty, inland handling) still sits outside an FOB figure.
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead>
+                <tr>
+                  <th className="border border-line bg-ivory-deep px-4 py-2.5 text-left font-medium text-jade-deep">Option</th>
+                  <th className="border border-line bg-ivory-deep px-4 py-2.5 text-left font-medium text-jade-deep">What it fixes</th>
+                  <th className="border border-line bg-ivory-deep px-4 py-2.5 text-left font-medium text-jade-deep">Drawback / limit</th>
+                </tr>
+              </thead>
+              <tbody>
+              <tr key={"Fiber grade 4A / 5A / 6A"}>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Fiber grade 4A / 5A / 6A</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">The measured defect level of the yarn</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Higher grade rejects more cocoons at reeling, so yarn cost rises; grade describes the yarn, not the finished cloth.</td>
+              </tr>
+              <tr key={"Momme basis: greige or finished"}>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Momme basis: greige or finished</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Which cloth the weight figure describes</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">A greige-basis figure finishes lighter, so the same number can mean less silk in the garment.</td>
+              </tr>
+              <tr key={"Construction / weave"}>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Construction / weave</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">How much silk sits in each running meter</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">A fabric name alone does not fix construction; two cloths with one name can price far apart.</td>
+              </tr>
+              <tr key={"Color route: greige, dyed, custom"}>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Color route: greige, dyed, custom</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">How many finishing steps are inside the price</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Greige is the cheapest route but leaves finishing to the buyer; custom color adds process and matching work.</td>
+              </tr>
+              <tr key={"Quantity matched to a lot"}>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Quantity matched to a lot</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Whether the run uses one lot or cut stock</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Small orders cut from stock price worse per meter than a run matched to a lot.</td>
+              </tr>
+              <tr key={"Width 114 cm or 140 cm"}>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Width 114 cm or 140 cm</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Silk per running meter and cutting yield</td>
+                <td className="border border-line px-4 py-2.5 text-ink-soft">Wider cloth costs more per meter and can still cost less per garment once yield is counted.</td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            <strong>Price basis checked 2026-12-30: no public list price. The binding figure is a written quotation stating grade, momme basis, construction, color route, quantity, width, Incoterm and validity date.</strong>
+          </p>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-muted">
+            Reviewed by the Christopher Bu editorial team. Editorial process and
+            corrections are stated on the 
+            <Link href="/about/#editorial-process" className="underline underline-offset-2 hover:text-gold">
+              about page
+            </Link>
+            . Next step: 
+            <Link href="/contact" className="underline underline-offset-2 hover:text-gold">
+              request a written quotation
+            </Link> 
+            or 
+            <Link href="/samples" className="underline underline-offset-2 hover:text-gold">
+              request free samples
+            </Link>
+            .
+          </p>
+        </section>
+
         {/* CTA */}
         <section
           data-cta-location="page-end"
@@ -632,6 +705,7 @@ export default function SilkFabricPriceGuidePage() {
                   "Six variables drive silk pricing: grade, momme basis, construction, color route, quantity and width. Twelve-point comparison and an RFQ template.",
                 image: "/products/satin.webp",
                 datePublished: HUB_UPDATED,
+                dateModified: "2026-12-30",
               }),
             ),
           }}

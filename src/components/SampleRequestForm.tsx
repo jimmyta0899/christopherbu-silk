@@ -103,6 +103,25 @@ export default function SampleRequestForm() {
           <Field label="Est. quantity" placeholder="e.g. 100 kg / 300 m" />
           <Field label="Target market" placeholder="e.g. EU, USA, Middle East" />
         </div>
+        <div>
+          <label htmlFor="how_did_you_hear" className="text-sm font-medium text-ink-soft">
+            How did you hear about us?
+          </label>
+          <select
+            id="how_did_you_hear"
+            name="how_did_you_hear"
+            defaultValue=""
+            className="mt-1.5 w-full rounded-none border border-line bg-ivory px-4 py-3 text-sm text-ink outline-none transition-colors focus:border-jade"
+          >
+            <option value="">Select one (optional)</option>
+            <option value="Google search">Google search</option>
+            <option value="AI assistant (ChatGPT, Gemini, etc.)">AI assistant (ChatGPT, Gemini, etc.)</option>
+            <option value="Referral / word of mouth">Referral / word of mouth</option>
+            <option value="Trade show or fair">Trade show or fair</option>
+            <option value="Social media">Social media</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
         <button
           type="submit"
           disabled={state === "sending"}

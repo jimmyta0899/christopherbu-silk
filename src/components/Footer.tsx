@@ -170,6 +170,17 @@ export function Footer() {
           <p>
             Directly from local manufacturers · OEKO-TEX & GOTS available on request
           </p>
+          <p>
+            Disclosure and limits: this site publishes no list prices. Binding
+            figures are written quotations against a confirmed specification,
+            with method, sources and limitations stated on each guide.{" "}
+            <Link
+              href="/about/#editorial-process"
+              className="underline underline-offset-2 hover:text-ivory"
+            >
+              Editorial process and corrections
+            </Link>
+          </p>
         </div>
       </div>
     </footer>
