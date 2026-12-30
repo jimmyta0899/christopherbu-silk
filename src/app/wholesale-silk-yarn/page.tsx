@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Silk Yarn Wholesale from Yizhou",
   description: "Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation.",
   alternates: { canonical: "/wholesale-silk-yarn/" },
-  openGraph: { title: "Silk Yarn Wholesale from Yizhou", description: "Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/wholesale-silk-yarn/"),
+    title: "Silk Yarn Wholesale from Yizhou | Christopher Bu",
+    description: "Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation.",
+    images: [{ url: "/products/raw-silk-20-22d.webp", width: 1200, height: 900, alt: "20/22 denier mulberry raw silk yarn cones" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Silk Yarn Wholesale from Yizhou | Christopher Bu",
+    description: "Silk yarn wholesale from Yizhou: 20/22D and 13/19D mulberry raw silk, grades 4A to 6A, 60 kg export bales. WhatsApp +1-202-579-8256 for a written quotation.",
+    images: ["/products/raw-silk-20-22d.webp"],
+  },
 };
 
 export default function Page() {

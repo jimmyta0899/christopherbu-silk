@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Mulberry Silk Fabric Manufacturers",
   description: "Mulberry silk fabric manufacturers: four checks that tell a mill from a trader, address, license, lot traceability, grade in writing. WhatsApp +1-202-579-8256.",
   alternates: { canonical: "/silk-fabric-manufacturers/" },
-  openGraph: { title: "Mulberry Silk Fabric Manufacturers", description: "Mulberry silk fabric manufacturers: four checks that tell a mill from a trader, address, license, lot traceability, grade in writing. WhatsApp +1-202-579-8256.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/silk-fabric-manufacturers/"),
+    title: "Mulberry Silk Fabric Manufacturers | Christopher Bu",
+    description: "Mulberry silk fabric manufacturers: four checks that tell a mill from a trader, address, license, lot traceability, grade in writing. WhatsApp +1-202-579-8256.",
+    images: [{ url: "/blog/yizhou-riverside-dawn.webp", width: 900, height: 548, alt: "The Yizhou silk district at dawn, where the mills we work with are based" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mulberry Silk Fabric Manufacturers | Christopher Bu",
+    description: "Mulberry silk fabric manufacturers: four checks that tell a mill from a trader, address, license, lot traceability, grade in writing. WhatsApp +1-202-579-8256.",
+    images: ["/blog/yizhou-riverside-dawn.webp"],
+  },
 };
 
 export default function Page() {

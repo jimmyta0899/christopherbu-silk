@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Buy Raw Silk Fabric Online",
   description: "Buy raw silk fabric from Yizhou: greige, dupioni and satin, with the grade, width and inspection stated in writing. WhatsApp +1-202-579-8256 to quote.",
   alternates: { canonical: "/buy-raw-silk-fabric/" },
-  openGraph: { title: "Buy Raw Silk Fabric Online", description: "Buy raw silk fabric from Yizhou: greige, dupioni and satin, with the grade, width and inspection stated in writing. WhatsApp +1-202-579-8256 to quote.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/buy-raw-silk-fabric/"),
+    title: "Buy Raw Silk Fabric Online | Christopher Bu",
+    description: "Buy raw silk fabric from Yizhou: greige, dupioni and satin, with the grade, width and inspection stated in writing. WhatsApp +1-202-579-8256 to quote.",
+    images: [{ url: "/products/greige-fabric.webp", width: 412, height: 384, alt: "Greige raw silk fabric, undyed and unfinished" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Buy Raw Silk Fabric Online | Christopher Bu",
+    description: "Buy raw silk fabric from Yizhou: greige, dupioni and satin, with the grade, width and inspection stated in writing. WhatsApp +1-202-579-8256 to quote.",
+    images: ["/products/greige-fabric.webp"],
+  },
 };
 
 export default function Page() {

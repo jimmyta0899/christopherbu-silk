@@ -5,7 +5,6 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import type { RtwSeason } from "@/lib/rtw";
-import { siteConfig } from "@/lib/site-config";
 import { rtwLookAlt } from "@/lib/image-alt";
 
 const toWebp = (p: string) => p.replace(/\.(jpe?g)$/i, ".webp");
@@ -56,23 +55,10 @@ export function SeasonViewer({ season, dims, bigMap, prev, next }: SeasonViewerP
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lightbox, total]);
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    name: `Christopher Bu ${season.name}`,
-    description: `Ready-to-wear collection ${season.name} by Christopher Bu.`,
-    isPartOf: { "@type": "WebSite", name: siteConfig.name },
-  };
-
   return (
     <>
       <Header />
       <main id="main-content" className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
-
         {/* 面包屑 */}
         <nav className="text-sm text-ink-muted">
           <Link href="/" className="hover:text-jade">

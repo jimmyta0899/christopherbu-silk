@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Silk Satin Fabric Wholesale by Type",
   description: "Silk satin fabric wholesale, plus habotai, dupioni and greige by type and momme, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.",
   alternates: { canonical: "/wholesale-silk-fabric-by-type/" },
-  openGraph: { title: "Silk Satin Fabric Wholesale by Type", description: "Silk satin fabric wholesale, plus habotai, dupioni and greige by type and momme, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/wholesale-silk-fabric-by-type/"),
+    title: "Silk Satin Fabric Wholesale by Type | Christopher Bu",
+    description: "Silk satin fabric wholesale, plus habotai, dupioni and greige by type and momme, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.",
+    images: [{ url: "/products/satin.webp", width: 1200, height: 800, alt: "Silk satin fabric with a soft lustre, shown in a loose fold" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Silk Satin Fabric Wholesale by Type | Christopher Bu",
+    description: "Silk satin fabric wholesale, plus habotai, dupioni and greige by type and momme, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.",
+    images: ["/products/satin.webp"],
+  },
 };
 
 export default function Page() {

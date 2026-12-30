@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Mulberry Silk Fabric Wholesale from Yizhou",
   description: "Mulberry silk fabric wholesale from Yizhou: greige, satin, habotai, dupioni, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.",
   alternates: { canonical: "/wholesale-mulberry-silk-fabric/" },
-  openGraph: { title: "Mulberry Silk Fabric Wholesale from Yizhou", description: "Mulberry silk fabric wholesale from Yizhou: greige, satin, habotai, dupioni, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/wholesale-mulberry-silk-fabric/"),
+    title: "Mulberry Silk Fabric Wholesale from Yizhou | Christopher Bu",
+    description: "Mulberry silk fabric wholesale from Yizhou: greige, satin, habotai, dupioni, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.",
+    images: [{ url: "/products/satin.webp", width: 1200, height: 800, alt: "Mulberry silk satin fabric in a soft drape, Christopher Bu wholesale line" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mulberry Silk Fabric Wholesale from Yizhou | Christopher Bu",
+    description: "Mulberry silk fabric wholesale from Yizhou: greige, satin, habotai, dupioni, 114/140 cm. Send your spec on WhatsApp +1-202-579-8256 for a written quotation.",
+    images: ["/products/satin.webp"],
+  },
 };
 
 export default function Page() {

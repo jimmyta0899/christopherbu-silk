@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Buy Mulberry Silk Fabric Online",
   description: "Buy mulberry silk fabric from Yizhou: pick the weave, momme and width, confirm on a sample, get a written quotation. WhatsApp +1-202-579-8256 to start.",
   alternates: { canonical: "/buy-mulberry-silk-fabric/" },
-  openGraph: { title: "Buy Mulberry Silk Fabric Online", description: "Buy mulberry silk fabric from Yizhou: pick the weave, momme and width, confirm on a sample, get a written quotation. WhatsApp +1-202-579-8256 to start.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/buy-mulberry-silk-fabric/"),
+    title: "Buy Mulberry Silk Fabric Online | Christopher Bu",
+    description: "Buy mulberry silk fabric from Yizhou: pick the weave, momme and width, confirm on a sample, get a written quotation. WhatsApp +1-202-579-8256 to start.",
+    images: [{ url: "/products/satin.webp", width: 1200, height: 800, alt: "Mulberry silk satin fabric in a soft fold, ready for a bulk order" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Buy Mulberry Silk Fabric Online | Christopher Bu",
+    description: "Buy mulberry silk fabric from Yizhou: pick the weave, momme and width, confirm on a sample, get a written quotation. WhatsApp +1-202-579-8256 to start.",
+    images: ["/products/satin.webp"],
+  },
 };
 
 export default function Page() {

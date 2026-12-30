@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Raw Silk Fabric Wholesale from Yizhou",
   description: "Raw silk fabric wholesale from Yizhou: greige, white raw silk and dupioni, 114/140 cm, quoted in writing. WhatsApp +1-202-579-8256 with your full spec.",
   alternates: { canonical: "/wholesale-raw-silk-fabric/" },
-  openGraph: { title: "Raw Silk Fabric Wholesale from Yizhou", description: "Raw silk fabric wholesale from Yizhou: greige, white raw silk and dupioni, 114/140 cm, quoted in writing. WhatsApp +1-202-579-8256 with your full spec.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/wholesale-raw-silk-fabric/"),
+    title: "Raw Silk Fabric Wholesale from Yizhou | Christopher Bu",
+    description: "Raw silk fabric wholesale from Yizhou: greige, white raw silk and dupioni, 114/140 cm, quoted in writing. WhatsApp +1-202-579-8256 with your full spec.",
+    images: [{ url: "/products/greige-fabric.webp", width: 412, height: 384, alt: "Undyed greige mulberry silk fabric straight off the loom" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Raw Silk Fabric Wholesale from Yizhou | Christopher Bu",
+    description: "Raw silk fabric wholesale from Yizhou: greige, white raw silk and dupioni, 114/140 cm, quoted in writing. WhatsApp +1-202-579-8256 with your full spec.",
+    images: ["/products/greige-fabric.webp"],
+  },
 };
 
 export default function Page() {

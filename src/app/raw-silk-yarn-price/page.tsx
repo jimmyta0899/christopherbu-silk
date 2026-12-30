@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Raw Silk Yarn Price per kg: What Moves It",
   description: "Raw silk yarn price per kg: what the number depends on, grade, denier, moisture and lot, and how to get it in writing. WhatsApp +1-202-579-8256 to quote.",
   alternates: { canonical: "/raw-silk-yarn-price/" },
-  openGraph: { title: "Raw Silk Yarn Price per kg: What Moves It", description: "Raw silk yarn price per kg: what the number depends on, grade, denier, moisture and lot, and how to get it in writing. WhatsApp +1-202-579-8256 to quote.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/raw-silk-yarn-price/"),
+    title: "Raw Silk Yarn Price per kg: What Moves It | Christopher Bu",
+    description: "Raw silk yarn price per kg: what the number depends on, grade, denier, moisture and lot, and how to get it in writing. WhatsApp +1-202-579-8256 to quote.",
+    images: [{ url: "/products/raw-silk-20-22d.webp", width: 1200, height: 900, alt: "Cones of 20/22 denier mulberry raw silk yarn" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Raw Silk Yarn Price per kg: What Moves It | Christopher Bu",
+    description: "Raw silk yarn price per kg: what the number depends on, grade, denier, moisture and lot, and how to get it in writing. WhatsApp +1-202-579-8256 to quote.",
+    images: ["/products/raw-silk-20-22d.webp"],
+  },
 };
 
 export default function Page() {

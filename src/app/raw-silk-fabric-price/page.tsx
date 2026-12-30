@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Raw Silk Fabric Price per Meter",
   description: "Raw silk fabric price per meter: how greige, dupioni and satin are priced, per meter versus per yard, and what a quote must carry. WhatsApp +1-202-579-8256.",
   alternates: { canonical: "/raw-silk-fabric-price/" },
-  openGraph: { title: "Raw Silk Fabric Price per Meter", description: "Raw silk fabric price per meter: how greige, dupioni and satin are priced, per meter versus per yard, and what a quote must carry. WhatsApp +1-202-579-8256.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/raw-silk-fabric-price/"),
+    title: "Raw Silk Fabric Price per Meter | Christopher Bu",
+    description: "Raw silk fabric price per meter: how greige, dupioni and satin are priced, per meter versus per yard, and what a quote must carry. WhatsApp +1-202-579-8256.",
+    images: [{ url: "/products/greige-fabric.webp", width: 412, height: 384, alt: "Greige raw silk fabric, undyed and unfinished, on a work table" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Raw Silk Fabric Price per Meter | Christopher Bu",
+    description: "Raw silk fabric price per meter: how greige, dupioni and satin are priced, per meter versus per yard, and what a quote must carry. WhatsApp +1-202-579-8256.",
+    images: ["/products/greige-fabric.webp"],
+  },
 };
 
 export default function Page() {

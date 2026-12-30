@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { pageOpenGraph } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
   title: "Mulberry Silk Fabric Price per Meter",
   description: "Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask.",
   alternates: { canonical: "/mulberry-silk-fabric-price/" },
-  openGraph: { title: "Mulberry Silk Fabric Price per Meter", description: "Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask.", type: "website" },
+  openGraph: {
+    ...pageOpenGraph("/mulberry-silk-fabric-price/"),
+    title: "Mulberry Silk Fabric Price per Meter | Christopher Bu",
+    description: "Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask.",
+    images: [{ url: "/products/satin.webp", width: 1200, height: 800, alt: "Mulberry silk satin fabric folded to show its weight and lustre" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mulberry Silk Fabric Price per Meter | Christopher Bu",
+    description: "Mulberry silk fabric price per meter: what the figure depends on, momme, width, finish and quantity, quoted in writing. WhatsApp +1-202-579-8256 to ask.",
+    images: ["/products/satin.webp"],
+  },
 };
 
 export default function Page() {

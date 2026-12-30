@@ -48,7 +48,7 @@ const sources: HubSource[] = [
 
 export const metadata: Metadata = {
   title:
-    "Silk Fabric Price per Meter: Five Drivers",
+    "Silk Fabric Price per Meter: Six Drivers",
   description:
     "Why identical silk names get quotes that differ by a multiple: grade, momme basis, width, color route, quantity, testing. Six drivers, RFQ check.",
   keywords: [
