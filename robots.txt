@@ -1,5 +1,7 @@
 User-Agent: *
 Allow: /
+Disallow: /search
+Disallow: /search/
 
 User-Agent: GPTBot
 Allow: /
