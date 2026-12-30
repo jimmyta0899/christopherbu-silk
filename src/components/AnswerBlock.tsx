@@ -17,9 +17,12 @@ export function AnswerBlock({
   answer,
   label = "Quick answer",
   updated,
+  published,
   tone = "light",
 }: {
   answer: string;
+  /** ISO date first published, when it differs from the review date. */
+  published?: string;
   /** Visible label. Keep it a noun phrase, not a sentence. */
   label?: string;
   /** ISO date the answer was last checked against the sources. */
@@ -52,7 +55,7 @@ export function AnswerBlock({
         <p
           className={`mt-2 text-xs ${dark ? "text-ivory/60" : "text-ink-muted"}`}
         >
-          Last reviewed {updated}
+          {published ? `Published ${published} · ` : ""}Updated {updated}
         </p>
       ) : null}
     </div>

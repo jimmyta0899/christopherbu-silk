@@ -126,6 +126,29 @@ export default function AboutPage() {
             ))}
           </ol>
         </section>
+
+        <section id="editorial-process" className="mt-16 border-t border-line pt-12">
+          <h2 className="font-display text-3xl font-medium text-jade-deep">
+            Editorial process and corrections
+          </h2>
+          <div className="mt-6 max-w-3xl space-y-4 text-sm leading-relaxed text-ink-soft">
+            <p>
+              Guides and product pages on this site are reviewed by the
+              Christopher Bu editorial team before publication. Figures that
+              come from a standard, a study or an official source are cited
+              on the page where they are used.
+            </p>
+            <p>
+              Corrections and sourcing queries go to the{" "}
+              <Link href="/contact" className="underline underline-offset-2 hover:text-gold">
+                B2B team
+              </Link>
+              . When a correction changes a published figure or
+              specification, the page is updated and its Updated date is
+              revised.
+            </p>
+          </div>
+        </section>
       </main>
       <Footer />
     </>

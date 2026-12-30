@@ -270,10 +270,7 @@ export default async function BlogPostPage({ params }: Props) {
             <span className="rounded-full border border-gold/40 px-3 py-1 font-medium text-gold">
               {post.type}
             </span>
-            <span className="text-ink-muted">{post.publishDate}</span>
-            {post.updatedDate && (
-              <span className="text-ink-muted">Reviewed {post.updatedDate}</span>
-            )}
+            <span className="text-ink-muted">Published {post.publishDate} · Updated {post.updatedDate ?? post.publishDate}</span>
           </div>
           <h1 className="font-display mt-4 text-4xl font-medium text-jade-deep md:text-5xl">
             {post.title}

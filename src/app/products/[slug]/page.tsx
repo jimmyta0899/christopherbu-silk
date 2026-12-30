@@ -51,9 +51,26 @@ export default async function ProductPage({ params }: Props) {
       "@type": "BusinessAudience",
       audienceType: "B2B — mills, brands, ateliers and importers",
     },
-    // 注：不放 offers。我们的价格只出现在书面报价里，没有可公开的 price。
-    // 带 offers 却不带 price 会在 GSC「商品摘要」里报 Missing field price 错误，
-    // 比不写 offers 更糟——宁可留 warning，不要留 error。
+    // 无条码/无 MPN：按 Google feed 口径声明 identifier_exists=false，不编标识。
+    // 价格只出现在书面报价里，没有可公开的 list price，故 priceSpecification
+    // 只声明币种与报价方式，不填 price（不编价）。
+    identifier_exists: false,
+    offers: {
+      "@type": "Offer",
+      url: `${siteConfig.url}/products/${product.slug}/`,
+      availability: "https://schema.org/InStock",
+      itemCondition: "https://schema.org/NewCondition",
+      seller: {
+        "@type": "Organization",
+        name: siteConfig.name,
+        url: `${siteConfig.url}/`,
+      },
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        priceCurrency: "USD",
+        description: "Price by written quotation; no public list price.",
+      },
+    },
   };
 
   // FAQ 引用（GEO 关键：让 LLM 抓取结构化问答）

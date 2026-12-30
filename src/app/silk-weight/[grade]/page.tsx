@@ -96,7 +96,7 @@ export default async function SilkWeightPage({ params }: Props) {
           as {entry.weaves.join(", ")} · last checked 15 November 2026
         </p>
 
-        <AnswerBlock answer={entry.answer} label="Quick answer" updated="2026-11-15" />
+        <AnswerBlock answer={entry.answer} label="Quick answer" updated="2026-11-15" published="2026-11-15" />
 
         {/* Weight per meter: the number the cost sheet needs. */}
         <section className="mt-12">

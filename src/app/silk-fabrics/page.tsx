@@ -391,6 +391,7 @@ export default function SilkFabricsPage() {
         <h1 className="font-display mt-6 text-4xl font-medium text-jade-deep md:text-5xl">
           Silk fabric types: 22 constructions, and how to choose one
         </h1>
+        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-07">2026-11-07</time> · Updated <time dateTime="2026-11-07">2026-11-07</time></p>
 
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
           Silk is not one fabric. It is a family of roughly 22 commercial

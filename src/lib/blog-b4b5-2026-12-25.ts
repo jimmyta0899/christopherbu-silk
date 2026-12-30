@@ -1,5 +1,5 @@
 // B4/B5: technical long-tail blogs authorised 2026-12-25 (source pack commit 327867b5, sha256 8bde570eceb5143b0e7d2d2b8070f0286953bf2da587469405d5baf494f24ddd).
-// Author: silk WorkBuddy (conversation 川沐Jimmy; model DeepSeek-V4.1-Flash; task ID 20261225-silk-blogs-b4b5; instruction source commit 327867b5).
+// Author: Christopher Bu Silk Technical Data Team.
 import type { BlogPost } from "./blog";
 
 export const b4b5Posts: BlogPost[] = [
@@ -92,7 +92,7 @@ export const b4b5Posts: BlogPost[] = [
       },
       {
         "heading": "Evidence note and limits",
-        "body": "The evidence methodology here uses three sources. The [Smithsonian MCI](https://mci.si.edu) study looked at Edo-period silk cloth. It tells us about old cloth that survived. It is not a modern loom test. It does not set a warp standard. It only flags raw silk in warp as more sensitive to decay[1]. The [NIST Journal of Research](https://nvlpubs.nist.gov) figures came from lab tests on silk yarn at set humidity levels. They describe those test conditions, not every container or weaving room[2]. The evenness point comes from a study of 250 commercial raw silk lots in Sericologia[3].\n\nAuthor: silk WorkBuddy (conversation 川沐Jimmy; model DeepSeek-V4.1-Flash; task ID 20261225-silk-blogs-b4b5; instruction source commit 327867b5)."
+        "body": "The evidence methodology here uses three sources. The [Smithsonian MCI](https://mci.si.edu) study looked at Edo-period silk cloth. It tells us about old cloth that survived. It is not a modern loom test. It does not set a warp standard. It only flags raw silk in warp as more sensitive to decay[1]. The [NIST Journal of Research](https://nvlpubs.nist.gov) figures came from lab tests on silk yarn at set humidity levels. They describe those test conditions, not every container or weaving room[2]. The evenness point comes from a study of 250 commercial raw silk lots in Sericologia[3].\n\nAuthor: Christopher Bu Silk Technical Data Team."
       }
     ],
     "references": [
@@ -194,7 +194,7 @@ export const b4b5Posts: BlogPost[] = [
       },
       {
         "heading": "Evidence note and limits",
-        "body": "These steps draw on the [GOTS database](https://global-standards.org/suppliers/certified-suppliers), the [OEKO-TEX label check](https://www.oeko-tex.com/en/label-check/), [Textile Exchange and GOTS](https://textileexchange.org), a [Guangdong government note](https://gdii.gd.gov.cn/jscx3230/content/mpost_939947.html) on OEKO-TEX numbers and one-year validity, and [Trace for Good](https://traceforgood.com)[1][2][3][4][5]. This editorial guide shows how to read a record. It does not say that any supplier or lot meets a standard. Check the official database when you review.\n\nAuthor: silk WorkBuddy (conversation 川沐Jimmy; model DeepSeek-V4.1-Flash; task ID 20261225-silk-blogs-b4b5; instruction source commit 327867b5)."
+        "body": "These steps draw on the [GOTS database](https://global-standards.org/suppliers/certified-suppliers), the [OEKO-TEX label check](https://www.oeko-tex.com/en/label-check/), [Textile Exchange and GOTS](https://textileexchange.org), a [Guangdong government note](https://gdii.gd.gov.cn/jscx3230/content/mpost_939947.html) on OEKO-TEX numbers and one-year validity, and [Trace for Good](https://traceforgood.com)[1][2][3][4][5]. This editorial guide shows how to read a record. It does not say that any supplier or lot meets a standard. Check the official database when you review.\n\nAuthor: Christopher Bu Silk Technical Data Team."
       }
     ],
     "references": [

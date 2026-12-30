@@ -9,6 +9,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/search", "/search/"],
       },
       // 明确允许主流 AI 爬虫（GEO 关键）
       {

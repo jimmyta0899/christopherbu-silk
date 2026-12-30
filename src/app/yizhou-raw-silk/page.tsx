@@ -261,6 +261,7 @@ export default function YizhouRawSilkPage() {
         <h1 className="font-display mt-6 text-4xl font-medium text-jade-deep md:text-5xl">
           Yizhou, Guangxi: the raw silk origin behind the cloth
         </h1>
+        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-07">2026-11-07</time> · Updated <time dateTime="2026-11-07">2026-11-07</time></p>
 
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
           Yizhou is the largest raw silk producing county in China. It reels

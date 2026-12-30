@@ -156,6 +156,7 @@ export default function SilkMillAuditPage() {
         <h1 className="font-display mt-6 text-4xl font-medium text-jade-deep md:text-5xl">
           Silk mill audit: the desk work before the visit
         </h1>
+        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-28">2026-11-28</time> · Updated <time dateTime="2026-11-28">2026-11-28</time></p>
 
         <AnswerBlock
           answer="A mill audit inspects the floor. Certificate scope, GOTS license status, grading standard and destination-market compliance are verified on paper, then confirmed in writing before order approval. Close those rows before you travel."

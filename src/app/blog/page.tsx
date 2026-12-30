@@ -71,7 +71,7 @@ export default function BlogPage() {
                   <span className="rounded-full border border-gold/40 px-3 py-1 font-medium text-gold">
                     {post.type}
                   </span>
-                  <span className="text-ink-muted">{post.publishDate}</span>
+                  <span className="text-ink-muted">Published {post.publishDate}</span>
                 </div>
                 <h2 className="font-display mt-4 text-2xl font-medium text-jade-deep group-hover:text-jade">
                   {post.title}

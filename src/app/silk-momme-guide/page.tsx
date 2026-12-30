@@ -164,6 +164,7 @@ export default function SilkMommeGuidePage() {
         <h1 className="font-display mt-6 text-4xl font-medium text-jade-deep md:text-5xl">
           Momme, measured on finished fabric, not on greige
         </h1>
+        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-07">2026-11-07</time> · Updated <time dateTime="2026-11-07">2026-11-07</time></p>
 
         <p className="mt-6 max-w-3xl text-base leading-relaxed text-ink-soft">
             One momme is 4.34 g/m². That is the whole unit. The complication is

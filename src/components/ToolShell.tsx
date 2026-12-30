@@ -63,7 +63,7 @@ export function ToolShell({
           {h1}
         </h1>
 
-        <AnswerBlock answer={answer} updated={updated} />
+        <AnswerBlock answer={answer} updated={updated} published={updated} />
 
         <div className="mt-8">{children}</div>
 

@@ -254,6 +254,7 @@ export default function WholesaleSilkFabricPage() {
         <h1 className="font-display mt-6 text-4xl font-medium text-jade-deep md:text-5xl">
           Wholesale silk fabric from China: how a bulk order actually runs
         </h1>
+        <p className="mt-3 text-sm text-ink-muted">Published <time dateTime="2026-11-07">2026-11-07</time> · Updated <time dateTime="2026-11-07">2026-11-07</time></p>
 
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
           Nine standing constructions directly from local manufacturers in Yizhou, dyed to order
