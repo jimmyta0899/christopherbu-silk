@@ -133,13 +133,15 @@ export default function AboutPage() {
           </h2>
           <div className="mt-6 max-w-3xl space-y-4 text-sm leading-relaxed text-ink-soft">
             <p>
-              Guides and product pages on this site are reviewed by the
+              Editorial process: guides and product pages on this site are
+              reviewed by the
               Christopher Bu editorial team before publication. Figures that
               come from a standard, a study or an official source are cited
               on the page where they are used.
             </p>
             <p>
-              Corrections and sourcing queries go to the{" "}
+              Corrections policy: corrections and sourcing queries go to
+              the{" "}
               <Link href="/contact" className="underline underline-offset-2 hover:text-gold">
                 B2B team
               </Link>

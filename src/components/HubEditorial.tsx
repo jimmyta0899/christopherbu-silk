@@ -48,7 +48,7 @@ export function SourcesBlock({
   return (
     <section className="mt-16 border-t border-line pt-10">
       <h2 className="font-display text-2xl font-medium text-jade-deep">
-        Sources and method
+        Sources: method and references
       </h2>
       <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink-soft">
         {methodology}

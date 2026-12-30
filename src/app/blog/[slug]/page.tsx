@@ -410,7 +410,7 @@ export default async function BlogPostPage({ params }: Props) {
         {post.references && post.references.length > 0 && (
           <section className="mt-14 border-t border-line pt-8">
             <h2 className="font-display text-sm font-medium uppercase tracking-wide text-jade-deep">
-              Sources
+              Sources and further reading
             </h2>
             <p className="mt-2 text-xs leading-relaxed text-ink-muted">
               Each bracketed number in the text points to the source below that backs it.
