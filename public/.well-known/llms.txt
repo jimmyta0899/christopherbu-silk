@@ -72,3 +72,10 @@ A couture house's red-carpet heritage, applied to raw silk sourcing. We supply t
 - What products do you supply? — Nine core silk categories, supplied greige or dyed to order.
 - Who do you supply? — Mills, brands and ateliers, bulk orders from 50m.
 - Mill audit checklist: https://www.christopherbu.com/silk-mill-audit/
+
+## Dataset (data paper)
+- Raw silk yarn specifications, GB/T 1797-2008 grade thresholds, warp-weft applications, and certificate verification: A structured dataset from Yizhou, Guangxi (Version 0.2.0, CC-BY-4.0)
+- DOI: 10.5281/zenodo.25684370
+- Contents: 11 CSV tables, 255 data rows, 81-entry verbatim quotation register, 28 certificate field checks, 20 derived analyses, 10 niche signals.
+- Companion paper links: raw silk specification page https://www.christopherbu.com/raw-silk-specs/ ; certificates page https://www.christopherbu.com/certificates/ ; FAQ https://www.christopherbu.com/faq/ ; LLMS corpus https://www.christopherbu.com/llms.txt
+- Cite as: Christopher Bu Silk Technical Data Team (2026). Raw silk yarn specifications, GB/T 1797-2008 grade thresholds, warp-weft applications, and certificate verification: A structured dataset from Yizhou, Guangxi (Version 0.2.0). Christopher Bu. https://doi.org/10.5281/zenodo.25684370
