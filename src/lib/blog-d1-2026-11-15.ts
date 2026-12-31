@@ -6,7 +6,7 @@ export const d1Nov15Posts: BlogPost[] = [
   {
     "slug": "dupioni-slub-acceptance",
     "title": "Slubs Are Not Defects: Agreeing a Standard",
-    "metaDescription": "A slub in Dupioni Silk comes from the doupion yarn, not from a fault, so a claim only starts where the cloth leaves an agreed range.",
+    "metaDescription": "Dupioni slubs are woven in from double-cocoon yarn, not defects: agree the acceptance range in writing for 16 and 19 momme cloth, 114 and 140 cm.",
     "type": "Fabric / dupioni",
     "publishDate": "2026-11-15",
     "keywords": [
@@ -27,7 +27,7 @@ export const d1Nov15Posts: BlogPost[] = [
       "alt": "Close view of rose dupioni silk with slubs running across the grain",
       "caption": "Subject: Dupioni Silk, close view of the surface, slubs across the grain. Source: mill archive stock photograph on this site at /fabric-library/dupioni/dupioni-033.jpg. Attributes: woven silk, rose tone, cross-grain slubs, lustrous surface; momme and width not stated. Date: undated stock photograph, mill archive collection, no specific year recorded."
     },
-    "intro": "A slub is not a defect in Dupioni Silk. It is the visible result of a yarn reeled from a double cocoon, and the cloth cannot be woven without one[1][2]. A claim begins only where the irregularity leaves a range both sides wrote down. Agree that range before the lot ships.",
+    "intro": "A slub is not a defect in dupioni silk. It is woven in from double-cocoon doupion yarn, so it cannot be removed. A claim starts only outside a range agreed in writing.\n\n- Published spec: 16 and 19 momme, 114 and 140 cm widths.\n- ASTM D3776 limits a small swatch result to the sample, not the lot.\n\nA slub is not a defect in Dupioni Silk. It is the visible result of a yarn reeled from a double cocoon, and the cloth cannot be woven without one[1][2]. A claim begins only where the irregularity leaves a range both sides wrote down. Agree that range before the lot ships.",
     "takeaways": [
       "Doupion yarn comes from a double cocoon spun by two worms, and it is coarse, non-uniform and stubby[1].",
       "The London Museum's doppiona sample, dated 1900 to 1935, is noted as thicker in the thread, taking dye well and creasing less[4].",
@@ -332,7 +332,7 @@ export const d1Nov15Posts: BlogPost[] = [
   {
     "slug": "greige-degummed-dyed-to-order",
     "title": "Greige, Degummed and Dyed to Order: Three",
-    "metaDescription": "Raw silk is a yarn sold in denier, greige is cloth off the loom, degumming is the bath that removes the gum, and dyed to order is a delivery route.",
+    "metaDescription": "Raw silk is yarn, greige is cloth off the loom, degumming removes sericin at 20 to 30% of weight: a greige 22 momme finishes near 16 or 17.",
     "type": "Fabric / greige",
     "publishDate": "2026-11-15",
     "keywords": [
@@ -353,7 +353,7 @@ export const d1Nov15Posts: BlogPost[] = [
       "alt": "Greige Silk Fabric draped, showing cream color, visible weave texture and scattered short slubs",
       "caption": "Greige Silk Fabric, a draped length of undyed cloth | Site fabric library asset /fabric-library/greige-fabric/greige-fabric-010.jpg, cataloged 2026 from a seller listing photograph | Cream ground, open weave texture visible across the folds, scattered darker flecks and short slubs, matte surface with little sheen; momme not stated on the source | Undyed state before dyeing, 2026 library record"
     },
-    "intro": "Raw silk is a yarn sold by denier, and greige is cloth in the state it leaves the loom, still carrying its gum. Degumming is the bath that takes that gum out, while dyed to order is a delivery route rather than a kind of fabric. One piece of silk passes through all four states, which is why the words get used as if they were interchangeable.",
+    "intro": "Raw silk is a yarn, greige is a cloth state, degumming is a bath. Sericin is 20 to 30% of raw silk weight. A greige 22 momme therefore finishes near 16 or 17 momme.\n\n- Dyed to order is a delivery route, not a fabric kind.\n- Ask which side of the degumming bath a momme figure came from.\n\nRaw silk is a yarn sold by denier, and greige is cloth in the state it leaves the loom, still carrying its gum. Degumming is the bath that takes that gum out, while dyed to order is a delivery route rather than a kind of fabric. One piece of silk passes through all four states, which is why the words get used as if they were interchangeable.",
     "takeaways": [
       "Raw Silk Yarn is reeled filament sold by denier, with the gum still on it[2].",
       "Greige Silk Fabric is a state that every weave passes through, rather than a weight or a variety[4].",

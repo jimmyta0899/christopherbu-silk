@@ -6,7 +6,7 @@ export const d1Nov16Posts: BlogPost[] = [
   {
     "slug": "how-silk-fabric-weight-is-measured",
     "title": "How Silk Fabric Weight Is Measured",
-    "metaDescription": "A fabric weight in g/m\xc2\xb2 is a mass divided by an area, taken from a named population in a named atmosphere.",
+    "metaDescription": "Silk weight in g/m² is mass over area; ASTM D3776 gives four sampling options and limits a small swatch result to the sample, not the lot.",
     "type": "Measurement / testing",
     "publishDate": "2026-11-16",
     "keywords": [
@@ -27,7 +27,7 @@ export const d1Nov16Posts: BlogPost[] = [
       "alt": "Deep red silk satin fabric filling the frame, with a smooth glossy surface and soft highlights across the face",
       "caption": "Satin Silk Fabric, red satin face | /products/satin.webp, site catalog image | High-lustre face, flat and even; width and weight not marked on the asset | Undated, from the site's product collection."
     },
-    "intro": "A mass per unit area result is a division: grams of cloth over square meters of cloth. The division is the easy part. What decides whether the number describes your shipment is what went on the balance, how many pieces of it, and in what air. ASTM D3776 leaves those choices to four named options[2](https://www.astm.org/d3776-09.html), and its small-swatch option carries a sentence that buyers read past: the results are considered applicable to the sample only and not necessarily to the lot[2]. Two honest reports can still disagree about the same cloth.",
+    "intro": "A g/m² figure is mass divided by area. ASTM D3776 leaves sampling to four named options. Its small-swatch option applies to the sample only, not necessarily to the lot.\n\n- The full-piece option is the one named for acceptance testing.\n- Conditioning air moves the reading, so it belongs in the report.\n\nA mass per unit area result is a division: grams of cloth over square meters of cloth. The division is the easy part. What decides whether the number describes your shipment is what went on the balance, how many pieces of it, and in what air. ASTM D3776 leaves those choices to four named options[2](https://www.astm.org/d3776-09.html), and its small-swatch option carries a sentence that buyers read past: the results are considered applicable to the sample only and not necessarily to the lot[2]. Two honest reports can still disagree about the same cloth.",
     "takeaways": [
       "A g/m² figure is a mass over an area, so the population the mass came from decides what it describes[2].",
       "ASTM D3776 names its full-piece option for acceptance testing of commercial shipments and limits the small-swatch option to the sample[2].",

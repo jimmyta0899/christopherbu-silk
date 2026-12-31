@@ -86,7 +86,7 @@ export const blogPosts: BlogPost[] = [
     title:
       "Yizhou Mulberry Silk: County to Red Carpet",
     metaDescription:
-      "How Yizhou, a Guangxi longevity town that grows more mulberry silk than any Chinese county, became the source of silk for couture red-carpet gowns.",
+      "Yizhou, Guangxi, China's largest mulberry silk county for 21 years straight, covered 396,000 mu and yielded 115,000 tonnes of cocoons by end-2023.",
     type: "Provenance / brand",
     publishDate: "2026-11-03",
     keywords: [
@@ -103,7 +103,7 @@ export const blogPosts: BlogPost[] = [
       caption: "The Xiajian River valley in Yizhou, China's largest mulberry silk county.",
     },
     intro:
-      "Yizhou, a county in Guangxi in southern China, holds two titles that rarely sit together. It is a recognized longevity town, with more than 70 people over a hundred years old, and it is the largest mulberry silk producing county in the country, a position it has held for 21 straight years. The silk that starts here ends up on red carpets in Paris, Hollywood, and New York, and it is the base of the couture gowns this label designs.",
+      "Yizhou, Guangxi, is China's largest mulberry silk county. It has ranked first for cocoon output for 21 years straight. By end-2023 its mulberry fields covered 396,000 mu, yielding 115,000 tonnes.\n\n- Also a longevity town: over 70 residents past a hundred.\n- Its silk bases couture gowns sent to the Met Gala and Oscars.\n\nYizhou, a county in Guangxi in southern China, holds two titles that rarely sit together. It is a recognized longevity town, with more than 70 people over a hundred years old, and it is the largest mulberry silk producing county in the country, a position it has held for 21 straight years. The silk that starts here ends up on red carpets in Paris, Hollywood, and New York, and it is the base of the couture gowns this label designs.",
     takeaways: [
       "Yizhou has held the national county record for mulberry field area and cocoon output for 21 consecutive years.",
       "The county is also a recognized longevity town, with over 70 residents past a hundred and an average life expectancy near 80.",
@@ -223,7 +223,7 @@ export const blogPosts: BlogPost[] = [
     slug: "sourcing-silk-for-ateliers-worldwide",
     title: "Sourcing Silk for Couture Ateliers",
     metaDescription:
-      "For couture ateliers in Europe, North America and the Middle East sourcing mulberry silk: lead times, MOQ, FOB terms, landed cost, and why sample first.",
+      "Sourcing mulberry silk for ateliers: bulk ships in 20 to 25 days, FOB ends at the named port, and a sample first catches wrong weight or hand.",
     type: "Buyer guide",
     publishDate: "2026-11-03",
     keywords: [
@@ -240,7 +240,7 @@ export const blogPosts: BlogPost[] = [
       caption: "Greige mulberry silk, the undyed cloth specified before a bulk order.",
     },
     intro:
-      "An atelier in Milan, a workshop in New York, and a bridal house in Dubai all order the same thing: mulberry silk that arrives on time, in the weight they asked for, at a cost they budgeted. The process is the same wherever the atelier sits, and the surprises are the same too. This guide walks the timeline, the terms, and the one cheap step that prevents most mistakes.",
+      "Ateliers in Milan, New York and Dubai face the same silk timeline. Bulk orders ship in 20 to 25 days, not a week. A sample first is the cheapest check on weight and hand.\n\n- FOB covers freight to the named port; insurance is the buyer's.\n- Landed cost adds onward shipping after that named port.\n\nAn atelier in Milan, a workshop in New York, and a bridal house in Dubai all order the same thing: mulberry silk that arrives on time, in the weight they asked for, at a cost they budgeted. The process is the same wherever the atelier sits, and the surprises are the same too. This guide walks the timeline, the terms, and the one cheap step that prevents most mistakes.",
     takeaways: [
       "Bulk silk orders ship in 20 to 25 days, not a week, wherever the atelier is.",
       "There is no universal fixed MOQ, small batches (e.g. 50m plain weave) and custom jacquard runs are reference figures, confirmed in the written quotation.",
@@ -324,7 +324,7 @@ export const blogPosts: BlogPost[] = [
     slug: "momme-vs-denier-silk-specs",
     title: "Momme vs Denier: Reading Silk Specs",
     metaDescription:
-      "What momme and denier actually mean for silk fabric weight and hand, and how to match the spec to the gown, overlay, or embroidery base you are making.",
+      "Momme weighs cloth at about 4.34 g/m² per momme; denier sizes yarn in grams per 9,000 meters. Specify both, neither substitutes for the other.",
     type: "Material explainer",
     publishDate: "2026-11-03",
     updatedDate: "2026-12-30",
@@ -343,7 +343,7 @@ export const blogPosts: BlogPost[] = [
         "Satin from the Christopher Bu fabric library, file /fabric-library/satin/satin-004.jpg. Provenance, photographer and license are not recorded in the library record, so the provenance is marked unverified; momme and width are not stated on the file.",
     },
     intro:
-      "Christopher Bu specifies silk with two numbers: momme for the weight of the cloth, denier for the thickness of the yarn; neither number substitutes for the other. If you are specifying silk for a gown, you need two numbers. Momme tells you the weight of the cloth; denier tells you the thickness of the yarn. They measure different things, and a buyer who reads them together gets the fabric right the first time instead of ordering a weight that feels wrong in the hand.",
+      "Momme weighs the cloth; denier sizes the yarn. One momme equals about 4.34 g/m². Denier counts grams per 9,000 meters, with 20/22 denier the standard raw silk.\n\n- Heavier momme holds a silhouette; lighter momme drapes.\n- Neither number substitutes for the other in a specification.\n\nChristopher Bu specifies silk with two numbers: momme for the weight of the cloth, denier for the thickness of the yarn; neither number substitutes for the other. If you are specifying silk for a gown, you need two numbers. Momme tells you the weight of the cloth; denier tells you the thickness of the yarn. They measure different things, and a buyer who reads them together gets the fabric right the first time instead of ordering a weight that feels wrong in the hand.",
     takeaways: [
       "Momme measures fabric weight: one momme equals about 4.34 grams per square meter.",
       "Denier measures yarn thickness: grams per 9,000 meters, with 20/22 denier the standard mulberry raw silk.",
@@ -772,7 +772,7 @@ export const blogPosts: BlogPost[] = [
     title:
       "Forbidden City Silk Jacquard: Fan Bingbing",
     metaDescription:
-      "How Fan Bingbing's 2015 Met Gala Forbidden City gown was woven as mulberry silk jacquard, then embroidered, and how the two crafts differ.",
+      "Fan Bingbing's 2015 Met Gala Forbidden City gown was woven as mulberry silk jacquard first, then embroidered: two crafts, two stages.",
     type: "Designer case study",
     publishDate: "2026-11-03",
     keywords: [
@@ -789,7 +789,7 @@ export const blogPosts: BlogPost[] = [
       caption: "The Forbidden City jacquard gown Fan Bingbing wore to the 2015 Met Gala.",
     },
     intro:
-      "At the 2015 Met Gala, themed China: Through the Looking Glass, Fan Bingbing wore a gown with a green and gold cape. It opened from the back like a set of palace doors. The cloth came off the loom first: a mulberry silk jacquard with the palace motif in the weave. Embroidery was worked onto the finished gown afterwards in the Christopher Bu atelier. Red carpet coverage generally describes the color and the cape, so the order of the two crafts is easy to miss.",
+      "The 2015 Met Gala gown was woven first, embroidered second. Its green and gold cape is mulberry silk jacquard, motif in the weave. Embroidery was added to the finished gown in the atelier.\n\n- Jacquard puts pattern inside the cloth; embroidery adds thread on top.\n- Specify motif, weave density and silk weight before the loom is set.\n\nAt the 2015 Met Gala, themed China: Through the Looking Glass, Fan Bingbing wore a gown with a green and gold cape. It opened from the back like a set of palace doors. The cloth came off the loom first: a mulberry silk jacquard with the palace motif in the weave. Embroidery was worked onto the finished gown afterwards in the Christopher Bu atelier. Red carpet coverage generally describes the color and the cape, so the order of the two crafts is easy to miss.",
     takeaways: [
       "The gown starts as mulberry silk jacquard, with the palace motif woven on the loom; embroidery is added to the finished gown afterwards.",
       "Jacquard puts the pattern inside the weave. Embroidery adds thread to a finished cloth. Both appear on this gown, at different stages.",

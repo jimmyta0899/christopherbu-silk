@@ -6,7 +6,7 @@ export const d1Nov15bPosts: BlogPost[] = [
   {
     "slug": "four-point-fabric-inspection-report",
     "title": "How to Read a Four-Point Inspection Report",
-    "metaDescription": "A four-point report is a division. What was counted, what area it was divided by, and which rolls the result describes decide whether a roll is accepted.",
+    "metaDescription": "A four-point score is a division: 35 points reads 18.10 per 100 yd² or 21.65 per 100 m², a 19.6% step from the unit alone.",
     "type": "Quality / inspection",
     "publishDate": "2026-11-15",
     "keywords": [
@@ -27,7 +27,7 @@ export const d1Nov15bPosts: BlogPost[] = [
       "alt": "Three hanks of undyed silk yarn in skeins, pale white filament lying parallel along each hank",
       "caption": "Raw Silk Yarn in skeins, three hanks of undyed filament | /products/dupion-silk-yarn.webp, site catalog image | White undyed filament in hank form, fibers lying parallel along each skein, thick and thin places visible where filaments cross; no count or twist stated on the asset | Undyed yarn before weaving, part of the site's product image library, undated"
     },
-    "intro": "An inspection report puts one number at the top, a figure such as 28.6 points per 100 square yards quoted without its formula, and a decision follows: accept the roll, claim against it, or send it back. The number looks measured. It is a division, and behind it sit conventions buyer and seller may have set differently: what was counted, what area it was divided by, and which rolls the answer describes.",
+    "intro": "A four-point score is a division, not a direct measurement. One roll with 35 points reads 18.10 per 100 yd² or 21.65 per 100 m². That 19.6% step comes from the unit, not the cloth.\n\n- Ask what was counted, over what area, and for which rolls.\n- A per-roll score and a shipment average answer different questions.\n\nAn inspection report puts one number at the top, a figure such as 28.6 points per 100 square yards quoted without its formula, and a decision follows: accept the roll, claim against it, or send it back. The number looks measured. It is a division, and behind it sit conventions buyer and seller may have set differently: what was counted, what area it was divided by, and which rolls the answer describes.",
     "takeaways": [
       "A four-point score is total penalty divided by area, so the denominator can decide the verdict as surely as the faults do[6].",
       "One hypothetical roll with 35 points reads 18.10 per 100 yd² and 21.65 per 100 m², a step of 19.6% that comes from the unit, not the cloth (Hossain and Islam, 2023)[6][7].",

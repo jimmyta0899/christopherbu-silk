@@ -6,7 +6,7 @@ export const d1Posts: BlogPost[] = [
   {
     "slug": "dupioni-silk-fabric-wholesale",
     "title": "Dupioni Silk Wholesale: Buyer's Spec Guide",
-    "metaDescription": "How a double cocoon makes slubbed dupioni yarn, how the plain weave is built, and how the cloth differs from habotai, raw silk and greige fabric.",
+    "metaDescription": "Dupioni is defined by double-cocoon slubs in plain weave, published at 16 and 19 momme in 114 and 140 cm widths, greige or dyed to order.",
     "type": "Fabric / dupioni",
     "publishDate": "2026-11-09",
     "keywords": [
@@ -26,7 +26,7 @@ export const d1Posts: BlogPost[] = [
       "alt": "Close-up of iridescent dupioni silk fabric showing irregular slubs and a plain weave",
       "caption": "What: Dupioni silk fabric surface, a plain weave carrying visible irregular slubs. Source: third-party retailer Fabric Wholesale Direct product photo, original listing https://www.fabricwholesaledirect.com/products/silk-dupioni-fabric; this is not a Christopher Bu photograph, it is used only as a surface example and its license is unverified. Key attributes: the listing states a width of about 54 in and an iridescent face that shifts tone; momme and grams per square meter are not stated. Time/series: not recorded."
     },
-    "intro": "A wholesale dupioni order begins with a naming problem. The word covers a family of related cloths, and the trade sometimes applies it to fabrics that are not dupioni at all. The feature that pins the name down is the slub, a thick, irregular place in the weft that crosses the grain and catches light unevenly. Because the slub starts in the yarn and survives weaving, a buyer cannot judge the cloth from a color name or a weight alone. The cocoon, the yarn and the weave each leave a mark on the delivered fabric, and a specification has to account for them before an order is written.\n\nConfusion usually arrives through the neighbouring terms. \"Raw silk\" names a yarn, \"greige\" a cloth fresh off the loom, and Habotai Silk a separate plain-weave product, yet all three turn up in enquiries about dupioni. Each controls a different decision on an order.",
+    "intro": "Dupioni is named by its slub, not its color or weight. The slub comes from double-cocoon doupion weft in a plain weave. Published cloth runs 16 and 19 momme, in 114 and 140 cm widths.\n\n- Fine regular warp plus thick irregular weft gives the crisp hand.\n- About 5% shrinkage is allowed for in cutting, per the published spec.\n\nA wholesale dupioni order begins with a naming problem. The word covers a family of related cloths, and the trade sometimes applies it to fabrics that are not dupioni at all. The feature that pins the name down is the slub, a thick, irregular place in the weft that crosses the grain and catches light unevenly. Because the slub starts in the yarn and survives weaving, a buyer cannot judge the cloth from a color name or a weight alone. The cocoon, the yarn and the weave each leave a mark on the delivered fabric, and a specification has to account for them before an order is written.\n\nConfusion usually arrives through the neighbouring terms. \"Raw silk\" names a yarn, \"greige\" a cloth fresh off the loom, and Habotai Silk a separate plain-weave product, yet all three turn up in enquiries about dupioni. Each controls a different decision on an order.",
     "takeaways": [
       "The slub on dupioni cloth comes from doupion yarn, reeled from a double cocoon spun by two worms; the filament tangles and comes off coarse and uneven.",
       "The cloth is a plain weave that pairs a fine regular warp with the thick, irregular doupion weft, which gives a crisp hand and a structured drape.",
@@ -242,7 +242,7 @@ export const d1Posts: BlogPost[] = [
   {
     "slug": "dupioni-silk-price-per-yard",
     "title": "Dupioni Silk Price: What Drives the Cost",
-    "metaDescription": "No public per-yard price: how tariff classification, fiber labeling, test methods and certificate scope shape the written quotation for dupioni silk.",
+    "metaDescription": "No public per-yard dupioni price: a written quotation prices one spec, and woven silk classification splits at a 127 cm width threshold.",
     "type": "Fabric / dupioni",
     "publishDate": "2026-11-09",
     "updatedDate": "2026-12-30",
@@ -264,7 +264,7 @@ export const d1Posts: BlogPost[] = [
       "alt": "Close-up of blue sapphire dupioni silk fabric showing irregular slubs and plain weave",
       "caption": "What: Dupioni silk fabric surface, a plain weave carrying visible irregular slubs. Source: third-party retailer Bolt & Spool product photo, original listing https://boltandspool.com/products/silk-dupioni-blue-sapphire; this is not a Christopher Bu photograph, it is used only as a surface example and its license is unverified. Key attributes: the listing names the color Blue Sapphire; width and momme are not stated. Time/series: not recorded."
     },
-    "intro": "Christopher Bu publishes no public per-yard price for dupioni silk and no price list to download; a written quotation prices one specification for one order. A written quotation states the cost of one order built around one specification: weight, width, finish, color route, order size and shipping term. Buyers searching for a cost per yard are asking which fields move the total. This is the cost and compliance counterpart to the specification guide, which covers the cloth and its spec sheet. No figure here is a price.",
+    "intro": "No public per-yard price exists for dupioni silk here. A written quotation prices one specification for one order. Width matters to cost and classification: woven silk splits at a 127 cm threshold.\n\n- Published cloth: 16 and 19 momme, 114 and 140 cm, greige or dyed.\n- Fiber labeling, test methods and certificate scope sit in the quotation.\n\nChristopher Bu publishes no public per-yard price for dupioni silk and no price list to download; a written quotation prices one specification for one order. A written quotation states the cost of one order built around one specification: weight, width, finish, color route, order size and shipping term. Buyers searching for a cost per yard are asking which fields move the total. This is the cost and compliance counterpart to the specification guide, which covers the cloth and its spec sheet. No figure here is a price.",
     "takeaways": [
       "No per-yard price list is published; a written quotation prices one spec for one order.",
       "A quotation settles cost fields (weight, width, finish, order size) and compliance fields (fiber labeling, test methods, certificate scope).",

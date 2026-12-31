@@ -280,9 +280,21 @@ export default async function BlogPostPage({ params }: Props) {
               .split(/\n{2,}/)
               .map((para) => para.trim())
               .filter(Boolean)
-              .map((para, i) => (
-                <p key={i}>{renderInline(para)}</p>
-              ))}
+              .map((para, i) =>
+                para.startsWith("- ") ? (
+                  <ul key={i} className="list-disc space-y-2 pl-5">
+                    {para
+                      .split("\n")
+                      .map((l) => l.trim())
+                      .filter((l) => l.startsWith("- "))
+                      .map((l, j) => (
+                        <li key={j}>{renderInline(l.replace(/^-\s+/, ""))}</li>
+                      ))}
+                  </ul>
+                ) : (
+                  <p key={i}>{renderInline(para)}</p>
+                ),
+              )}
           </div>
         </div>
 

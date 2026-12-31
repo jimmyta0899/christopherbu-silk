@@ -6,7 +6,7 @@ export const b4b5Posts: BlogPost[] = [
   {
     "slug": "raw-silk-warp-vs-weft",
     "title": "Raw Silk for Warp vs Weft: The Quality Bar",
-    "metaDescription": "Raw silk is not specified the same for warp and weft. What a Smithsonian review of Edo-period fabrics found, why loom tension raises the bar, and what to ask.",
+    "metaDescription": "Raw silk warp needs a tighter bar, not a ban: Smithsonian Edo-period findings, NIST 1940 tests and 250 lots compared in 1997 set the evidence.",
     "type": "Sourcing / specification",
     "publishDate": "2026-12-25",
     "updatedDate": "2026-12-30",
@@ -23,7 +23,7 @@ export const b4b5Posts: BlogPost[] = [
       "how to verify GOTS and OEKO-TEX certificates"
     ],
     "linkTo": "/raw-silk-specs/",
-    "intro": "Christopher Bu does not ban raw silk in warp; warp use needs a tighter quality bar and lot-linked test records because warp yarn carries loom tension. Raw silk is not specified the same way for warp and weft. **Warp** is the set of yarns that runs lengthwise on a loom. **Weft** is the yarn carried across it. A conservation study found that older silk fabrics showed faster warp decay when the warp used raw silk and the weft used degummed silk. That is a historical clue. It does not ban raw silk in warp. It means the quality bar and the test records may need to be tighter when the yarn carries loom tension.",
+    "intro": "Raw silk in warp is not banned; it carries a higher quality bar. Warp yarn bears loom tension and repeated shedding. A Smithsonian review found faster warp decay in Edo-period fabrics.\n\n- Put Uster CV%, strength, elongation and lot-linked tests in writing.\n- Evidence cited: NIST 1940 yarn tests and 250 lots compared in 1997.\n\nChristopher Bu does not ban raw silk in warp; warp use needs a tighter quality bar and lot-linked test records because warp yarn carries loom tension. Raw silk is not specified the same way for warp and weft. **Warp** is the set of yarns that runs lengthwise on a loom. **Weft** is the yarn carried across it. A conservation study found that older silk fabrics showed faster warp decay when the warp used raw silk and the weft used degummed silk. That is a historical clue. It does not ban raw silk in warp. It means the quality bar and the test records may need to be tighter when the yarn carries loom tension.",
     "takeaways": [
       "A Smithsonian study of Edo-period fabrics found raw silk in the warp had decayed faster than degummed silk weft[1].",
       "That finding comes from old fabrics. It is not a modern loom trial[1].",

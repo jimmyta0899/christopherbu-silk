@@ -11,7 +11,7 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Blog: Sourcing Silk from Yizhou",
   description:
-    "Practical guides on sourcing mulberry silk from Yizhou, China: lead times, MOQs, export terms, silk specs and the couture jacquard process.",
+    "Sourcing mulberry silk from Yizhou, Guangxi, first among China's counties for cocoon output for 21 years straight: specs, documents, quotation checks.",
   alternates: { canonical: "/blog" },
   openGraph: pageOpenGraph("/blog"),
 };
@@ -43,6 +43,13 @@ export default function BlogPage() {
           The sourcing journal
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
+          This journal covers sourcing mulberry silk from Yizhou, Guangxi. Yizhou has ranked first among China's counties for cocoon output for 21 years straight. Each guide ends in a check a buyer can put in writing.
+        </p>
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-lg leading-relaxed text-ink-soft">
+          <li>Specs first: denier, momme, grade and lot evidence, field by field.</li>
+          <li>Paperwork second: HS heading 5002 documents, certificates and quotation terms.</li>
+        </ul>
+        <p className="mt-3 text-lg leading-relaxed text-ink-soft">
           What our buyers need to know about mulberry silk, lead times, specs, export terms and the craft behind it.
         </p>
         <p className="mt-3 text-sm text-ink-muted">
