@@ -46,7 +46,7 @@ const specGroups = [
   {
     section: "Grade & origin",
     items: [
-      { label: "Origin", value: "Yizhou, Guangxi, China — China's largest raw silk producing county" },
+      { label: "Origin", value: "Yizhou, Guangxi, China, China's largest raw silk producing county" },
       { label: "Grades", value: "Yizhou raw silk is graded from 4A to 6A, with 5A and 6A the highest tiers; 4A / 5A / 6A availability is confirmed by variety" },
       { label: "Organic option", value: "GOTS-certified organic raw silk, 100% organic silk content across the full process" },
     ],
@@ -65,7 +65,7 @@ const specGroups = [
       { label: "Samples", value: "DHL worldwide or designated courier" },
       { label: "Bulk", value: "FOB Nansha / FOB Yantian / FOB Qinzhou / FCA Yizhou (preferred)" },
       { label: "Lead time", value: "15–25 working days for eligible regular bulk orders after sample, specification, deposit and material availability are confirmed; the binding schedule is stated in the signed order documents" },
-      { label: "Payment", value: "T/T wire transfer — 30% deposit, 70% against Bill of Lading for bulk orders" },
+      { label: "Payment", value: "T/T wire transfer, 30% deposit, 70% against Bill of Lading for bulk orders" },
       { label: "Documents", value: "Spec sheet, lab dip, inspection report, packing list, certificate of origin" },
       { label: "Certification", value: "GOTS, OEKO-TEX Standard 100 Class II, China Organic and quality-system files for qualified buyer review within each document's listed scope; certificate numbers provided with the quotation and shipping documents" },
     ],
@@ -101,7 +101,7 @@ const decisionSteps = [
   "Specify the finish: greige (undyed) or dyed to order from a standard shade card or your custom color.",
   "Give the target volume in kilograms, your destination port and required delivery window.",
   "List the certification files your market or brand requires, so applicability can be checked against the current document scope.",
-  "Ask for a written quotation — the final specification, MOQ, schedule and applicable HS subheading are confirmed there.",
+  "Ask for a written quotation, the final specification, MOQ, schedule and applicable HS subheading are confirmed there.",
 ];
 
 const faqs = [
@@ -111,7 +111,7 @@ const faqs = [
   },
   {
     q: "Do you supply deniers other than 20/22D?",
-    a: "20/22D is the standard and 13/19D are also held in regular supply. Other specifications, including finer and coarser deniers, can be offered on request — state the denier and grade you need and we confirm availability, packing and price in the written quotation.",
+    a: "20/22D is the standard and 13/19D are also held in regular supply. Other specifications, including finer and coarser deniers, can be offered on request, state the denier and grade you need and we confirm availability, packing and price in the written quotation.",
   },
   {
     q: "Which HS code applies to raw silk yarn?",
@@ -131,11 +131,11 @@ const faqs = [
   },
   {
     q: "Can raw silk yarn be supplied dyed, or only greige?",
-    a: "Both. Yarn and fabric can be supplied greige (undyed) or dyed to order — we offer a standard shade card and custom color matching. Printed options are not listed in this specification.",
+    a: "Both. Yarn and fabric can be supplied greige (undyed) or dyed to order, we offer a standard shade card and custom color matching. Printed options are not listed in this specification.",
   },
   {
     q: "What are the payment and shipping terms for bulk raw silk?",
-    a: "Bulk orders ship FOB Nansha, FOB Yantian, FOB Qinzhou or FCA Yizhou (preferred), with samples sent by DHL worldwide or a designated courier. Payment is T/T — 30% deposit and 70% against Bill of Lading. Full terms are on our export terms page.",
+    a: "Bulk orders ship FOB Nansha, FOB Yantian, FOB Qinzhou or FCA Yizhou (preferred), with samples sent by DHL worldwide or a designated courier. Payment is T/T, 30% deposit and 70% against Bill of Lading. Full terms are on our export terms page.",
   },
   {
     q: "Can I get samples before placing a bulk order?",
@@ -280,14 +280,14 @@ export default function RawSilkSpecsPage() {
           </p>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-soft">
             Christopher Bu supplies 20/22 denier mulberry raw silk yarn from
-            Yizhou, China — China&apos;s largest raw silk producing county — in four
+            Yizhou, China, China&apos;s largest raw silk producing county, in four
             varieties, with 4A/5A/6A grade raw silk, HS heading 5002 classification,
             FOB/FCA export terms and T/T payment. Every specification is
             confirmed in the written quotation.
           </p>
           <AnswerBlock
             label="What 20/22D means"
-            answer="20/22D is filature silk whose filaments measure 20 to 22 denier — the standard starting point for crepes, satins and fine weaving. Denier measures yarn weight; momme measures the weight of woven cloth, so a yarn is bought in denier and a fabric in momme."
+            answer="20/22D is filature silk whose filaments measure 20 to 22 denier, the standard starting point for crepes, satins and fine weaving. Denier measures yarn weight; momme measures the weight of woven cloth, so a yarn is bought in denier and a fabric in momme."
           />
         </div>
 

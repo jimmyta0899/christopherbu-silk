@@ -25,13 +25,13 @@ export default function AboutPage() {
         <div className="mt-12 max-w-3xl space-y-6 text-base leading-relaxed text-ink-soft">
           <p>
             Christopher Bu is the couture house behind some of the most
-            memorable red-carpet silk gowns of the past decade — including the
+            memorable red-carpet silk gowns of the past decade, including the
             &ldquo;Forbidden City&rdquo;-inspired series whose jacquard and silk
             craftsmanship was worn at the Academy Awards and celebrated by
             international media.
           </p>
           <p>
-            The house&apos;s founder was born in Yizhou, Guangxi — China&apos;s
+            The house&apos;s founder was born in Yizhou, Guangxi, China&apos;s
             largest raw silk producing county, where mulberry
             sericulture has thrived for centuries and raw silk is graded from 4A
             to 6A, with 5A and 6A the highest tiers.
@@ -40,7 +40,7 @@ export default function AboutPage() {
             Christopher Bu × Yizhou Silk brings these two threads together:
             couture-grade design judgment, applied to the sourcing of raw silk,
             greige fabric and dupioni from mills across the Yizhou silk district
-            — for textile mills, brands and designers worldwide.
+           , for textile mills, brands and designers worldwide.
           </p>
           <p>
             Alongside in-stock supply, we run custom development and
@@ -91,7 +91,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* How we work — 9 步合作流程 */}
+        {/* How we work, 9 步合作流程 */}
         <section className="mt-16 border-t border-line pt-12">
           <h2 className="font-display text-3xl font-medium text-jade-deep">
             How we work

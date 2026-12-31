@@ -10,7 +10,7 @@ export const dynamic = "force-static";
 /**
  * 内容基线日期：只在页面实质内容更新时手动上调。
  * 用 new Date() 当 lastmod 会让每一页都拿到构建时间，Google 会判定该字段
- * 不可信并整体忽略——等于白给。
+ * 不可信并整体忽略, 等于白给。
  *
  * 2026-11-22：全站 40 处 local mill(s) -> local manufacturer(s)、
  * Organization sameAs 加 LinkedIn、/sustainability/ 描述改写。
@@ -81,7 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 专题 hub：audit 意图的落地入口，聚合合规与规格页并回指清单长文。
     { path: "/silk-mill-audit", priority: 0.8, freq: "monthly" },
     // 工具页：唯一「用工具换停留时长」的资产，之前站上是 0 个。
-    // priority 给到 0.8，与 hub 同级——它们是答案层的一部分，不是附属页面。
+    // priority 给到 0.8，与 hub 同级, 它们是答案层的一部分，不是附属页面。
     { path: "/tools", priority: 0.8, freq: "monthly" },
     { path: "/tools/momme-gsm-oz-converter", priority: 0.8, freq: "monthly" },
     { path: "/tools/silk-yarn-count-converter", priority: 0.8, freq: "monthly" },

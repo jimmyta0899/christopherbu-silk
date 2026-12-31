@@ -118,17 +118,17 @@ export default function MommeConverterPage() {
         methodSources={[
           {
             publisher: "Wikipedia",
-            title: "Units of textile measurement — momme definition",
+            title: "Units of textile measurement, momme definition",
             url: "https://en.wikipedia.org/wiki/Units_of_textile_measurement",
           },
           {
             publisher: "ISO",
-            title: "ISO 1144 — Textiles: universal system for designating linear density (tex)",
+            title: "ISO 1144, Textiles: universal system for designating linear density (tex)",
             year: "2016",
           },
           {
             publisher: "ASTM International",
-            title: "ASTM D2260 — Standard tables of conversion factors for yarn numbering",
+            title: "ASTM D2260, Standard tables of conversion factors for yarn numbering",
           },
         ]}
         faq={faq}
@@ -200,7 +200,7 @@ export default function MommeConverterPage() {
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">
             If you are buying yarn rather than cloth, the unit is denier and
-            momme does not apply — 20/22D describes the filament, not the woven
+            momme does not apply, 20/22D describes the filament, not the woven
             weight. Use the yarn count converter for denier, tex, Nm and Ne.
           </p>
           <Link

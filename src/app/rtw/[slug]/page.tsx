@@ -64,7 +64,7 @@ export default async function RtwSeasonPage({ params }: Props) {
 
   const { dims, bigMap, prev, next } = buildSeasonPayload(season);
 
-  // 这 25 个系列页此前没有任何结构化数据——它们是最强的「高定屋 + 红毯」
+  // 这 25 个系列页此前没有任何结构化数据, 它们是最强的「高定屋 + 红毯」
   // 证据链，值得让 Google 明确读到层级与合辑身份。
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",

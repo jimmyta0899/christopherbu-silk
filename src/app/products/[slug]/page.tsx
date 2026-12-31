@@ -49,7 +49,7 @@ export default async function ProductPage({ params }: Props) {
     material: "Mulberry silk",
     audience: {
       "@type": "BusinessAudience",
-      audienceType: "B2B — mills, brands, ateliers and importers",
+      audienceType: "B2B, mills, brands, ateliers and importers",
     },
     // 无条码/无 MPN：按 Google feed 口径声明 identifier_exists=false，不编标识。
     // 价格只出现在书面报价里，没有可公开的 list price，故 priceSpecification

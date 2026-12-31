@@ -759,7 +759,7 @@ export default function SilkFabricsPage() {
           </div>
         </section>
 
-        {/* 红毯信任块 —— 只用站内已上线、可点开的真实案例 */}
+        {/* 红毯信任块, 只用站内已上线、可点开的真实案例 */}
         <section className="mt-16 border-t border-line pt-12">
           <h2 className="font-display text-3xl font-medium text-jade-deep">
             Where these cloths actually end up

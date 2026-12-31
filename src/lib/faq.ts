@@ -6,11 +6,11 @@ export type FaqItem = {
 export const faqs: FaqItem[] = [
   {
     q: "Where is the fabric sourced?",
-    a: "All mulberry silk fabric is sourced from Yizhou, Guangxi, China — China's largest raw silk producing county, ranked first among Chinese counties for sericulture scale for twenty consecutive years according to district government figures cited on our Yizhou origin page.",
+    a: "All mulberry silk fabric is sourced from Yizhou, Guangxi, China, China's largest raw silk producing county, ranked first among Chinese counties for sericulture scale for twenty consecutive years according to district government figures cited on our Yizhou origin page.",
   },
   {
     q: "What is the minimum order quantity (MOQ)?",
-    a: "There is no universal fixed MOQ — trial rolls, custom widths and samples may be available subject to material, mill and schedule review. The final MOQ and any organic status are confirmed in the written quotation.",
+    a: "There is no universal fixed MOQ, trial rolls, custom widths and samples may be available subject to material, mill and schedule review. The final MOQ and any organic status are confirmed in the written quotation.",
   },
   {
     q: "What are the export terms?",
@@ -22,11 +22,11 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Do you supply GOTS-certified organic silk?",
-    a: "Organic silk is supplied under a GOTS certificate held by our local manufacturer. The certificate scope covers the listed organic forms — raw silk, greige yarns and greige fabrics; the license number, holder, validity and scope are provided with your quotation for verification.",
+    a: "Organic silk is supplied under a GOTS certificate held by our local manufacturer. The certificate scope covers the listed organic forms, raw silk, greige yarns and greige fabrics; the license number, holder, validity and scope are provided with your quotation for verification.",
   },
   {
     q: "What products do you supply?",
-    a: "Nine core silk categories: mulberry raw silk yarn (20/22D white, natural dupion, luxury and GOTS-certified organic silk), greige fabric, dupioni, satin, jacquard luo, georgette, habotai (pongee), silk stretch satin (silk-spandex) and blended silk (silk-cotton / silk-linen) — supplied greige or dyed to order.",
+    a: "Nine core silk categories: mulberry raw silk yarn (20/22D white, natural dupion, luxury and GOTS-certified organic silk), greige fabric, dupioni, satin, jacquard luo, georgette, habotai (pongee), silk stretch satin (silk-spandex) and blended silk (silk-cotton / silk-linen), supplied greige or dyed to order.",
   },
   {
     q: "Who do you supply?",

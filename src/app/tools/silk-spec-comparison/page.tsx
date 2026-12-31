@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 };
 
 /**
- * Rows are transcribed from src/lib/products.ts — the same numbers the product
+ * Rows are transcribed from src/lib/products.ts, the same numbers the product
  * pages publish. If a product spec changes there, this table must change with
  * it; a comparison table that disagrees with the source page is worse than none.
  */
@@ -113,9 +113,9 @@ const ROWS: SpecRow[] = [
     name: "Raw Silk Yarn",
     mommeMin: 0,
     mommeMax: 0,
-    mommeText: "Not applicable — 20/22D",
+    mommeText: "Not applicable, 20/22D",
     weightText: "Yarn, not cloth",
-    width: "—",
+    width: "n/a",
     character: "Filament yarn on the cone",
     use: "Weaving, knitting, embroidery",
   },
@@ -151,7 +151,7 @@ const faq = [
   },
   {
     q: "Which weave is lightest?",
-    a: "Habotai, from 6 momme (about 26 g/m²), and georgette from 8 momme. Both are lighter than the lightest satin we stock at 10 momme. For comparison, a 30 momme satin is 130 g/m² — five times the weight of a 6 momme habotai.",
+    a: "Habotai, from 6 momme (about 26 g/m²), and georgette from 8 momme. Both are lighter than the lightest satin we stock at 10 momme. For comparison, a 30 momme satin is 130 g/m², five times the weight of a 6 momme habotai.",
   },
 ];
 
@@ -220,7 +220,7 @@ export default function SpecComparisonPage() {
         methodSources={[
           {
             publisher: "Wikipedia",
-            title: "Units of textile measurement — momme range per weave",
+            title: "Units of textile measurement, momme range per weave",
             url: "https://en.wikipedia.org/wiki/Units_of_textile_measurement",
           },
           {
@@ -240,7 +240,7 @@ export default function SpecComparisonPage() {
             </p>
             <p>
               Two rows deliberately carry no momme range. Raw silk is a yarn
-              measured in denier — 20/22D — and a yarn has no area weight until
+              measured in denier, 20/22D, and a yarn has no area weight until
               it is woven. Silk blend has no fixed range because the buyer
               specifies the fiber ratio, and a blend&apos;s momme states total
               cloth weight rather than pure silk content.

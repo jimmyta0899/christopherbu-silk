@@ -33,7 +33,7 @@ const REFERENCE_DENIERS = [13, 20, 21, 22, 27, 42, 63, 84, 126, 210];
 const faq = [
   {
     q: "What is 20/22 denier in tex and Nm?",
-    a: "20/22 denier covers 20 to 22 denier, so 2.22 to 2.44 tex, or roughly 410 to 450 Nm. Denier divided by 9 gives tex; 1,000 divided by tex gives Nm. The slash notation means a range, not a fraction — the lot averages somewhere inside it.",
+    a: "20/22 denier covers 20 to 22 denier, so 2.22 to 2.44 tex, or roughly 410 to 450 Nm. Denier divided by 9 gives tex; 1,000 divided by tex gives Nm. The slash notation means a range, not a fraction, the lot averages somewhere inside it.",
   },
   {
     q: "Why is silk measured in denier and cloth measured in momme?",
@@ -41,15 +41,15 @@ const faq = [
   },
   {
     q: "Does a higher denier mean better silk?",
-    a: "No. Denier is thickness, not grade. Finer denier means a finer filament, which lets a mill weave lighter, smoother cloth — but grade (4A, 5A, 6A) is what states evenness and cleanness. A coarse yarn can be top grade, and a fine yarn can be poor.",
+    a: "No. Denier is thickness, not grade. Finer denier means a finer filament, which lets a mill weave lighter, smoother cloth, but grade (4A, 5A, 6A) is what states evenness and cleanness. A coarse yarn can be top grade, and a fine yarn can be poor.",
   },
   {
     q: "What does 2/20/22D mean?",
-    a: "Two plies of 20/22 denier yarn twisted together. The effective linear density is doubled: about 42 denier, 4.7 tex, roughly 215 Nm. Ply notation is written ply-count then count — 2/20/22D is two ends, not one end of 42 denier.",
+    a: "Two plies of 20/22 denier yarn twisted together. The effective linear density is doubled: about 42 denier, 4.7 tex, roughly 215 Nm. Ply notation is written ply-count then count, 2/20/22D is two ends, not one end of 42 denier.",
   },
   {
     q: "Why do Nm and Ne give approximate answers?",
-    a: "Nm and Ne are indirect counts — they measure length per fixed weight, so they depend on moisture regain and twist level as well as thickness. Denier, dtex and tex are direct weight-per-length measures and convert exactly. Treat any filament-to-spun conversion as a comparison, not a specification.",
+    a: "Nm and Ne are indirect counts, they measure length per fixed weight, so they depend on moisture regain and twist level as well as thickness. Denier, dtex and tex are direct weight-per-length measures and convert exactly. Treat any filament-to-spun conversion as a comparison, not a specification.",
   },
 ];
 
@@ -119,17 +119,17 @@ export default function YarnCountPage() {
           {
             publisher: "ISO",
             title:
-              "ISO 1144 — Textiles: universal system for designating linear density (tex)",
+              "ISO 1144, Textiles: universal system for designating linear density (tex)",
             year: "2016",
           },
           {
             publisher: "ASTM International",
             title:
-              "ASTM D2260 — Standard tables of conversion factors for yarn numbering systems",
+              "ASTM D2260, Standard tables of conversion factors for yarn numbering systems",
           },
           {
             publisher: "GB/T 1797-2008",
-            title: "Raw Silk — the Chinese standard for the 20/22D notation",
+            title: "Raw Silk, the Chinese standard for the 20/22D notation",
             year: "2008",
             url: "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AE531C4DFAD83C19095DD539C1663E7E",
           },
@@ -141,8 +141,8 @@ export default function YarnCountPage() {
             <p>
               There are two opposite ways to number a yarn, and almost every
               conversion mistake comes from mixing them. Direct systems measure
-              weight per fixed length — a bigger number is a thicker yarn.
-              Indirect systems measure length per fixed weight — a bigger number
+              weight per fixed length, a bigger number is a thicker yarn.
+              Indirect systems measure length per fixed weight, a bigger number
               is a finer yarn.
             </p>
             <p>
@@ -160,8 +160,8 @@ export default function YarnCountPage() {
               The 590.5 constant is the general one used for man-made and
               blended staple. Pure cotton uses 583.1, which is why a cotton
               count converted here can differ in the third digit from a cotton
-              mill&apos;s figure. For silk filament — which is what this page is
-              for — denier and tex are the numbers that matter, and those are
+              mill&apos;s figure. For silk filament, which is what this page is
+              for, denier and tex are the numbers that matter, and those are
               exact.
             </p>
           </>

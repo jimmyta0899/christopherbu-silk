@@ -1,5 +1,5 @@
 /**
- * InquiryCta — in-content RFQ block (2026-12-30, Jimmy: 加回来).
+ * InquiryCta, in-content RFQ block (2026-12-30, Jimmy: 加回来).
  * JimmySeo heuristic fix exposed 42/66 content pages whose only inquiry
  * entry was the footer. This puts a real quote CTA in the body, linking
  * the RFQ form on /contact/ and the sample form on /samples/.
@@ -26,9 +26,14 @@ export function InquiryCta() {
         </h2>
         <p style={{ margin: "0 0 1.25rem", lineHeight: 1.6 }}>
           Send the specification, quantity and destination. Christopher Bu
-          replies with a written quotation — grade, denier or momme, width,
+          replies with a written quotation, grade, denier or momme, width,
           price basis and lead time stated line by line. No list price is
           published; every quote is written for the lot.
+        </p>
+        <p style={{ margin: "0 0 1.25rem", lineHeight: 1.6, fontSize: "0.9rem" }}>
+          Sourced from Yizhou, China&apos;s largest raw silk producing county.
+          OEKO-TEX and GOTS certification available on request. Mini fabric
+          samples carry no material charge, you cover the courier only.
         </p>
         <p style={{ margin: 0, display: "flex", gap: "1rem", flexWrap: "wrap" }}>
           <a

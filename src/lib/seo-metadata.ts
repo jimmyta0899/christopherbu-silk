@@ -15,7 +15,7 @@ export const OG_IMAGE = {
 /**
  * 生成单页完整的 Open Graph 配置。
  *
- * 注意：Next.js 的 metadata 对 openGraph 是「对象级替换」而非逐字段合并 ——
+ * 注意：Next.js 的 metadata 对 openGraph 是「对象级替换」而非逐字段合并, 
  * 页面只要声明自己的 openGraph，父 layout 的 images / siteName / locale / type
  * 就会被整个丢弃，分享卡片会缺图。因此每个页面都必须经由此函数输出完整字段。
  * og:title / og:description 由 Next.js 自动取自各页的 title / description，

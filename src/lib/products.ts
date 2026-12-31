@@ -49,7 +49,7 @@ export const products: Product[] = [
     metaDescription:
       "Raw silk yarn from Yizhou in four varieties: 20/22D white, natural dupion, 1-ply luxury and GOTS organic. For weaving, knitting, embroidery. B2B bulk.",
     introAnswer:
-      "We supply four varieties of raw silk yarn — 20/22 denier white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk — sourced from Yizhou, China, the country's largest raw silk producing county.",
+      "We supply four varieties of raw silk yarn, 20/22 denier white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk, sourced from Yizhou, China, the country's largest raw silk producing county.",
     category: "raw-silk",
     featured: true,
     keywords: [
@@ -69,7 +69,7 @@ export const products: Product[] = [
       "Yizhou raw silk supplier",
     ],
     body: [
-      "As a Yizhou raw silk supplier, we ship mulberry raw silk yarn — also called filature silk or white raw silk — directly to weaving and knitting mills and textile manufacturers worldwide. We stock four varieties of raw silk yarn, so you can source the exact yarn your production needs from a single supplier: 20/22 denier white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk.",
+      "As a Yizhou raw silk supplier, we ship mulberry raw silk yarn, also called filature silk or white raw silk, directly to weaving and knitting mills and textile manufacturers worldwide. We stock four varieties of raw silk yarn, so you can source the exact yarn your production needs from a single supplier: 20/22 denier white raw silk, natural dupion silk yarn, luxury silk yarn and GOTS-certified organic silk.",
       "Raw silk begins with the Bombyx mori silkworm, which feeds only on mulberry leaves and spins a single continuous filament. Each cocoon is boiled to soften the sericin gum, then carefully unwound into a thread of 600 to 900 meters. Multiple filaments are then twisted together into the strong, even yarn we ship, which is why raw silk is measured in denier (20/22D), not momme like woven cloth.",
       "If you are a fashion designer or brand sourcing raw silk for weaving, hand and evenness are what separate a smooth production run from a costly one. Silk is prized for its high breathability, natural moisture-wicking and surprising strength, with low elasticity and little tendency to pill. Our raw silk yarn export from China is produced to GB/T 1797-2008, with moisture controlled below 11% and packaging sized for containerised, export-ready bales.",
     ],
@@ -87,7 +87,7 @@ export const products: Product[] = [
       { label: "Character", value: "Highly breathable, moisture-wicking, strong, low elasticity" },
       { label: "Organic", value: "GOTS-certified organic raw silk available" },
       { label: "Packaging", value: "Export cartons / bales (60 kg per bale typical); luxury silk in 5 kg bundles" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Silk weaving & knitting mills",
@@ -104,19 +104,19 @@ export const products: Product[] = [
       },
       {
         q: "What is 20/22D white raw silk yarn?",
-        a: "20/22D white raw silk is a filature silk measured at the 20–22 denier range for ultimate consistency and fineness. It is the standard for silk crepes and satins — weavers value it for creating intricate patterns without adding bulk, and dyers prize its pure white base for accurate color matching.",
+        a: "20/22D white raw silk is a filature silk measured at the 20–22 denier range for ultimate consistency and fineness. It is the standard for silk crepes and satins, weavers value it for creating intricate patterns without adding bulk, and dyers prize its pure white base for accurate color matching.",
       },
       {
         q: "Do you supply deniers other than 20/22D?",
-        a: "20/22D is the standard and 13/19D are also held in regular supply. Other specifications, including finer and coarser deniers, can be offered on request — state the denier and grade you need and we confirm availability, packing and price in the written quotation.",
+        a: "20/22D is the standard and 13/19D are also held in regular supply. Other specifications, including finer and coarser deniers, can be offered on request, state the denier and grade you need and we confirm availability, packing and price in the written quotation.",
       },
       {
         q: "What is natural dupion silk yarn?",
-        a: "Natural dupion silk yarn is the unbleached, un-dyed form of dupion — left in its natural state with a warm, earthy cocoon tone. It is thick and full of character, with prominent slubs that create a beautiful, random pattern when woven. It is the classic choice for interior textiles such as curtains and lampshades.",
+        a: "Natural dupion silk yarn is the unbleached, un-dyed form of dupion, left in its natural state with a warm, earthy cocoon tone. It is thick and full of character, with prominent slubs that create a beautiful, random pattern when woven. It is the classic choice for interior textiles such as curtains and lampshades.",
       },
       {
         q: "What is luxury silk yarn?",
-        a: "Luxury silk yarn is curated from the finest batches of the silk harvest — every strand selected for exceptional length and brilliant white sheen. It is a 1-ply, 20 denier yarn treated with extra care during spinning to preserve the silk proteins, designed for statement pieces where quality and radiance are the point.",
+        a: "Luxury silk yarn is curated from the finest batches of the silk harvest, every strand selected for exceptional length and brilliant white sheen. It is a 1-ply, 20 denier yarn treated with extra care during spinning to preserve the silk proteins, designed for statement pieces where quality and radiance are the point.",
       },
       {
         q: "How is raw silk made?",
@@ -124,7 +124,7 @@ export const products: Product[] = [
       },
       {
         q: "What is the difference between denier and momme?",
-        a: "Denier measures silk yarn weight — our 20/22D raw silk is 20/22 denier. Momme measures the weight of woven silk fabric (e.g. 19 momme). You use denier when buying yarn, and momme when buying cloth.",
+        a: "Denier measures silk yarn weight, our 20/22D raw silk is 20/22 denier. Momme measures the weight of woven silk fabric (e.g. 19 momme). You use denier when buying yarn, and momme when buying cloth.",
       },
       {
         q: "What are the key properties of mulberry raw silk?",
@@ -132,7 +132,7 @@ export const products: Product[] = [
       },
       {
         q: "What is the minimum order quantity (MOQ) for raw silk yarn export?",
-        a: "Raw silk is sold by weight, not by the meter. There is no universal fixed MOQ — the reference minimum varies by variety (for example, dupion silk yarn is typically quoted around 10 kg and luxury silk yarn around 5 kg), and the final MOQ and any organic status are confirmed in the written quotation.",
+        a: "Raw silk is sold by weight, not by the meter. There is no universal fixed MOQ, the reference minimum varies by variety (for example, dupion silk yarn is typically quoted around 10 kg and luxury silk yarn around 5 kg), and the final MOQ and any organic status are confirmed in the written quotation.",
       },
       {
         q: "Can I get a raw silk yarn sample before bulk ordering?",
@@ -144,7 +144,7 @@ export const products: Product[] = [
         key: "20-22d-white",
         name: "20/22D White Raw Silk Yarn",
         description:
-          "20/22 denier filature silk — the modern reeling benchmark. Fine, uniform mulberry yarn for weaving, knitting, embroidery and sarees. B2B from Yizhou.",
+          "20/22 denier filature silk, the modern reeling benchmark. Fine, uniform mulberry yarn for weaving, knitting, embroidery and sarees. B2B from Yizhou.",
         specs: [
           { label: "Denier", value: "20/22D" },
           { label: "Grade", value: "4A / 5A / 6A" },
@@ -174,7 +174,7 @@ export const products: Product[] = [
         key: "luxury",
         name: "Luxury Silk Yarn",
         description:
-          "Premium mulberry silk yarn, exceptional length and high-gloss sheen. Spun to preserve silk proteins — for statement garments with liquid drape. B2B Yizhou.",
+          "Premium mulberry silk yarn, exceptional length and high-gloss sheen. Spun to preserve silk proteins, for statement garments with liquid drape. B2B Yizhou.",
         specs: [
           { label: "Ply", value: "1 ply" },
           { label: "Denier", value: "20" },
@@ -215,7 +215,7 @@ export const products: Product[] = [
     metaDescription:
       "Greige (undyed, unfinished) mulberry silk from Yizhou: cloth before dyeing or finishing, by base weave. Bulk supply; OEKO-TEX & GOTS on request.",
     introAnswer:
-      "Undyed mulberry silk straight off the loom — the blank base your color and finish start from.",
+      "Undyed mulberry silk straight off the loom, the blank base your color and finish start from.",
     category: "greige-fabric",
     featured: true,
     keywords: [
@@ -230,7 +230,7 @@ export const products: Product[] = [
     ],
     body: [
       "Because greige is a state, not a variety, the momme follows the base weave you choose (roughly 8–30 mm), so you specify the weave and target weight and we quote the greige to match, which means the cloth arrives ready for your own color and finish, not a fixed weight you have to work around.",
-      "Because it ships undyed and unfinished, you can finish it in-house or have it dyed to order from a standard shade card or your custom color, which means your signature color stays yours — the same base cloth, developed your way.",
+      "Because it ships undyed and unfinished, you can finish it in-house or have it dyed to order from a standard shade card or your custom color, which means your signature color stays yours, the same base cloth, developed your way.",
       "Because GOTS-certified organic greige is available, the organic claim travels with the cloth, which means compliance buyers get the certification with the quotation instead of chasing documents.",
       "Because there is no fixed minimum and the reference MOQ is confirmed in the written quotation, a small trial run is a conversation, not a commitment, which means you can test a weave and a color before scaling the order.",
     ],
@@ -239,12 +239,12 @@ export const products: Product[] = [
       "Greige silk fabric undyed unfinished straight off the loom for custom dyeing and finishing",
     specs: [
       { label: "Type", value: "Greige (undyed, unfinished) mulberry silk fabric" },
-      { label: "Weave", value: "By base weave — double crepe, habotai (pongee), charmeuse (satin) and more" },
+      { label: "Weave", value: "By base weave, double crepe, habotai (pongee), charmeuse (satin) and more" },
       { label: "Momme", value: "Follows the base weave (roughly 8–30 mm across weaves)" },
       { label: "Width", value: "114 cm / 140 cm (by weave)" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Organic", value: "GOTS-certified organic greige fabric available" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Garment manufacturing",
@@ -254,15 +254,15 @@ export const products: Product[] = [
     faq: [
       {
         q: "What is greige silk fabric, and why buy it undyed?",
-        a: "Greige (or gray) fabric is undyed, unfinished silk cloth straight off the loom — the raw state before any dyeing or finishing. Buying greige gives you full control over color and finishing for your own production.",
+        a: "Greige (or gray) fabric is undyed, unfinished silk cloth straight off the loom, the raw state before any dyeing or finishing. Buying greige gives you full control over color and finishing for your own production.",
       },
       {
         q: "What momme is your greige silk?",
-        a: "Greige is a state, not a variety, so it has no single momme — the weight follows the base weave you choose. Tell us the weave and target weight, and we quote the greige to match.",
+        a: "Greige is a state, not a variety, so it has no single momme, the weight follows the base weave you choose. Tell us the weave and target weight, and we quote the greige to match.",
       },
       {
         q: "Can you dye the fabric for me?",
-        a: "Yes. You can take the fabric greige and finish it yourself, or have it dyed to order — we offer both a standard shade card and custom color matching. Contact our team with your target color or Pantone reference for a quotation.",
+        a: "Yes. You can take the fabric greige and finish it yourself, or have it dyed to order, we offer both a standard shade card and custom color matching. Contact our team with your target color or Pantone reference for a quotation.",
       },
     ],
   },
@@ -275,7 +275,7 @@ export const products: Product[] = [
     metaDescription:
       "Satin silk from Yizhou: 10–30 momme, 114/140 cm, greige or dyed to order. For bridal, eveningwear and luxury linings. B2B bulk supply.",
     introAnswer:
-      "Mulberry silk satin, 10–30 momme — the liquid-lustre cloth bridal and eveningwear are cut from.",
+      "Mulberry silk satin, 10–30 momme, the liquid-lustre cloth bridal and eveningwear are cut from.",
     category: "satin",
     featured: true,
     keywords: [
@@ -293,9 +293,9 @@ export const products: Product[] = [
       "Yizhou satin silk supplier",
     ],
     body: [
-      "Because the weave floats the warp over the weft, the face is high-gloss and the reverse is matt, so the cloth catches light as it moves, which means a gown reads as liquid, not flat — the shine comes from the weave itself.",
+      "Because the weave floats the warp over the weft, the face is high-gloss and the reverse is matt, so the cloth catches light as it moves, which means a gown reads as liquid, not flat, the shine comes from the weave itself.",
       "Because it is genuine mulberry silk, it is properly charmeuse, so it carries the weight, breathability and depth of lustre the name implies, which means your customer feels the difference against polyester satin the moment the garment is handled.",
-      "Because the range runs 10 to 30 momme with the use matched to the weight — 16–19 mm for sleepwear and shirts, 22–25 mm for high-end bedding, 30 mm for heavyweight structured pieces — you order the weight the garment needs, which means no over-specifying a heavy cloth for a light garment, and no under-specifying a drape that has to hold a shape.",
+      "Because the range runs 10 to 30 momme with the use matched to the weight, 16–19 mm for sleepwear and shirts, 22–25 mm for high-end bedding, 30 mm for heavyweight structured pieces, you order the weight the garment needs, which means no over-specifying a heavy cloth for a light garment, and no under-specifying a drape that has to hold a shape.",
       "Because it ships greige or dyed to order from a standard shade card or your custom color, the finished shade is exactly what your collection needs, which means the color is developed to your spec instead of chosen from someone else's stock.",
     ],
     image: "/products/satin.webp",
@@ -308,7 +308,7 @@ export const products: Product[] = [
       { label: "Width", value: "114 cm / 140 cm" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Character", value: "High-gloss face, matt reverse, fluid drape" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Bridal & evening gowns",
@@ -319,11 +319,11 @@ export const products: Product[] = [
     faq: [
       {
         q: "What is satin silk fabric used for?",
-        a: "Satin silk's high-gloss face and fluid drape make it the standard choice for bridal and evening gowns, luxury linings, lingerie and soft furnishings — anywhere a smooth, lustrous silk surface is part of the design.",
+        a: "Satin silk's high-gloss face and fluid drape make it the standard choice for bridal and evening gowns, luxury linings, lingerie and soft furnishings, anywhere a smooth, lustrous silk surface is part of the design.",
       },
       {
         q: "What is the difference between satin, charmeuse and crepe-back satin?",
-        a: "They describe the same family of fabric. Satin is the weave (a glossy face over a matt reverse); crepe-back satin is satin woven with a crepe reverse. When that satin weave is worked in genuine mulberry silk, it is properly called charmeuse — a term reserved for silk. A polyester or rayon fabric in the same weave may be sold as satin, but only real silk charmeuse has the weight, breathability and depth of lustre the name implies.",
+        a: "They describe the same family of fabric. Satin is the weave (a glossy face over a matt reverse); crepe-back satin is satin woven with a crepe reverse. When that satin weave is worked in genuine mulberry silk, it is properly called charmeuse, a term reserved for silk. A polyester or rayon fabric in the same weave may be sold as satin, but only real silk charmeuse has the weight, breathability and depth of lustre the name implies.",
       },
       {
         q: "What momme weights does your satin silk come in?",
@@ -331,7 +331,7 @@ export const products: Product[] = [
       },
       {
         q: "Is your satin silk available in color?",
-        a: "Yes. Satin is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching, so you get the exact shade your collection needs.",
+        a: "Yes. Satin is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching, so you get the exact shade your collection needs.",
       },
     ],
   },
@@ -344,7 +344,7 @@ export const products: Product[] = [
     metaDescription:
       "Jacquard luo silk from Yizhou: motifs woven into mulberry cloth on jacquard looms. Custom pattern development for couture and occasionwear. B2B.",
     introAnswer:
-      "Motifs woven into mulberry silk on a jacquard loom — the pattern is the cloth, not something printed on it.",
+      "Motifs woven into mulberry silk on a jacquard loom, the pattern is the cloth, not something printed on it.",
     category: "jacquard-luo",
     featured: true,
     keywords: [
@@ -362,7 +362,7 @@ export const products: Product[] = [
     ],
     body: [
       "Because the loom raises and lowers individual warp threads to form the pattern as the fabric is woven, the motif is part of the cloth itself, so it holds a crisp, dimensional motif that survives wear, which means the design does not fade or peel the way a print can.",
-      "Because custom pattern development is available — from a house motif to a commissioned artwork — your motif can be woven, not just bought off the shelf, which means the cloth carries your brand's own pattern instead of a stock design anyone can buy.",
+      "Because custom pattern development is available, from a house motif to a commissioned artwork, your motif can be woven, not just bought off the shelf, which means the cloth carries your brand's own pattern instead of a stock design anyone can buy.",
       "Because a custom jacquard carries a higher minimum (cutting a new card and setting the loom has to be spread over enough cloth), the reference MOQ is confirmed in the written quotation, which means you know the real minimum before you commit to a custom run.",
       "Because it is supplied greige or dyed to order, including multi-color jacquard where motif and ground are woven in different colors, the finished color is developed to your spec, which means a two-color motif arrives as woven, not as two separate processes.",
     ],
@@ -376,7 +376,7 @@ export const products: Product[] = [
       { label: "Width", value: "114 cm / 140 cm (luo often narrower, ~110 cm)" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Pattern", value: "Stock motifs or custom pattern development" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum for custom jacquard; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum for custom jacquard; confirmed in the written quotation" },
     ],
     useCases: [
       "Couture & occasionwear",
@@ -391,15 +391,15 @@ export const products: Product[] = [
       },
       {
         q: "Can I weave my own custom motif?",
-        a: "Yes. We offer custom pattern development — from a house motif to a commissioned artwork. Custom jacquard carries no fixed minimum; the reference MOQ is confirmed in the written quotation, since cutting a new card and setting the loom has to be spread over the right amount of cloth.",
+        a: "Yes. We offer custom pattern development, from a house motif to a commissioned artwork. Custom jacquard carries no fixed minimum; the reference MOQ is confirmed in the written quotation, since cutting a new card and setting the loom has to be spread over the right amount of cloth.",
       },
       {
         q: "How is jacquard different from embroidery?",
-        a: "Jacquard puts the motif inside the weave — it is formed by the loom as the cloth is woven. Embroidery adds thread to a finished cloth. A buyer specifying one should not be quoted the other.",
+        a: "Jacquard puts the motif inside the weave, it is formed by the loom as the cloth is woven. Embroidery adds thread to a finished cloth. A buyer specifying one should not be quoted the other.",
       },
       {
         q: "Is your jacquard silk available in color?",
-        a: "Yes. Jacquard luo is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching, including multi-color jacquard where the motif and ground are woven in different colors.",
+        a: "Yes. Jacquard luo is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching, including multi-color jacquard where the motif and ground are woven in different colors.",
       },
     ],
   },
@@ -412,7 +412,7 @@ export const products: Product[] = [
     metaDescription:
       "Georgette silk from Yizhou: sheer crinkled mulberry, 8–16 momme, 114/140 cm. For scarves, summer wear and flowing dresses. B2B bulk supply.",
     introAnswer:
-      "Sheer, crinkled mulberry georgette, 8–16 momme — the cloth that floats instead of clinging.",
+      "Sheer, crinkled mulberry georgette, 8–16 momme, the cloth that floats instead of clinging.",
     category: "georgette",
     featured: true,
     keywords: [
@@ -431,7 +431,7 @@ export const products: Product[] = [
     ],
     body: [
       "Because it is woven from highly twisted yarns, the cloth has a subtle crinkle and a soft, flowing drape that floats rather than clings, which means a scarf or summer dress moves with air instead of sticking to the body.",
-      "Because the range runs 8 to 16 momme — 8–12 mm the classic sheer, floaty weight, 14–16 mm with enough body for garments, and a heavy 22 mm for jackets — you pick the weight by the garment, which means a scarf stays sheer and a jacket gets the body it needs from the same family of cloth.",
+      "Because the range runs 8 to 16 momme, 8–12 mm the classic sheer, floaty weight, 14–16 mm with enough body for garments, and a heavy 22 mm for jackets, you pick the weight by the garment, which means a scarf stays sheer and a jacket gets the body it needs from the same family of cloth.",
       "Because it is supplied greige or dyed to order from a standard shade card or your custom color, the color is developed to your spec, which means a summer collection gets its exact shade instead of a stock color.",
     ],
     image: "/products/georgette.webp",
@@ -444,7 +444,7 @@ export const products: Product[] = [
       { label: "Width", value: "114 cm / 140 cm" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Character", value: "Sheer, crinkled texture, flowing drape" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Scarves & shawls",
@@ -462,7 +462,7 @@ export const products: Product[] = [
       },
       {
         q: "Is your georgette silk available in color?",
-        a: "Yes. Georgette is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching.",
+        a: "Yes. Georgette is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching.",
       },
     ],
   },
@@ -475,7 +475,7 @@ export const products: Product[] = [
     metaDescription:
       "Habotai (pongee/China silk) from Yizhou: 6–16 momme plain-weave mulberry, 114 cm, crisp hand. For linings, scarves, light shirts. B2B bulk supply.",
     introAnswer:
-      "Plain-weave mulberry habotai, 6–16 momme, 114 cm — the crisp silk that holds its shape.",
+      "Plain-weave mulberry habotai, 6–16 momme, 114 cm, the crisp silk that holds its shape.",
     category: "habotai",
     featured: true,
     keywords: [
@@ -499,7 +499,7 @@ export const products: Product[] = [
     ],
     body: [
       "Because it is a plain weave with a crisp, slightly firm hand and a fine, even surface, habotai holds its shape where satin would drape away, which means a lining stays put and a light shirt keeps its line instead of collapsing.",
-      "Because the range runs 6 to 16 momme — 6–8 mm the classic scarf and lining weight, 10–12 mm for shirts, 14–16 mm firmer for heavier shirts and light outerwear — you order the weight the piece needs, which means a lining is not cut from a shirting weight and a shirt is not cut from a lining weight.",
+      "Because the range runs 6 to 16 momme, 6–8 mm the classic scarf and lining weight, 10–12 mm for shirts, 14–16 mm firmer for heavier shirts and light outerwear, you order the weight the piece needs, which means a lining is not cut from a shirting weight and a shirt is not cut from a lining weight.",
       "Because it comes in a 114 cm width, the cutting layout is set to one width, which means your pattern maker works to a single width instead of re-laying the marker.",
       "Because it is supplied greige or dyed to order from a standard shade card or your custom color, the finished shade matches your collection, which means the lining color is yours, not whatever the mill had in stock.",
     ],
@@ -513,7 +513,7 @@ export const products: Product[] = [
       { label: "Width", value: "114 cm" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Character", value: "Crisp, firm hand, even surface" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Linings",
@@ -523,7 +523,7 @@ export const products: Product[] = [
     faq: [
       {
         q: "What is habotai silk used for?",
-        a: "Habotai's crisp, firm hand makes it ideal for linings, scarves and light shirts — anywhere a silk that holds its shape is preferred over a liquid drape.",
+        a: "Habotai's crisp, firm hand makes it ideal for linings, scarves and light shirts, anywhere a silk that holds its shape is preferred over a liquid drape.",
       },
       {
         q: "Are habotai and pongee the same thing?",
@@ -535,7 +535,7 @@ export const products: Product[] = [
       },
       {
         q: "Is your habotai silk available in color?",
-        a: "Yes. Habotai is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching.",
+        a: "Yes. Habotai is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching.",
       },
     ],
   },
@@ -548,7 +548,7 @@ export const products: Product[] = [
     metaDescription:
       "Stretch satin from Yizhou: mulberry-spandex satin weave, 14–28 momme, 140 cm, comfort stretch. Luminous face for bridal and eveningwear. B2B.",
     introAnswer:
-      "Silk stretch satin, 14–28 momme, 140 cm — the luminous satin face, with stretch that forgives the cut.",
+      "Silk stretch satin, 14–28 momme, 140 cm, the luminous satin face, with stretch that forgives the cut.",
     category: "stretch-silk",
     featured: true,
     keywords: [
@@ -564,8 +564,8 @@ export const products: Product[] = [
       "Yizhou stretch satin supplier",
     ],
     body: [
-      "Because the silk content stays dominant — typically around 94% silk with 6% spandex, or 93% silk with 7% spandex — the fabric reads and wears as satin, which means the customer feels silk, not a synthetic stretch cloth with a satin look.",
-      "Because the spandex adds stretch and recovery to the satin weave, a fitted dress moves with the body instead of against it, which means the garment forgives the cut — it fits more bodies without a pattern change.",
+      "Because the silk content stays dominant, typically around 94% silk with 6% spandex, or 93% silk with 7% spandex, the fabric reads and wears as satin, which means the customer feels silk, not a synthetic stretch cloth with a satin look.",
+      "Because the spandex adds stretch and recovery to the satin weave, a fitted dress moves with the body instead of against it, which means the garment forgives the cut, it fits more bodies without a pattern change.",
       "Because the range runs 14 to 28 momme in a 140 cm width, the weight and the width are set for fitted and occasionwear cutting, which means one cloth covers slips, dresses and blouses without switching suppliers.",
       "Because it is supplied greige or dyed to order from a standard shade card or your custom color, the finished shade is developed to your spec, which means the color matches the rest of your satin program instead of arriving as a near-miss.",
     ],
@@ -581,7 +581,7 @@ export const products: Product[] = [
       { label: "Width", value: "140 cm" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Character", value: "Satin face, comfort stretch, good recovery" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Fitted dresses",
@@ -600,7 +600,7 @@ export const products: Product[] = [
       },
       {
         q: "Is your silk stretch satin available in color?",
-        a: "Yes. Silk stretch satin is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching.",
+        a: "Yes. Silk stretch satin is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching.",
       },
     ],
   },
@@ -613,7 +613,7 @@ export const products: Product[] = [
     metaDescription:
       "Blended silk from Yizhou: silk-cotton and silk-linen weaves, 114/140 cm. Cotton or linen comfort with silk's sheen. For shirts and summer wear. B2B.",
     introAnswer:
-      "Mulberry silk blended with cotton or linen — silk's sheen, with the breathability of a natural fiber.",
+      "Mulberry silk blended with cotton or linen, silk's sheen, with the breathability of a natural fiber.",
     category: "blended-silk",
     featured: true,
     keywords: [
@@ -628,9 +628,9 @@ export const products: Product[] = [
       "Yizhou blended silk supplier",
     ],
     body: [
-      "Because silk-cotton leans soft and easy-care while silk-linen adds texture and a cool, crisp hand, the blend is chosen by the garment, which means a summer shirt gets linen's cool hand and an everyday blouse gets cotton's easy care — the same silk sheen, two different wears.",
+      "Because silk-cotton leans soft and easy-care while silk-linen adds texture and a cool, crisp hand, the blend is chosen by the garment, which means a summer shirt gets linen's cool hand and an everyday blouse gets cotton's easy care, the same silk sheen, two different wears.",
       "Because both silk and cotton are natural, biodegradable fibers, the blend is a more responsible alternative to synthetic mixes, which means a breathable, temperature-regulating cloth that is gentle on the skin, with silk's natural sheen removing the need for a chemical shine finish.",
-      "Because the composition and momme are specified by you — tell us the fiber ratio and target momme and we source or develop the blend to that specification — the cloth is built to your spec, which means the balance of lustre, drape and breathability is set by your garment, not by a stock blend.",
+      "Because the composition and momme are specified by you, tell us the fiber ratio and target momme and we source or develop the blend to that specification, the cloth is built to your spec, which means the balance of lustre, drape and breathability is set by your garment, not by a stock blend.",
       "Because the stated momme reflects the total cloth weight, not pure silk weight, the number you order is the number you cut, which means no surprise when the cloth arrives heavier or lighter than the silk content suggested.",
     ],
     image: "/products/silk-blend.webp",
@@ -639,11 +639,11 @@ export const products: Product[] = [
     specs: [
       { label: "Type", value: "Mulberry silk blended with cotton or linen" },
       { label: "Blends", value: "Silk-cotton, silk-linen (composition by specification)" },
-      { label: "Composition & momme", value: "Specified by the buyer — tell us your fiber ratio and target momme" },
+      { label: "Composition & momme", value: "Specified by the buyer, tell us your fiber ratio and target momme" },
       { label: "Width", value: "114 cm / 140 cm" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Character", value: "Silk sheen with cotton/linen breathability, temperature-regulating" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Shirts & blouses",
@@ -655,11 +655,11 @@ export const products: Product[] = [
     faq: [
       {
         q: "What is silk blend fabric?",
-        a: "Silk blend combines mulberry silk with cotton or linen, pairing silk's sheen and softness with the breathability and matte comfort of natural fibers — silk-cotton for softness and easy care, silk-linen for texture and a cool, crisp hand.",
+        a: "Silk blend combines mulberry silk with cotton or linen, pairing silk's sheen and softness with the breathability and matte comfort of natural fibers, silk-cotton for softness and easy care, silk-linen for texture and a cool, crisp hand.",
       },
       {
         q: "What blend ratios do you offer?",
-        a: "We do not fix the ratio up front — you specify the silk/cotton or silk/linen composition and target momme, and we source or develop the blend to that specification. The ratio sets the balance of lustre, drape and breathability.",
+        a: "We do not fix the ratio up front, you specify the silk/cotton or silk/linen composition and target momme, and we source or develop the blend to that specification. The ratio sets the balance of lustre, drape and breathability.",
       },
       {
         q: "What is silk-cotton fabric used for?",
@@ -671,7 +671,7 @@ export const products: Product[] = [
       },
       {
         q: "Is your silk blend available in color?",
-        a: "Yes. Silk blend is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching.",
+        a: "Yes. Silk blend is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching.",
       },
     ],
   },
@@ -684,7 +684,7 @@ export const products: Product[] = [
     metaDescription:
       "Dupioni silk with signature slub texture from Yizhou: 16/19 momme (up to 22), 114/140 cm. For evening gowns, bridal and structured couture. B2B.",
     introAnswer:
-      "Double-cocoon dupioni, 16–19 momme — bold slubs, a sculptural drape, and a two-tone shimmer no solid dye can match.",
+      "Double-cocoon dupioni, 16–19 momme, bold slubs, a sculptural drape, and a two-tone shimmer no solid dye can match.",
     category: "dupioni",
     featured: true,
     keywords: [
@@ -702,10 +702,10 @@ export const products: Product[] = [
       "Yizhou dupioni supplier",
     ],
     body: [
-      "Because the weft is an uneven yarn reeled from two or more entangled cocoons, the cloth carries bold, prominent slubs across the grain, which means the texture is the design — a gown reads as dupioni from across the room, not as a plain silk.",
-      "Because the warp and weft are often woven in different colors, the cloth carries a natural two-tone iridescence that shifts as it catches light, which means the color changes with movement — a subtle luxury a solid-dyed silk cannot match.",
-      "Because it is a tightly woven, crisp silk with exceptional body and a stiff, sculptural drape, a gown holds its shape, which means the silhouette you cut is the silhouette the customer sees — the cloth does the structuring, not the underlining.",
-      "Because shrinkage is around 5% and accounted for in cutting, the finished piece measures as cut, which means the size you pattern is the size that arrives — no re-cut after the first wash.",
+      "Because the weft is an uneven yarn reeled from two or more entangled cocoons, the cloth carries bold, prominent slubs across the grain, which means the texture is the design, a gown reads as dupioni from across the room, not as a plain silk.",
+      "Because the warp and weft are often woven in different colors, the cloth carries a natural two-tone iridescence that shifts as it catches light, which means the color changes with movement, a subtle luxury a solid-dyed silk cannot match.",
+      "Because it is a tightly woven, crisp silk with exceptional body and a stiff, sculptural drape, a gown holds its shape, which means the silhouette you cut is the silhouette the customer sees, the cloth does the structuring, not the underlining.",
+      "Because shrinkage is around 5% and accounted for in cutting, the finished piece measures as cut, which means the size you pattern is the size that arrives, no re-cut after the first wash.",
       "Because 19 momme is the most-requested weight for gowns and bridal, with 16 momme for blouses, linings and softer structured pieces and heavier 21–22 momme on request, you order the weight the garment needs, which means a bridal gown gets the body it needs and a blouse does not arrive over-built.",
     ],
     image: "/products/dupioni2.webp",
@@ -719,7 +719,7 @@ export const products: Product[] = [
       { label: "Texture", value: "Slubbed, textured surface" },
       { label: "Finish", value: "Greige (undyed) or dyed to order (standard shade card / custom color)" },
       { label: "Shrinkage", value: "Approx. 5%" },
-      { label: "MOQ", value: "Reference MOQ — no fixed minimum; confirmed in the written quotation" },
+      { label: "MOQ", value: "Reference MOQ, no fixed minimum; confirmed in the written quotation" },
     ],
     useCases: [
       "Evening gowns",
@@ -731,7 +731,7 @@ export const products: Product[] = [
     faq: [
       {
         q: "What is dupioni silk used for?",
-        a: "Dupioni's slubbed, textured character makes it a favorite for evening gowns, bridal wear and special-occasion garments, as well as light home decorating such as draperies, cushions and upholstery — anywhere the fabric's bold slubs and structured drape are part of the design.",
+        a: "Dupioni's slubbed, textured character makes it a favorite for evening gowns, bridal wear and special-occasion garments, as well as light home decorating such as draperies, cushions and upholstery, anywhere the fabric's bold slubs and structured drape are part of the design.",
       },
       {
         q: "Why does dupioni silk have a two-tone, iridescent sheen?",
@@ -747,7 +747,7 @@ export const products: Product[] = [
       },
       {
         q: "Is dupioni silk for evening gowns available in color?",
-        a: "Yes. Dupioni is supplied greige (undyed) or dyed to order — we offer both a standard shade card and custom color matching, so you get the exact shade your collection needs.",
+        a: "Yes. Dupioni is supplied greige (undyed) or dyed to order, we offer both a standard shade card and custom color matching, so you get the exact shade your collection needs.",
       },
       {
         q: "What weights does dupioni silk come in?",

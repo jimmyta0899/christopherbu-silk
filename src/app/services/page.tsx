@@ -62,12 +62,12 @@ const productMatrix = [
   {
     name: "Mulberry Raw Silk",
     href: "/products/raw-silk",
-    desc: "Four varieties in 4A–6A grade: 20/22D white, natural dupion, luxury and GOTS-certified organic silk — supplied by weight for weaving and embroidery.",
+    desc: "Four varieties in 4A–6A grade: 20/22D white, natural dupion, luxury and GOTS-certified organic silk, supplied by weight for weaving and embroidery.",
   },
   {
     name: "Greige Silk Fabric",
     href: "/products/greige-fabric",
-    desc: "Undyed, unfinished silk straight off the loom — momme follows the base weave — for your own color and finish development.",
+    desc: "Undyed, unfinished silk straight off the loom, momme follows the base weave, for your own color and finish development.",
   },
   {
     name: "Dupioni Silk",
@@ -108,7 +108,7 @@ const productMatrix = [
 
 const customDimensions = [
   { label: "Width", value: "Custom widths by weave (standard 114 cm / 140 cm)" },
-  { label: "Color", value: "Greige or dyed to order — standard shade card or custom color matching" },
+  { label: "Color", value: "Greige or dyed to order, standard shade card or custom color matching" },
   { label: "Pattern", value: "Custom jacquard motif development (from ~200 m)" },
   { label: "Weight", value: "5–40 momme across the silk range" },
   { label: "Grade", value: "4A / 5A / 6A for raw silk" },
@@ -123,7 +123,7 @@ const qcSteps = [
 ];
 
 const moq = [
-  { label: "Reference MOQ", value: "No universal fixed MOQ — small trial rolls, custom widths and samples may be available subject to material, mill and schedule review." },
+  { label: "Reference MOQ", value: "No universal fixed MOQ, small trial rolls, custom widths and samples may be available subject to material, mill and schedule review." },
   { label: "Final MOQ & organic status", value: "Confirmed in the written quotation and applicable document scope." },
   { label: "Production lead time", value: "15–25 working days is a planning estimate for eligible regular bulk orders after sample, specification, deposit and material availability are confirmed." },
   { label: "Binding schedule", value: "The binding production and delivery schedule is stated in the signed order documents." },
@@ -138,7 +138,7 @@ export default function ServicesPage() {
           Custom silk supply, from raw material to finished fabrics.
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-          Private-label OEM and custom development for global B2B buyers —
+          Private-label OEM and custom development for global B2B buyers,
           custom width, color and pattern, backed by full QC and a clear
           sourcing process. Finished silk garment manufacturing is available
           as one of our capabilities alongside the fabric range.

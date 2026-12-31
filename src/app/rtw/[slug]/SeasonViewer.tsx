@@ -82,7 +82,7 @@ export function SeasonViewer({ season, dims, bigMap, prev, next }: SeasonViewerP
               {total} runway looks · Christopher Bu ready-to-wear collection
             </p>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-              Christopher Bu {season.name} ready-to-wear collection — {season.count} looks from the {season.year} {season.type} season. Part of the Christopher Bu couture archive, shown alongside red-carpet commissions in mulberry silk, dupioni, satin and jacquard from Yizhou, China.
+              Christopher Bu {season.name} ready-to-wear collection, {season.count} looks from the {season.year} {season.type} season. Part of the Christopher Bu couture archive, shown alongside red-carpet commissions in mulberry silk, dupioni, satin and jacquard from Yizhou, China.
             </p>
           </div>
           <div className="text-sm tabular-nums text-ink-muted">
@@ -268,7 +268,7 @@ export function SeasonViewer({ season, dims, bigMap, prev, next }: SeasonViewerP
               );
             })()}
             <figcaption className="mt-3 text-center text-sm text-white/80">
-              {season.name} — Look {lightbox + 1} of {total}
+              {season.name}, Look {lightbox + 1} of {total}
             </figcaption>
           </figure>
         </div>

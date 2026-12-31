@@ -64,8 +64,8 @@ export default function SustainabilityPage() {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
               Organic status is supplied under our local manufacturer&apos;s GOTS
-              certificate. The certified scope lists the covered process steps —
-              boiling, pre-treatment, spinning and weaving — for organic raw
+              certificate. The certified scope lists the covered process steps,
+              boiling, pre-treatment, spinning and weaving, for organic raw
               silk, greige yarns and greige fabrics. The certificate number,
               holder, validity and product scope are provided with the quotation
               for independent verification before ordering.

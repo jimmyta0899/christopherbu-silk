@@ -7,11 +7,11 @@ import { AnswerBlock } from "@/components/AnswerBlock";
 export type ToolFaq = { q: string; a: string };
 
 /**
- * ToolShell — shared furniture for the /tools/* pages.
+ * ToolShell, shared furniture for the /tools/* pages.
  *
  * Every tool page follows the same shape on purpose: breadcrumb, H1, visible
  * direct answer, the calculator itself above the fold on desktop, then the
- * formula with its source, then FAQ. The order matters — the answer and the
+ * formula with its source, then FAQ. The order matters, the answer and the
  * working tool both have to be reachable before any explanatory prose, or the
  * page reads as an article with a widget bolted on.
  */

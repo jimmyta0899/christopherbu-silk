@@ -14,7 +14,7 @@ type Source = "momme" | "gsm" | "oz";
 const PRESETS = [6, 8, 12, 16, 19, 22, 25, 30];
 
 function fmt(value: number, digits: number): string {
-  if (!Number.isFinite(value)) return "—";
+  if (!Number.isFinite(value)) return "n/a";
   return value.toFixed(digits);
 }
 

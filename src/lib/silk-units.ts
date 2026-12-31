@@ -1,7 +1,7 @@
 /**
  * Silk measurement conversions.
  *
- * Every constant here is sourced, not invented — the tools that consume this
+ * Every constant here is sourced, not invented, the tools that consume this
  * module publish the same numbers in their visible copy, so a buyer can check
  * our arithmetic against the published definition.
  *

@@ -94,7 +94,7 @@ export default function CertificatesPage() {
               California Proposition 65, EU textile-safety and other
               destination-market requirements are reviewed against
               product-specific test reports, and confirmed in writing before
-              order approval — so the certification position for your market is
+              order approval, so the certification position for your market is
               clear before you commit.
             </p>
           </div>
@@ -107,7 +107,7 @@ export default function CertificatesPage() {
           <p className="mt-3 text-sm leading-relaxed text-ink-soft">
             Every order is inspected for grade, denier/momme, width and hand
             before shipment. We confirm specification against current mill
-            availability before quotation — so what you order is what ships.
+            availability before quotation, so what you order is what ships.
           </p>
         </div>
 
@@ -130,7 +130,7 @@ export default function CertificatesPage() {
               >
                 OEKO-TEX® label check
               </a>{" "}
-              — verify a certified company / label.
+             , verify a certified company / label.
             </li>
             <li>
               <a

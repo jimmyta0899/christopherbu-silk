@@ -65,12 +65,12 @@ export default function SampleRequestForm() {
         className="mt-6 space-y-5"
       >
         <div className="grid gap-5 sm:grid-cols-2">
-          <Field label="Name" required />
-          <Field label="Brand / Company" required />
+          <Field label="Name" required placeholder="Your full name" />
+          <Field label="Brand / Company" required placeholder="Brand or company name" />
         </div>
         <div className="grid gap-5 sm:grid-cols-2">
-          <Field label="Country" required />
-          <Field label="Email" type="email" required />
+          <Field label="Country" required placeholder="Country" />
+          <Field label="Email" type="email" required placeholder="you@company.com" />
         </div>
         <div>
           <label htmlFor="intended_use" className="text-sm font-medium text-ink-soft">
@@ -91,9 +91,10 @@ export default function SampleRequestForm() {
             {products.map((p) => (
               <label
                 key={p.slug}
+                htmlFor={`fabric-${p.slug}`}
                 className="flex cursor-pointer items-center gap-2 rounded-full border border-line px-4 py-2 text-sm text-ink-soft"
               >
-                <input type="checkbox" name="fabrics" value={p.slug} className="accent-jade" />
+                <input id={`fabric-${p.slug}`} type="checkbox" name="fabrics" value={p.slug} aria-label={p.name} className="accent-jade" />
                 {p.name}
               </label>
             ))}

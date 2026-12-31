@@ -27,7 +27,7 @@ function num(value: string, fallback: number): number {
  * The gap this closes: fabric is quoted per meter, but freight, duty and any
  * raw-silk component run on weight, so a purchase order has to be translated
  * before two quotations can be compared on one basis. meters × width(m) ×
- * g/m² ÷ 1000 is the whole of the maths — the tool exists to stop that being
+ * g/m² ÷ 1000 is the whole of the maths, the tool exists to stop that being
  * done in a spreadsheet with a mistyped width.
  */
 export function OrderWeightCalculator() {

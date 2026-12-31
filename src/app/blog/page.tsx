@@ -43,7 +43,7 @@ export default function BlogPage() {
           The sourcing journal
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-          What our buyers need to know about mulberry silk — lead times, specs, export terms and the craft behind it.
+          What our buyers need to know about mulberry silk, lead times, specs, export terms and the craft behind it.
         </p>
         <p className="mt-3 text-sm text-ink-muted">
           Journal published{" "}

@@ -243,7 +243,7 @@ export const blogPosts: BlogPost[] = [
       "An atelier in Milan, a workshop in New York, and a bridal house in Dubai all order the same thing: mulberry silk that arrives on time, in the weight they asked for, at a cost they budgeted. The process is the same wherever the atelier sits, and the surprises are the same too. This guide walks the timeline, the terms, and the one cheap step that prevents most mistakes.",
     takeaways: [
       "Bulk silk orders ship in 20 to 25 days, not a week, wherever the atelier is.",
-      "There is no universal fixed MOQ — small batches (e.g. 50m plain weave) and custom jacquard runs are reference figures, confirmed in the written quotation.",
+      "There is no universal fixed MOQ, small batches (e.g. 50m plain weave) and custom jacquard runs are reference figures, confirmed in the written quotation.",
       "FOB means the supplier covers freight to the named port; you cover insurance and onward shipping.",
       "A free fabric sample, with the buyer covering shipping, is the cheapest way to catch a wrong weight or hand before bulk.",
     ],
@@ -267,7 +267,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "MOQ: reference minimums, confirmed in writing",
-        body: "**MOQ** is the minimum order quantity, the smallest run a supplier will accept. There is no universal fixed MOQ — small trial rolls, custom widths and samples may be available subject to material, mill and schedule review, and the final figure is confirmed in the written quotation. [REFERENCE EXAMPLE] A plain weave is often quoted from around a 50m small batch, which suits an atelier testing a fabric, while custom jacquard is typically quoted from around 200m because the cost of cutting a new card and setting the loom has to be spread over enough cloth to make sense. For example, a motif woven for one gown would carry the whole setup cost on a few meters, so the supplier sets a reference floor that keeps the price workable. Know your volume before you enquire. A 50m test order and a 200m jacquard run are two different conversations, and naming which one you want saves a round of questions.",
+        body: "**MOQ** is the minimum order quantity, the smallest run a supplier will accept. There is no universal fixed MOQ, small trial rolls, custom widths and samples may be available subject to material, mill and schedule review, and the final figure is confirmed in the written quotation. [REFERENCE EXAMPLE] A plain weave is often quoted from around a 50m small batch, which suits an atelier testing a fabric, while custom jacquard is typically quoted from around 200m because the cost of cutting a new card and setting the loom has to be spread over enough cloth to make sense. For example, a motif woven for one gown would carry the whole setup cost on a few meters, so the supplier sets a reference floor that keeps the price workable. Know your volume before you enquire. A 50m test order and a 200m jacquard run are two different conversations, and naming which one you want saves a round of questions.",
         table: {
           caption: "Reference order minimums at a glance",
           headers: ["Order type", "Reference minimum", "Why"],
@@ -284,7 +284,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The sample safety net",
-        body: "A mini fabric sample — supplied without a material charge once availability is confirmed, with the buyer covering courier and customs — lets an atelier verify the hand, the weight, and the weave before committing to meters. It is the cheapest insurance against the expensive kind of rework: cutting hundreds of meters of the wrong cloth because the screen lied about the drape. Color on a screen is a suggestion; color in the hand is a decision. The sample is where the regional differences stop mattering. An atelier in any country receives the same sample, checks the same hand, and makes the same call before the loom starts. Full-size silk fabrics and finished apparel are chargeable, and any sample-fee credit against a later bulk order applies only when stated in the written quotation or pro forma invoice.",
+        body: "A mini fabric sample, supplied without a material charge once availability is confirmed, with the buyer covering courier and customs, lets an atelier verify the hand, the weight, and the weave before committing to meters. It is the cheapest insurance against the expensive kind of rework: cutting hundreds of meters of the wrong cloth because the screen lied about the drape. Color on a screen is a suggestion; color in the hand is a decision. The sample is where the regional differences stop mattering. An atelier in any country receives the same sample, checks the same hand, and makes the same call before the loom starts. Full-size silk fabrics and finished apparel are chargeable, and any sample-fee credit against a later bulk order applies only when stated in the written quotation or pro forma invoice.",
         links: [
           { text: "request a free sample", href: "/samples" },
         ],
@@ -476,7 +476,7 @@ export const blogPosts: BlogPost[] = [
     coverImage: {
       src: "/blog/fan-bingbing-paris-stamp-skirt.webp",
       alt: "Fan Bingbing in a silk dupioni ensemble, illustrating dupioni silk made up into a finished garment",
-      caption: "Dupioni silk made up into a finished garment — the 2013 Fan Bingbing piece.",
+      caption: "Dupioni silk made up into a finished garment, the 2013 Fan Bingbing piece.",
     },
     intro:
       "Dupioni is a mulberry silk with a visible, irregular texture. Two silkworms spin one cocoon, their filaments tangle, and the yarn comes off the reel with thick-and-thin slubs along its length. Woven plain, those slubs give a dress structure and a play of light that a flat crepe cannot match. This guide walks the fabric from raw silk to a finished garment, with the 2013 Fan Bingbing pieces as proof of how it performs on a body.",
@@ -589,7 +589,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Specifying your order",
         level: 3,
-        body: "Specify the weight, the width, and the quantity you need. Order the sample first — mini samples are supplied free of material charge once availability is confirmed — and confirm the slub character and hand before you commit to meters. Full specs and MOQ are on the dupioni silk product page. Read about us for the company behind the supply, or contact the B2B team directly.",
+        body: "Specify the weight, the width, and the quantity you need. Order the sample first, mini samples are supplied free of material charge once availability is confirmed, and confirm the slub character and hand before you commit to meters. Full specs and MOQ are on the dupioni silk product page. Read about us for the company behind the supply, or contact the B2B team directly.",
         links: [
           { text: "request a free sample", href: "/samples" },
           { text: "check MOQ and trade terms", href: "/trade-terms" },
@@ -717,7 +717,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Specifying your order",
         level: 3,
-        body: "Know whether the pattern is woven, printed, or embroidered, and specify the base before you specify the surface. Request the sample first — mini samples are supplied free of material charge once availability is confirmed — and confirm the embroidery and hand before you commit to meters.",
+        body: "Know whether the pattern is woven, printed, or embroidered, and specify the base before you specify the surface. Request the sample first, mini samples are supplied free of material charge once availability is confirmed, and confirm the embroidery and hand before you commit to meters.",
         links: [
           { text: "request a free sample", href: "/samples" },
           { text: "check MOQ and trade terms", href: "/trade-terms" },

@@ -4,7 +4,7 @@
  * Why these pages exist and why there are only five:
  * a page that swaps one number into the same template is exactly the
  * "scaled content abuse" pattern Google names in its spam policies. Each entry
- * below therefore carries facts that belong to that weight only — which weaves
+ * below therefore carries facts that belong to that weight only, which weaves
  * actually run at that weight, what it is the boundary for, and what it weighs
  * per running meter at each of the two standard widths.
  *

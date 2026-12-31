@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Are the samples really free?",
-    a: "The sample itself is free — we make no material charge for mini samples once we have confirmed availability of the quality you ask for. The buyer covers courier, customs and related international shipping, normally by DHL or a designated courier.",
+    a: "The sample itself is free, we make no material charge for mini samples once we have confirmed availability of the quality you ask for. The buyer covers courier, customs and related international shipping, normally by DHL or a designated courier.",
   },
   {
     q: "Do I have to pay for the fabric to see it first?",
@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "Can I request several qualities in one request?",
-    a: "Yes. Select every quality you are considering — raw silk yarn, greige fabric, dupioni, satin, stretch satin, jacquard luo, georgette, habotai or silk blends — and we will confirm availability across the set in one reply.",
+    a: "Yes. Select every quality you are considering, raw silk yarn, greige fabric, dupioni, satin, stretch satin, jacquard luo, georgette, habotai or silk blends, and we will confirm availability across the set in one reply.",
   },
   {
     q: "Can I get a sample in my own color?",
@@ -76,7 +76,7 @@ export default function SamplesPage() {
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft">
           We charge nothing for the sample itself. Tell us which qualities you are
           considering, we confirm what is available, and it ships by DHL from
-          Yizhou — you cover the courier only. A silk hand-feel sample is the only
+          Yizhou, you cover the courier only. A silk hand-feel sample is the only
           way to judge drape, slub and luster before you commit to bulk.
         </p>
 
@@ -113,7 +113,7 @@ export default function SamplesPage() {
         <div className="mt-10 grid gap-8 md:grid-cols-2">
           <div className="border border-jade/40 bg-ivory-deep p-8">
             <h2 className="font-display text-2xl font-medium text-jade-deep">
-              Free — mini samples
+              Free, mini samples
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
               {siteConfig.samplePolicy.freeSamples}
@@ -121,7 +121,7 @@ export default function SamplesPage() {
           </div>
           <div className="border border-line bg-ivory-deep p-8">
             <h2 className="font-display text-2xl font-medium text-jade-deep">
-              Chargeable — full-size samples
+              Chargeable, full-size samples
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-ink-soft">
               {siteConfig.samplePolicy.chargeableSamples}
@@ -157,7 +157,7 @@ export default function SamplesPage() {
               </h3>
               <p className="mt-3 text-sm text-ink-soft">
                 {siteConfig.trade.sampleShipping}. Courier, customs and related
-                international charges are borne by the buyer — that is the only
+                international charges are borne by the buyer, that is the only
                 cost of a sample.
               </p>
             </div>

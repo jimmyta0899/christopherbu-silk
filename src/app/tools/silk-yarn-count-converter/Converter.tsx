@@ -132,7 +132,7 @@ export function YarnCountConverter() {
           Denier, dtex and tex are exact identities. Nm and Ne are nominal:
           spun-count equivalents shift with moisture regain and twist, so treat
           them as a comparison guide rather than a lab result. Ne here uses the
-          general constant 590.5 — pure cotton uses 583.1.
+          general constant 590.5, pure cotton uses 583.1.
         </p>
       ) : null}
     </div>

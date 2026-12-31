@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 /**
- * AnswerBlock — the "direct answer" layer that sits directly under an H1.
+ * AnswerBlock, the "direct answer" layer that sits directly under an H1.
  *
  * Why this exists: FAQ rich results were switched off for all sites in May
  * 2026, so structured data no longer buys a snippet. What still gets quoted by
@@ -10,7 +10,7 @@ import type { ReactNode } from "react";
  * preamble, a visible label so both readers and parsers can see it is the
  * answer, and a review date so the claim can be aged.
  *
- * It deliberately does not use a heading element — the H1 stays the only H1 and
+ * It deliberately does not use a heading element, the H1 stays the only H1 and
  * the block should not compete in the heading outline.
  */
 export function AnswerBlock({
@@ -63,7 +63,7 @@ export function AnswerBlock({
 }
 
 /**
- * SpecTable — label/value pairs rendered as a real <table>.
+ * SpecTable, label/value pairs rendered as a real <table>.
  *
  * A table element (rather than a definition list or a grid of divs) is what
  * makes the pairs extractable as a table by both search engines and language

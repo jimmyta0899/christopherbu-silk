@@ -52,7 +52,7 @@ export default function RtwPage() {
             Ready-to-Wear Collections
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-            The couture house of Christopher Bu has dressed the red carpet for over a decade. This is the complete ready-to-wear archive — 25 collections from Spring/Summer 2013 to Resort 2020.
+            The couture house of Christopher Bu has dressed the red carpet for over a decade. This is the complete ready-to-wear archive, 25 collections from Spring/Summer 2013 to Resort 2020.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ export default function RtwPage() {
                   {season.images[0] && (
                     <img
                       src={`/rtw/${season.folder}/${toWebp(season.images[0])}`}
-                      alt={`${season.name} — Christopher Bu ready-to-wear collection`}
+                      alt={`${season.name}, Christopher Bu ready-to-wear collection`}
                       width={rtwDimensions[`/rtw/${season.folder}/${toWebp(season.images[0])}`]?.[0]}
                       height={rtwDimensions[`/rtw/${season.folder}/${toWebp(season.images[0])}`]?.[1]}
                       loading="lazy"

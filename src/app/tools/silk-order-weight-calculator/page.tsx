@@ -116,7 +116,7 @@ export default function OrderWeightPage() {
         methodSources={[
           {
             publisher: "Wikipedia",
-            title: "Units of textile measurement — momme and g/m²",
+            title: "Units of textile measurement, momme and g/m²",
             url: "https://en.wikipedia.org/wiki/Units_of_textile_measurement",
           },
           {
@@ -178,7 +178,7 @@ export default function OrderWeightPage() {
                   <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1 tabular-nums">
                     <span>
                       {(r.gsm * 1.14) / 1000 < 0.001
-                        ? "—"
+                        ? "n/a"
                         : `${((r.gsm * 1.14) / 1000).toFixed(3)} kg`}
                     </span>
                     <span className="text-ink-muted">

@@ -15,21 +15,21 @@ export const coutureLooks: CoutureLook[] = [
     slug: "red-crane-gown",
     name: "Crimson Crane Mermaid Gown",
     detail:
-      "A scarlet mermaid gown embroidered with white cranes and oriental floral motifs — an illustration of how premium mulberry silk carries hand embroidery and couture structure.",
+      "A scarlet mermaid gown embroidered with white cranes and oriental floral motifs, an illustration of how premium mulberry silk carries hand embroidery and couture structure.",
     image: "red-crane-gown.webp",
   },
   {
     slug: "green-cape-gown",
     name: "Jade Cape Gown",
     detail:
-      "A gold sequin column gown beneath a peacock-green embroidered cape — a study in the drape and lustre that fine silk lends to evening silhouettes.",
+      "A gold sequin column gown beneath a peacock-green embroidered cape, a study in the drape and lustre that fine silk lends to evening silhouettes.",
     image: "green-cape-gown.webp",
   },
   {
     slug: "white-plum-gown",
     name: "White Plum Cape Gown",
     detail:
-      "A strapless white gown with plum-blossom embroidery and a sweeping grid-lined cape — an oriental-inspired take on couture tailoring and silk drape.",
+      "A strapless white gown with plum-blossom embroidery and a sweeping grid-lined cape, an oriental-inspired take on couture tailoring and silk drape.",
     image: "white-plum-gown.webp",
   },
   {

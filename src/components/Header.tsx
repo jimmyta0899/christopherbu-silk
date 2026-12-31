@@ -157,7 +157,7 @@ export function Header() {
                 {/* 下拉菜单 */}
                 <div className="invisible absolute left-0 top-full pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
                   <div
-                    className={`border border-gold-bright/40 bg-jade-deep/95 py-1.5 shadow-lg backdrop-blur ${
+                    className={`border border-gold-bright/40 bg-jade-deep py-1.5 shadow-lg ${
                       item.children.length > 12 ? "grid w-[360px] grid-cols-2" : "w-48"
                     }`}
                   >

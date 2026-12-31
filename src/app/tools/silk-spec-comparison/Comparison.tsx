@@ -149,7 +149,7 @@ export function SpecComparison({ rows }: { rows: SpecRow[] }) {
             {visible.length === 0 ? (
               <tr className="bg-ivory">
                 <td colSpan={5} className="px-4 py-6 text-sm text-ink-soft">
-                  No weave in this weight band — widen the filter.
+                  No weave in this weight band, widen the filter.
                 </td>
               </tr>
             ) : null}

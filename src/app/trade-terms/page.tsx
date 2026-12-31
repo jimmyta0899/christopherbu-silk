@@ -65,7 +65,7 @@ const terms = [
     section: "Payment",
     items: [
       { label: "Small orders", value: "PayPal, Stripe, Venmo, Zelle for eligible trial orders" },
-      { label: "Bulk orders", value: "T/T wire transfer — 30% deposit, 70% against B/L" },
+      { label: "Bulk orders", value: "T/T wire transfer, 30% deposit, 70% against B/L" },
     ],
   },
   {
@@ -103,7 +103,7 @@ export default function TradeTermsPage() {
           Export terms
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-          Clear, transparent trade terms for silk sourcing — including our free sample service policy.
+          Clear, transparent trade terms for silk sourcing, including our free sample service policy.
         </p>
 
         <AnswerBlock

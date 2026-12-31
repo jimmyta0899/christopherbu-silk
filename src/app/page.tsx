@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  // 首页只精选 4 篇故事版，其余文章在这里兜底列出——
+  // 首页只精选 4 篇故事版，其余文章在这里兜底列出, 
   // 否则新技术稿只剩 /blog 列表页一条内链，爬虫很难爬到。
   const offHomepagePosts = blogPosts.filter(
     (p) => !pressItems.some((item) => item.slug === p.slug),
@@ -75,10 +75,10 @@ export default function HomePage() {
                   answer="Christopher Bu supplies Yizhou mulberry raw silk yarn, greige fabric and nine finished silk fabrics to mills, brands and designers worldwide, with OEKO-TEX and GOTS certification available on request. The couture house behind red-carpet gowns brings its design judgment to the silk it sources."
                 />
                 <p className="mt-6 text-lg leading-relaxed text-ivory/80">
-                  Christopher Bu is the couture house behind some of the world&apos;s most-watched red-carpet silk gowns. Now the brand brings that same eye for silk to its own line of Yizhou mulberry raw silk, greige fabric and dupioni — for textile mills, brands and designers worldwide.
+                  Christopher Bu is the couture house behind some of the world&apos;s most-watched red-carpet silk gowns. Now the brand brings that same eye for silk to its own line of Yizhou mulberry raw silk, greige fabric and dupioni, for textile mills, brands and designers worldwide.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-ivory/70">
-                  From our roots in Yizhou — China&apos;s largest raw silk producing county — we offer silk fabric for wholesale and export from China, with OEKO-TEX and GOTS certification available on request.
+                  From our roots in Yizhou, China&apos;s largest raw silk producing county, we offer silk fabric for wholesale and export from China, with OEKO-TEX and GOTS certification available on request.
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-ivory/60">
                   Need a custom width, weight or private-label program? See{" "}
@@ -92,7 +92,13 @@ export default function HomePage() {
                     href="/samples"
                     className="rounded-full bg-gold-bright px-7 py-3.5 text-sm font-semibold text-jade-deep transition-colors hover:bg-ivory"
                   >
-                    Free Sample
+                    Request Free Samples
+                  </Link>
+                  <Link
+                    href="/contact"
+                    className="rounded-full border border-gold-bright/60 px-7 py-3.5 text-sm font-medium text-ivory transition-colors hover:border-gold-bright hover:text-gold-bright"
+                  >
+                    Request a Quote
                   </Link>
                   <Link
                     href="/products"
@@ -101,6 +107,12 @@ export default function HomePage() {
                     Explore Products
                   </Link>
                 </div>
+                <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-ivory/20 pt-5 text-sm text-ivory/80">
+                  <li><strong className="text-gold-bright">20 consecutive years</strong> ranked first among Chinese counties for raw silk production (district government figures)</li>
+                  <li><strong className="text-gold-bright">9 finished silk fabrics</strong> plus raw silk yarn and greige fabric, grades 4A to 6A</li>
+                  <li><strong className="text-gold-bright">OEKO-TEX and GOTS</strong> certification available on request</li>
+                  <li><strong className="text-gold-bright">Free mini samples</strong>, no material charge, you cover the courier</li>
+                </ul>
               </div>
               <div className="relative w-full">
                 <HeroCarousel />
@@ -121,7 +133,7 @@ export default function HomePage() {
               dupioni for structured couture.
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink-soft">
-              All of it comes from Yizhou, in Guangxi, China — China&apos;s
+              All of it comes from Yizhou, in Guangxi, China, China&apos;s
               largest raw silk producing county, ranked first among Chinese
               counties for mulberry field area, cocoon output and raw silk
               production for twenty consecutive years, according to district
@@ -129,7 +141,7 @@ export default function HomePage() {
               is graded from 4A to 6A, with 5A and 6A the highest tiers.
             </p>
             <p className="mt-4 text-sm text-ink-muted">
-              &ldquo;世界桑蚕看中国，中国桑蚕看宜州&rdquo; — World
+              &ldquo;世界桑蚕看中国，中国桑蚕看宜州&rdquo;, World
               sericulture looks to China; China&apos;s sericulture looks to
               Yizhou.
             </p>
@@ -144,7 +156,7 @@ export default function HomePage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/products/raw-silk-cocoon.webp"
-                alt="White silk cocoons and raw silk skeins on a linen cloth — raw silk from Yizhou"
+                alt="White silk cocoons and raw silk skeins on a linen cloth, raw silk from Yizhou"
                 {...imgDims("/products/raw-silk-cocoon.webp")}
                 className="aspect-[4/3] w-full object-cover sm:w-2/5 sm:aspect-auto"
               />
@@ -192,7 +204,7 @@ export default function HomePage() {
               <strong className="font-medium text-jade-deep">
                 20/22D 4A/5A/6A specification sheet
               </strong>{" "}
-              — HS heading 5002, 60 kg bale packing, MOQ, FOB/FCA terms and T/T
+             , HS heading 5002, 60 kg bale packing, MOQ, FOB/FCA terms and T/T
               payment in one structured page.
             </p>
             <Link
@@ -238,7 +250,7 @@ export default function HomePage() {
                   From local looms to the red carpet.
                 </h3>
                 <p className="mt-3 text-sm text-ink-soft">
-                  Stories of the silk we source — from the longevity town that
+                  Stories of the silk we source, from the longevity town that
                   grows it, to the couture gowns that wore it.
                 </p>
                 <div className="mt-6 flex flex-col gap-5">
@@ -363,7 +375,7 @@ export default function HomePage() {
         </section>
 
         {/* 采购指南 hub 入口：5 个长尾矩阵骨架页。
-            全站级入口是必须的——没有入链的 hub 会被 Google 当成孤立页，
+            全站级入口是必须的, 没有入链的 hub 会被 Google 当成孤立页，
             下辖的长尾页也就拿不到抓取优先级。 */}
         <section className="bg-ivory">
           <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
@@ -376,7 +388,7 @@ export default function HomePage() {
               </h2>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink-soft">
                 Five guides on construction, origin, weight, the wholesale
-                process and what actually moves cost — written by the people who
+                process and what actually moves cost, written by the people who
                 cut the cloth.
               </p>
             </div>
@@ -385,7 +397,7 @@ export default function HomePage() {
                 {
                   href: "/silk-fabrics",
                   t: "Silk fabric types",
-                  d: "22 constructions by weave, momme and use — and which nine we hold as standing products.",
+                  d: "22 constructions by weave, momme and use, and which nine we hold as standing products.",
                 },
                 {
                   href: "/yizhou-raw-silk",
@@ -410,7 +422,7 @@ export default function HomePage() {
                 {
                   href: "/samples",
                   t: "Free samples",
-                  d: "Mini fabric samples with no material charge worldwide — you cover the courier.",
+                  d: "Mini fabric samples with no material charge worldwide, you cover the courier.",
                 },
               ].map((g) => (
                 <Link
@@ -460,7 +472,7 @@ export default function HomePage() {
               Sourcing silk from Yizhou, answered.
             </h2>
             <p className="mt-3 max-w-2xl text-base text-ink-soft">
-              The questions our B2B buyers ask most — sourcing, MOQ, export
+              The questions our B2B buyers ask most, sourcing, MOQ, export
               terms and certification.
             </p>
           </div>
@@ -500,11 +512,11 @@ export default function HomePage() {
           <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
             <div className="border border-gold/50 px-8 py-12 md:px-14">
               <h2 className="font-display text-3xl font-medium md:text-4xl">
-                Judge the hand before you commit — the sample is free.
+                Judge the hand before you commit, the sample is free.
               </h2>
               <p className="mt-4 max-w-xl text-base leading-relaxed text-ivory/75">
                 Mini fabric samples carry no material charge once availability
-                is confirmed — you cover the courier only. Full-size samples are
+                is confirmed, you cover the courier only. Full-size samples are
                 chargeable. Need a custom weave or color? Tell us your MOQ,
                 deadline and destination.
               </p>
