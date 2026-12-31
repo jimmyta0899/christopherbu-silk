@@ -108,6 +108,7 @@ export default function HomePage() {
                   </Link>
                 </div>
                 <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-ivory/20 pt-5 text-sm text-ivory/80">
+                  <li><strong className="text-gold-bright">5,463 tons</strong> of raw silk a year from Yizhou, 13.4% of national output (district government figures)</li>
                   <li><strong className="text-gold-bright">20 consecutive years</strong> ranked first among Chinese counties for raw silk production (district government figures)</li>
                   <li><strong className="text-gold-bright">9 finished silk fabrics</strong> plus raw silk yarn and greige fabric, grades 4A to 6A</li>
                   <li><strong className="text-gold-bright">OEKO-TEX and GOTS</strong> certification available on request</li>

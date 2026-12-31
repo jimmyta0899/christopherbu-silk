@@ -93,3 +93,12 @@ p {
 html {
   scroll-behavior: smooth;
 }
+
+/* Gap optimization 2026-12-31: mobile layout must not expand past device
+   width (dropdowns/tables), focus stays visible, media cannot overflow. */
+html, body { overflow-x: clip; max-width: 100%; }
+img, video, table { max-width: 100%; }
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}

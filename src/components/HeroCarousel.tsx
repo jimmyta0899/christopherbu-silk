@@ -80,7 +80,7 @@ export function HeroCarousel() {
             onClick={() => setActive(i)}
             aria-label={`Go to illustration ${i + 1}`}
             aria-current={i === active ? "true" : undefined}
-            className="group flex h-6 w-6 items-center justify-center"
+            className="group flex h-7 w-7 items-center justify-center"
           >
             <span
               className={`block h-2 rounded-full transition-all ${

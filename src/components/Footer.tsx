@@ -24,7 +24,7 @@ export function Footer() {
               href={siteConfig.social.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors hover:text-gold-bright"
+              className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-gold-bright"
             >
               Instagram
             </a>
@@ -35,7 +35,7 @@ export function Footer() {
               href={siteConfig.social.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors hover:text-gold-bright"
+              className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-gold-bright"
             >
               Facebook
             </a>
@@ -48,42 +48,42 @@ export function Footer() {
           </p>
           <ul className="mt-4 space-y-2.5 text-sm text-ivory/80">
             <li>
-              <Link href="/products" className="transition-colors hover:text-ivory">
+              <Link href="/products" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Products
               </Link>
             </li>
             <li>
-              <Link href="/products/raw-silk" className="transition-colors hover:text-ivory">
+              <Link href="/products/raw-silk" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Raw Silk Yarn
               </Link>
             </li>
             <li>
-              <Link href="/raw-silk-specs" className="transition-colors hover:text-ivory">
+              <Link href="/raw-silk-specs" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Raw Silk Spec Sheet (20/22D, HS 5002)
               </Link>
             </li>
             <li>
-              <Link href="/products/greige-fabric" className="transition-colors hover:text-ivory">
+              <Link href="/products/greige-fabric" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Greige Fabric
               </Link>
             </li>
             <li>
-              <Link href="/products/dupioni" className="transition-colors hover:text-ivory">
+              <Link href="/products/dupioni" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Dupioni Silk
               </Link>
             </li>
             <li>
-              <Link href="/samples" className="transition-colors hover:text-ivory">
+              <Link href="/samples" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Free Sample
               </Link>
             </li>
             <li>
-              <Link href="/faq" className="transition-colors hover:text-ivory">
+              <Link href="/faq" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 FAQ
               </Link>
             </li>
             <li>
-              <Link href="/blog" className="transition-colors hover:text-ivory">
+              <Link href="/blog" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Blog
               </Link>
             </li>
@@ -96,32 +96,32 @@ export function Footer() {
           </p>
           <ul className="mt-4 space-y-2.5 text-sm text-ivory/80">
             <li>
-              <Link href="/about/" className="transition-colors hover:text-ivory">
+              <Link href="/about/" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Why Us
               </Link>
             </li>
             <li>
-              <Link href="/services" className="transition-colors hover:text-ivory">
+              <Link href="/services" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Services
               </Link>
             </li>
             <li>
-              <Link href="/certificates" className="transition-colors hover:text-ivory">
+              <Link href="/certificates" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Certifications
               </Link>
             </li>
             <li>
-              <Link href="/trade-terms" className="transition-colors hover:text-ivory">
+              <Link href="/trade-terms" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Trade Terms
               </Link>
             </li>
             <li>
-              <Link href="/sustainability" className="transition-colors hover:text-ivory">
+              <Link href="/sustainability" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Sustainability
               </Link>
             </li>
             <li>
-              <Link href="/contact" className="transition-colors hover:text-ivory">
+              <Link href="/contact" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Contact B2B Team
               </Link>
             </li>
@@ -134,27 +134,27 @@ export function Footer() {
           </p>
           <ul className="mt-4 space-y-2.5 text-sm text-ivory/80">
             <li>
-              <Link href="/silk-fabrics" className="transition-colors hover:text-ivory">
+              <Link href="/silk-fabrics" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Silk Fabric Types
               </Link>
             </li>
             <li>
-              <Link href="/yizhou-raw-silk" className="transition-colors hover:text-ivory">
+              <Link href="/yizhou-raw-silk" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Yizhou Raw Silk
               </Link>
             </li>
             <li>
-              <Link href="/silk-momme-guide" className="transition-colors hover:text-ivory">
+              <Link href="/silk-momme-guide" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Momme Guide
               </Link>
             </li>
             <li>
-              <Link href="/wholesale-silk-fabric" className="transition-colors hover:text-ivory">
+              <Link href="/wholesale-silk-fabric" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Wholesale Silk Fabric
               </Link>
             </li>
             <li>
-              <Link href="/silk-fabric-price-guide" className="transition-colors hover:text-ivory">
+              <Link href="/silk-fabric-price-guide" className="inline-flex min-h-[28px] items-center py-1 transition-colors hover:text-ivory">
                 Silk Fabric Price Guide
               </Link>
             </li>
@@ -168,7 +168,7 @@ export function Footer() {
             © 2026 {siteConfig.name}. All rights reserved.
           </p>
           <p>
-            Directly from local manufacturers · OEKO-TEX & GOTS available on request
+            Yizhou produces 5,463 tons of raw silk a year, 13.4% of national output (district government figures). Directly from local manufacturers · OEKO-TEX & GOTS available on request
           </p>
           <p>
             Disclosure and limits: this site publishes no list prices. Binding

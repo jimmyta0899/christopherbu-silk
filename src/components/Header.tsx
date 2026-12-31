@@ -142,7 +142,7 @@ export function Header() {
               <div key={item.href} className="group relative">
                 <Link
                   href={item.href}
-                  className="flex items-center gap-1 text-sm text-ivory/90 transition-colors hover:text-gold-bright"
+                  className="flex min-h-[32px] items-center gap-1 py-2 text-sm text-ivory/90 transition-colors hover:text-gold-bright"
                 >
                   {item.label}
                   <svg
@@ -155,7 +155,7 @@ export function Header() {
                   </svg>
                 </Link>
                 {/* 下拉菜单 */}
-                <div className="invisible absolute left-0 top-full pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
+                <div className="invisible absolute left-0 top-full hidden pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100 md:block">
                   <div
                     className={`border border-gold-bright/40 bg-jade-deep py-1.5 shadow-lg ${
                       item.children.length > 12 ? "grid w-[360px] grid-cols-2" : "w-48"
@@ -170,7 +170,7 @@ export function Header() {
                         href={c.href}
                         prefetch={false}
                         {...(c.external ? { target: "_blank", rel: "noopener noreferrer nofollow" } : {})}
-                        className="block px-4 py-2 text-sm text-ivory/90 transition-colors hover:bg-gold-bright/10 hover:text-gold-bright"
+                        className="flex min-h-[36px] items-center px-4 py-2.5 text-sm text-ivory/90 transition-colors hover:bg-gold-bright/10 hover:text-gold-bright"
                       >
                         {c.label}
                       </Link>
@@ -179,7 +179,7 @@ export function Header() {
                       <Link
                         href="/products"
                         prefetch={false}
-                        className="block border-t border-gold-bright/20 px-4 py-2 text-xs text-ivory/70 transition-colors hover:bg-gold-bright/10 hover:text-gold-bright"
+                        className="flex min-h-[32px] items-center border-t border-gold-bright/20 px-4 py-2.5 text-xs text-ivory/70 transition-colors hover:bg-gold-bright/10 hover:text-gold-bright"
                       >
                         View all products →
                       </Link>
@@ -191,7 +191,7 @@ export function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-sm text-ivory/90 transition-colors hover:text-gold-bright"
+                className="inline-flex min-h-[32px] items-center py-2 text-sm text-ivory/90 transition-colors hover:text-gold-bright"
               >
                 {item.label}
               </Link>

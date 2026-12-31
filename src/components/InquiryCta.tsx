@@ -31,7 +31,7 @@ export function InquiryCta() {
           published; every quote is written for the lot.
         </p>
         <p style={{ margin: "0 0 1.25rem", lineHeight: 1.6, fontSize: "0.9rem" }}>
-          Sourced from Yizhou, China&apos;s largest raw silk producing county.
+          Sourced from Yizhou, China&apos;s largest raw silk producing county, which produces 5,463 tons of raw silk a year, 13.4% of national output (district government figures).
           OEKO-TEX and GOTS certification available on request. Mini fabric
           samples carry no material charge, you cover the courier only.
         </p>
