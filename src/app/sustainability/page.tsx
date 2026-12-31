@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageOpenGraph } from "@/lib/seo-metadata";
@@ -157,6 +158,7 @@ export default function SustainabilityPage() {
             ))}
           </div>
         </section>
+      <InquiryCta />
       </main>
       <Footer />
     </>

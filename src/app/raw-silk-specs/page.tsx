@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
@@ -508,6 +509,7 @@ export default function RawSilkSpecsPage() {
             </Link>
           </p>
         </section>
+      <InquiryCta />
       </main>
       <Footer />
     </>

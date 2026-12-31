@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import { pageOpenGraph } from "@/lib/seo-metadata";
 import { Header } from "@/components/Header";
@@ -154,6 +155,7 @@ export default function TradeTermsPage() {
             </a>
           </div>
         </section>
+      <InquiryCta />
       </main>
       <Footer />
     </>

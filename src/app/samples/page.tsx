@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import { pageOpenGraph } from "@/lib/seo-metadata";
 import Link from "next/link";
@@ -210,6 +211,7 @@ export default function SamplesPage() {
             </Link>
           </p>
         </section>
+      <InquiryCta />
       </main>
       <Footer />
     </>

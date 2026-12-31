@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import { pageOpenGraph } from "@/lib/seo-metadata";
 import Link from "next/link";
@@ -180,6 +181,7 @@ export default function CertificatesPage() {
             Request certificates with quotation
           </Link>
         </div>
+      <InquiryCta />
       </main>
       <Footer />
     </>

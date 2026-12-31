@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -261,6 +262,7 @@ export default async function SilkWeightPage({ params }: Props) {
             </>
           ) : null}
         </nav>
+      <InquiryCta />
       </main>
       <Footer />
     </>

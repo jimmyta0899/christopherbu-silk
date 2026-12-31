@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import { pageOpenGraph } from "@/lib/seo-metadata";
 import { imgDims } from "@/lib/image-dims";
@@ -106,6 +107,7 @@ export default function BlogPage() {
             </Link>
           ))}
         </div>
+      <InquiryCta />
       </main>
       <Footer />
     </>

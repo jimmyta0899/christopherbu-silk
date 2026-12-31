@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
@@ -145,6 +146,7 @@ export default function ToolsIndexPage() {
             Why we publish no unit prices →
           </Link>
         </section>
+      <InquiryCta />
       </main>
       <Footer />
     </>

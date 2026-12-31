@@ -166,7 +166,7 @@ export function ToolShell({
               href="/contact"
               className="rounded-full border border-jade px-7 py-3.5 text-sm font-medium text-jade transition-colors hover:bg-jade hover:text-ivory"
             >
-              Contact B2B team
+              Request a quote
             </Link>
           </div>
         </section>

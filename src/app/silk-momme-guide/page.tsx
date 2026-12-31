@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
@@ -608,6 +609,7 @@ export default function SilkMommeGuidePage() {
           methodology="Methodology: the conversion factor is arithmetic, one momme to 4.34 g/m², and does not depend on a source. The sericin fraction and the degumming weight loss come from the peer-reviewed measurement cited above, and the 22–28% working range is narrower than the published 25–30% sericin share because some gum remains after commercial degumming. The finished-weight examples are stated as arithmetic on that range, not as measurements of a specific roll. Where a figure would depend on a particular mill's process, the page says so rather than presenting it as a constant."
         />
 
+      <InquiryCta />
       </main>
       <Footer />
     </>

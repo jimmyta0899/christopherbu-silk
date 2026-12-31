@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getRtwSeason, rtwSeasons, bigImageFor } from "@/lib/rtw";
@@ -110,6 +111,7 @@ export default async function RtwSeasonPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
       />
       <SeasonViewer season={season} dims={dims} bigMap={bigMap} prev={prev} next={next} />
+      <InquiryCta />
     </>
   );
 }

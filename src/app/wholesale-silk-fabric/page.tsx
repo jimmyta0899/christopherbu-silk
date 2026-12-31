@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
@@ -808,6 +809,7 @@ export default function WholesaleSilkFabricPage() {
             ),
           }}
         />
+      <InquiryCta />
       </main>
       <Footer />
     </>

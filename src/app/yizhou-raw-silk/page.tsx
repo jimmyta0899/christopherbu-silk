@@ -1,3 +1,4 @@
+import { InquiryCta } from "@/components/InquiryCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
@@ -832,6 +833,7 @@ export default function YizhouRawSilkPage() {
             __html: JSON.stringify(organizationJsonLd),
           }}
         />
+      <InquiryCta />
       </main>
       <Footer />
     </>
