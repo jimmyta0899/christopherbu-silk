@@ -513,6 +513,19 @@ export default function SilkFabricsPage() {
           </figcaption>
         </figure>
 
+{/* GSC types 簇：问题原文作 H2，前两句直答（2027-01-01） */}
+        <section className="mt-16 border-t border-line pt-12">
+          <h2 className="font-display text-3xl font-medium text-jade-deep">
+            Types of silk fabric with names and pictures
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            The types of silk fabric, also called kinds of silk fabric, are named constructions such as charmeuse, chiffon, crepe de chine, georgette, dupioni, organza, satin, taffeta and habotai. This page names 22 constructions in the table below, shows dupioni in the photograph above, and marks the nine Christopher Bu supplies as standing products from Yizhou.
+          </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
+            Only dupioni is pictured on this page. The other constructions are identified by name, weave, momme range and typical use in the table, not by a separate photograph for each type.
+          </p>
+        </section>
+
 {/* 22 织法表 */}
         <section className="mt-16 border-t border-line pt-12">
           <h2 className="font-display text-3xl font-medium text-jade-deep">
