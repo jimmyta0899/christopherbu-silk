@@ -252,6 +252,26 @@ export default function SpecComparisonPage() {
 
         <section className="mt-12 border-l-2 border-jade pl-5">
           <h2 className="font-display text-xl font-medium text-jade-deep">
+            Habotai silk vs mulberry silk
+          </h2>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">
+            Habotai silk versus mulberry silk is not a like-for-like
+            comparison, because habotai is a plain weave and mulberry names
+            the silkworm fiber. The habotai in the table above is mulberry
+            silk woven as habotai, 6 to 16 momme with a crisp hand for
+            linings, scarves and light shirts. Compare momme within one
+            weave, and compare hand and drape across weaves, since
+            construction sets the hand.
+          </p>
+          <Link
+            href="/products/habotai"
+            className="mt-3 inline-block text-sm font-medium text-jade hover:underline"
+          >
+            Habotai specification and weights →
+          </Link>
+        </section>
+        <section className="mt-12 border-l-2 border-jade pl-5">
+          <h2 className="font-display text-xl font-medium text-jade-deep">
             The comparison most buyers actually need
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">
